@@ -137,8 +137,10 @@ a running log of what it did, and a word-for-word archive of the session.
   issue in the reading order by a cited note, keeping its date; it must be in its target's era.
   Publication order sorts a cover month by `date.onsale`, else a cited `date.order`, blanks last,
   and ignores `place` and `seq`. `BUILD-NOTES.md`, "Two orders".
-- **Events state their era** in `dataset.json` (`events: [{id, era}]`); chapters
-  the tracker doesn't have are placed inside that era by date then event order.
+- **Events state their era** in `dataset.json` (`events: [{id, era}]`). A chapter the
+  tracker doesn't have reads right after the event's chapter before it, in that chapter's era
+  (T8; John, 30 Nov); the event's first chapter, when the tracker lacks it, goes in the stated
+  era by its date. Release order is untouched. `BUILD-NOTES.md`, "Event chapters in the event's order".
 - **An era's own colour** (`eras[].colour`, `#RRGGBB`, optional) is drawn exactly
   as given in Pull (John, 12 Oct), and ignored by every other skin. The build warns,
   never fails, when white text on it is under 4.5:1.

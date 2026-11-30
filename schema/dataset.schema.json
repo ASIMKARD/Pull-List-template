@@ -554,7 +554,7 @@
      },
      "era": {
       "$ref": "#/$defs/slug",
-      "description": "Chapters this tracker lacks are placed inside this era by date, then event order."
+      "description": "The era of the event's first chapter when this tracker lacks it (placed by its date). Every later chapter this tracker lacks reads right after the event's chapter before it, in that chapter's era (T8)."
      },
      "arc": {
       "$ref": "#/$defs/slug",

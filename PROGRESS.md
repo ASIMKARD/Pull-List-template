@@ -3,10 +3,57 @@
 Updated at the end of every step. The next session starts by reading this file,
 `CLAUDE.md`, and Master-Repo `starter/v3/V3-SPEC.md`.
 
-**Harness:** 1844 assertions, 0 failed, 39 suites (T6, 26 Nov). **Layout suite (real Chromium, in CI too):** 490 checks, 0 failed, 12 suites (T6, 26 Nov: +18 in 10-sweep).
+**Harness:** 1863 assertions, 0 failed, 39 suites (T8, 30 Nov: +19 in 50-events). **Layout suite (real Chromium, in CI too):** 490 checks, 0 failed, 12 suites (T6, 26 Nov: +18 in 10-sweep).
 Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (+ 153 layout checks), session 5 at 1472 (+ 267 layout checks), session 6 at 1547 (+ 353), session 7 at 1645 (+ 409) and session 8's template work at 1720 (+ 468).
 
 ---
+
+## 30 Nov 2026 — T8: event chapters keep the event's order (John, from Green Lantern #2)
+
+- **Decided (John, 30 Nov, "T8 template fix"):** each tie-in reads right after the event chapter before it. Its own template
+  PR, with tests and each new check proved by putting the bug back. The plan is in Research-Repo's Green Lantern #2 session
+  folder (stage5-plan.md, §5).
+- **The problem:**
+  - A cover month sorted by `seq` before event order. A tracker's own rows carry `seq`, and a chapter it lacks has none.
+  - So tie-ins read first in their month, whatever the event said.
+  - A scratch build of Green Lantern with a test event (GLC (2006) #40, a tie-in, GL (2005) #46, all November 2009) read the
+    tie-in first.
+- **The build (`tools/build.py`):**
+  - A chapter the tracker lacks reads right after the event's chapter before it, by `order`. That chapter is either the
+    tracker's own row or another chapter it lacks, so a run of tie-ins keeps the event's order.
+  - It takes that chapter's era, and its month in the key, through T6's placement machinery. It keeps its own `date`.
+  - It is done before T6's checks, so a cited placement sees each row's final era.
+  - The event's first chapter, when the tracker lacks it, goes in the stated era by its date, as before.
+  - Release order (`altKey`) is untouched.
+  - **No "Placed after" line:** `data.js`'s `placed` lists cited placements only. The report lists these under `eventOrder`.
+  - **It fails on** a tie-in whose chapter before it is an ALT row.
+  - **A cycle** through the event's order always includes a cited placement, so T6's cycle check finds it. Each of these
+    links points to an earlier chapter of the event that added the row.
+- **Fixtures:** `basic`'s event now reads Bystander #1 and Shattered Sky #2 right after Fixture Hero (1980) #30.
+  - Shattered Sky #2, cover July, reads in June's story block, before Kestrel #8. It stays in July in Publication order.
+  - No other fixture has an event, and no live tracker has one yet (Absolute has 0).
+- **Docs:** BUILD-NOTES ("Event chapters in the event's order (T8)"), `events/README.md`, the schema's description of
+  `events[].era`, CLAUDE.md's data rule, and FEATURE-INVENTORY V-25.
+- **Tests:**
+  - harness 1863 (+19, all in `50-events`);
+  - five variants: a chapter in another era, chapters listed out of order in the file, a T6 placement after a tie-in, a
+    cycle, and an ALT chapter;
+  - layout 490, unchanged.
+- **Proved by putting each bug back** (10 bugs, each caught; the file restored and the suites clean after; Research-Repo
+  `t8-bugback.py` and `t8-bugback.json`):
+
+  | Bug put back | Checks that fail |
+  |---|---|
+  | no T8: a tie-in keeps its date and seq order | 6 |
+  | a tie-in reads before the chapter before it | 4 |
+  | a tie-in keeps the stated era (not its neighbour's) | 1 |
+  | the event's first chapter is moved too | 1 |
+  | the chapters go by file order, not "order" | 1 |
+  | the tracker's own chapters are moved too | 4 |
+  | a tie-in after an ALT chapter is allowed | 1 |
+  | the event's order draws a "Placed after" line | 2 |
+  | the build report doesn't list the event's order | 1 |
+  | Publication order follows the event's order | 1 |
 
 ## 26 Nov 2026 — T6: story placements across months, and a clean release order (John, from Green Lantern #2)
 
