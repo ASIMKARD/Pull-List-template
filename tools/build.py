@@ -990,6 +990,7 @@ def build(dataset_path, previous_datajs=None, keep=None):
     # ---- events: merge on issueId, place unmatched chapters inside the stated era ----
     events_dir = os.path.join(base, ds.get('eventsDir', 'events'))
     events_out = []
+    event_chapters = []                          # (event id, [(order, row, the tracker lacks it)]) for T8
     by_issue = {}
     for r in rows:
         if r.get('issueId'):
@@ -1021,6 +1022,7 @@ def build(dataset_path, previous_datajs=None, keep=None):
             errs.append('%s: unknown arc %r' % (w, arc_id))
         seen_orders, seen_ids = set(), set()
         n_ess = n_all = 0
+        chain = []
         for ch in ev.get('chapters') or []:
             cid = ch.get('issueId')
             prob = issue_id_problem(cid)
@@ -1045,6 +1047,7 @@ def build(dataset_path, previous_datajs=None, keep=None):
                 row.setdefault('credits', ch.get('credits'))
                 if row['credits'] is None:
                     del row['credits']
+                chain.append((order, row, False))
             else:
                 new = {k: ch[k] for k in ('issueId', 'series', 'vol', 'num', 'title', 'date',
                                           'sortDate', 'seq', 'credits', 'presence', 'medium',
@@ -1053,8 +1056,10 @@ def build(dataset_path, previous_datajs=None, keep=None):
                            _order=len(rows), _event=ei, _eorder=order, _essential=essential)
                 rows.append(new)
                 by_issue[cid] = new
+                chain.append((order, new, True))
             n_all += 1
             n_ess += 1 if (row is not None or essential) else 0
+        event_chapters.append((eid, sorted((c for c in chain if isinstance(c[0], int)), key=lambda c: c[0])))
         events_out.append({'id': eid, 'name': ev.get('name', eid), 'era': ERA[eera], 'arc': ARC.get(arc_id, -1),
                            'essential': n_ess, 'complete': n_all, 'adds': n_all - n_ess,
                            'hash': ev_hash})
@@ -1200,6 +1205,24 @@ def build(dataset_path, previous_datajs=None, keep=None):
 
     if errs:
         raise BuildError(errs)
+
+    # ---- event chapters in the event's order (T8; John, 30 Nov): a chapter the tracker lacks reads right after
+    # the event's chapter before it, as a placement with no cited note (the event file is the source), and takes
+    # that chapter's era. The event's first chapter, when the tracker lacks it, stays at its date in the stated era.
+    # Release order is untouched. Done before T6's checks, so a cited placement sees each row's final era.
+    # A cycle needs a cited placement (each of these links points to an earlier chapter of the event that
+    # added the row), so T6's cycle check below finds every one.
+    for eid, chain in event_chapters:
+        for k in range(1, len(chain)):
+            _, r, lacks = chain[k]
+            prev = chain[k - 1][1]
+            if not lacks or r is prev:
+                continue
+            if 'ALT' in (prev.get('flags') or []):
+                errs.append('event %s: chapter %s would read after %s, an ALT row (ALT rows are walled off from the '
+                            'main order)' % (eid, r['title'], prev['title']))
+                continue
+            r['era'], r['_target'], r['_side'] = prev['era'], prev, 'after'
 
     # ---- story placements (T6): each placed row's target, checked before any key is made ----
     by_iid = {r['issueId']: r for r in rows if r.get('issueId')}
@@ -1522,11 +1545,12 @@ def build(dataset_path, previous_datajs=None, keep=None):
     # story placements (T6), only when the data has one, so a tracker without them builds the same data.js:
     # i is the placed row, t its target, w "after" or "before", s the source
     placements = [{'i': i, 't': POS[r['_target']['id']], 'w': r['_side'], 's': r['place']['source']}
-                  for i, r in enumerate(rows) if '_target' in r]
+                  for i, r in enumerate(rows) if '_target' in r and 'place' in r]     # T8's event order draws no line
     if placements:
         payload['placed'] = placements
     report = {'warnings': warns, 'rows': len(rows), 'checkable': len(checkable),
-              'placed': [[r['title'], r['_side'], r['_target']['title']] for r in rows if '_target' in r],
+              'placed': [[r['title'], r['_side'], r['_target']['title']] for r in rows if '_target' in r and 'place' in r],
+              'eventOrder': [[r['title'], r['_target']['title']] for r in rows if '_target' in r and 'place' not in r],
               'eras': len(eras), 'events': events_out, 'creditsCoverage': coverage,
               'durationsCoverage': dur_coverage, 'creators': len(creator_names),
               'versionStart': version_start, 'deliverables': deliverables,

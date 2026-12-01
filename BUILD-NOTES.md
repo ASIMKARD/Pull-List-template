@@ -77,6 +77,32 @@ Green Lantern session folder (t6-design.md).
     320 px.
 - **The workbook:** Reading Order has Order date, Order date source and Placed ("after <target> — <source>").
 
+## Event chapters in the event's order (T8)
+
+John decided this for Green Lantern on 30 Nov ("T8 template fix"); the plan is in Research-Repo's Green Lantern #2
+session folder (stage5-plan.md, §5).
+
+- **The problem:** a cover month sorts by `seq` before event order. A tracker's own rows carry `seq` and a chapter it
+  lacks has none, so tie-ins read first in their month, whatever the event's order says.
+- **The rule:** a chapter the tracker lacks reads right after the event's chapter before it, by `order`.
+  - "Before it" may be the tracker's own row, or another chapter it lacks, so a run of tie-ins stays in the event's order.
+  - The chapter takes that chapter's era, and its month in the key, as a placed row does (T6's machinery). It keeps its
+    own `date`.
+  - It draws no "Placed after" line: there's no cited note, because the event file is the source. `data.js`'s `placed`
+    lists cited placements only, and the build report lists these under `eventOrder`.
+- **The event's first chapter,** when the tracker lacks it, goes in the stated era by its date, as before.
+- **Release order (`altKey`) is untouched:** a tie-in stays in its cover month, by release date.
+- **The build fails on:**
+  - a tie-in whose chapter before it is an ALT row;
+  - a cycle through the event's order and a cited `place`, named by T6's cycle check. A cycle always needs a cited
+    placement, because each of these links points to an earlier chapter of the event that added the row.
+- **The checks:** `50-events`, with the fixture's event and five variants:
+  - a chapter in another era;
+  - chapters listed out of order in the file;
+  - a T6 placement after a tie-in;
+  - a cycle;
+  - an ALT chapter.
+
 ## Versions
 
 - The header shows a readable version ("v13"); Settings → About shows it with
