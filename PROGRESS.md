@@ -3,10 +3,46 @@
 Updated at the end of every step. The next session starts by reading this file,
 `CLAUDE.md`, and Master-Repo `starter/v3/V3-SPEC.md`.
 
-**Harness:** 1863 assertions, 0 failed, 39 suites (T8, 30 Nov: +19 in 50-events). **Layout suite (real Chromium, in CI too):** 490 checks, 0 failed, 12 suites (T6, 26 Nov: +18 in 10-sweep).
+**Harness:** 1885 assertions, 0 failed, 39 suites (T9, 3 Dec: +5 in 50-events, +17 in 9d-story-filters). **Layout suite (real Chromium, in CI too):** 508 checks, 0 failed, 12 suites (T9, 3 Dec: +18 in 10-sweep).
 Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (+ 153 layout checks), session 5 at 1472 (+ 267 layout checks), session 6 at 1547 (+ 353), session 7 at 1645 (+ 409) and session 8's template work at 1720 (+ 468).
 
 ---
+
+## 3 Dec 2026 — T9: the event note on its first chapter's arc (John, from Green Lantern #2)
+
+- **Decided (John, 3 Dec, "Fix it, T9"):** the "Complete view adds N" note also on the heading of the arc holding the event's
+  first chapter the tracker has. Its own template PR, with tests and each new check proved by putting the bug back.
+- **The problem:** when every chapter a tracker lacks is Complete-only, the event's own arc has no row in Essential view, so
+  its note never shows. Green Lantern's Blackest Night (47 such chapters) and Brightest Day (75) were the cases.
+- **The build (`tools/build.py`):** `data.js`'s `events[].first`, the reading-order index of the event's first chapter the
+  tracker has (its own row, never one from the event file), after the sort, so T6 and T8 are included. None when the
+  tracker holds no chapter of the event.
+- **The app (`app.js`):** the note also heads that chapter's arc, on its first card (the v9 frame: its first heading).
+  - It names the event there ("Shattered Sky: Complete view adds 2 issues"); the event's own arc reads as before.
+  - One note, unnamed, when that chapter is in the event's own arc.
+  - Complete view: "<event>: Complete view: N issues more than Essential".
+- **Docs:** BUILD-NOTES ("The event note on its first chapter's arc (T9)"), `events/README.md`, CLAUDE.md's data rule, and
+  FEATURE-INVENTORY V-10.
+- **Tests:**
+  - harness 1885 (+22: +5 in `50-events`, +17 in `9d-story-filters`);
+  - layout 508 (+18 in `10-sweep`: both notes inside their cards, buttons 24 px or more, every skin at 320, 360 and 390 px);
+  - variants: Fixture Hero #30 placed before Kestrel #7 (`first` follows the reading order); the event's own arc empty in
+    Essential view, in both frames; Kestrel #7 in the event's own arc; the tracker holding none of the event's chapters.
+- **Proved by putting each bug back** (10 bugs, each caught; the files restored byte for byte and the suites clean after;
+  Research-Repo `t9-bugback.py` and `t9-bugback.json`):
+
+  | Bug put back | Checks that fail |
+  |---|---|
+  | no T9 in the build: events[].first never written | 3 (and the suite stops) |
+  | "first" counts a chapter the tracker lacks (the event file's own rows) | 9 (and the suite stops) |
+  | "first" takes the last chapter the tracker has, not the first | 7 |
+  | "first" follows the event file's order, not the reading order | 1 |
+  | no T9 in the app: the note only on the event's own arc | 3 (and the suite stops) |
+  | the note on the first chapter's arc doesn't name the event | 4 |
+  | the event's own card names the event too | 3 |
+  | the note twice when the first chapter is in the event's own arc | 1 |
+  | the note on every card of the arc, "cont." included (x frame) | 3 |
+  | an event with no "first" breaks the app | 1 |
 
 ## 30 Nov 2026 — T8: event chapters keep the event's order (John, from Green Lantern #2)
 
