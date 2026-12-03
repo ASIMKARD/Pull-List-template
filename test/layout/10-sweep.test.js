@@ -115,7 +115,7 @@ module.exports = async function (t) {
         const storage = look ? { [key + ':v3:settings']: JSON.stringify(Object.assign({ v: 3, migrated: { format: 'v2' } }, look)) } : undefined;
         const pg = await open(srv.url, { width: w, reducedMotion: 'reduce', storage });
         const over = [], cut = [], clipped = [], split = [], depth = [], cutText = [], rings = [];
-        let hasDepth = false, placed = null;
+        let hasDepth = false, placed = null, notes = null;
         for (const tab of TABS) {
           if (tab === 'list') await openAll(pg.page);
           else if (tab === 'settings') await openSettings(pg.page);
@@ -142,6 +142,13 @@ module.exports = async function (t) {
             return (r.left < row.left - 0.5 || r.right > row.right + 0.5 ? 'the line leaves its row; ' : '') + (b.height < 24 || b.width < 24 ? 'the button is ' +
               Math.round(b.width) + ' × ' + Math.round(b.height) + ' px; ' : '') + (b.right > row.right + 0.5 ? 'the button leaves the row' : '');
           }));
+          /* T9: the "Complete view adds N" notes, the event's own and the one on its first chapter's arc ("Shattered Sky: …"),
+             each inside its card, the button 24 px or more */
+          if (tab === 'list') notes = await pg.page.evaluate(() => [...document.querySelectorAll('#app .evnote')].filter(p => p.getClientRects().length).map(p => {
+            const arc = p.closest('.arc').getBoundingClientRect(), b = p.querySelector('button').getBoundingClientRect();
+            return [p.textContent, (b.left < arc.left - 0.5 || b.right > arc.right + 0.5 ? 'the button leaves its card; ' : '') +
+              (b.height < 24 || b.width < 24 ? 'the button is ' + Math.round(b.width) + ' × ' + Math.round(b.height) + ' px' : '')];
+          }));
         }
         t.eq(name + ' @ ' + w + ' px: no horizontal overflow on any tab, everything open', over, []);
         t.eq(name + ' @ ' + w + ' px: all four tabs fully visible in the bar', cut, []);
@@ -152,6 +159,8 @@ module.exports = async function (t) {
         t.eq(name + ' @ ' + w + ' px: no focus ring inside a card is cut by a box that clips it (x frame)', rings, []);
         if (dir === basic().out) t.eq(name + ' @ ' + w + ' px: the placement line (T6) is drawn inside its row, its source button 24 px or more',
                                       placed && placed.length ? placed.filter(Boolean) : ['no placement line drawn'], []);
+        if (dir === basic().out) t.eq(name + ' @ ' + w + ' px: both event notes are drawn (T9), inside their cards, their buttons 24 px or more',
+                                      notes && notes.slice().sort(), [['Complete view adds 2 issues', ''], ['Shattered Sky: Complete view adds 2 issues', '']].sort());
         t.eq(name + ' @ ' + w + ' px: no page or console errors (L-9)', pg.errors, []);
         await pg.close();
       }

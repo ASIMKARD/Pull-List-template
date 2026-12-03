@@ -103,6 +103,29 @@ session folder (stage5-plan.md, §5).
   - a cycle;
   - an ALT chapter.
 
+## The event note on its first chapter's arc (T9)
+
+John decided this for Green Lantern on 3 Dec ("Fix it, T9").
+
+- **The problem:** in Essential view an event's own arc heading says "Complete view adds N issues" and switches to
+  Complete when tapped. When every chapter the tracker lacks is Complete-only, that arc has no row in Essential view, so
+  nothing on the list says what Complete adds. Green Lantern's Blackest Night (47 such chapters) was the case.
+- **The build:** `data.js`'s `events[].first` is the reading-order index of the event's first chapter the tracker has: its
+  own row, never a chapter from the event file. It follows the reading order (T6 and T8 included), not the event's
+  `order`. An event the tracker holds no chapter of has no `first`.
+- **The app:** the note also heads the arc holding that chapter, on the arc's first card (in the v9 frame, its first heading),
+  as the event's own note does.
+  - There it names the event: "Blackest Night: Complete view adds 47 issues", since the arc is one of the tracker's own
+    storylines. On the event's own arc it reads as before.
+  - When that chapter is in the event's own arc, there is one note, unnamed.
+  - In Complete view it reads "<event>: Complete view: N issues more than Essential", as the event's own note does.
+- **The checks:**
+  - `50-events`: `first`'s value, that it follows the reading order (a T6 placement), and none when the tracker holds no
+    chapter;
+  - `9d-story-filters`: the named note, only on those two cards, tapping it, Complete view's wording; a variant where the
+    event's own arc is empty in Essential view, in both frames; the first chapter in the event's own arc; no `first`;
+  - `10-sweep`: both notes drawn inside their cards, their buttons 24 px or more, in every skin at 320, 360 and 390 px.
+
 ## Versions
 
 - The header shows a readable version ("v13"); Settings → About shows it with

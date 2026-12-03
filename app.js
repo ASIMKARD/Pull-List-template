@@ -63,6 +63,14 @@
      tracker's own arcs keep those arcs, so they never get the note. */
   var ARC_EVENT = D.arcs.map(function () { return -1; });
   D.events.forEach(function (ev, k) { if (ev.arc >= 0 && ARC_EVENT[ev.arc] === -1) ARC_EVENT[ev.arc] = k; });
+  /* T9 (John, 3 Dec): an event's note also heads the arc of its first chapter the tracker has (events[].first). Where every
+     tie-in is Complete-only, the event's own arc has no row in Essential view, so without this nothing there would say
+     what Complete adds. There the note names the event, since the arc is one of the tracker's own storylines. */
+  var ARC_NOTES = D.arcs.map(function (_, a) { return ARC_EVENT[a] >= 0 ? [ARC_EVENT[a]] : []; });
+  D.events.forEach(function (ev, k) {
+    var a = typeof ev.first === 'number' && D.issues[ev.first] ? D.issues[ev.first][2] : -1;
+    if (a >= 0 && ARC_NOTES[a].indexOf(k) === -1) ARC_NOTES[a].push(k);
+  });
   var ERA_ROWS = D.eras.map(function () { return []; });
   var BAND_OF_ERA = D.eras.map(function () { return -1; });
   D.periods.forEach(function (p, b) { p.eras.forEach(function (e) { BAND_OF_ERA[e] = b; }); });
@@ -726,12 +734,14 @@
   /* Essential / Complete (V-10): in Essential view an event's heading says
      what the Complete view would add, and switches to it when tapped. */
   function eventNote(a) {
-    var k = ARC_EVENT[a], ev = k >= 0 ? D.events[k] : null;
-    if (!ev || !ev.adds) return '';
-    var n = ev.adds + ' issue' + (ev.adds === 1 ? '' : 's');
-    return settings.events === 'essential'
-      ? '<p class="evnote"><button type="button" class="linkbtn" data-act="f" data-k="events" data-v="complete">Complete view adds ' + n + '</button></p>'
-      : '<p class="evnote">Complete view: ' + n + ' more than Essential</p>';
+    return ARC_NOTES[a].map(function (k) {
+      var ev = D.events[k];
+      if (!ev.adds) return '';
+      var n = ev.adds + ' issue' + (ev.adds === 1 ? '' : 's'), who = ev.arc === a ? '' : escapeHtml(ev.name) + ': ';
+      return settings.events === 'essential'
+        ? '<p class="evnote"><button type="button" class="linkbtn" data-act="f" data-k="events" data-v="complete">' + who + 'Complete view adds ' + n + '</button></p>'
+        : '<p class="evnote">' + who + 'Complete view: ' + n + ' more than Essential</p>';
+    }).join('');
   }
 
   /* reading positions for a skin's decorations (content: attr(data-n)), zero-padded

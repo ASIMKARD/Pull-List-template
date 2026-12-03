@@ -8,7 +8,8 @@
    - Presets (F-22, S-24, FP-9): saved by name, applied, deleted with Undo.
    - Importance (V-12) on arc heads. */
 'use strict';
-const { loadData, boot, wait, typeInto, basic, stress, openSettings } = require('../lib/helpers');
+const path = require('path');
+const { FIX, build, copyFixture, readJSON, writeJSON, loadData, boot, wait, typeInto, basic, stress, openSettings } = require('../lib/helpers');
 
 const NOW = Date.UTC(2026, 0, 1);
 
@@ -37,12 +38,24 @@ module.exports = async function (t) {
   t.ok('Essential view: the header counts the essential issues', +goal() === D.counts.total);
   W_jump('shattered-sky-1987-1');
   const evHead = () => $(`.arc[data-a="${evArc}"]`);                  // the event's card: its note opens the card's body
-  t.ok('the event\'s own card says "Complete view adds 2 issues" (V-10)', /Complete view adds 2 issues/.test(evHead().querySelector('.arc-body').textContent));
-  const otherHeads = $$('.arc').filter(h => +h.dataset.a !== evArc);
-  t.ok('…and only that card (chapters merged into other arcs get no note)', otherHeads.every(h => !/Complete view/.test(h.textContent)));
+  const note = h => { const n = h && h.querySelector('.evnote'); return n ? n.textContent : null; };
+  t.eq('the event\'s own card says "Complete view adds 2 issues" (V-10)', note(evHead()), 'Complete view adds 2 issues');
+  /* T9 (John, 3 Dec): the heading of the arc holding the event's first chapter the tracker has carries the note too,
+     named, so it is there even when the event's own arc shows nothing in Essential view. */
+  const firstArc = D.issues[D.events[0].first][2];
+  t.eq('T9: the build marks the event\'s first chapter the tracker has (Kestrel #7, in Kestrel Run)',
+       [D.issueIds[D.events[0].first], D.arcs[firstArc].id], ['kestrel-1986-7', 'kestrel-run']);
+  $('[data-act="expand-all"]').click();                                // every card open, so every card's body is drawn
+  const firstHead = () => $(`.arc[data-a="${firstArc}"]`);              // the arc's first card: its heading
+  t.eq('T9: Kestrel Run\'s heading names the event: "Shattered Sky: Complete view adds 2 issues"', note(firstHead()), 'Shattered Sky: Complete view adds 2 issues');
+  t.eq('T9: …and only those two cards carry a note (no other arc, and neither arc\'s later cards)',
+       $$('.arc').filter(h => h.querySelector('.evnote')).map(h => D.arcs[+h.dataset.a].id).sort(), ['kestrel-run', 'shattered-sky']);
   t.ok('complete-only chapters are not listed in Essential view', !$('.row[data-id="other-guy-1985-22"]'));
-  evHead().querySelector('.evnote button').click();
-  t.ok('tapping it switches to Complete view: totals recompute', +goal() === D.counts.completeTotal);
+  firstHead().querySelector('.evnote button').click();
+  t.ok('tapping it (T9\'s note) switches to Complete view: totals recompute', +goal() === D.counts.completeTotal);
+  W_jump(D.ids[D.issueIds.indexOf('kestrel-1986-6')]);
+  t.eq('T9: in Complete view Kestrel Run\'s heading says "Shattered Sky: Complete view: 2 issues more than Essential"',
+       note(firstHead()), 'Shattered Sky: Complete view: 2 issues more than Essential');
   W_jump('other-guy-1985-22');
   t.ok('…and the complete-only chapters are listed', !!$('.row[data-id="other-guy-1985-22"]'));
   t.ok('…the heading now says what Complete adds', /Complete view: 2 issues more than Essential/.test(evHead().textContent));
@@ -188,6 +201,69 @@ module.exports = async function (t) {
   t.ok('picking "Writer Number1" matches only that creator (125), never Number10–19', picked === Ds.perEra || picked === 125, picked);
   t.ok('no runtime errors (exact picks)', app.errors.length === 0, app.errors.join(' | '));
   app.window.close();
+
+  /* ---- T9 (John, 3 Dec): an event whose own arc shows nothing in Essential view (every chapter the tracker lacks is
+     Complete-only, as Green Lantern's Blackest Night is). The note is still there, on the heading of the arc holding the
+     event's first chapter the tracker has, in both frames. ---- */
+  const vdir = copyFixture('basic', 't9-empty-arc');
+  const evf = path.join(vdir, 'events', 'shattered-sky.json'), ev = readJSON(evf);
+  ev.chapters.forEach(c => { if (/^shattered-sky-/.test(c.issueId)) { c.role = 'tie-in'; c.relevant = ['other-line']; } });
+  writeJSON(evf, ev);
+  const vds = readJSON(path.join(vdir, 'dataset.json'));
+  vds.franchise.signature.frame = 'v9';                                 // the signature skin keeps the v9 frame
+  writeJSON(path.join(vdir, 'dataset.json'), vds);
+  const vb = build(path.join(vdir, 'dataset.json'), { label: 't9-empty-arc-out' });
+  t.ok('T9 variant (the event\'s own arc empty in Essential view) builds', vb.status === 0, vb.stderr);
+  if (vb.status === 0) {
+    const V = loadData(vb.out), vev = V.events[0], vns = V.franchise.key + ':v3:';
+    t.eq('T9 variant: Complete adds all four chapters the tracker lacks', vev.adds, 4);
+    const vFirst = V.arcs[V.issues[vev.first][2]].id;
+    for (const skin of ['pull', 'signature']) {
+      const va = boot(vb.out, { now: NOW, storage: { [vns + 'settings']: JSON.stringify({ v: 3, skin, migrated: { format: 'v2' } }) } });
+      await wait(20);
+      const vd = va.document, frame = vd.documentElement.dataset.frame;
+      vd.querySelector('[data-act="expand-all"]').click();
+      const notes = [...vd.querySelectorAll('.evnote')].map(n => [V.arcs[+n.closest('.arc').dataset.a].id, n.textContent]);
+      t.eq(`T9 variant (${frame} frame): the event's own arc shows nothing in Essential view`,
+           vd.querySelectorAll(`.arc[data-a="${vev.arc}"]`).length, 0);
+      t.eq(`T9 variant (${frame} frame): the note is on ${vFirst}'s heading alone, named`,
+           notes, [['kestrel-run', 'Shattered Sky: Complete view adds 4 issues']]);
+      vd.querySelector('.evnote button').click();
+      t.ok(`T9 variant (${frame} frame): tapping it switches to Complete view, and the event's chapters are listed`,
+           JSON.parse((va.window.dispatchEvent(new va.window.Event('pagehide')), va.window.localStorage.getItem(vns + 'settings'))).events === 'complete' &&
+           vd.querySelectorAll(`.arc[data-a="${vev.arc}"]`).length > 0);
+      t.ok(`T9 variant (${frame} frame): no runtime errors`, va.errors.length === 0, va.errors.join(' | '));
+      va.window.close();
+    }
+  }
+  /* T9's two edges: the first chapter the tracker has sits in the event's own arc (one note there, unnamed), and the tracker
+     holds none of the event's chapters (no "first": the note stays on the event's own card, and nothing breaks). */
+  const notesOf = async (label, edit) => {
+    const dir = copyFixture('basic', label);
+    edit(dir, path.join(dir, 'events', 'shattered-sky.json'));
+    const r = build(path.join(dir, 'dataset.json'), { label: label + '-out' });
+    if (r.status !== 0) return { err: r.stderr };
+    const V = loadData(r.out), a = boot(r.out, { now: NOW, storage: base });
+    await wait(20);
+    a.document.querySelector('[data-act="expand-all"]').click();
+    const out = { V, notes: [...a.document.querySelectorAll('.evnote')].map(n => [V.arcs[+n.closest('.arc').dataset.a].id, n.textContent]), errors: a.errors };
+    a.window.close();
+    return out;
+  };
+  const own = await notesOf('t9-own-arc', dir => {
+    const f = path.join(dir, 'data', 'eras', '5020-storm.json'), e = readJSON(f);
+    e.rows.forEach(r => { if (r.issueId === 'kestrel-1986-7') r.arc = 'shattered-sky'; });
+    writeJSON(f, e); });
+  t.ok('T9 variant (Kestrel #7 in the event\'s own arc) builds', !own.err, own.err);
+  if (!own.err) t.eq('T9: the first chapter in the event\'s own arc gives one note there, unnamed (not two)',
+                     [own.V.arcs[own.V.issues[own.V.events[0].first][2]].id, own.notes, own.errors], ['shattered-sky', [['shattered-sky', 'Complete view adds 2 issues']], []]);
+  const none = await notesOf('t9-no-first', (dir, f) => { const e = readJSON(f);
+    e.chapters = e.chapters.filter(c => !['kestrel-1986-7', 'fixture-hero-1980-30'].includes(c.issueId));
+    e.chapters.forEach((c, k) => { c.order = k + 1; });
+    writeJSON(f, e); });
+  t.ok('T9 variant (the tracker holds none of the event\'s chapters) builds', !none.err, none.err);
+  if (!none.err) t.eq('T9: with no "first", the note stays on the event\'s own card alone, and nothing breaks',
+                      [none.V.events[0].first, none.notes, none.errors], [undefined, [['shattered-sky', 'Complete view adds 2 issues']], []]);
 
   function W_jump(id) { app.window.PullList.jumpToIssue(id); }
 };

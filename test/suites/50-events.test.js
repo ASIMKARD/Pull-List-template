@@ -105,4 +105,23 @@ module.exports = async function (t) {
                     tie('alt-tie-1990-1', 'Alt Tie (1990) #1', '1990-03', 8));
     writeJSON(f, e); });
   t.ok('T8: a tie-in after an ALT chapter fails the build, named', v5.status !== 0 && /Alt Tie \(1990\) #1 would read after .*an ALT row/.test(v5.stderr), v5.stderr);
+
+  /* ---- T9 (John, 3 Dec): events[].first is the reading-order index of the event's first chapter the tracker has, so the
+     app can put the "Complete view adds N" note on that chapter's arc as well. ---- */
+  t.eq('T9: events[].first is the first chapter the tracker has, in the reading order (Kestrel #7, not the lacked Shattered Sky #1)',
+       D.issueIds[E.first], 'kestrel-1986-7');
+  const v6 = variant('t9-order', dir => {
+    setRow(dir, 'fixture-hero-1980-30', r => { r.place = { before: 'kestrel-1986-7', source: 'test' }; }); });
+  t.ok('T9 variant (Fixture Hero #30 placed before Kestrel #7) builds', v6.status === 0, v6.stderr);
+  if (v6.status === 0) {
+    const V = loadData(v6.out);
+    t.eq('T9: "first" follows the reading order, not the event file\'s order (Fixture Hero #30 now reads first)',
+         V.issueIds[V.events[0].first], 'fixture-hero-1980-30');
+  }
+  const v7 = variant('t9-none', (dir, f) => { const e = readJSON(f);
+    e.chapters = e.chapters.filter(c => !['kestrel-1986-7', 'fixture-hero-1980-30'].includes(c.issueId));
+    e.chapters.forEach((c, k) => { c.order = k + 1; });
+    writeJSON(f, e); });
+  t.ok('T9 variant (the tracker holds none of the event\'s chapters) builds', v7.status === 0, v7.stderr);
+  if (v7.status === 0) t.ok('T9: …and the event has no "first"', !('first' in loadData(v7.out).events[0]), JSON.stringify(loadData(v7.out).events[0]));
 };
