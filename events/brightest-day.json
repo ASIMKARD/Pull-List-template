@@ -1,0 +1,3505 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "brightest-day",
+ "name": "Brightest Day",
+ "chapters": [
+  {
+   "issueId": "brightest-day-2010-0",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "0",
+   "title": "Brightest Day (2010) #0",
+   "date": {
+    "cover": "2010-06",
+    "source": "DC Database, \"Brightest Day Vol 1 0\" (rev 3911909, fetched 2026-11-15): cover date 2010-06",
+    "order": {
+     "date": "2010-04-14",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #0\" (https://www.comics.org/api/issue/746077/?format=json, fetched 2026-11-16): on sale 2010-04-14"
+    }
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   }
+  },
+  {
+   "issueId": "the-flash-2010-1",
+   "series": "The Flash",
+   "vol": "2010",
+   "num": "1",
+   "title": "The Flash (2010) #1",
+   "date": {
+    "cover": "2010-06",
+    "source": "DC Database, \"The Flash Vol 3 1\" (rev 3955403, fetched 2026-12-02): cover date 2010-06",
+    "order": {
+     "date": "2010-04-14",
+     "source": "Grand Comics Database, \"The Flash #1 [Francis Manapul Cover]\" (https://www.comics.org/api/issue/746076/?format=json, fetched 2026-12-02): on sale 2010-04-14"
+    }
+   },
+   "order": 2,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Francis Manapul"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-2005-53",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "53",
+   "title": "Green Lantern (2005) #53",
+   "date": {
+    "cover": "2010-06",
+    "source": "DC Database, \"Green Lantern Vol 4 53\" (rev 3933525, fetched 2026-11-15): cover date 2010-06",
+    "order": {
+     "date": "2010-04-21",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #53 [Direct Sales]\" (https://www.comics.org/api/issue/747699/?format=json, fetched 2026-11-15): on sale 2010-04-21"
+    }
+   },
+   "order": 3,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
+  },
+  {
+   "issueId": "justice-league-of-america-2006-44",
+   "series": "Justice League of America",
+   "vol": "2006",
+   "num": "44",
+   "title": "Justice League of America (2006) #44",
+   "date": {
+    "cover": "2010-06",
+    "source": "DC Database, \"Justice League of America Vol 2 44\" (rev 3962177, fetched 2026-12-02): cover date 2010-06; on sale 2010-04-21",
+    "onsale": "2010-04-21"
+   },
+   "order": 4,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Mark Bagley"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-corps-2006-47",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "47",
+   "title": "Green Lantern Corps (2006) #47",
+   "date": {
+    "cover": "2010-06",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 47\" (rev 3358626, fetched 2026-11-15): cover date 2010-06",
+    "order": {
+     "date": "2010-04-28",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #47\" (https://www.comics.org/api/issue/750701/?format=json, fetched 2026-11-16): on sale 2010-04-28"
+    }
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
+   "issueId": "brightest-day-2010-1",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "1",
+   "title": "Brightest Day (2010) #1",
+   "date": {
+    "cover": "2010-07",
+    "source": "DC Database, \"Brightest Day Vol 1 1\" (rev 3899667, fetched 2026-11-15): cover date 2010-07",
+    "order": {
+     "date": "2010-05-05",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #1\" (https://www.comics.org/api/issue/752937/?format=json, fetched 2026-11-16): on sale 2010-05-05"
+    }
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Patrick Gleason",
+     "Ardian Syaf",
+     "Scott Clark",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "birds-of-prey-2010-1",
+   "series": "Birds of Prey",
+   "vol": "2010",
+   "num": "1",
+   "title": "Birds of Prey (2010) #1",
+   "date": {
+    "cover": "2010-07",
+    "source": "DC Database, \"Birds of Prey Vol 2 1\" (rev 3965186, fetched 2026-12-02): cover date 2010-07",
+    "order": {
+     "date": "2010-05-12",
+     "source": "Grand Comics Database, \"Birds of Prey #1\" (https://www.comics.org/api/issue/755414/?format=json, fetched 2026-12-02): on sale 2010-05-12"
+    }
+   },
+   "order": 7,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Ed Benes"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "the-flash-2010-2",
+   "series": "The Flash",
+   "vol": "2010",
+   "num": "2",
+   "title": "The Flash (2010) #2",
+   "date": {
+    "cover": "2010-07",
+    "source": "DC Database, \"The Flash Vol 3 2\" (rev 3910460, fetched 2026-12-02): cover date 2010-07",
+    "order": {
+     "date": "2010-05-12",
+     "source": "Grand Comics Database, \"The Flash #2 [Francis Manapul Cover]\" (https://www.comics.org/api/issue/755430/?format=json, fetched 2026-12-02): on sale 2010-05-12"
+    }
+   },
+   "order": 8,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Francis Manapul"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-1",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "1",
+   "title": "Justice League: Generation Lost (2010) #1",
+   "date": {
+    "cover": "2010-07",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 1\" (rev 3904595, fetched 2026-12-02): cover date 2010-07",
+    "order": {
+     "date": "2010-05-12",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #1 [Tony Harris Cover]\" (https://www.comics.org/api/issue/756179/?format=json, fetched 2026-12-02): on sale 2010-05-12"
+    }
+   },
+   "order": 9,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick",
+     "Keith Giffen"
+    ],
+    "artists": [
+     "Aaron Lopresti"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "titans-villains-for-hire-special-2010-1",
+   "series": "Titans: Villains for Hire Special",
+   "vol": "2010",
+   "num": "1",
+   "title": "Titans: Villains for Hire Special (2010) #1",
+   "date": {
+    "cover": "2010-07",
+    "source": "DC Database, \"Titans: Villains for Hire Special Vol 1 1\" (rev 3965202, fetched 2026-12-02): cover date 2010-07",
+    "order": {
+     "date": "2010-05-12",
+     "source": "Grand Comics Database, \"Titans: Villains for Hire Special #1 [Fabrizio Fiorentino Titans Cover]\" (https://www.comics.org/api/issue/756183/?format=json, fetched 2026-12-02): on sale 2010-05-12"
+    }
+   },
+   "order": 10,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Eric Wallace"
+    ],
+    "artists": [
+     "Fabrizio Fiorentino",
+     "Mike Mayhew",
+     "Sergio Arino"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-2010-2",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "2",
+   "title": "Brightest Day (2010) #2",
+   "date": {
+    "cover": "2010-07",
+    "source": "DC Database, \"Brightest Day Vol 1 2\" (rev 3899671, fetched 2026-11-15): cover date 2010-07",
+    "order": {
+     "date": "2010-05-19",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #2\" (https://www.comics.org/api/issue/757318/?format=json, fetched 2026-11-16): on sale 2010-05-19"
+    }
+   },
+   "order": 11,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Patrick Gleason",
+     "Ardian Syaf",
+     "Scott Clark",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "justice-league-of-america-2006-45",
+   "series": "Justice League of America",
+   "vol": "2006",
+   "num": "45",
+   "title": "Justice League of America (2006) #45",
+   "date": {
+    "cover": "2010-07",
+    "source": "DC Database, \"Justice League of America Vol 2 45\" (rev 3962179, fetched 2026-12-02): cover date 2010-07; on sale 2010-05-19",
+    "onsale": "2010-05-19"
+   },
+   "order": 12,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Mark Bagley"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-2005-54",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "54",
+   "title": "Green Lantern (2005) #54",
+   "date": {
+    "cover": "2010-07",
+    "source": "DC Database, \"Green Lantern Vol 4 54\" (rev 3965213, fetched 2026-11-15): cover date 2010-07",
+    "order": {
+     "date": "2010-05-26",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #54 [Direct Sales]\" (https://www.comics.org/api/issue/758102/?format=json, fetched 2026-11-15): on sale 2010-05-26"
+    }
+   },
+   "order": 13,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2006-48",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "48",
+   "title": "Green Lantern Corps (2006) #48",
+   "date": {
+    "cover": "2010-07",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 48\" (rev 3965210, fetched 2026-11-15): cover date 2010-07",
+    "order": {
+     "date": "2010-05-26",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #48 [Direct Sales]\" (https://www.comics.org/api/issue/758108/?format=json, fetched 2026-11-16): on sale 2010-05-26"
+    }
+   },
+   "order": 14,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Ardian Syaf"
+    ]
+   }
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-2",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "2",
+   "title": "Justice League: Generation Lost (2010) #2",
+   "date": {
+    "cover": "2010-07",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 2\" (rev 3965217, fetched 2026-12-02): cover date 2010-07",
+    "order": {
+     "date": "2010-05-26",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #2 [Tony Harris Cover]\" (https://www.comics.org/api/issue/758112/?format=json, fetched 2026-12-02): on sale 2010-05-26"
+    }
+   },
+   "order": 15,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick",
+     "Keith Giffen"
+    ],
+    "artists": [
+     "Joe Bennett"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-2010-3",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "3",
+   "title": "Brightest Day (2010) #3",
+   "date": {
+    "cover": "2010-08",
+    "source": "DC Database, \"Brightest Day Vol 1 3\" (rev 3911135, fetched 2026-11-15): cover date 2010-08",
+    "order": {
+     "date": "2010-06-03",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #3\" (https://www.comics.org/api/issue/760179/?format=json, fetched 2026-11-16): on sale 2010-06-03"
+    }
+   },
+   "order": 16,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Patrick Gleason",
+     "Ardian Syaf",
+     "Scott Clark",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-3",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "3",
+   "title": "Justice League: Generation Lost (2010) #3",
+   "date": {
+    "cover": "2010-08",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 3\" (rev 3965216, fetched 2026-12-02): cover date 2010-08",
+    "order": {
+     "date": "2010-06-09",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #3 [Tony Harris Cover]\" (https://www.comics.org/api/issue/760855/?format=json, fetched 2026-12-02): on sale 2010-06-09"
+    }
+   },
+   "order": 17,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick",
+     "Keith Giffen"
+    ],
+    "artists": [
+     "Fernando Dagnino"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "titans-2008-24",
+   "series": "Titans",
+   "vol": "2008",
+   "num": "24",
+   "title": "Titans (2008) #24",
+   "date": {
+    "cover": "2010-08",
+    "source": "DC Database, \"Titans Vol 2 24\" (rev 3965200, fetched 2026-12-02): cover date 2010-08",
+    "order": {
+     "date": "2010-06-09",
+     "source": "Grand Comics Database, \"Titans #24\" (https://www.comics.org/api/issue/760859/?format=json, fetched 2026-12-02): on sale 2010-06-09"
+    }
+   },
+   "order": 18,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Eric Wallace"
+    ],
+    "artists": [
+     "Fabrizio Fiorentino"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-2010-4",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "4",
+   "title": "Brightest Day (2010) #4",
+   "date": {
+    "cover": "2010-08",
+    "source": "DC Database, \"Brightest Day Vol 1 4\" (rev 3954469, fetched 2026-11-15): cover date 2010-08",
+    "order": {
+     "date": "2010-06-16",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #4\" (https://www.comics.org/api/issue/761774/?format=json, fetched 2026-11-16): on sale 2010-06-16"
+    }
+   },
+   "order": 19,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Ardian Syaf",
+     "Scott Clark",
+     "Oclair Albert"
+    ]
+   }
+  },
+  {
+   "issueId": "birds-of-prey-2010-2",
+   "series": "Birds of Prey",
+   "vol": "2010",
+   "num": "2",
+   "title": "Birds of Prey (2010) #2",
+   "date": {
+    "cover": "2010-08",
+    "source": "DC Database, \"Birds of Prey Vol 2 2\" (rev 3965187, fetched 2026-12-02): cover date 2010-08",
+    "order": {
+     "date": "2010-06-16",
+     "source": "Grand Comics Database, \"Birds of Prey #2\" (https://www.comics.org/api/issue/761773/?format=json, fetched 2026-12-02): on sale 2010-06-16"
+    }
+   },
+   "order": 20,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Ed Benes",
+     "Adriana Melo"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-corps-2006-49",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "49",
+   "title": "Green Lantern Corps (2006) #49",
+   "date": {
+    "cover": "2010-08",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 49\" (rev 3965209, fetched 2026-11-15): cover date 2010-08",
+    "order": {
+     "date": "2010-06-23",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #49\" (https://www.comics.org/api/issue/763296/?format=json, fetched 2026-11-16): on sale 2010-06-23"
+    }
+   },
+   "order": 21,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Ardian Syaf"
+    ]
+   }
+  },
+  {
+   "issueId": "green-arrow-2010-1",
+   "series": "Green Arrow",
+   "vol": "2010",
+   "num": "1",
+   "title": "Green Arrow (2010) #1",
+   "date": {
+    "cover": "2010-08",
+    "source": "DC Database, \"Green Arrow Vol 4 1\" (rev 3366493, fetched 2026-12-02): cover date 2010-08",
+    "order": {
+     "date": "2010-06-23",
+     "source": "Grand Comics Database, \"Green Arrow #1\" (https://www.comics.org/api/issue/763313/?format=json, fetched 2026-12-02): on sale 2010-06-23"
+    }
+   },
+   "order": 22,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "J.T. Krul"
+    ],
+    "artists": [
+     "Diogenes Neves"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-4",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "4",
+   "title": "Justice League: Generation Lost (2010) #4",
+   "date": {
+    "cover": "2010-08",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 4\" (rev 3904244, fetched 2026-12-02): cover date 2010-08",
+    "order": {
+     "date": "2010-06-23",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #4 [Tony Harris Cover]\" (https://www.comics.org/api/issue/763295/?format=json, fetched 2026-12-02): on sale 2010-06-23"
+    }
+   },
+   "order": 23,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick",
+     "Keith Giffen"
+    ],
+    "artists": [
+     "Joe Bennett"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-2005-55",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "55",
+   "title": "Green Lantern (2005) #55",
+   "date": {
+    "cover": "2010-08",
+    "source": "DC Database, \"Green Lantern Vol 4 55\" (rev 3965214, fetched 2026-11-15): cover date 2010-08",
+    "order": {
+     "date": "2010-06-30",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #55 [Doug Mahnke / Christian Alamy Cover]\" (https://www.comics.org/api/issue/765374/?format=json, fetched 2026-11-15): on sale 2010-06-30"
+    }
+   },
+   "order": 24,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
+  },
+  {
+   "issueId": "the-flash-2010-3",
+   "series": "The Flash",
+   "vol": "2010",
+   "num": "3",
+   "title": "The Flash (2010) #3",
+   "date": {
+    "cover": "2010-08",
+    "source": "DC Database, \"The Flash Vol 3 3\" (rev 3910463, fetched 2026-12-02): cover date 2010-08",
+    "order": {
+     "date": "2010-06-30",
+     "source": "Grand Comics Database, \"The Flash #3 [Francis Manapul Cover]\" (https://www.comics.org/api/issue/765371/?format=json, fetched 2026-12-02): on sale 2010-06-30"
+    }
+   },
+   "order": 25,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Francis Manapul"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "justice-league-of-america-2006-46",
+   "series": "Justice League of America",
+   "vol": "2006",
+   "num": "46",
+   "title": "Justice League of America (2006) #46",
+   "date": {
+    "cover": "2010-08",
+    "source": "DC Database, \"Justice League of America Vol 2 46\" (rev 3961006, fetched 2026-12-02): cover date 2010-08",
+    "order": {
+     "date": "2010-06-30",
+     "source": "Grand Comics Database, \"Justice League of America #46 [Direct Sales]\" (https://www.comics.org/api/issue/765375/?format=json, fetched 2026-12-02): on sale 2010-06-30"
+    }
+   },
+   "order": 26,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Mark Bagley"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-2010-5",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "5",
+   "title": "Brightest Day (2010) #5",
+   "date": {
+    "cover": "2010-09",
+    "source": "DC Database, \"Brightest Day Vol 1 5\" (rev 3899697, fetched 2026-11-15): cover date 2010-09",
+    "order": {
+     "date": "2010-07-08",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #5\" (https://www.comics.org/api/issue/766914/?format=json, fetched 2026-11-16): on sale 2010-07-08"
+    }
+   },
+   "order": 27,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Ardian Syaf",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "brightest-day-the-atom-special-2010-1",
+   "series": "Brightest Day: The Atom Special",
+   "vol": "2010",
+   "num": "1",
+   "title": "Brightest Day: The Atom Special (2010) #1",
+   "date": {
+    "cover": "2010-09",
+    "source": "DC Database, \"Brightest Day: The Atom Special Vol 1 1\" (rev 3947856, fetched 2026-12-02): cover date 2010-09; on sale 2010-07-08",
+    "onsale": "2010-07-08"
+   },
+   "order": 28,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Jeff Lemire"
+    ],
+    "artists": [
+     "Mahmud Asrar"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "adventure-comics-1938-516",
+   "series": "Adventure Comics",
+   "vol": "1938",
+   "num": "516",
+   "title": "Adventure Comics (1938) #516",
+   "date": {
+    "cover": "2010-09",
+    "source": "DC Database, \"Adventure Comics Vol 1 516\" (rev 3366822, fetched 2026-12-02): cover date 2010-09",
+    "order": {
+     "date": "2010-07-14",
+     "source": "Grand Comics Database, \"Adventure Comics #516 [Direct Sales]\" (https://www.comics.org/api/issue/768550/?format=json, fetched 2026-12-02): on sale 2010-07-14"
+    }
+   },
+   "order": 29,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Paul Levitz"
+    ],
+    "artists": [
+     "Kevin Sharpe"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "birds-of-prey-2010-3",
+   "series": "Birds of Prey",
+   "vol": "2010",
+   "num": "3",
+   "title": "Birds of Prey (2010) #3",
+   "date": {
+    "cover": "2010-09",
+    "source": "DC Database, \"Birds of Prey Vol 2 3\" (rev 3965185, fetched 2026-12-02): cover date 2010-09",
+    "order": {
+     "date": "2010-07-14",
+     "source": "Grand Comics Database, \"Birds of Prey #3\" (https://www.comics.org/api/issue/768554/?format=json, fetched 2026-12-02): on sale 2010-07-14"
+    }
+   },
+   "order": 30,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Ed Benes",
+     "Adriana Melo"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-5",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "5",
+   "title": "Justice League: Generation Lost (2010) #5",
+   "date": {
+    "cover": "2010-09",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 5\" (rev 3366823, fetched 2026-12-02): cover date 2010-09",
+    "order": {
+     "date": "2010-07-14",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #5 [Tony Harris Cover]\" (https://www.comics.org/api/issue/768564/?format=json, fetched 2026-12-02): on sale 2010-07-14"
+    }
+   },
+   "order": 31,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick",
+     "Keith Giffen"
+    ],
+    "artists": [
+     "Aaron Lopresti"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "titans-2008-25",
+   "series": "Titans",
+   "vol": "2008",
+   "num": "25",
+   "title": "Titans (2008) #25",
+   "date": {
+    "cover": "2010-09",
+    "source": "DC Database, \"Titans Vol 2 25\" (rev 3965199, fetched 2026-12-02): cover date 2010-09",
+    "order": {
+     "date": "2010-07-14",
+     "source": "Grand Comics Database, \"Titans #25\" (https://www.comics.org/api/issue/768572/?format=json, fetched 2026-12-02): on sale 2010-07-14"
+    }
+   },
+   "order": 32,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Eric Wallace"
+    ],
+    "artists": [
+     "Fabrizio Fiorentino"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-2010-6",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "6",
+   "title": "Brightest Day (2010) #6",
+   "date": {
+    "cover": "2010-09",
+    "source": "DC Database, \"Brightest Day Vol 1 6\" (rev 3965211, fetched 2026-11-15): cover date 2010-09",
+    "order": {
+     "date": "2010-07-21",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #6\" (https://www.comics.org/api/issue/769581/?format=json, fetched 2026-11-16): on sale 2010-07-21"
+    }
+   },
+   "order": 33,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Patrick Gleason",
+     "Scott Clark",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "justice-society-of-america-2007-41",
+   "series": "Justice Society of America",
+   "vol": "2007",
+   "num": "41",
+   "title": "Justice Society of America (2007) #41",
+   "date": {
+    "cover": "2010-09",
+    "source": "DC Database, \"Justice Society of America Vol 3 41\" (rev 3918405, fetched 2026-12-02): cover date 2010-09",
+    "order": {
+     "date": "2010-07-21",
+     "source": "Grand Comics Database, \"Justice Society of America #41\" (https://www.comics.org/api/issue/769586/?format=json, fetched 2026-12-02): on sale 2010-07-21"
+    }
+   },
+   "order": 34,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Mark Bagley"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-2005-56",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "56",
+   "title": "Green Lantern (2005) #56",
+   "date": {
+    "cover": "2010-09",
+    "source": "DC Database, \"Green Lantern Vol 4 56\" (rev 3973491, fetched 2026-11-15): cover date 2010-09",
+    "order": {
+     "date": "2010-07-28",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #56 [Direct Sales]\" (https://www.comics.org/api/issue/770917/?format=json, fetched 2026-11-15): on sale 2010-07-28"
+    }
+   },
+   "order": 35,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2006-50",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "50",
+   "title": "Green Lantern Corps (2006) #50",
+   "date": {
+    "cover": "2010-09",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 50\" (rev 3954470, fetched 2026-11-15): cover date 2010-09",
+    "order": {
+     "date": "2010-07-28",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #50\" (https://www.comics.org/api/issue/770915/?format=json, fetched 2026-11-16): on sale 2010-07-28"
+    }
+   },
+   "order": 36,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Ardian Syaf"
+    ]
+   }
+  },
+  {
+   "issueId": "the-flash-2010-4",
+   "series": "The Flash",
+   "vol": "2010",
+   "num": "4",
+   "title": "The Flash (2010) #4",
+   "date": {
+    "cover": "2010-09",
+    "source": "DC Database, \"The Flash Vol 3 4\" (rev 3910464, fetched 2026-12-02): cover date 2010-09",
+    "order": {
+     "date": "2010-07-28",
+     "source": "Grand Comics Database, \"The Flash #4 [Francis Manapul Cover]\" (https://www.comics.org/api/issue/770912/?format=json, fetched 2026-12-02): on sale 2010-07-28"
+    }
+   },
+   "order": 37,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Francis Manapul"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-arrow-2010-2",
+   "series": "Green Arrow",
+   "vol": "2010",
+   "num": "2",
+   "title": "Green Arrow (2010) #2",
+   "date": {
+    "cover": "2010-09",
+    "source": "DC Database, \"Green Arrow Vol 4 2\" (rev 3908295, fetched 2026-12-02): cover date 2010-09",
+    "order": {
+     "date": "2010-07-28",
+     "source": "Grand Comics Database, \"Green Arrow #2\" (https://www.comics.org/api/issue/770916/?format=json, fetched 2026-12-02): on sale 2010-07-28"
+    }
+   },
+   "order": 38,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "J.T. Krul"
+    ],
+    "artists": [
+     "Diogenes Neves"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-6",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "6",
+   "title": "Justice League: Generation Lost (2010) #6",
+   "date": {
+    "cover": "2010-09",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 6\" (rev 3904253, fetched 2026-12-02): cover date 2010-09",
+    "order": {
+     "date": "2010-07-28",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #6 [Cliff Chiang Cover]\" (https://www.comics.org/api/issue/770919/?format=json, fetched 2026-12-02): on sale 2010-07-28"
+    }
+   },
+   "order": 39,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick"
+    ],
+    "artists": [
+     "Keith Giffen",
+     "Fernando Dagnino"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "justice-league-of-america-2006-47",
+   "series": "Justice League of America",
+   "vol": "2006",
+   "num": "47",
+   "title": "Justice League of America (2006) #47",
+   "date": {
+    "cover": "2010-09",
+    "source": "DC Database, \"Justice League of America Vol 2 47\" (rev 3918414, fetched 2026-12-02): cover date 2010-09",
+    "order": {
+     "date": "2010-07-28",
+     "source": "Grand Comics Database, \"Justice League of America #47 [Direct Sales]\" (https://www.comics.org/api/issue/770920/?format=json, fetched 2026-12-02): on sale 2010-07-28"
+    }
+   },
+   "order": 40,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Mark Bagley"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-2010-7",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "7",
+   "title": "Brightest Day (2010) #7",
+   "date": {
+    "cover": "2010-10",
+    "source": "DC Database, \"Brightest Day Vol 1 7\" (rev 3911941, fetched 2026-11-15): cover date 2010-10",
+    "order": {
+     "date": "2010-08-04",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #7\" (https://www.comics.org/api/issue/771462/?format=json, fetched 2026-11-16): on sale 2010-08-04"
+    }
+   },
+   "order": 41,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Patrick Gleason",
+     "Scott Clark",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-emerald-warriors-2010-1",
+   "series": "Green Lantern: Emerald Warriors",
+   "vol": "2010",
+   "num": "1",
+   "title": "Green Lantern: Emerald Warriors (2010) #1",
+   "date": {
+    "cover": "2010-10",
+    "source": "DC Database, \"Green Lantern: Emerald Warriors Vol 1 1\" (rev 3953560, fetched 2026-11-15): cover date 2010-10",
+    "order": {
+     "date": "2010-08-11",
+     "source": "Grand Comics Database, \"Green Lantern: Emerald Warriors (2010 series) #1 [Direct Sales]\" (https://www.comics.org/api/issue/771732/?format=json, fetched 2026-11-16): on sale 2010-08-11"
+    }
+   },
+   "order": 42,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   }
+  },
+  {
+   "issueId": "adventure-comics-1938-517",
+   "series": "Adventure Comics",
+   "vol": "1938",
+   "num": "517",
+   "title": "Adventure Comics (1938) #517",
+   "date": {
+    "cover": "2010-10",
+    "source": "DC Database, \"Adventure Comics Vol 1 517\" (rev 3945419, fetched 2026-12-02): cover date 2010-10",
+    "order": {
+     "date": "2010-08-11",
+     "source": "Grand Comics Database, \"Adventure Comics #517 [Direct Sales]\" (https://www.comics.org/api/issue/771714/?format=json, fetched 2026-12-02): on sale 2010-08-11"
+    }
+   },
+   "order": 43,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Paul Levitz"
+    ],
+    "artists": [
+     "Kevin Sharpe"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "birds-of-prey-2010-4",
+   "series": "Birds of Prey",
+   "vol": "2010",
+   "num": "4",
+   "title": "Birds of Prey (2010) #4",
+   "date": {
+    "cover": "2010-10",
+    "source": "DC Database, \"Birds of Prey Vol 2 4\" (rev 3964893, fetched 2026-12-02): cover date 2010-10",
+    "order": {
+     "date": "2010-08-11",
+     "source": "Grand Comics Database, \"Birds of Prey #4\" (https://www.comics.org/api/issue/771716/?format=json, fetched 2026-12-02): on sale 2010-08-11"
+    }
+   },
+   "order": 44,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Ed Benes",
+     "Adriana Melo"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-7",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "7",
+   "title": "Justice League: Generation Lost (2010) #7",
+   "date": {
+    "cover": "2010-10",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 7\" (rev 3904254, fetched 2026-12-02): cover date 2010-10",
+    "order": {
+     "date": "2010-08-11",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #7 [Cliff Chiang Cover]\" (https://www.comics.org/api/issue/771750/?format=json, fetched 2026-12-02): on sale 2010-08-11"
+    }
+   },
+   "order": 45,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick"
+    ],
+    "artists": [
+     "Joe Bennett"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "titans-2008-26",
+   "series": "Titans",
+   "vol": "2008",
+   "num": "26",
+   "title": "Titans (2008) #26",
+   "date": {
+    "cover": "2010-10",
+    "source": "DC Database, \"Titans Vol 2 26\" (rev 3966569, fetched 2026-12-02): cover date 2010-10",
+    "order": {
+     "date": "2010-08-11",
+     "source": "Grand Comics Database, \"Titans #26\" (https://www.comics.org/api/issue/771744/?format=json, fetched 2026-12-02): on sale 2010-08-11"
+    }
+   },
+   "order": 46,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Eric Wallace"
+    ],
+    "artists": [
+     "Fabrizio Fiorentino"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-2010-8",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "8",
+   "title": "Brightest Day (2010) #8",
+   "date": {
+    "cover": "2010-10",
+    "source": "DC Database, \"Brightest Day Vol 1 8\" (rev 3911944, fetched 2026-11-15): cover date 2010-10",
+    "order": {
+     "date": "2010-08-18",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #8\" (https://www.comics.org/api/issue/772016/?format=json, fetched 2026-11-16): on sale 2010-08-18"
+    }
+   },
+   "order": 47,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Patrick Gleason",
+     "Scott Clark",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2006-51",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "51",
+   "title": "Green Lantern Corps (2006) #51",
+   "date": {
+    "cover": "2010-10",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 51\" (rev 3965204, fetched 2026-11-15): cover date 2010-10",
+    "order": {
+     "date": "2010-08-18",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #51\" (https://www.comics.org/api/issue/772022/?format=json, fetched 2026-11-16): on sale 2010-08-18"
+    }
+   },
+   "order": 48,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Ardian Syaf"
+    ]
+   }
+  },
+  {
+   "issueId": "justice-society-of-america-2007-42",
+   "series": "Justice Society of America",
+   "vol": "2007",
+   "num": "42",
+   "title": "Justice Society of America (2007) #42",
+   "date": {
+    "cover": "2010-10",
+    "source": "DC Database, \"Justice Society of America Vol 3 42\" (rev 3918422, fetched 2026-12-02): cover date 2010-10",
+    "order": {
+     "date": "2010-08-18",
+     "source": "Grand Comics Database, \"Justice Society of America #42\" (https://www.comics.org/api/issue/772024/?format=json, fetched 2026-12-02): on sale 2010-08-18"
+    }
+   },
+   "order": 49,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Mark Bagley"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-arrow-2010-3",
+   "series": "Green Arrow",
+   "vol": "2010",
+   "num": "3",
+   "title": "Green Arrow (2010) #3",
+   "date": {
+    "cover": "2010-10",
+    "source": "DC Database, \"Green Arrow Vol 4 3\" (rev 3908297, fetched 2026-12-02): cover date 2010-10",
+    "order": {
+     "date": "2010-08-25",
+     "source": "Grand Comics Database, \"Green Arrow #3\" (https://www.comics.org/api/issue/772222/?format=json, fetched 2026-12-02): on sale 2010-08-25"
+    }
+   },
+   "order": 50,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "J.T. Krul"
+    ],
+    "artists": [
+     "Diogenes Neves"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-8",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "8",
+   "title": "Justice League: Generation Lost (2010) #8",
+   "date": {
+    "cover": "2010-10",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 8\" (rev 3904256, fetched 2026-12-02): cover date 2010-10",
+    "order": {
+     "date": "2010-08-25",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #8 [Cliff Chiang Cover]\" (https://www.comics.org/api/issue/772223/?format=json, fetched 2026-12-02): on sale 2010-08-25"
+    }
+   },
+   "order": 51,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick"
+    ],
+    "artists": [
+     "Aaron Lopresti"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "justice-league-of-america-2006-48",
+   "series": "Justice League of America",
+   "vol": "2006",
+   "num": "48",
+   "title": "Justice League of America (2006) #48",
+   "date": {
+    "cover": "2010-10",
+    "source": "DC Database, \"Justice League of America Vol 2 48\" (rev 3918425, fetched 2026-12-02): cover date 2010-10",
+    "order": {
+     "date": "2010-08-25",
+     "source": "Grand Comics Database, \"Justice League of America #48 [Direct Sales]\" (https://www.comics.org/api/issue/772224/?format=json, fetched 2026-12-02): on sale 2010-08-25"
+    }
+   },
+   "order": 52,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Mark Bagley"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-2005-57",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "57",
+   "title": "Green Lantern (2005) #57",
+   "date": {
+    "cover": "2010-10",
+    "source": "DC Database, \"Green Lantern Vol 4 57\" (rev 3933530, fetched 2026-11-15): cover date 2010-10",
+    "order": {
+     "date": "2010-09-09",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #57 [Doug Mahnke Cover]\" (https://www.comics.org/api/issue/776246/?format=json, fetched 2026-11-15): on sale 2010-09-09"
+    }
+   },
+   "order": 53,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
+  },
+  {
+   "issueId": "the-flash-2010-5",
+   "series": "The Flash",
+   "vol": "2010",
+   "num": "5",
+   "title": "The Flash (2010) #5",
+   "date": {
+    "cover": "2010-10",
+    "source": "DC Database, \"The Flash Vol 3 5\" (rev 3910465, fetched 2026-12-02): cover date 2010-10; on sale 2010-09-22",
+    "onsale": "2010-09-22"
+   },
+   "order": 54,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Francis Manapul"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-2010-9",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "9",
+   "title": "Brightest Day (2010) #9",
+   "date": {
+    "cover": "2010-11",
+    "source": "DC Database, \"Brightest Day Vol 1 9\" (rev 3911947, fetched 2026-11-15): cover date 2010-11",
+    "order": {
+     "date": "2010-09-01",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #9\" (https://www.comics.org/api/issue/773217/?format=json, fetched 2026-11-16): on sale 2010-09-01"
+    }
+   },
+   "order": 55,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Patrick Gleason",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "adventure-comics-1938-518",
+   "series": "Adventure Comics",
+   "vol": "1938",
+   "num": "518",
+   "title": "Adventure Comics (1938) #518",
+   "date": {
+    "cover": "2010-11",
+    "source": "DC Database, \"Adventure Comics Vol 1 518\" (rev 3367989, fetched 2026-12-02): cover date 2010-11",
+    "order": {
+     "date": "2010-09-09",
+     "source": "Grand Comics Database, \"Adventure Comics #518 [Direct Sales]\" (https://www.comics.org/api/issue/776236/?format=json, fetched 2026-12-02): on sale 2010-09-09"
+    }
+   },
+   "order": 56,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Paul Levitz"
+    ],
+    "artists": [
+     "Kevin Sharpe"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-9",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "9",
+   "title": "Justice League: Generation Lost (2010) #9",
+   "date": {
+    "cover": "2010-11",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 9\" (rev 3904258, fetched 2026-12-02): cover date 2010-11",
+    "order": {
+     "date": "2010-09-09",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #9 [Cliff Chiang Cover]\" (https://www.comics.org/api/issue/776242/?format=json, fetched 2026-12-02): on sale 2010-09-09"
+    }
+   },
+   "order": 57,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick"
+    ],
+    "artists": [
+     "Fernando Dagnino"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-2010-10",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "10",
+   "title": "Brightest Day (2010) #10",
+   "date": {
+    "cover": "2010-11",
+    "source": "DC Database, \"Brightest Day Vol 1 10\" (rev 3911951, fetched 2026-11-15): cover date 2010-11",
+    "order": {
+     "date": "2010-09-15",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #10\" (https://www.comics.org/api/issue/778741/?format=json, fetched 2026-11-16): on sale 2010-09-15"
+    }
+   },
+   "order": 58,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Patrick Gleason",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-emerald-warriors-2010-2",
+   "series": "Green Lantern: Emerald Warriors",
+   "vol": "2010",
+   "num": "2",
+   "title": "Green Lantern: Emerald Warriors (2010) #2",
+   "date": {
+    "cover": "2010-11",
+    "source": "DC Database, \"Green Lantern: Emerald Warriors Vol 1 2\" (rev 3635150, fetched 2026-11-15): cover date 2010-11",
+    "order": {
+     "date": "2010-09-15",
+     "source": "Grand Comics Database, \"Green Lantern: Emerald Warriors (2010 series) #2 [Direct Sales]\" (https://www.comics.org/api/issue/778749/?format=json, fetched 2026-11-16): on sale 2010-09-15"
+    }
+   },
+   "order": 59,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   }
+  },
+  {
+   "issueId": "birds-of-prey-2010-5",
+   "series": "Birds of Prey",
+   "vol": "2010",
+   "num": "5",
+   "title": "Birds of Prey (2010) #5",
+   "date": {
+    "cover": "2010-11",
+    "source": "DC Database, \"Birds of Prey Vol 2 5\" (rev 3854415, fetched 2026-12-02): cover date 2010-11",
+    "order": {
+     "date": "2010-09-15",
+     "source": "Grand Comics Database, \"Birds of Prey #5\" (https://www.comics.org/api/issue/778740/?format=json, fetched 2026-12-02): on sale 2010-09-15"
+    }
+   },
+   "order": 60,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Alvin Lee",
+     "Adriana Melo"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-corps-2006-52",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "52",
+   "title": "Green Lantern Corps (2006) #52",
+   "date": {
+    "cover": "2010-11",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 52\" (rev 3976489, fetched 2026-11-15): cover date 2010-11",
+    "order": {
+     "date": "2010-09-22",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #52\" (https://www.comics.org/api/issue/780317/?format=json, fetched 2026-11-16): on sale 2010-09-22"
+    }
+   },
+   "order": 61,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Ardian Syaf"
+    ]
+   }
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-10",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "10",
+   "title": "Justice League: Generation Lost (2010) #10",
+   "date": {
+    "cover": "2010-11",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 10\" (rev 3904261, fetched 2026-12-02): cover date 2010-11",
+    "order": {
+     "date": "2010-09-22",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #10 [Cliff Chiang Cover]\" (https://www.comics.org/api/issue/780318/?format=json, fetched 2026-12-02): on sale 2010-09-22"
+    }
+   },
+   "order": 62,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick"
+    ],
+    "artists": [
+     "Joe Bennett"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "titans-2008-27",
+   "series": "Titans",
+   "vol": "2008",
+   "num": "27",
+   "title": "Titans (2008) #27",
+   "date": {
+    "cover": "2010-11",
+    "source": "DC Database, \"Titans Vol 2 27\" (rev 3966616, fetched 2026-12-02): cover date 2010-11",
+    "order": {
+     "date": "2010-09-22",
+     "source": "Grand Comics Database, \"Titans #27\" (https://www.comics.org/api/issue/780325/?format=json, fetched 2026-12-02): on sale 2010-09-22"
+    }
+   },
+   "order": 63,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Eric Wallace"
+    ],
+    "artists": [
+     "Fabrizio Fiorentino"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-arrow-2010-4",
+   "series": "Green Arrow",
+   "vol": "2010",
+   "num": "4",
+   "title": "Green Arrow (2010) #4",
+   "date": {
+    "cover": "2010-11",
+    "source": "DC Database, \"Green Arrow Vol 4 4\" (rev 3911926, fetched 2026-12-02): cover date 2010-11",
+    "order": {
+     "date": "2010-09-29",
+     "source": "Grand Comics Database, \"Green Arrow #4\" (https://www.comics.org/api/issue/781172/?format=json, fetched 2026-12-02): on sale 2010-09-29"
+    }
+   },
+   "order": 64,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "J.T. Krul"
+    ],
+    "artists": [
+     "Diogenes Neves"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "justice-society-of-america-2007-43",
+   "series": "Justice Society of America",
+   "vol": "2007",
+   "num": "43",
+   "title": "Justice Society of America (2007) #43",
+   "date": {
+    "cover": "2010-11",
+    "source": "DC Database, \"Justice Society of America Vol 3 43\" (rev 3918428, fetched 2026-12-02): cover date 2010-11",
+    "order": {
+     "date": "2010-09-29",
+     "source": "Grand Comics Database, \"Justice Society of America #43\" (https://www.comics.org/api/issue/781163/?format=json, fetched 2026-12-02): on sale 2010-09-29"
+    }
+   },
+   "order": 65,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Jesus Merino"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-2005-58",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "58",
+   "title": "Green Lantern (2005) #58",
+   "date": {
+    "cover": "2010-11",
+    "source": "DC Database, \"Green Lantern Vol 4 58\" (rev 3933531, fetched 2026-11-15): cover date 2010-11",
+    "order": {
+     "date": "2010-10-13",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #58 [Doug Mahnke / Christian Alamy Cover]\" (https://www.comics.org/api/issue/781994/?format=json, fetched 2026-11-15): on sale 2010-10-13"
+    }
+   },
+   "order": 66,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
+  },
+  {
+   "issueId": "brightest-day-2010-11",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "11",
+   "title": "Brightest Day (2010) #11",
+   "date": {
+    "cover": "2010-12",
+    "source": "DC Database, \"Brightest Day Vol 1 11\" (rev 3911959, fetched 2026-11-15): cover date 2010-12",
+    "order": {
+     "date": "2010-10-06",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #11\" (https://www.comics.org/api/issue/781473/?format=json, fetched 2026-11-16): on sale 2010-10-06"
+    }
+   },
+   "order": 67,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Patrick Gleason",
+     "Joe Prado",
+     "Scott Clark"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-emerald-warriors-2010-3",
+   "series": "Green Lantern: Emerald Warriors",
+   "vol": "2010",
+   "num": "3",
+   "title": "Green Lantern: Emerald Warriors (2010) #3",
+   "date": {
+    "cover": "2010-12",
+    "source": "DC Database, \"Green Lantern: Emerald Warriors Vol 1 3\" (rev 3635151, fetched 2026-11-15): cover date 2010-12",
+    "order": {
+     "date": "2010-10-13",
+     "source": "Grand Comics Database, \"Green Lantern: Emerald Warriors (2010 series) #3 [Direct Sales]\" (https://www.comics.org/api/issue/781993/?format=json, fetched 2026-11-16): on sale 2010-10-13"
+    }
+   },
+   "order": 68,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   }
+  },
+  {
+   "issueId": "adventure-comics-1938-519",
+   "series": "Adventure Comics",
+   "vol": "1938",
+   "num": "519",
+   "title": "Adventure Comics (1938) #519",
+   "date": {
+    "cover": "2010-12",
+    "source": "DC Database, \"Adventure Comics Vol 1 519\" (rev 3368813, fetched 2026-12-02): cover date 2010-12",
+    "order": {
+     "date": "2010-10-13",
+     "source": "Grand Comics Database, \"Adventure Comics #519 [Direct Sales]\" (https://www.comics.org/api/issue/781989/?format=json, fetched 2026-12-02): on sale 2010-10-13"
+    }
+   },
+   "order": 69,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Paul Levitz"
+    ],
+    "artists": [
+     "Eduardo Pansica"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-11",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "11",
+   "title": "Justice League: Generation Lost (2010) #11",
+   "date": {
+    "cover": "2010-12",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 11\" (rev 3904264, fetched 2026-12-02): cover date 2010-12",
+    "order": {
+     "date": "2010-10-13",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #11 [Cliff Chiang Cover]\" (https://www.comics.org/api/issue/781996/?format=json, fetched 2026-12-02): on sale 2010-10-13"
+    }
+   },
+   "order": 70,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick"
+    ],
+    "artists": [
+     "Joe Bennett"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "titans-2008-28",
+   "series": "Titans",
+   "vol": "2008",
+   "num": "28",
+   "title": "Titans (2008) #28",
+   "date": {
+    "cover": "2010-12",
+    "source": "DC Database, \"Titans Vol 2 28\" (rev 3368869, fetched 2026-12-02): cover date 2010-12",
+    "order": {
+     "date": "2010-10-13",
+     "source": "Grand Comics Database, \"Titans #28\" (https://www.comics.org/api/issue/781998/?format=json, fetched 2026-12-02): on sale 2010-10-13"
+    }
+   },
+   "order": 71,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Eric Wallace"
+    ],
+    "artists": [
+     "Fabrizio Fiorentino",
+     "Cliff Richards"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-2010-12",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "12",
+   "title": "Brightest Day (2010) #12",
+   "date": {
+    "cover": "2010-12",
+    "source": "DC Database, \"Brightest Day Vol 1 12\" (rev 3911971, fetched 2026-11-15): cover date 2010-12",
+    "order": {
+     "date": "2010-10-20",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #12\" (https://www.comics.org/api/issue/782686/?format=json, fetched 2026-11-16): on sale 2010-10-20"
+    }
+   },
+   "order": 72,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Patrick Gleason",
+     "Joe Prado",
+     "Scott Clark"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2006-53",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "53",
+   "title": "Green Lantern Corps (2006) #53",
+   "date": {
+    "cover": "2010-12",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 53\" (rev 3912114, fetched 2026-11-15): cover date 2010-12",
+    "order": {
+     "date": "2010-10-20",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #53\" (https://www.comics.org/api/issue/782687/?format=json, fetched 2026-11-16): on sale 2010-10-20"
+    }
+   },
+   "order": 73,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   }
+  },
+  {
+   "issueId": "green-arrow-2010-5",
+   "series": "Green Arrow",
+   "vol": "2010",
+   "num": "5",
+   "title": "Green Arrow (2010) #5",
+   "date": {
+    "cover": "2010-12",
+    "source": "DC Database, \"Green Arrow Vol 4 5\" (rev 3965189, fetched 2026-12-02): cover date 2010-12",
+    "order": {
+     "date": "2010-10-27",
+     "source": "Grand Comics Database, \"Green Arrow #5\" (https://www.comics.org/api/issue/783371/?format=json, fetched 2026-12-02): on sale 2010-10-27"
+    }
+   },
+   "order": 74,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "J.T. Krul"
+    ],
+    "artists": [
+     "Diogenes Neves"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-12",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "12",
+   "title": "Justice League: Generation Lost (2010) #12",
+   "date": {
+    "cover": "2010-12",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 12\" (rev 3904270, fetched 2026-12-02): cover date 2010-12",
+    "order": {
+     "date": "2010-10-27",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #12 [Cliff Chiang Cover]\" (https://www.comics.org/api/issue/783372/?format=json, fetched 2026-12-02): on sale 2010-10-27"
+    }
+   },
+   "order": 75,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick"
+    ],
+    "artists": [
+     "Fernando Dagnino"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-2005-59",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "59",
+   "title": "Green Lantern (2005) #59",
+   "date": {
+    "cover": "2010-12",
+    "source": "DC Database, \"Green Lantern Vol 4 59\" (rev 3933532, fetched 2026-11-15): cover date 2010-12",
+    "order": {
+     "date": "2010-11-17",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #59 [Direct Sales]\" (https://www.comics.org/api/issue/787918/?format=json, fetched 2026-11-15): on sale 2010-11-17"
+    }
+   },
+   "order": 76,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
+  },
+  {
+   "issueId": "brightest-day-2010-13",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "13",
+   "title": "Brightest Day (2010) #13",
+   "date": {
+    "cover": "2011-01",
+    "source": "DC Database, \"Brightest Day Vol 1 13\" (rev 3902192, fetched 2026-11-15): cover date 2011-01",
+    "order": {
+     "date": "2010-11-03",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #13\" (https://www.comics.org/api/issue/784366/?format=json, fetched 2026-11-16): on sale 2010-11-03"
+    }
+   },
+   "order": 77,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Ardian Syaf",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "adventure-comics-1938-520",
+   "series": "Adventure Comics",
+   "vol": "1938",
+   "num": "520",
+   "title": "Adventure Comics (1938) #520",
+   "date": {
+    "cover": "2011-01",
+    "source": "DC Database, \"Adventure Comics Vol 1 520\" (rev 3369564, fetched 2026-12-02): cover date 2011-01",
+    "order": {
+     "date": "2010-11-03",
+     "source": "Grand Comics Database, \"Adventure Comics #520 [Direct Sales]\" (https://www.comics.org/api/issue/784363/?format=json, fetched 2026-12-02): on sale 2010-11-03"
+    }
+   },
+   "order": 78,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Paul Levitz"
+    ],
+    "artists": [
+     "Kevin Sharpe",
+     "Marlo Alquiza"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-emerald-warriors-2010-4",
+   "series": "Green Lantern: Emerald Warriors",
+   "vol": "2010",
+   "num": "4",
+   "title": "Green Lantern: Emerald Warriors (2010) #4",
+   "date": {
+    "cover": "2011-01",
+    "source": "DC Database, \"Green Lantern: Emerald Warriors Vol 1 4\" (rev 3635152, fetched 2026-11-15): cover date 2011-01",
+    "order": {
+     "date": "2010-11-10",
+     "source": "Grand Comics Database, \"Green Lantern: Emerald Warriors (2010 series) #4 [Direct Sales]\" (https://www.comics.org/api/issue/785634/?format=json, fetched 2026-11-16): on sale 2010-11-10"
+    }
+   },
+   "order": 79,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   }
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-13",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "13",
+   "title": "Justice League: Generation Lost (2010) #13",
+   "date": {
+    "cover": "2011-01",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 13\" (rev 3904279, fetched 2026-12-02): cover date 2011-01",
+    "order": {
+     "date": "2010-11-10",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #13 [Cliff Chiang Cover]\" (https://www.comics.org/api/issue/785635/?format=json, fetched 2026-12-02): on sale 2010-11-10"
+    }
+   },
+   "order": 80,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick"
+    ],
+    "artists": [
+     "Fernando Dagnino"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "titans-2008-29",
+   "series": "Titans",
+   "vol": "2008",
+   "num": "29",
+   "title": "Titans (2008) #29",
+   "date": {
+    "cover": "2011-01",
+    "source": "DC Database, \"Titans Vol 2 29\" (rev 3966676, fetched 2026-12-02): cover date 2011-01",
+    "order": {
+     "date": "2010-11-10",
+     "source": "Grand Comics Database, \"Titans #29\" (https://www.comics.org/api/issue/785640/?format=json, fetched 2026-12-02): on sale 2010-11-10"
+    }
+   },
+   "order": 81,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Eric Wallace"
+    ],
+    "artists": [
+     "Fabrizio Fiorentino",
+     "Cliff Richards"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-2010-14",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "14",
+   "title": "Brightest Day (2010) #14",
+   "date": {
+    "cover": "2011-01",
+    "source": "DC Database, \"Brightest Day Vol 1 14\" (rev 3911978, fetched 2026-11-15): cover date 2011-01",
+    "order": {
+     "date": "2010-11-17",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #14\" (https://www.comics.org/api/issue/787894/?format=json, fetched 2026-11-16): on sale 2010-11-17"
+    }
+   },
+   "order": 82,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2006-54",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "54",
+   "title": "Green Lantern Corps (2006) #54",
+   "date": {
+    "cover": "2011-01",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 54\" (rev 3912119, fetched 2026-11-15): cover date 2011-01",
+    "order": {
+     "date": "2010-11-17",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #54\" (https://www.comics.org/api/issue/787900/?format=json, fetched 2026-11-16): on sale 2010-11-17"
+    }
+   },
+   "order": 83,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   }
+  },
+  {
+   "issueId": "the-flash-2010-6",
+   "series": "The Flash",
+   "vol": "2010",
+   "num": "6",
+   "title": "The Flash (2010) #6",
+   "date": {
+    "cover": "2011-01",
+    "source": "DC Database, \"The Flash Vol 3 6\" (rev 3910470, fetched 2026-12-02): cover date 2011-01",
+    "order": {
+     "date": "2010-11-17",
+     "source": "Grand Comics Database, \"The Flash #6 [Francis Manapul Cover]\" (https://www.comics.org/api/issue/787899/?format=json, fetched 2026-12-02): on sale 2010-11-17"
+    }
+   },
+   "order": 84,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Francis Manapul"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-arrow-2010-6",
+   "series": "Green Arrow",
+   "vol": "2010",
+   "num": "6",
+   "title": "Green Arrow (2010) #6",
+   "date": {
+    "cover": "2011-01",
+    "source": "DC Database, \"Green Arrow Vol 4 6\" (rev 3908551, fetched 2026-12-02): cover date 2011-01",
+    "order": {
+     "date": "2010-11-24",
+     "source": "Grand Comics Database, \"Green Arrow #6\" (https://www.comics.org/api/issue/790077/?format=json, fetched 2026-12-02): on sale 2010-11-24"
+    }
+   },
+   "order": 85,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "J.T. Krul"
+    ],
+    "artists": [
+     "Diogenes Neves"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-14",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "14",
+   "title": "Justice League: Generation Lost (2010) #14",
+   "date": {
+    "cover": "2011-01",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 14\" (rev 3895796, fetched 2026-12-02): cover date 2011-01",
+    "order": {
+     "date": "2010-11-24",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #14 [Dustin Nguyen Cover]\" (https://www.comics.org/api/issue/790079/?format=json, fetched 2026-12-02): on sale 2010-11-24"
+    }
+   },
+   "order": 86,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick"
+    ],
+    "artists": [
+     "Aaron Lopresti"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "the-flash-2010-7",
+   "series": "The Flash",
+   "vol": "2010",
+   "num": "7",
+   "title": "The Flash (2010) #7",
+   "date": {
+    "cover": "2011-01",
+    "source": "DC Database, \"The Flash Vol 3 7\" (rev 3920087, fetched 2026-12-02): cover date 2011-01; on sale 2010-12-08",
+    "onsale": "2010-12-08"
+   },
+   "order": 87,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-2005-60",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "60",
+   "title": "Green Lantern (2005) #60",
+   "date": {
+    "cover": "2011-01",
+    "source": "DC Database, \"Green Lantern Vol 4 60\" (rev 3933533, fetched 2026-11-15): cover date 2011-01",
+    "order": {
+     "date": "2010-12-15",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #60 [Direct Sales]\" (https://www.comics.org/api/issue/793552/?format=json, fetched 2026-11-15): on sale 2010-12-15"
+    }
+   },
+   "order": 88,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
+  },
+  {
+   "issueId": "brightest-day-2010-15",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "15",
+   "title": "Brightest Day (2010) #15",
+   "date": {
+    "cover": "2011-02",
+    "source": "DC Database, \"Brightest Day Vol 1 15\" (rev 3911981, fetched 2026-11-15): cover date 2011-02",
+    "order": {
+     "date": "2010-12-02",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #15\" (https://www.comics.org/api/issue/791617/?format=json, fetched 2026-11-16): on sale 2010-12-02"
+    }
+   },
+   "order": 89,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Scott Clark"
+    ]
+   }
+  },
+  {
+   "issueId": "adventure-comics-1938-521",
+   "series": "Adventure Comics",
+   "vol": "1938",
+   "num": "521",
+   "title": "Adventure Comics (1938) #521",
+   "date": {
+    "cover": "2011-02",
+    "source": "DC Database, \"Adventure Comics Vol 1 521\" (rev 3920636, fetched 2026-12-02): cover date 2011-02",
+    "order": {
+     "date": "2010-12-02",
+     "source": "Grand Comics Database, \"Adventure Comics #521 [Direct Sales]\" (https://www.comics.org/api/issue/791613/?format=json, fetched 2026-12-02): on sale 2010-12-02"
+    }
+   },
+   "order": 90,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Paul Levitz"
+    ],
+    "artists": [
+     "Geraldo Borges",
+     "Marlo Alquiza"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-15",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "15",
+   "title": "Justice League: Generation Lost (2010) #15",
+   "date": {
+    "cover": "2011-02",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 15\" (rev 3904291, fetched 2026-12-02): cover date 2011-02",
+    "order": {
+     "date": "2010-12-08",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #15 [Dustin Nguyen Cover]\" (https://www.comics.org/api/issue/792209/?format=json, fetched 2026-12-02): on sale 2010-12-08"
+    }
+   },
+   "order": 91,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick"
+    ],
+    "artists": [
+     "Joe Bennett"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-2010-16",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "16",
+   "title": "Brightest Day (2010) #16",
+   "date": {
+    "cover": "2011-02",
+    "source": "DC Database, \"Brightest Day Vol 1 16\" (rev 3911984, fetched 2026-11-15): cover date 2011-02",
+    "order": {
+     "date": "2010-12-15",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #16\" (https://www.comics.org/api/issue/793549/?format=json, fetched 2026-11-16): on sale 2010-12-15"
+    }
+   },
+   "order": 92,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Scott Clark",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-emerald-warriors-2010-5",
+   "series": "Green Lantern: Emerald Warriors",
+   "vol": "2010",
+   "num": "5",
+   "title": "Green Lantern: Emerald Warriors (2010) #5",
+   "date": {
+    "cover": "2011-02",
+    "source": "DC Database, \"Green Lantern: Emerald Warriors Vol 1 5\" (rev 3635153, fetched 2026-11-15): cover date 2011-02",
+    "order": {
+     "date": "2010-12-15",
+     "source": "Grand Comics Database, \"Green Lantern: Emerald Warriors (2010 series) #5 [Direct Sales]\" (https://www.comics.org/api/issue/793557/?format=json, fetched 2026-11-16): on sale 2010-12-15"
+    }
+   },
+   "order": 93,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   }
+  },
+  {
+   "issueId": "titans-2008-30",
+   "series": "Titans",
+   "vol": "2008",
+   "num": "30",
+   "title": "Titans (2008) #30",
+   "date": {
+    "cover": "2011-02",
+    "source": "DC Database, \"Titans Vol 2 30\" (rev 3966695, fetched 2026-12-02): cover date 2011-02",
+    "order": {
+     "date": "2010-12-15",
+     "source": "Grand Comics Database, \"Titans #30\" (https://www.comics.org/api/issue/793550/?format=json, fetched 2026-12-02): on sale 2010-12-15"
+    }
+   },
+   "order": 94,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Eric Wallace"
+    ],
+    "artists": [
+     "Fabrizio Fiorentino",
+     "Cliff Richards"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-corps-2006-55",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "55",
+   "title": "Green Lantern Corps (2006) #55",
+   "date": {
+    "cover": "2011-02",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 55\" (rev 3912123, fetched 2026-11-15): cover date 2011-02",
+    "order": {
+     "date": "2010-12-22",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #55\" (https://www.comics.org/api/issue/794290/?format=json, fetched 2026-11-16): on sale 2010-12-22"
+    }
+   },
+   "order": 95,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   }
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-16",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "16",
+   "title": "Justice League: Generation Lost (2010) #16",
+   "date": {
+    "cover": "2011-02",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 16\" (rev 3904302, fetched 2026-12-02): cover date 2011-02",
+    "order": {
+     "date": "2010-12-22",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #16 [Dustin Nguyen Cover]\" (https://www.comics.org/api/issue/794291/?format=json, fetched 2026-12-02): on sale 2010-12-22"
+    }
+   },
+   "order": 96,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick"
+    ],
+    "artists": [
+     "Fernando Dagnino"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-2005-61",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "61",
+   "title": "Green Lantern (2005) #61",
+   "date": {
+    "cover": "2011-02",
+    "source": "DC Database, \"Green Lantern Vol 4 61\" (rev 3976104, fetched 2026-11-15): cover date 2011-02",
+    "order": {
+     "date": "2010-12-29",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #61 [Direct Sales]\" (https://www.comics.org/api/issue/794922/?format=json, fetched 2026-11-15): on sale 2010-12-29"
+    }
+   },
+   "order": 97,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
+  },
+  {
+   "issueId": "green-arrow-2010-7",
+   "series": "Green Arrow",
+   "vol": "2010",
+   "num": "7",
+   "title": "Green Arrow (2010) #7",
+   "date": {
+    "cover": "2011-02",
+    "source": "DC Database, \"Green Arrow Vol 4 7\" (rev 3908984, fetched 2026-12-02): cover date 2011-02",
+    "order": {
+     "date": "2010-12-29",
+     "source": "Grand Comics Database, \"Green Arrow #7\" (https://www.comics.org/api/issue/794923/?format=json, fetched 2026-12-02): on sale 2010-12-29"
+    }
+   },
+   "order": 98,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "J.T. Krul"
+    ],
+    "artists": [
+     "Mike Mayhew"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-2010-17",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "17",
+   "title": "Brightest Day (2010) #17",
+   "date": {
+    "cover": "2011-03",
+    "source": "DC Database, \"Brightest Day Vol 1 17\" (rev 3912019, fetched 2026-11-15): cover date 2011-03",
+    "order": {
+     "date": "2011-01-05",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #17\" (https://www.comics.org/api/issue/795594/?format=json, fetched 2026-11-16): on sale 2011-01-05"
+    }
+   },
+   "order": 99,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Ardian Syaf",
+     "Scott Clark",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-emerald-warriors-2010-6",
+   "series": "Green Lantern: Emerald Warriors",
+   "vol": "2010",
+   "num": "6",
+   "title": "Green Lantern: Emerald Warriors (2010) #6",
+   "date": {
+    "cover": "2011-03",
+    "source": "DC Database, \"Green Lantern: Emerald Warriors Vol 1 6\" (rev 3635154, fetched 2026-11-15): cover date 2011-03",
+    "order": {
+     "date": "2011-01-12",
+     "source": "Grand Comics Database, \"Green Lantern: Emerald Warriors (2010 series) #6 [Direct Sales]\" (https://www.comics.org/api/issue/796876/?format=json, fetched 2026-11-16): on sale 2011-01-12"
+    }
+   },
+   "order": 100,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   }
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-17",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "17",
+   "title": "Justice League: Generation Lost (2010) #17",
+   "date": {
+    "cover": "2011-03",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 17\" (rev 3904306, fetched 2026-12-02): cover date 2011-03",
+    "order": {
+     "date": "2011-01-12",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #17 [Aaron Lopresti Cover]\" (https://www.comics.org/api/issue/796877/?format=json, fetched 2026-12-02): on sale 2011-01-12"
+    }
+   },
+   "order": 101,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick"
+    ],
+    "artists": [
+     "Joe Bennett"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-2010-18",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "18",
+   "title": "Brightest Day (2010) #18",
+   "date": {
+    "cover": "2011-03",
+    "source": "DC Database, \"Brightest Day Vol 1 18\" (rev 3904466, fetched 2026-11-15): cover date 2011-03",
+    "order": {
+     "date": "2011-01-19",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #18\" (https://www.comics.org/api/issue/797794/?format=json, fetched 2026-11-16): on sale 2011-01-19"
+    }
+   },
+   "order": 102,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Ardian Syaf",
+     "Scott Clark",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2006-56",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "56",
+   "title": "Green Lantern Corps (2006) #56",
+   "date": {
+    "cover": "2011-03",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 56\" (rev 3912128, fetched 2026-11-15): cover date 2011-03",
+    "order": {
+     "date": "2011-01-19",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #56\" (https://www.comics.org/api/issue/797772/?format=json, fetched 2026-11-16): on sale 2011-01-19"
+    }
+   },
+   "order": 103,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   }
+  },
+  {
+   "issueId": "green-arrow-2010-8",
+   "series": "Green Arrow",
+   "vol": "2010",
+   "num": "8",
+   "title": "Green Arrow (2010) #8",
+   "date": {
+    "cover": "2011-03",
+    "source": "DC Database, \"Green Arrow Vol 4 8\" (rev 3908985, fetched 2026-12-02): cover date 2011-03",
+    "order": {
+     "date": "2011-01-26",
+     "source": "Grand Comics Database, \"Green Arrow #8\" (https://www.comics.org/api/issue/799477/?format=json, fetched 2026-12-02): on sale 2011-01-26"
+    }
+   },
+   "order": 104,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "J.T. Krul"
+    ],
+    "artists": [
+     "Diogenes Neves"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-18",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "18",
+   "title": "Justice League: Generation Lost (2010) #18",
+   "date": {
+    "cover": "2011-03",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 18\" (rev 3904445, fetched 2026-12-02): cover date 2011-03",
+    "order": {
+     "date": "2011-01-26",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #18 [Aaron Lopresti Cover]\" (https://www.comics.org/api/issue/799507/?format=json, fetched 2026-12-02): on sale 2011-01-26"
+    }
+   },
+   "order": 105,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick"
+    ],
+    "artists": [
+     "Aaron Lopresti"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-2005-62",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "62",
+   "title": "Green Lantern (2005) #62",
+   "date": {
+    "cover": "2011-03",
+    "source": "DC Database, \"Green Lantern Vol 4 62\" (rev 3933535, fetched 2026-11-15): cover date 2011-03",
+    "order": {
+     "date": "2011-02-16",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #62 [Direct Sales]\" (https://www.comics.org/api/issue/807183/?format=json, fetched 2026-11-15): on sale 2011-02-16"
+    }
+   },
+   "order": 106,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
+  },
+  {
+   "issueId": "brightest-day-2010-19",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "19",
+   "title": "Brightest Day (2010) #19",
+   "date": {
+    "cover": "2011-04",
+    "source": "DC Database, \"Brightest Day Vol 1 19\" (rev 3904474, fetched 2026-11-15): cover date 2011-04",
+    "order": {
+     "date": "2011-02-02",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #19\" (https://www.comics.org/api/issue/802868/?format=json, fetched 2026-11-16): on sale 2011-02-02"
+    }
+   },
+   "order": 107,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Oclair Albert",
+     "Rob Hunter",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-19",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "19",
+   "title": "Justice League: Generation Lost (2010) #19",
+   "date": {
+    "cover": "2011-04",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 19\" (rev 3904453, fetched 2026-12-02): cover date 2011-04",
+    "order": {
+     "date": "2011-02-09",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #19 [Dustin Nguyen Cover]\" (https://www.comics.org/api/issue/806087/?format=json, fetched 2026-12-02): on sale 2011-02-09"
+    }
+   },
+   "order": 108,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick"
+    ],
+    "artists": [
+     "Fernando Dagnino"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-2010-20",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "20",
+   "title": "Brightest Day (2010) #20",
+   "date": {
+    "cover": "2011-04",
+    "source": "DC Database, \"Brightest Day Vol 1 20\" (rev 3904486, fetched 2026-11-15): cover date 2011-04",
+    "order": {
+     "date": "2011-02-16",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #20\" (https://www.comics.org/api/issue/807179/?format=json, fetched 2026-11-16): on sale 2011-02-16"
+    }
+   },
+   "order": 109,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2006-57",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "57",
+   "title": "Green Lantern Corps (2006) #57",
+   "date": {
+    "cover": "2011-04",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 57\" (rev 3912132, fetched 2026-11-15): cover date 2011-04",
+    "order": {
+     "date": "2011-02-16",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #57\" (https://www.comics.org/api/issue/807182/?format=json, fetched 2026-11-16): on sale 2011-02-16"
+    }
+   },
+   "order": 110,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Tyler Kirkham"
+    ]
+   }
+  },
+  {
+   "issueId": "green-arrow-2010-9",
+   "series": "Green Arrow",
+   "vol": "2010",
+   "num": "9",
+   "title": "Green Arrow (2010) #9",
+   "date": {
+    "cover": "2011-04",
+    "source": "DC Database, \"Green Arrow Vol 4 9\" (rev 3977415, fetched 2026-12-02): cover date 2011-04",
+    "order": {
+     "date": "2011-02-23",
+     "source": "Grand Comics Database, \"Green Arrow #9\" (https://www.comics.org/api/issue/808048/?format=json, fetched 2026-12-02): on sale 2011-02-23"
+    }
+   },
+   "order": 111,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "J.T. Krul"
+    ],
+    "artists": [
+     "Diogenes Neves"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-20",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "20",
+   "title": "Justice League: Generation Lost (2010) #20",
+   "date": {
+    "cover": "2011-04",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 20\" (rev 3904963, fetched 2026-12-02): cover date 2011-04",
+    "order": {
+     "date": "2011-02-23",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #20 [Dustin Nguyen Cover]\" (https://www.comics.org/api/issue/808050/?format=json, fetched 2026-12-02): on sale 2011-02-23"
+    }
+   },
+   "order": 112,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick"
+    ],
+    "artists": [
+     "Joe Bennett"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-2010-21",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "21",
+   "title": "Brightest Day (2010) #21",
+   "date": {
+    "cover": "2011-05",
+    "source": "DC Database, \"Brightest Day Vol 1 21\" (rev 3904488, fetched 2026-11-15): cover date 2011-05",
+    "order": {
+     "date": "2011-03-02",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #21\" (https://www.comics.org/api/issue/811231/?format=json, fetched 2026-11-16): on sale 2011-03-02"
+    }
+   },
+   "order": 113,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Ivan Reis",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "giant-size-atom-2011-1",
+   "series": "Giant-Size Atom",
+   "vol": "2011",
+   "num": "1",
+   "title": "Giant-Size Atom (2011) #1",
+   "date": {
+    "cover": "2011-05",
+    "source": "DC Database, \"Giant-Size Atom Vol 1 1\" (rev 3921191, fetched 2026-12-02): cover date 2011-05",
+    "order": {
+     "date": "2011-03-02",
+     "source": "Grand Comics Database, \"Giant-Size Atom #1\" (https://www.comics.org/api/issue/811162/?format=json, fetched 2026-12-02): on sale 2011-03-02"
+    }
+   },
+   "order": 114,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Jeff Lemire"
+    ],
+    "artists": [
+     "Mahmud Asrar",
+     "Allan Goldman",
+     "Robson Rocha"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-21",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "21",
+   "title": "Justice League: Generation Lost (2010) #21",
+   "date": {
+    "cover": "2011-05",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 21\" (rev 3904455, fetched 2026-12-02): cover date 2011-05",
+    "order": {
+     "date": "2011-03-09",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #21 [Dustin Nguyen Cover]\" (https://www.comics.org/api/issue/812215/?format=json, fetched 2026-12-02): on sale 2011-03-09"
+    }
+   },
+   "order": 115,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick"
+    ],
+    "artists": [
+     "Fernando Dagnino"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-2010-22",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "22",
+   "title": "Brightest Day (2010) #22",
+   "date": {
+    "cover": "2011-05",
+    "source": "DC Database, \"Brightest Day Vol 1 22\" (rev 3904527, fetched 2026-11-15): cover date 2011-05",
+    "order": {
+     "date": "2011-03-16",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #22\" (https://www.comics.org/api/issue/814174/?format=json, fetched 2026-11-16): on sale 2011-03-16"
+    }
+   },
+   "order": 116,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Ivan Reis",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-22",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "22",
+   "title": "Justice League: Generation Lost (2010) #22",
+   "date": {
+    "cover": "2011-05",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 22\" (rev 3904459, fetched 2026-12-02): cover date 2011-05",
+    "order": {
+     "date": "2011-03-23",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #22 [Dustin Nguyen Cover]\" (https://www.comics.org/api/issue/814902/?format=json, fetched 2026-12-02): on sale 2011-03-23"
+    }
+   },
+   "order": 117,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick"
+    ],
+    "artists": [
+     "Joe Bennett"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-arrow-2010-10",
+   "series": "Green Arrow",
+   "vol": "2010",
+   "num": "10",
+   "title": "Green Arrow (2010) #10",
+   "date": {
+    "cover": "2011-05",
+    "source": "DC Database, \"Green Arrow Vol 4 10\" (rev 3908990, fetched 2026-12-02): cover date 2011-05",
+    "order": {
+     "date": "2011-03-30",
+     "source": "Grand Comics Database, \"Green Arrow #10\" (https://www.comics.org/api/issue/815708/?format=json, fetched 2026-12-02): on sale 2011-03-30"
+    }
+   },
+   "order": 118,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "J.T. Krul"
+    ],
+    "artists": [
+     "Diogenes Neves"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-2010-23",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "23",
+   "title": "Brightest Day (2010) #23",
+   "date": {
+    "cover": "2011-06",
+    "source": "DC Database, \"Brightest Day Vol 1 23\" (rev 3977646, fetched 2026-11-15): cover date 2011-06",
+    "order": {
+     "date": "2011-04-06",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #23\" (https://www.comics.org/api/issue/817062/?format=json, fetched 2026-11-16): on sale 2011-04-06"
+    }
+   },
+   "order": 119,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Ivan Reis",
+     "Joe Prado"
+    ]
+   }
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-23",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "23",
+   "title": "Justice League: Generation Lost (2010) #23",
+   "date": {
+    "cover": "2011-06",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 23\" (rev 3904463, fetched 2026-12-02): cover date 2011-06",
+    "order": {
+     "date": "2011-04-13",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #23 [Dustin Nguyen Cover]\" (https://www.comics.org/api/issue/817708/?format=json, fetched 2026-12-02): on sale 2011-04-13"
+    }
+   },
+   "order": 120,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick"
+    ],
+    "artists": [
+     "Fernando Dagnino"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-2010-24",
+   "series": "Brightest Day",
+   "vol": "2010",
+   "num": "24",
+   "title": "Brightest Day (2010) #24",
+   "date": {
+    "cover": "2011-06",
+    "source": "DC Database, \"Brightest Day Vol 1 24\" (rev 3907461, fetched 2026-11-15): cover date 2011-06",
+    "order": {
+     "date": "2011-04-27",
+     "source": "Grand Comics Database, \"Brightest Day (2010 series) #24\" (https://www.comics.org/api/issue/824283/?format=json, fetched 2026-11-16): on sale 2011-04-27"
+    }
+   },
+   "order": 121,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Joe Prado",
+     "Patrick Gleason",
+     "Ardian Syaf",
+     "Scott Clark"
+    ]
+   }
+  },
+  {
+   "issueId": "green-arrow-2010-11",
+   "series": "Green Arrow",
+   "vol": "2010",
+   "num": "11",
+   "title": "Green Arrow (2010) #11",
+   "date": {
+    "cover": "2011-06",
+    "source": "DC Database, \"Green Arrow Vol 4 11\" (rev 3908992, fetched 2026-12-02): cover date 2011-06",
+    "order": {
+     "date": "2011-04-27",
+     "source": "Grand Comics Database, \"Green Arrow #11\" (https://www.comics.org/api/issue/824288/?format=json, fetched 2026-12-02): on sale 2011-04-27"
+    }
+   },
+   "order": 122,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "J.T. Krul"
+    ],
+    "artists": [
+     "Diogenes Neves",
+     "Vicente Cifuentes"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "justice-league-generation-lost-2010-24",
+   "series": "Justice League: Generation Lost",
+   "vol": "2010",
+   "num": "24",
+   "title": "Justice League: Generation Lost (2010) #24",
+   "date": {
+    "cover": "2011-06",
+    "source": "DC Database, \"Justice League: Generation Lost Vol 1 24\" (rev 3904596, fetched 2026-12-02): cover date 2011-06",
+    "order": {
+     "date": "2011-04-27",
+     "source": "Grand Comics Database, \"Justice League: Generation Lost #24 [Dustin Nguyen Cover]\" (https://www.comics.org/api/issue/824291/?format=json, fetched 2026-12-02): on sale 2011-04-27"
+    }
+   },
+   "order": 123,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Judd Winick"
+    ],
+    "artists": [
+     "Aaron Lopresti"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-arrow-2010-12",
+   "series": "Green Arrow",
+   "vol": "2010",
+   "num": "12",
+   "title": "Green Arrow (2010) #12",
+   "date": {
+    "cover": "2011-07",
+    "source": "DC Database, \"Green Arrow Vol 4 12\" (rev 3907445, fetched 2026-12-02): cover date 2011-07",
+    "order": {
+     "date": "2011-05-25",
+     "source": "Grand Comics Database, \"Green Arrow #12\" (https://www.comics.org/api/issue/839656/?format=json, fetched 2026-12-02): on sale 2011-05-25"
+    }
+   },
+   "order": 124,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "J.T. Krul"
+    ],
+    "artists": [
+     "Diogenes Neves"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-aftermath-the-search-for-swamp-thing-2011-1",
+   "series": "Brightest Day Aftermath: The Search for Swamp Thing",
+   "vol": "2011",
+   "num": "1",
+   "title": "Brightest Day Aftermath: The Search for Swamp Thing (2011) #1",
+   "date": {
+    "cover": "2011-08",
+    "source": "DC Database, \"Brightest Day Aftermath: The Search for Swamp Thing Vol 1 1\" (rev 3977688, fetched 2026-12-02): cover date 2011-08",
+    "order": {
+     "date": "2011-06-22",
+     "source": "Grand Comics Database, \"Brightest Day Aftermath: The Search for Swamp Thing #1\" (https://www.comics.org/api/issue/851138/?format=json, fetched 2026-12-02): on sale 2011-06-22"
+    }
+   },
+   "order": 125,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Jonathan Vankin"
+    ],
+    "artists": [
+     "Marco Castiello"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-aftermath-the-search-for-swamp-thing-2011-2",
+   "series": "Brightest Day Aftermath: The Search for Swamp Thing",
+   "vol": "2011",
+   "num": "2",
+   "title": "Brightest Day Aftermath: The Search for Swamp Thing (2011) #2",
+   "date": {
+    "cover": "2011-09",
+    "source": "DC Database, \"Brightest Day Aftermath: The Search for Swamp Thing Vol 1 2\" (rev 3977963, fetched 2026-12-02): cover date 2011-09",
+    "order": {
+     "date": "2011-07-27",
+     "source": "Grand Comics Database, \"Brightest Day Aftermath: The Search for Swamp Thing #2\" (https://www.comics.org/api/issue/863584/?format=json, fetched 2026-12-02): on sale 2011-07-27"
+    }
+   },
+   "order": 126,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Jonathan Vankin"
+    ],
+    "artists": [
+     "Renato Arlem"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "brightest-day-aftermath-the-search-for-swamp-thing-2011-3",
+   "series": "Brightest Day Aftermath: The Search for Swamp Thing",
+   "vol": "2011",
+   "num": "3",
+   "title": "Brightest Day Aftermath: The Search for Swamp Thing (2011) #3",
+   "date": {
+    "cover": "2011-10",
+    "source": "DC Database, \"Brightest Day Aftermath: The Search for Swamp Thing Vol 1 3\" (rev 3977719, fetched 2026-12-02): cover date 2011-10",
+    "order": {
+     "date": "2011-08-24",
+     "source": "Grand Comics Database, \"Brightest Day Aftermath: The Search for Swamp Thing #3\" (https://www.comics.org/api/issue/871053/?format=json, fetched 2026-12-02): on sale 2011-08-24"
+    }
+   },
+   "order": 127,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Jonathan Vankin"
+    ],
+    "artists": [
+     "Marco Castiello"
+    ]
+   },
+   "relevant": []
+  }
+ ]
+}

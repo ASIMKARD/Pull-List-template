@@ -1,0 +1,460 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "sinestro-corps-war",
+ "name": "Sinestro Corps War",
+ "chapters": [
+  {
+   "issueId": "green-lantern-sinestro-corps-special-2007-1",
+   "series": "Green Lantern: Sinestro Corps Special",
+   "vol": "2007",
+   "num": "1",
+   "title": "Green Lantern: Sinestro Corps Special (2007) #1",
+   "date": {
+    "cover": "2007-08",
+    "onsale": "2007-06-27",
+    "source": "DC Database, \"Green Lantern: Sinestro Corps Special Vol 1 1\" (rev 3993413, fetched 2026-11-15): cover date 2007-08"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ethan Van Sciver"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-2005-21",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "21",
+   "title": "Green Lantern (2005) #21",
+   "date": {
+    "cover": "2007-09",
+    "source": "DC Database, \"Green Lantern Vol 4 21\" (rev 3993418, fetched 2026-11-15): cover date 2007-09",
+    "order": {
+     "date": "2007-07-11",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #21 [Direct Sales]\" (https://www.comics.org/api/issue/559750/?format=json, fetched 2026-11-15): on sale 2007-07-11"
+    }
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2006-14",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "14",
+   "title": "Green Lantern Corps (2006) #14",
+   "date": {
+    "cover": "2007-09",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 14\" (rev 3993427, fetched 2026-11-15): cover date 2007-09",
+    "order": {
+     "date": "2007-07-25",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #14 [First Printing]\" (https://www.comics.org/api/issue/360730/?format=json, fetched 2026-11-16): on sale 2007-07-25"
+    }
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Angel Unzueta"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-2005-22",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "22",
+   "title": "Green Lantern (2005) #22",
+   "date": {
+    "cover": "2007-10",
+    "source": "DC Database, \"Green Lantern Vol 4 22\" (rev 3993419, fetched 2026-11-15): cover date 2007-10",
+    "order": {
+     "date": "2007-08-08",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #22 [Direct Sales]\" (https://www.comics.org/api/issue/359694/?format=json, fetched 2026-11-15): on sale 2007-08-08"
+    }
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2006-15",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "15",
+   "title": "Green Lantern Corps (2006) #15",
+   "date": {
+    "cover": "2007-10",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 15\" (rev 3993429, fetched 2026-11-15): cover date 2007-10",
+    "order": {
+     "date": "2007-08-22",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #15 [First Printing]\" (https://www.comics.org/api/issue/360731/?format=json, fetched 2026-11-16): on sale 2007-08-22"
+    }
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Angel Unzueta"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-2005-23",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "23",
+   "title": "Green Lantern (2005) #23",
+   "date": {
+    "cover": "2007-11",
+    "source": "DC Database, \"Green Lantern Vol 4 23\" (rev 3993421, fetched 2026-11-15): cover date 2007-11",
+    "order": {
+     "date": "2007-09-12",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #23 [Direct Sales]\" (https://www.comics.org/api/issue/374563/?format=json, fetched 2026-11-15): on sale 2007-09-12"
+    }
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   }
+  },
+  {
+   "issueId": "tales-of-the-sinestro-corps-parallax-2007-1",
+   "series": "Tales of the Sinestro Corps: Parallax",
+   "vol": "2007",
+   "num": "1",
+   "title": "Tales of the Sinestro Corps: Parallax (2007) #1",
+   "date": {
+    "cover": "2007-11",
+    "source": "DC Database, \"Tales of the Sinestro Corps: Parallax Vol 1 1\" (rev 3635715, fetched 2026-11-15): cover date 2007-11",
+    "order": {
+     "date": "2007-09-19",
+     "source": "Grand Comics Database, \"Tales of the Sinestro Corps: Parallax (2007 series) #1\" (https://www.comics.org/api/issue/374766/?format=json, fetched 2026-11-16): on sale 2007-09-19"
+    }
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Ron Marz"
+    ],
+    "artists": [
+     "Adriana Melo"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2006-16",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "16",
+   "title": "Green Lantern Corps (2006) #16",
+   "date": {
+    "cover": "2007-11",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 16\" (rev 3993430, fetched 2026-11-15): cover date 2007-11",
+    "order": {
+     "date": "2007-10-03",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #16\" (https://www.comics.org/api/issue/374992/?format=json, fetched 2026-11-16): on sale 2007-10-03"
+    }
+   },
+   "order": 8,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Angel Unzueta"
+    ]
+   }
+  },
+  {
+   "issueId": "tales-of-the-sinestro-corps-cyborg-superman-2007-1",
+   "series": "Tales of the Sinestro Corps: Cyborg Superman",
+   "vol": "2007",
+   "num": "1",
+   "title": "Tales of the Sinestro Corps: Cyborg Superman (2007) #1",
+   "date": {
+    "cover": "2007-12",
+    "source": "DC Database, \"Tales of the Sinestro Corps: Cyborg Superman Vol 1 1\" (rev 3897495, fetched 2026-11-15): cover date 2007-12",
+    "order": {
+     "date": "2007-10-03",
+     "source": "Grand Comics Database, \"Tales of the Sinestro Corps: Cyborg-Superman (2007 series) #1\" (https://www.comics.org/api/issue/375111/?format=json, fetched 2026-11-16): on sale 2007-10-03"
+    }
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Burnett"
+    ],
+    "artists": [
+     "Patrick Blaine"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-2005-24",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "24",
+   "title": "Green Lantern (2005) #24",
+   "date": {
+    "cover": "2007-12",
+    "source": "DC Database, \"Green Lantern Vol 4 24\" (rev 3993423, fetched 2026-11-15): cover date 2007-12",
+    "order": {
+     "date": "2007-10-10",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #24 [Direct Sales]\" (https://www.comics.org/api/issue/381879/?format=json, fetched 2026-11-15): on sale 2007-10-10"
+    }
+   },
+   "order": 10,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2006-17",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "17",
+   "title": "Green Lantern Corps (2006) #17",
+   "date": {
+    "cover": "2007-12",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 17\" (rev 3993431, fetched 2026-11-15): cover date 2007-12",
+    "order": {
+     "date": "2007-10-24",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #17\" (https://www.comics.org/api/issue/374993/?format=json, fetched 2026-11-16): on sale 2007-10-24"
+    }
+   },
+   "order": 11,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Dave Gibbons"
+    ],
+    "artists": [
+     "Pascal Alixe",
+     "Angel Unzueta",
+     "Dustin Nguyen",
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
+   "issueId": "tales-of-the-sinestro-corps-superman-prime-2007-1",
+   "series": "Tales of the Sinestro Corps: Superman-Prime",
+   "vol": "2007",
+   "num": "1",
+   "title": "Tales of the Sinestro Corps: Superman-Prime (2007) #1",
+   "date": {
+    "cover": "2007-12",
+    "source": "DC Database, \"Tales of the Sinestro Corps: Superman-Prime Vol 1 1\" (rev 3993437, fetched 2026-11-15): cover date 2007-12",
+    "order": {
+     "date": "2007-10-24",
+     "source": "Grand Comics Database, \"Tales of the Sinestro Corps: Superman Prime (2007 series) #1\" (https://www.comics.org/api/issue/383155/?format=json, fetched 2026-11-16): on sale 2007-10-24"
+    }
+   },
+   "order": 12,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Pete Woods"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2006-18",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "18",
+   "title": "Green Lantern Corps (2006) #18",
+   "date": {
+    "cover": "2008-01",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 18\" (rev 3993432, fetched 2026-11-15): cover date 2008-01",
+    "order": {
+     "date": "2007-11-28",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #18\" (https://www.comics.org/api/issue/374994/?format=json, fetched 2026-11-16): on sale 2007-11-28"
+    }
+   },
+   "order": 13,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason",
+     "Jamal Igle"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-2005-25",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "25",
+   "title": "Green Lantern (2005) #25",
+   "date": {
+    "cover": "2008-01",
+    "source": "DC Database, \"Green Lantern Vol 4 25\" (rev 3993425, fetched 2026-11-15): cover date 2008-01",
+    "order": {
+     "date": "2007-12-12",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #25 [Direct Sales]\" (https://www.comics.org/api/issue/381880/?format=json, fetched 2026-11-15): on sale 2007-12-12"
+    }
+   },
+   "order": 14,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis",
+     "Ethan Van Sciver"
+    ]
+   }
+  },
+  {
+   "issueId": "tales-of-the-sinestro-corps-ion-2008-1",
+   "series": "Tales of the Sinestro Corps: Ion",
+   "vol": "2008",
+   "num": "1",
+   "title": "Tales of the Sinestro Corps: Ion (2008) #1",
+   "date": {
+    "cover": "2008-01",
+    "source": "DC Database, \"Tales of the Sinestro Corps: Ion Vol 1 1\" (rev 3311583, fetched 2026-11-15): cover date 2008-01",
+    "order": {
+     "date": "2007-12-12",
+     "source": "Grand Comics Database, \"Tales of the Sinestro Corps: Ion (2008 series) #1\" (https://www.comics.org/api/issue/394854/?format=json, fetched 2026-11-16): on sale 2007-12-12"
+    }
+   },
+   "order": 15,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Ron Marz"
+    ],
+    "artists": [
+     "Michel Lacombe"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2006-19",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "19",
+   "title": "Green Lantern Corps (2006) #19",
+   "date": {
+    "cover": "2008-02",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 19\" (rev 3635008, fetched 2026-11-15): cover date 2008-02",
+    "order": {
+     "date": "2007-12-12",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #19\" (https://www.comics.org/api/issue/395068/?format=json, fetched 2026-11-16): on sale 2007-12-12"
+    }
+   },
+   "order": 16,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  }
+ ]
+}

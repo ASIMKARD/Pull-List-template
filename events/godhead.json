@@ -1,0 +1,577 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "godhead",
+ "name": "Godhead",
+ "chapters": [
+  {
+   "issueId": "new-gods-godhead-2014-1",
+   "series": "New Gods: Godhead",
+   "vol": "2014",
+   "num": "1",
+   "title": "New Gods: Godhead (2014) #1",
+   "date": {
+    "cover": "2014-12",
+    "source": "DC Database, \"New Gods: Godhead Vol 1 1\" (rev 3635531, fetched 2026-12-02): cover date 2014-12",
+    "order": {
+     "date": "2014-10-01",
+     "source": "Grand Comics Database, \"Green Lantern / New Gods: Godhead #1\" (https://www.comics.org/api/issue/1260171/?format=json, fetched 2026-12-02): on sale 2014-10-01"
+    }
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Van Jensen",
+     "Justin Jordan",
+     "Robert Venditti",
+     "Charles Soule",
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "ChrisCross",
+     "Martin Coccolo",
+     "Ethan Van Sciver",
+     "Goran Sudzuka",
+     "Pete Woods"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-2011-35",
+   "series": "Green Lantern",
+   "vol": "2011",
+   "num": "35",
+   "title": "Green Lantern (2011) #35",
+   "date": {
+    "cover": "2014-12",
+    "source": "DC Database, \"Green Lantern Vol 5 35\" (rev 3635123, fetched 2026-11-15): cover date 2014-12",
+    "order": {
+     "date": "2014-10-01",
+     "source": "Grand Comics Database, \"Green Lantern (2011 series) #35 [Direct Sales]\" (https://www.comics.org/api/issue/1260177/?format=json, fetched 2026-11-15): on sale 2014-10-01"
+    }
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Robert Venditti"
+    ],
+    "artists": [
+     "Billy Tan"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2011-35",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "35",
+   "title": "Green Lantern Corps (2011) #35",
+   "date": {
+    "cover": "2014-12",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 35\" (rev 3436432, fetched 2026-11-15): cover date 2014-12",
+    "order": {
+     "date": "2014-10-08",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #35 [Direct Sales]\" (https://www.comics.org/api/issue/1261767/?format=json, fetched 2026-11-16): on sale 2014-10-08"
+    }
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-35",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "35",
+   "title": "Green Lantern: New Guardians (2011) #35",
+   "date": {
+    "cover": "2014-12",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 35\" (rev 3635167, fetched 2026-11-15): cover date 2014-12",
+    "order": {
+     "date": "2014-10-15",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #35 [Direct Sales]\" (https://www.comics.org/api/issue/1263454/?format=json, fetched 2026-11-16): on sale 2014-10-15"
+    }
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Brad Walker"
+    ]
+   }
+  },
+  {
+   "issueId": "infinity-man-and-the-forever-people-2014-4",
+   "series": "Infinity Man and the Forever People",
+   "vol": "2014",
+   "num": "4",
+   "title": "Infinity Man and the Forever People (2014) #4",
+   "date": {
+    "cover": "2014-12",
+    "source": "DC Database, \"Infinity Man and the Forever People Vol 1 4\" (rev 3635327, fetched 2026-12-02): cover date 2014-12",
+    "order": {
+     "date": "2014-10-22",
+     "source": "Grand Comics Database, \"Infinity Man and the Forever People #4\" (https://www.comics.org/api/issue/1265459/?format=json, fetched 2026-12-02): on sale 2014-10-22"
+    }
+   },
+   "order": 5,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "Dan DiDio"
+    ],
+    "artists": [
+     "Keith Giffen"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "red-lanterns-2011-35",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "35",
+   "title": "Red Lanterns (2011) #35",
+   "date": {
+    "cover": "2014-12",
+    "source": "DC Database, \"Red Lanterns Vol 1 35\" (rev 3705590, fetched 2026-11-15): cover date 2014-12",
+    "order": {
+     "date": "2014-10-22",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #35\" (https://www.comics.org/api/issue/1265470/?format=json, fetched 2026-11-16): on sale 2014-10-22"
+    }
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Jim Calafiore"
+    ]
+   }
+  },
+  {
+   "issueId": "sinestro-2014-6",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "6",
+   "title": "Sinestro (2014) #6",
+   "date": {
+    "cover": "2014-12",
+    "source": "DC Database, \"Sinestro Vol 1 6\" (rev 3635636, fetched 2026-11-15): cover date 2014-12",
+    "order": {
+     "date": "2014-10-29",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #6 [Direct Sales]\" (https://www.comics.org/api/issue/1267454/?format=json, fetched 2026-11-16): on sale 2014-10-29"
+    }
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Dale Eaglesham",
+     "Martin Coccolo"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-2011-36",
+   "series": "Green Lantern",
+   "vol": "2011",
+   "num": "36",
+   "title": "Green Lantern (2011) #36",
+   "date": {
+    "cover": "2015-01",
+    "source": "DC Database, \"Green Lantern Vol 5 36\" (rev 3635124, fetched 2026-11-15): cover date 2015-01",
+    "order": {
+     "date": "2014-11-05",
+     "source": "Grand Comics Database, \"Green Lantern (2011 series) #36 [Direct Sales]\" (https://www.comics.org/api/issue/1273059/?format=json, fetched 2026-11-15): on sale 2014-11-05"
+    }
+   },
+   "order": 8,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Robert Venditti"
+    ],
+    "artists": [
+     "Francis Portela",
+     "Scott McDaniel"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2011-36",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "36",
+   "title": "Green Lantern Corps (2011) #36",
+   "date": {
+    "cover": "2015-01",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 36\" (rev 3635041, fetched 2026-11-15): cover date 2015-01",
+    "order": {
+     "date": "2014-11-12",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #36\" (https://www.comics.org/api/issue/1279778/?format=json, fetched 2026-11-16): on sale 2014-11-12"
+    }
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   }
+  },
+  {
+   "issueId": "infinity-man-and-the-forever-people-2014-5",
+   "series": "Infinity Man and the Forever People",
+   "vol": "2014",
+   "num": "5",
+   "title": "Infinity Man and the Forever People (2014) #5",
+   "date": {
+    "cover": "2015-01",
+    "source": "DC Database, \"Infinity Man and the Forever People Vol 1 5\" (rev 3437436, fetched 2026-12-02): cover date 2015-01",
+    "order": {
+     "date": "2014-11-26",
+     "source": "Grand Comics Database, \"Infinity Man and the Forever People #5\" (https://www.comics.org/api/issue/1284475/?format=json, fetched 2026-12-02): on sale 2014-11-26"
+    }
+   },
+   "order": 10,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "Dan DiDio"
+    ],
+    "artists": [
+     "Tom Grummett"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-36",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "36",
+   "title": "Green Lantern: New Guardians (2011) #36",
+   "date": {
+    "cover": "2015-01",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 36\" (rev 3436563, fetched 2026-11-15): cover date 2015-01",
+    "order": {
+     "date": "2014-11-19",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #36\" (https://www.comics.org/api/issue/1281081/?format=json, fetched 2026-11-16): on sale 2014-11-19"
+    }
+   },
+   "order": 11,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Diogenes Neves"
+    ]
+   }
+  },
+  {
+   "issueId": "red-lanterns-2011-36",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "36",
+   "title": "Red Lanterns (2011) #36",
+   "date": {
+    "cover": "2015-01",
+    "source": "DC Database, \"Red Lanterns Vol 1 36\" (rev 3635581, fetched 2026-11-15): cover date 2015-01",
+    "order": {
+     "date": "2014-11-26",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #36\" (https://www.comics.org/api/issue/1284477/?format=json, fetched 2026-11-16): on sale 2014-11-26"
+    }
+   },
+   "order": 12,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Jim Calafiore"
+    ]
+   }
+  },
+  {
+   "issueId": "sinestro-2014-7",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "7",
+   "title": "Sinestro (2014) #7",
+   "date": {
+    "cover": "2015-02",
+    "source": "DC Database, \"Sinestro Vol 1 7\" (rev 3635637, fetched 2026-11-15): cover date 2015-02",
+    "order": {
+     "date": "2014-12-03",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #7\" (https://www.comics.org/api/issue/1287842/?format=json, fetched 2026-11-16): on sale 2014-12-03"
+    }
+   },
+   "order": 13,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Ethan Van Sciver"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-2011-37",
+   "series": "Green Lantern",
+   "vol": "2011",
+   "num": "37",
+   "title": "Green Lantern (2011) #37",
+   "date": {
+    "cover": "2015-02",
+    "source": "DC Database, \"Green Lantern Vol 5 37\" (rev 3925602, fetched 2026-11-15): cover date 2015-02",
+    "order": {
+     "date": "2014-12-03",
+     "source": "Grand Comics Database, \"Green Lantern (2011 series) #37 [Direct Sales]\" (https://www.comics.org/api/issue/1287836/?format=json, fetched 2026-11-15): on sale 2014-12-03"
+    }
+   },
+   "order": 14,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Robert Venditti"
+    ],
+    "artists": [
+     "Francis Portela",
+     "Scott McDaniel"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2011-37",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "37",
+   "title": "Green Lantern Corps (2011) #37",
+   "date": {
+    "cover": "2015-02",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 37\" (rev 3635042, fetched 2026-11-15): cover date 2015-02",
+    "order": {
+     "date": "2014-12-10",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #37\" (https://www.comics.org/api/issue/1288583/?format=json, fetched 2026-11-16): on sale 2014-12-10"
+    }
+   },
+   "order": 15,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   }
+  },
+  {
+   "issueId": "infinity-man-and-the-forever-people-2014-6",
+   "series": "Infinity Man and the Forever People",
+   "vol": "2014",
+   "num": "6",
+   "title": "Infinity Man and the Forever People (2014) #6",
+   "date": {
+    "cover": "2015-02",
+    "source": "DC Database, \"Infinity Man and the Forever People Vol 1 6\" (rev 3635328, fetched 2026-12-02): cover date 2015-02",
+    "order": {
+     "date": "2014-12-24",
+     "source": "Grand Comics Database, \"Infinity Man and the Forever People #6\" (https://www.comics.org/api/issue/1297013/?format=json, fetched 2026-12-02): on sale 2014-12-24"
+    }
+   },
+   "order": 16,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Keith Giffen",
+     "Dan DiDio"
+    ],
+    "artists": [
+     "Tom Grummett",
+     "Daniel HDR"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-37",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "37",
+   "title": "Green Lantern: New Guardians (2011) #37",
+   "date": {
+    "cover": "2015-02",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 37\" (rev 3436564, fetched 2026-11-15): cover date 2015-02",
+    "order": {
+     "date": "2014-12-17",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #37\" (https://www.comics.org/api/issue/1294437/?format=json, fetched 2026-11-16): on sale 2014-12-17"
+    }
+   },
+   "order": 17,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Diogenes Neves",
+     "Rodney Buchemi"
+    ]
+   }
+  },
+  {
+   "issueId": "red-lanterns-2011-37",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "37",
+   "title": "Red Lanterns (2011) #37",
+   "date": {
+    "cover": "2015-02",
+    "source": "DC Database, \"Red Lanterns Vol 1 37\" (rev 3635582, fetched 2026-11-15): cover date 2015-02",
+    "order": {
+     "date": "2014-12-24",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #37\" (https://www.comics.org/api/issue/1297018/?format=json, fetched 2026-11-16): on sale 2014-12-24"
+    }
+   },
+   "order": 18,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Jim Calafiore"
+    ]
+   }
+  },
+  {
+   "issueId": "sinestro-2014-8",
+   "series": "Sinestro",
+   "vol": "2014",
+   "num": "8",
+   "title": "Sinestro (2014) #8",
+   "date": {
+    "cover": "2015-02",
+    "source": "DC Database, \"Sinestro Vol 1 8\" (rev 3635638, fetched 2026-11-15): cover date 2015-02",
+    "order": {
+     "date": "2014-12-24",
+     "source": "Grand Comics Database, \"Sinestro (2014 series) #8 [Direct Sales]\" (https://www.comics.org/api/issue/1297020/?format=json, fetched 2026-11-16): on sale 2014-12-24"
+    }
+   },
+   "order": 19,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Martin Coccolo"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-2011-annual-3",
+   "series": "Green Lantern",
+   "vol": "2011",
+   "num": "Annual 3",
+   "title": "Green Lantern (2011) Annual #3",
+   "date": {
+    "cover": "2015-02",
+    "source": "DC Database, \"Green Lantern Annual Vol 5 3\" (rev 3635001, fetched 2026-11-15): cover date 2015-02",
+    "order": {
+     "date": "2014-12-24",
+     "source": "Grand Comics Database, \"Green Lantern Annual (2012 series) #3\" (https://www.comics.org/api/issue/1297010/?format=json, fetched 2026-11-15): on sale 2014-12-24"
+    }
+   },
+   "order": 20,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Robert Venditti"
+    ],
+    "artists": [
+     "Billy Tan"
+    ]
+   }
+  }
+ ]
+}

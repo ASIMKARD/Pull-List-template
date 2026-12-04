@@ -12,3 +12,20 @@ first chapter the tracker has (T9). Each built event
 carries a hash of its file, so a copied event that drifts from this master is
 detectable. See the Essential/Complete Event Standard (Master-Repo
 `starter/standards/essential-complete-event-standard.md`).
+
+## The masters held here
+From Green Lantern (Green Lantern #2, 3 Dec 2026; live in that tracker as v4), byte for byte the tracker's copies:
+
+| Event | File | Chapters |
+|---|---|---:|
+| Sinestro Corps War | `events/sinestro-corps-war.json` | 16 |
+| Blackest Night | `events/blackest-night.json` | 77 |
+| Brightest Day | `events/brightest-day.json` | 127 |
+| War of the Green Lanterns | `events/war-of-the-green-lanterns.json` | 14 |
+| Wrath of the First Lantern | `events/wrath-of-the-first-lantern.json` | 16 |
+| Rise of the Third Army | `events/rise-of-the-third-army.json` | 23 |
+| Lights Out | `events/lights-out.json` | 5 |
+| Godhead | `events/godhead.json` | 20 |
+| Uprising | `events/uprising.json` | 6 |
+
+A tracker that copies one keeps it byte for byte, so its built hash equals this master's.
