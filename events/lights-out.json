@@ -1,0 +1,148 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "lights-out",
+ "name": "Lights Out",
+ "chapters": [
+  {
+   "issueId": "green-lantern-2011-24",
+   "series": "Green Lantern",
+   "vol": "2011",
+   "num": "24",
+   "title": "Green Lantern (2011) #24",
+   "date": {
+    "cover": "2013-12",
+    "source": "DC Database, \"Green Lantern Vol 5 24\" (rev 3837248, fetched 2026-11-15): cover date 2013-12",
+    "order": {
+     "date": "2013-10-02",
+     "source": "Grand Comics Database, \"Green Lantern (2011 series) #24 [Direct Sales]\" (https://www.comics.org/api/issue/1143285/?format=json, fetched 2026-11-15): on sale 2013-10-02"
+    }
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Robert Venditti"
+    ],
+    "artists": [
+     "Billy Tan"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2011-24",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "24",
+   "title": "Green Lantern Corps (2011) #24",
+   "date": {
+    "cover": "2013-12",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 24\" (rev 3436410, fetched 2026-11-15): cover date 2013-12",
+    "order": {
+     "date": "2013-10-09",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #24 [Direct Sales]\" (https://www.comics.org/api/issue/1145512/?format=json, fetched 2026-11-16): on sale 2013-10-09"
+    }
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Van Jensen",
+     "Robert Venditti"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-24",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "24",
+   "title": "Green Lantern: New Guardians (2011) #24",
+   "date": {
+    "cover": "2013-12",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 24\" (rev 3436551, fetched 2026-11-15): cover date 2013-12",
+    "order": {
+     "date": "2013-10-16",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #24 [Direct Sales]\" (https://www.comics.org/api/issue/1148130/?format=json, fetched 2026-11-16): on sale 2013-10-16"
+    }
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Justin Jordan"
+    ],
+    "artists": [
+     "Brad Walker"
+    ]
+   }
+  },
+  {
+   "issueId": "red-lanterns-2011-24",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "24",
+   "title": "Red Lanterns (2011) #24",
+   "date": {
+    "cover": "2013-12",
+    "source": "DC Database, \"Red Lanterns Vol 1 24\" (rev 3819423, fetched 2026-11-15): cover date 2013-12",
+    "order": {
+     "date": "2013-10-23",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #24\" (https://www.comics.org/api/issue/1149532/?format=json, fetched 2026-11-16): on sale 2013-10-23"
+    }
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Charles Soule"
+    ],
+    "artists": [
+     "Alessandro Vitti"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-2011-annual-2",
+   "series": "Green Lantern",
+   "vol": "2011",
+   "num": "Annual 2",
+   "title": "Green Lantern (2011) Annual #2",
+   "date": {
+    "cover": "2013-12",
+    "source": "DC Database, \"Green Lantern Annual Vol 5 2\" (rev 3837262, fetched 2026-11-15): cover date 2013-12",
+    "order": {
+     "date": "2013-10-30",
+     "source": "Grand Comics Database, \"Green Lantern Annual (2012 series) #2\" (https://www.comics.org/api/issue/1155399/?format=json, fetched 2026-11-15): on sale 2013-10-30"
+    }
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Robert Venditti"
+    ],
+    "artists": [
+     "Sean Chen"
+    ]
+   }
+  }
+ ]
+}

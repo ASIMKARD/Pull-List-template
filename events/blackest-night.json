@@ -1,0 +1,2089 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "blackest-night",
+ "name": "Blackest Night",
+ "chapters": [
+  {
+   "issueId": "green-lantern-2005-43",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "43",
+   "title": "Green Lantern (2005) #43",
+   "date": {
+    "cover": "2009-09",
+    "source": "DC Database, \"Green Lantern Vol 4 43\" (rev 3348184, fetched 2026-11-15): cover date 2009-09",
+    "order": {
+     "date": "2009-07-08",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #43 [Doug Mahnke / Christian Alamy Cover]\" (https://www.comics.org/api/issue/649237/?format=json, fetched 2026-11-15): on sale 2009-07-08"
+    }
+   },
+   "order": 1,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
+  },
+  {
+   "issueId": "blackest-night-2009-0",
+   "series": "Blackest Night",
+   "vol": "2009",
+   "num": "0",
+   "title": "Blackest Night (2009) #0",
+   "date": {
+    "cover": "2009-06",
+    "source": "DC Database, \"Blackest Night Vol 1 0\" (rev 3983318, fetched 2026-11-15): cover date 2009-06",
+    "order": {
+     "date": "2009-05-02",
+     "source": "ComicList for 05/02/2009 (Free Comic Book Day 2009), gocollect.com, cited by John (18 Nov); the DC Database page (rev 3983318) says it came out for Free Comic Book Day 2009 (https://gocollect.com/blog/comiclist-for-05-02-2009-free-comic-book-day-2009); John, 18 Nov"
+    }
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   }
+  },
+  {
+   "issueId": "blackest-night-2009-1",
+   "series": "Blackest Night",
+   "vol": "2009",
+   "num": "1",
+   "title": "Blackest Night (2009) #1",
+   "date": {
+    "cover": "2009-09",
+    "source": "DC Database, \"Blackest Night Vol 1 1\" (rev 3904727, fetched 2026-11-15): cover date 2009-09",
+    "order": {
+     "date": "2009-07-15",
+     "source": "Grand Comics Database, \"Blackest Night (2009 series) #1 [Ivan Reis / Oclair Albert Cover]\" (https://www.comics.org/api/issue/645092/?format=json, fetched 2026-11-16): on sale 2009-07-15"
+    }
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   }
+  },
+  {
+   "issueId": "blackest-night-tales-of-the-corps-2009-1",
+   "series": "Blackest Night: Tales of the Corps",
+   "vol": "2009",
+   "num": "1",
+   "title": "Blackest Night: Tales of the Corps (2009) #1",
+   "date": {
+    "cover": "2009-09",
+    "source": "DC Database, \"Blackest Night: Tales of the Corps Vol 1 1\" (rev 3348539, fetched 2026-11-15): cover date 2009-09",
+    "order": {
+     "date": "2009-07-15",
+     "source": "Grand Comics Database, \"Blackest Night: Tales of the Corps (2009 series) #1 [Ed Benes / Rob Hunter Cover]\" (https://www.comics.org/api/issue/654783/?format=json, fetched 2026-11-16): on sale 2009-07-15"
+    }
+   },
+   "order": 4,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Jerry Ordway"
+    ]
+   }
+  },
+  {
+   "issueId": "blackest-night-tales-of-the-corps-2009-2",
+   "series": "Blackest Night: Tales of the Corps",
+   "vol": "2009",
+   "num": "2",
+   "title": "Blackest Night: Tales of the Corps (2009) #2",
+   "date": {
+    "cover": "2009-09",
+    "source": "DC Database, \"Blackest Night: Tales of the Corps Vol 1 2\" (rev 3892739, fetched 2026-11-15): cover date 2009-09",
+    "order": {
+     "date": "2009-07-22",
+     "source": "Grand Comics Database, \"Blackest Night: Tales of the Corps (2009 series) #2 [Ed Benes / Rob Hunter Cover]\" (https://www.comics.org/api/issue/654784/?format=json, fetched 2026-11-16): on sale 2009-07-22"
+    }
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Eddy Barrows"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-2005-44",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "44",
+   "title": "Green Lantern (2005) #44",
+   "date": {
+    "cover": "2009-09",
+    "source": "DC Database, \"Green Lantern Vol 4 44\" (rev 3348875, fetched 2026-11-15): cover date 2009-09",
+    "order": {
+     "date": "2009-07-22",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #44 [Doug Mahnke Cover]\" (https://www.comics.org/api/issue/649238/?format=json, fetched 2026-11-15): on sale 2009-07-22"
+    }
+   },
+   "order": 6,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
+  },
+  {
+   "issueId": "blackest-night-tales-of-the-corps-2009-3",
+   "series": "Blackest Night: Tales of the Corps",
+   "vol": "2009",
+   "num": "3",
+   "title": "Blackest Night: Tales of the Corps (2009) #3",
+   "date": {
+    "cover": "2009-09",
+    "source": "DC Database, \"Blackest Night: Tales of the Corps Vol 1 3\" (rev 3924013, fetched 2026-11-15): cover date 2009-09",
+    "order": {
+     "date": "2009-07-29",
+     "source": "Grand Comics Database, \"Blackest Night: Tales of the Corps (2009 series) #3 [Ed Benes / Rob Hunter Cover]\" (https://www.comics.org/api/issue/654785/?format=json, fetched 2026-11-16): on sale 2009-07-29"
+    }
+   },
+   "order": 7,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Chris Samnee"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2006-39",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "39",
+   "title": "Green Lantern Corps (2006) #39",
+   "date": {
+    "cover": "2009-10",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 39\" (rev 3855075, fetched 2026-11-15): cover date 2009-10",
+    "order": {
+     "date": "2009-08-12",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #39\" (https://www.comics.org/api/issue/670007/?format=json, fetched 2026-11-16): on sale 2009-08-12"
+    }
+   },
+   "order": 8,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
+   "issueId": "blackest-night-2009-2",
+   "series": "Blackest Night",
+   "vol": "2009",
+   "num": "2",
+   "title": "Blackest Night (2009) #2",
+   "date": {
+    "cover": "2009-10",
+    "source": "DC Database, \"Blackest Night Vol 1 2\" (rev 3349532, fetched 2026-11-15): cover date 2009-10",
+    "order": {
+     "date": "2009-08-12",
+     "source": "Grand Comics Database, \"Blackest Night (2009 series) #2 [Ivan Reis Cover]\" (https://www.comics.org/api/issue/645093/?format=json, fetched 2026-11-16): on sale 2009-08-12"
+    }
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   }
+  },
+  {
+   "issueId": "blackest-night-batman-2009-1",
+   "series": "Blackest Night: Batman",
+   "vol": "2009",
+   "num": "1",
+   "title": "Blackest Night: Batman (2009) #1",
+   "date": {
+    "cover": "2009-10",
+    "source": "DC Database, \"Blackest Night: Batman Vol 1 1\" (rev 3349534, fetched 2026-12-02): cover date 2009-10",
+    "order": {
+     "date": "2009-08-12",
+     "source": "Grand Comics Database, \"Blackest Night: Batman #1 [Andy Kubert Cover]\" (https://www.comics.org/api/issue/670004/?format=json, fetched 2026-12-02): on sale 2009-08-12"
+    }
+   },
+   "order": 10,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ardian Syaf"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "blackest-night-superman-2009-1",
+   "series": "Blackest Night: Superman",
+   "vol": "2009",
+   "num": "1",
+   "title": "Blackest Night: Superman (2009) #1",
+   "date": {
+    "cover": "2009-10",
+    "source": "DC Database, \"Blackest Night: Superman Vol 1 1\" (rev 3349733, fetched 2026-12-02): cover date 2009-10",
+    "order": {
+     "date": "2009-08-19",
+     "source": "Grand Comics Database, \"Blackest Night: Superman #1 [Eddy Barrows Cover]\" (https://www.comics.org/api/issue/671532/?format=json, fetched 2026-12-02): on sale 2009-08-19"
+    }
+   },
+   "order": 11,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Eddy Barrows"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "blackest-night-titans-2009-1",
+   "series": "Blackest Night: Titans",
+   "vol": "2009",
+   "num": "1",
+   "title": "Blackest Night: Titans (2009) #1",
+   "date": {
+    "cover": "2009-10",
+    "source": "DC Database, \"Blackest Night: Titans Vol 1 1\" (rev 3964504, fetched 2026-12-02): cover date 2009-10",
+    "order": {
+     "date": "2009-08-26",
+     "source": "Grand Comics Database, \"Blackest Night: Titans #1 [Ed Benes / Rob Hunter Cover]\" (https://www.comics.org/api/issue/671626/?format=json, fetched 2026-12-02): on sale 2009-08-26"
+    }
+   },
+   "order": 12,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "J.T. Krul"
+    ],
+    "artists": [
+     "Ed Benes"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-2005-45",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "45",
+   "title": "Green Lantern (2005) #45",
+   "date": {
+    "cover": "2009-10",
+    "source": "DC Database, \"Green Lantern Vol 4 45\" (rev 3635093, fetched 2026-11-15): cover date 2009-10",
+    "order": {
+     "date": "2009-08-26",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #45 [Doug Mahnke / Christian Alamy Cover]\" (https://www.comics.org/api/issue/649239/?format=json, fetched 2026-11-15): on sale 2009-08-26"
+    }
+   },
+   "order": 13,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2006-40",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "40",
+   "title": "Green Lantern Corps (2006) #40",
+   "date": {
+    "cover": "2009-11",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 40\" (rev 3980132, fetched 2026-11-15): cover date 2009-11",
+    "order": {
+     "date": "2009-09-10",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #40\" (https://www.comics.org/api/issue/675719/?format=json, fetched 2026-11-16): on sale 2009-09-10"
+    }
+   },
+   "order": 14,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
+   "issueId": "blackest-night-batman-2009-2",
+   "series": "Blackest Night: Batman",
+   "vol": "2009",
+   "num": "2",
+   "title": "Blackest Night: Batman (2009) #2",
+   "date": {
+    "cover": "2009-11",
+    "source": "DC Database, \"Blackest Night: Batman Vol 1 2\" (rev 3350145, fetched 2026-12-02): cover date 2009-11",
+    "order": {
+     "date": "2009-09-10",
+     "source": "Grand Comics Database, \"Blackest Night: Batman #2 [Andy Kubert Cover]\" (https://www.comics.org/api/issue/670005/?format=json, fetched 2026-12-02): on sale 2009-09-10"
+    }
+   },
+   "order": 15,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ardian Syaf"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "blackest-night-2009-3",
+   "series": "Blackest Night",
+   "vol": "2009",
+   "num": "3",
+   "title": "Blackest Night (2009) #3",
+   "date": {
+    "cover": "2009-11",
+    "source": "DC Database, \"Blackest Night Vol 1 3\" (rev 3991388, fetched 2026-11-15): cover date 2009-11",
+    "order": {
+     "date": "2009-09-16",
+     "source": "Grand Comics Database, \"Blackest Night (2009 series) #3 [Ivan Reis / Oclair Albert Cover]\" (https://www.comics.org/api/issue/645094/?format=json, fetched 2026-11-16): on sale 2009-09-16"
+    }
+   },
+   "order": 16,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   }
+  },
+  {
+   "issueId": "blackest-night-superman-2009-2",
+   "series": "Blackest Night: Superman",
+   "vol": "2009",
+   "num": "2",
+   "title": "Blackest Night: Superman (2009) #2",
+   "date": {
+    "cover": "2009-11",
+    "source": "DC Database, \"Blackest Night: Superman Vol 1 2\" (rev 3350040, fetched 2026-12-02): cover date 2009-11",
+    "order": {
+     "date": "2009-09-23",
+     "source": "Grand Comics Database, \"Blackest Night: Superman #2 [Eddy Barrows Cover]\" (https://www.comics.org/api/issue/671533/?format=json, fetched 2026-12-02): on sale 2009-09-23"
+    }
+   },
+   "order": 17,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Eddy Barrows"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "blackest-night-titans-2009-2",
+   "series": "Blackest Night: Titans",
+   "vol": "2009",
+   "num": "2",
+   "title": "Blackest Night: Titans (2009) #2",
+   "date": {
+    "cover": "2009-11",
+    "source": "DC Database, \"Blackest Night: Titans Vol 1 2\" (rev 3964529, fetched 2026-12-02): cover date 2009-11",
+    "order": {
+     "date": "2009-09-30",
+     "source": "Grand Comics Database, \"Blackest Night: Titans #2 [Ed Benes / Rob Hunter Cover]\" (https://www.comics.org/api/issue/671627/?format=json, fetched 2026-12-02): on sale 2009-09-30"
+    }
+   },
+   "order": 18,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "J.T. Krul"
+    ],
+    "artists": [
+     "Ed Benes"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-2005-46",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "46",
+   "title": "Green Lantern (2005) #46",
+   "date": {
+    "cover": "2009-11",
+    "source": "DC Database, \"Green Lantern Vol 4 46\" (rev 3635094, fetched 2026-11-15): cover date 2009-11",
+    "order": {
+     "date": "2009-09-30",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #46 [Doug Mahnke / Christian Alamy Cover]\" (https://www.comics.org/api/issue/681206/?format=json, fetched 2026-11-15): on sale 2009-09-30"
+    }
+   },
+   "order": 19,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
+  },
+  {
+   "issueId": "catwoman-2002-83",
+   "series": "Catwoman",
+   "vol": "2002",
+   "num": "83",
+   "title": "Catwoman (2002) #83",
+   "date": {
+    "cover": "2010-03",
+    "source": "DC Database, \"Catwoman Vol 3 83\" (rev 3908078, fetched 2026-12-02): cover date 2010-03",
+    "order": {
+     "date": "2010-01-13",
+     "source": "Grand Comics Database, \"Catwoman #83\" (https://www.comics.org/api/issue/702825/?format=json, fetched 2026-12-02): on sale 2010-01-13"
+    }
+   },
+   "order": 20,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Fabrizio Fiorentino",
+     "Ibraim Roberson",
+     "Marcos Marz"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-corps-2006-41",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "41",
+   "title": "Green Lantern Corps (2006) #41",
+   "date": {
+    "cover": "2009-12",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 41\" (rev 3635027, fetched 2026-11-15): cover date 2009-12",
+    "order": {
+     "date": "2009-10-14",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #41\" (https://www.comics.org/api/issue/681404/?format=json, fetched 2026-11-16): on sale 2009-10-14"
+    }
+   },
+   "order": 21,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
+   "issueId": "blackest-night-batman-2009-3",
+   "series": "Blackest Night: Batman",
+   "vol": "2009",
+   "num": "3",
+   "title": "Blackest Night: Batman (2009) #3",
+   "date": {
+    "cover": "2009-12",
+    "source": "DC Database, \"Blackest Night: Batman Vol 1 3\" (rev 3350680, fetched 2026-12-02): cover date 2009-12",
+    "order": {
+     "date": "2009-10-14",
+     "source": "Grand Comics Database, \"Blackest Night: Batman #3 [Andy Kubert Cover]\" (https://www.comics.org/api/issue/670006/?format=json, fetched 2026-12-02): on sale 2009-10-14"
+    }
+   },
+   "order": 22,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ardian Syaf"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "blackest-night-superman-2009-3",
+   "series": "Blackest Night: Superman",
+   "vol": "2009",
+   "num": "3",
+   "title": "Blackest Night: Superman (2009) #3",
+   "date": {
+    "cover": "2009-12",
+    "source": "DC Database, \"Blackest Night: Superman Vol 1 3\" (rev 3350042, fetched 2026-12-02): cover date 2009-12",
+    "order": {
+     "date": "2009-10-21",
+     "source": "Grand Comics Database, \"Blackest Night: Superman #3 [Eddy Barrows Cover]\" (https://www.comics.org/api/issue/671534/?format=json, fetched 2026-12-02): on sale 2009-10-21"
+    }
+   },
+   "order": 23,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Eddy Barrows"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "blackest-night-2009-4",
+   "series": "Blackest Night",
+   "vol": "2009",
+   "num": "4",
+   "title": "Blackest Night (2009) #4",
+   "date": {
+    "cover": "2009-12",
+    "source": "DC Database, \"Blackest Night Vol 1 4\" (rev 3351080, fetched 2026-11-15): cover date 2009-12",
+    "order": {
+     "date": "2009-10-28",
+     "source": "Grand Comics Database, \"Blackest Night (2009 series) #4 [Ivan Reis Cover]\" (https://www.comics.org/api/issue/645095/?format=json, fetched 2026-11-16): on sale 2009-10-28"
+    }
+   },
+   "order": 24,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   }
+  },
+  {
+   "issueId": "doom-patrol-2009-4",
+   "series": "Doom Patrol",
+   "vol": "2009",
+   "num": "4",
+   "title": "Doom Patrol (2009) #4",
+   "date": {
+    "cover": "2010-01",
+    "source": "DC Database, \"Doom Patrol Vol 5 4\" (rev 3541123, fetched 2026-12-02): cover date 2010-01",
+    "order": {
+     "date": "2009-11-04",
+     "source": "Grand Comics Database, \"Doom Patrol #4 [First Printing]\" (https://www.comics.org/api/issue/681391/?format=json, fetched 2026-12-02): on sale 2009-11-04"
+    }
+   },
+   "order": 25,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Keith Giffen"
+    ],
+    "artists": [
+     "Justiniano"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-2005-47",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "47",
+   "title": "Green Lantern (2005) #47",
+   "date": {
+    "cover": "2009-12",
+    "source": "DC Database, \"Green Lantern Vol 4 47\" (rev 3635095, fetched 2026-11-15): cover date 2009-12",
+    "order": {
+     "date": "2009-10-28",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #47 [Direct Sales]\" (https://www.comics.org/api/issue/681207/?format=json, fetched 2026-11-15): on sale 2009-10-28"
+    }
+   },
+   "order": 26,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
+  },
+  {
+   "issueId": "blackest-night-titans-2009-3",
+   "series": "Blackest Night: Titans",
+   "vol": "2009",
+   "num": "3",
+   "title": "Blackest Night: Titans (2009) #3",
+   "date": {
+    "cover": "2009-12",
+    "source": "DC Database, \"Blackest Night: Titans Vol 1 3\" (rev 3964587, fetched 2026-12-02): cover date 2009-12",
+    "order": {
+     "date": "2009-10-28",
+     "source": "Grand Comics Database, \"Blackest Night: Titans #3 [Ed Benes / Rob Hunter Cover]\" (https://www.comics.org/api/issue/671628/?format=json, fetched 2026-12-02): on sale 2009-10-28"
+    }
+   },
+   "order": 27,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "J.T. Krul"
+    ],
+    "artists": [
+     "Ed Benes"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-corps-2006-42",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "42",
+   "title": "Green Lantern Corps (2006) #42",
+   "date": {
+    "cover": "2010-01",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 42\" (rev 3635028, fetched 2026-11-15): cover date 2010-01",
+    "order": {
+     "date": "2009-11-11",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #42\" (https://www.comics.org/api/issue/681405/?format=json, fetched 2026-11-16): on sale 2009-11-11"
+    }
+   },
+   "order": 28,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
+   "issueId": "booster-gold-2007-26",
+   "series": "Booster Gold",
+   "vol": "2007",
+   "num": "26",
+   "title": "Booster Gold (2007) #26",
+   "date": {
+    "cover": "2010-01",
+    "source": "DC Database, \"Booster Gold Vol 2 26\" (rev 3351314, fetched 2026-12-02): cover date 2010-01",
+    "order": {
+     "date": "2009-11-11",
+     "source": "Grand Comics Database, \"Booster Gold #26\" (https://www.comics.org/api/issue/671555/?format=json, fetched 2026-12-02): on sale 2009-11-11"
+    }
+   },
+   "order": 29,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Dan Jurgens"
+    ],
+    "artists": [
+     "Dan Jurgens",
+     "Mike Norton"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "r-e-b-e-l-s-2009-10",
+   "series": "R.E.B.E.L.S.",
+   "vol": "2009",
+   "num": "10",
+   "title": "R.E.B.E.L.S. (2009) #10",
+   "date": {
+    "cover": "2010-01",
+    "source": "DC Database, \"R.E.B.E.L.S. Vol 2 10\" (rev 3870895, fetched 2026-12-02): cover date 2010-01",
+    "order": {
+     "date": "2009-11-11",
+     "source": "Grand Comics Database, \"R.E.B.E.L.S. #10\" (https://www.comics.org/api/issue/671556/?format=json, fetched 2026-12-02): on sale 2009-11-11"
+    }
+   },
+   "order": 30,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Andy Clarke"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "adventure-comics-2009-4",
+   "series": "Adventure Comics",
+   "vol": "2009",
+   "num": "4",
+   "title": "Adventure Comics (2009) #4",
+   "date": {
+    "cover": "2010-01",
+    "source": "DC Database, \"Adventure Comics Vol 2 4\" (rev 3968040, fetched 2026-12-02): cover date 2010-01",
+    "order": {
+     "date": "2009-11-18",
+     "source": "Grand Comics Database, \"Adventure Comics #4 / 507 [4 Cover]\" (https://www.comics.org/api/issue/671557/?format=json, fetched 2026-12-02): on sale 2009-11-18"
+    }
+   },
+   "order": 31,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Sterling Gates"
+    ],
+    "artists": [
+     "Jerry Ordway"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "outsiders-2009-24",
+   "series": "Outsiders",
+   "vol": "2009",
+   "num": "24",
+   "title": "Outsiders (2009) #24",
+   "date": {
+    "cover": "2010-01",
+    "source": "DC Database, \"Outsiders Vol 4 24\" (rev 3980975, fetched 2026-12-02): cover date 2010-01",
+    "order": {
+     "date": "2009-11-18",
+     "source": "Grand Comics Database, \"The Outsiders #24\" (https://www.comics.org/api/issue/681413/?format=json, fetched 2026-12-02): on sale 2009-11-18"
+    }
+   },
+   "order": 32,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "superman-batman-2003-66",
+   "series": "Superman/Batman",
+   "vol": "2003",
+   "num": "66",
+   "title": "Superman/Batman (2003) #66",
+   "date": {
+    "cover": "2010-01",
+    "source": "DC Database, \"Superman/Batman Vol 1 66\" (rev 3812932, fetched 2026-12-02): cover date 2010-01",
+    "order": {
+     "date": "2009-11-18",
+     "source": "Grand Comics Database, \"Superman / Batman #66 [Direct Sales]\" (https://www.comics.org/api/issue/680735/?format=json, fetched 2026-12-02): on sale 2009-11-18"
+    }
+   },
+   "order": 33,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Scott Kolins"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-2005-48",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "48",
+   "title": "Green Lantern (2005) #48",
+   "date": {
+    "cover": "2010-01",
+    "source": "DC Database, \"Green Lantern Vol 4 48\" (rev 3635096, fetched 2026-11-15): cover date 2010-01",
+    "order": {
+     "date": "2009-11-25",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #48 [Doug Mahnke / Christian Alamy Cover]\" (https://www.comics.org/api/issue/681208/?format=json, fetched 2026-11-15): on sale 2009-11-25"
+    }
+   },
+   "order": 34,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
+  },
+  {
+   "issueId": "blackest-night-2009-5",
+   "series": "Blackest Night",
+   "vol": "2009",
+   "num": "5",
+   "title": "Blackest Night (2009) #5",
+   "date": {
+    "cover": "2010-01",
+    "source": "DC Database, \"Blackest Night Vol 1 5\" (rev 3634790, fetched 2026-11-15): cover date 2010-01",
+    "order": {
+     "date": "2009-11-25",
+     "source": "Grand Comics Database, \"Blackest Night (2009 series) #5 [Ivan Reis / Oclair Albert Cover]\" (https://www.comics.org/api/issue/645096/?format=json, fetched 2026-11-16): on sale 2009-11-25"
+    }
+   },
+   "order": 35,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   }
+  },
+  {
+   "issueId": "justice-league-of-america-2006-39",
+   "series": "Justice League of America",
+   "vol": "2006",
+   "num": "39",
+   "title": "Justice League of America (2006) #39",
+   "date": {
+    "cover": "2010-01",
+    "source": "DC Database, \"Justice League of America Vol 2 39\" (rev 3351727, fetched 2026-12-02): cover date 2010-01",
+    "order": {
+     "date": "2009-11-25",
+     "source": "Grand Comics Database, \"Justice League of America #39 [Direct Sales]\" (https://www.comics.org/api/issue/682763/?format=json, fetched 2026-12-02): on sale 2009-11-25"
+    }
+   },
+   "order": 36,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Mark Bagley"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "teen-titans-2003-77",
+   "series": "Teen Titans",
+   "vol": "2003",
+   "num": "77",
+   "title": "Teen Titans (2003) #77",
+   "date": {
+    "cover": "2010-01",
+    "source": "DC Database, \"Teen Titans Vol 3 77\" (rev 3351725, fetched 2026-12-02): cover date 2010-01",
+    "order": {
+     "date": "2009-11-25",
+     "source": "Grand Comics Database, \"Teen Titans #77 [Direct Sales]\" (https://www.comics.org/api/issue/681434/?format=json, fetched 2026-12-02): on sale 2009-11-25"
+    }
+   },
+   "order": 37,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "J.T. Krul"
+    ],
+    "artists": [
+     "Joe Bennett"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "blackest-night-the-flash-2010-1",
+   "series": "Blackest Night: The Flash",
+   "vol": "2010",
+   "num": "1",
+   "title": "Blackest Night: The Flash (2010) #1",
+   "date": {
+    "cover": "2010-02",
+    "source": "DC Database, \"Blackest Night: The Flash Vol 1 1\" (rev 3351935, fetched 2026-12-02): cover date 2010-02",
+    "order": {
+     "date": "2009-12-03",
+     "source": "Grand Comics Database, \"Blackest Night: The Flash #1\" (https://www.comics.org/api/issue/682363/?format=json, fetched 2026-12-02): on sale 2009-12-03"
+    }
+   },
+   "order": 38,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "blackest-night-wonder-woman-2010-1",
+   "series": "Blackest Night: Wonder Woman",
+   "vol": "2010",
+   "num": "1",
+   "title": "Blackest Night: Wonder Woman (2010) #1",
+   "date": {
+    "cover": "2010-02",
+    "source": "DC Database, \"Blackest Night: Wonder Woman Vol 1 1\" (rev 3351933, fetched 2026-12-02): cover date 2010-02",
+    "order": {
+     "date": "2009-12-03",
+     "source": "Grand Comics Database, \"Blackest Night: Wonder Woman #1\" (https://www.comics.org/api/issue/682364/?format=json, fetched 2026-12-02): on sale 2009-12-03"
+    }
+   },
+   "order": 39,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Greg Rucka"
+    ],
+    "artists": [
+     "Nicola Scott"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "adventure-comics-2009-5",
+   "series": "Adventure Comics",
+   "vol": "2009",
+   "num": "5",
+   "title": "Adventure Comics (2009) #5",
+   "date": {
+    "cover": "2010-02",
+    "source": "DC Database, \"Adventure Comics Vol 2 5\" (rev 3849182, fetched 2026-12-02): cover date 2010-02",
+    "order": {
+     "date": "2009-12-09",
+     "source": "Grand Comics Database, \"Adventure Comics #5 / 508 [5 Cover]\" (https://www.comics.org/api/issue/680941/?format=json, fetched 2026-12-02): on sale 2009-12-09"
+    }
+   },
+   "order": 40,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Geoff Johns",
+     "Sterling Gates"
+    ],
+    "artists": [
+     "Jerry Ordway"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "booster-gold-2007-27",
+   "series": "Booster Gold",
+   "vol": "2007",
+   "num": "27",
+   "title": "Booster Gold (2007) #27",
+   "date": {
+    "cover": "2010-02",
+    "source": "DC Database, \"Booster Gold Vol 2 27\" (rev 3974550, fetched 2026-12-02): cover date 2010-02",
+    "order": {
+     "date": "2009-12-09",
+     "source": "Grand Comics Database, \"Booster Gold #27\" (https://www.comics.org/api/issue/680942/?format=json, fetched 2026-12-02): on sale 2009-12-09"
+    }
+   },
+   "order": 41,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Dan Jurgens"
+    ],
+    "artists": [
+     "Mike Norton",
+     "Dan Jurgens"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "doom-patrol-2009-5",
+   "series": "Doom Patrol",
+   "vol": "2009",
+   "num": "5",
+   "title": "Doom Patrol (2009) #5",
+   "date": {
+    "cover": "2010-02",
+    "source": "DC Database, \"Doom Patrol Vol 5 5\" (rev 3541512, fetched 2026-12-02): cover date 2010-02",
+    "order": {
+     "date": "2009-12-09",
+     "source": "Grand Comics Database, \"Doom Patrol #5\" (https://www.comics.org/api/issue/681392/?format=json, fetched 2026-12-02): on sale 2009-12-09"
+    }
+   },
+   "order": 42,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Keith Giffen"
+    ],
+    "artists": [
+     "Justiniano"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "r-e-b-e-l-s-2009-11",
+   "series": "R.E.B.E.L.S.",
+   "vol": "2009",
+   "num": "11",
+   "title": "R.E.B.E.L.S. (2009) #11",
+   "date": {
+    "cover": "2010-02",
+    "source": "DC Database, \"R.E.B.E.L.S. Vol 2 11\" (rev 3870905, fetched 2026-12-02): cover date 2010-02",
+    "order": {
+     "date": "2009-12-09",
+     "source": "Grand Comics Database, \"R.E.B.E.L.S. #11\" (https://www.comics.org/api/issue/680943/?format=json, fetched 2026-12-02): on sale 2009-12-09"
+    }
+   },
+   "order": 43,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Claude St. Aubin"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-corps-2006-43",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "43",
+   "title": "Green Lantern Corps (2006) #43",
+   "date": {
+    "cover": "2010-02",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 43\" (rev 3635029, fetched 2026-11-15): cover date 2010-02",
+    "order": {
+     "date": "2009-12-16",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #43 [Direct Sales]\" (https://www.comics.org/api/issue/690425/?format=json, fetched 2026-11-16): on sale 2009-12-16"
+    }
+   },
+   "order": 44,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
+   "issueId": "justice-league-of-america-2006-40",
+   "series": "Justice League of America",
+   "vol": "2006",
+   "num": "40",
+   "title": "Justice League of America (2006) #40",
+   "date": {
+    "cover": "2010-02",
+    "source": "DC Database, \"Justice League of America Vol 2 40\" (rev 3352145, fetched 2026-12-02): cover date 2010-02",
+    "order": {
+     "date": "2009-12-16",
+     "source": "Grand Comics Database, \"Justice League of America #40 [Direct Sales]\" (https://www.comics.org/api/issue/690432/?format=json, fetched 2026-12-02): on sale 2009-12-16"
+    }
+   },
+   "order": 45,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Mark Bagley"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "outsiders-2009-25",
+   "series": "Outsiders",
+   "vol": "2009",
+   "num": "25",
+   "title": "Outsiders (2009) #25",
+   "date": {
+    "cover": "2010-02",
+    "source": "DC Database, \"Outsiders Vol 4 25\" (rev 3980977, fetched 2026-12-02): cover date 2010-02",
+    "order": {
+     "date": "2009-12-16",
+     "source": "Grand Comics Database, \"The Outsiders #25\" (https://www.comics.org/api/issue/681414/?format=json, fetched 2026-12-02): on sale 2009-12-16"
+    }
+   },
+   "order": 46,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin",
+     "Derec Donovan"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "superman-batman-2003-67",
+   "series": "Superman/Batman",
+   "vol": "2003",
+   "num": "67",
+   "title": "Superman/Batman (2003) #67",
+   "date": {
+    "cover": "2010-02",
+    "source": "DC Database, \"Superman/Batman Vol 1 67\" (rev 3811862, fetched 2026-12-02): cover date 2010-02",
+    "order": {
+     "date": "2009-12-16",
+     "source": "Grand Comics Database, \"Superman / Batman #67 [Direct Sales]\" (https://www.comics.org/api/issue/690428/?format=json, fetched 2026-12-02): on sale 2009-12-16"
+    }
+   },
+   "order": 47,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Scott Kolins"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-2005-49",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "49",
+   "title": "Green Lantern (2005) #49",
+   "date": {
+    "cover": "2010-02",
+    "source": "DC Database, \"Green Lantern Vol 4 49\" (rev 3352226, fetched 2026-11-15): cover date 2010-02",
+    "order": {
+     "date": "2009-12-23",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #49 [Ed Benes Cover]\" (https://www.comics.org/api/issue/691866/?format=json, fetched 2026-11-15): on sale 2009-12-23"
+    }
+   },
+   "order": 48,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ed Benes",
+     "Marcos Marz"
+    ]
+   }
+  },
+  {
+   "issueId": "blackest-night-jsa-2010-1",
+   "series": "Blackest Night: JSA",
+   "vol": "2010",
+   "num": "1",
+   "title": "Blackest Night: JSA (2010) #1",
+   "date": {
+    "cover": "2010-02",
+    "source": "DC Database, \"Blackest Night: JSA Vol 1 1\" (rev 3352230, fetched 2026-12-02): cover date 2010-02",
+    "order": {
+     "date": "2009-12-23",
+     "source": "Grand Comics Database, \"Blackest Night: JSA #1\" (https://www.comics.org/api/issue/692265/?format=json, fetched 2026-12-02): on sale 2009-12-23"
+    }
+   },
+   "order": 49,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Eddy Barrows",
+     "Marcos Marz"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "teen-titans-2003-78",
+   "series": "Teen Titans",
+   "vol": "2003",
+   "num": "78",
+   "title": "Teen Titans (2003) #78",
+   "date": {
+    "cover": "2010-02",
+    "source": "DC Database, \"Teen Titans Vol 3 78\" (rev 3728417, fetched 2026-12-02): cover date 2010-02",
+    "order": {
+     "date": "2009-12-23",
+     "source": "Grand Comics Database, \"Teen Titans #78 [Direct Sales]\" (https://www.comics.org/api/issue/681435/?format=json, fetched 2026-12-02): on sale 2009-12-23"
+    }
+   },
+   "order": 50,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "J.T. Krul"
+    ],
+    "artists": [
+     "Joe Bennett"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "blackest-night-2009-6",
+   "series": "Blackest Night",
+   "vol": "2009",
+   "num": "6",
+   "title": "Blackest Night (2009) #6",
+   "date": {
+    "cover": "2010-02",
+    "source": "DC Database, \"Blackest Night Vol 1 6\" (rev 3634791, fetched 2026-11-15): cover date 2010-02",
+    "order": {
+     "date": "2009-12-30",
+     "source": "Grand Comics Database, \"Blackest Night (2009 series) #6 [Ivan Reis Cover]\" (https://www.comics.org/api/issue/645097/?format=json, fetched 2026-11-16): on sale 2009-12-30"
+    }
+   },
+   "order": 51,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   }
+  },
+  {
+   "issueId": "blackest-night-wonder-woman-2010-2",
+   "series": "Blackest Night: Wonder Woman",
+   "vol": "2010",
+   "num": "2",
+   "title": "Blackest Night: Wonder Woman (2010) #2",
+   "date": {
+    "cover": "2010-03",
+    "source": "DC Database, \"Blackest Night: Wonder Woman Vol 1 2\" (rev 3352406, fetched 2026-12-02): cover date 2010-03",
+    "order": {
+     "date": "2010-01-06",
+     "source": "Grand Comics Database, \"Blackest Night: Wonder Woman #2\" (https://www.comics.org/api/issue/697684/?format=json, fetched 2026-12-02): on sale 2010-01-06"
+    }
+   },
+   "order": 52,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Greg Rucka"
+    ],
+    "artists": [
+     "Nicola Scott",
+     "Eduardo Pansica"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "suicide-squad-1987-67",
+   "series": "Suicide Squad",
+   "vol": "1987",
+   "num": "67",
+   "title": "Suicide Squad (1987) #67",
+   "date": {
+    "cover": "2010-03",
+    "source": "DC Database, \"Suicide Squad Vol 1 67\" (rev 3711311, fetched 2026-12-02): cover date 2010-03",
+    "order": {
+     "date": "2010-01-06",
+     "source": "Grand Comics Database, \"Suicide Squad #67\" (https://www.comics.org/api/issue/697693/?format=json, fetched 2026-12-02): on sale 2010-01-06"
+    }
+   },
+   "order": 53,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Gail Simone",
+     "John Ostrander"
+    ],
+    "artists": [
+     "Jim Calafiore"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "weird-western-tales-1972-71",
+   "series": "Weird Western Tales",
+   "vol": "1972",
+   "num": "71",
+   "title": "Weird Western Tales (1972) #71",
+   "date": {
+    "cover": "2010-03",
+    "source": "DC Database, \"Weird Western Tales Vol 1 71\" (rev 3352413, fetched 2026-12-02): cover date 2010-03",
+    "order": {
+     "date": "2010-01-06",
+     "source": "Grand Comics Database, \"Weird Western Tales #71\" (https://www.comics.org/api/issue/697710/?format=json, fetched 2026-12-02): on sale 2010-01-06"
+    }
+   },
+   "order": 54,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Dan DiDio"
+    ],
+    "artists": [
+     "Renato Arlem"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "secret-six-2008-17",
+   "series": "Secret Six",
+   "vol": "2008",
+   "num": "17",
+   "title": "Secret Six (2008) #17",
+   "date": {
+    "cover": "2010-03",
+    "source": "DC Database, \"Secret Six Vol 3 17\" (rev 3711326, fetched 2026-12-02): cover date 2010-03",
+    "order": {
+     "date": "2010-01-13",
+     "source": "Grand Comics Database, \"Secret Six #17\" (https://www.comics.org/api/issue/702657/?format=json, fetched 2026-12-02): on sale 2010-01-13"
+    }
+   },
+   "order": 55,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Gail Simone",
+     "John Ostrander"
+    ],
+    "artists": [
+     "Jim Calafiore"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "the-power-of-shazam-1995-48",
+   "series": "The Power of Shazam!",
+   "vol": "1995",
+   "num": "48",
+   "title": "The Power of Shazam! (1995) #48",
+   "date": {
+    "cover": "2010-03",
+    "source": "DC Database, \"The Power of Shazam! Vol 1 48\" (rev 3352549, fetched 2026-12-02): cover date 2010-03",
+    "order": {
+     "date": "2010-01-13",
+     "source": "Grand Comics Database, \"The Power of SHAZAM! #48\" (https://www.comics.org/api/issue/702826/?format=json, fetched 2026-12-02): on sale 2010-01-13"
+    }
+   },
+   "order": 56,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Eric Wallace"
+    ],
+    "artists": [
+     "Don Kramer"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "blackest-night-the-flash-2010-2",
+   "series": "Blackest Night: The Flash",
+   "vol": "2010",
+   "num": "2",
+   "title": "Blackest Night: The Flash (2010) #2",
+   "date": {
+    "cover": "2010-03",
+    "source": "DC Database, \"Blackest Night: The Flash Vol 1 2\" (rev 3352596, fetched 2026-12-02): cover date 2010-03",
+    "order": {
+     "date": "2010-01-20",
+     "source": "Grand Comics Database, \"Blackest Night: The Flash #2\" (https://www.comics.org/api/issue/703385/?format=json, fetched 2026-12-02): on sale 2010-01-20"
+    }
+   },
+   "order": 57,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-corps-2006-44",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "44",
+   "title": "Green Lantern Corps (2006) #44",
+   "date": {
+    "cover": "2010-03",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 44\" (rev 3635030, fetched 2026-11-15): cover date 2010-03",
+    "order": {
+     "date": "2010-01-20",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #44 [Direct Sales]\" (https://www.comics.org/api/issue/703389/?format=json, fetched 2026-11-16): on sale 2010-01-20"
+    }
+   },
+   "order": 58,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
+   "issueId": "the-phantom-stranger-1969-42",
+   "series": "The Phantom Stranger",
+   "vol": "1969",
+   "num": "42",
+   "title": "The Phantom Stranger (1969) #42",
+   "date": {
+    "cover": "2010-03",
+    "source": "DC Database, \"The Phantom Stranger Vol 2 42\" (rev 3958429, fetched 2026-12-02): cover date 2010-03",
+    "order": {
+     "date": "2010-01-20",
+     "source": "Grand Comics Database, \"The Phantom Stranger #42\" (https://www.comics.org/api/issue/703400/?format=json, fetched 2026-12-02): on sale 2010-01-20"
+    }
+   },
+   "order": 59,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Ardian Syaf"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "starman-1994-81",
+   "series": "Starman",
+   "vol": "1994",
+   "num": "81",
+   "title": "Starman (1994) #81",
+   "date": {
+    "cover": "2010-03",
+    "source": "DC Database, \"Starman Vol 2 81\" (rev 3352607, fetched 2026-12-02): cover date 2010-03",
+    "order": {
+     "date": "2010-01-20",
+     "source": "Grand Comics Database, \"Starman #81\" (https://www.comics.org/api/issue/703404/?format=json, fetched 2026-12-02): on sale 2010-01-20"
+    }
+   },
+   "order": 60,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Fernando Dagnino"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-2005-50",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "50",
+   "title": "Green Lantern (2005) #50",
+   "date": {
+    "cover": "2010-03",
+    "source": "DC Database, \"Green Lantern Vol 4 50\" (rev 3635097, fetched 2026-11-15): cover date 2010-03",
+    "order": {
+     "date": "2010-01-27",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #50 [Doug Mahnke / Christian Alamy Cover]\" (https://www.comics.org/api/issue/705476/?format=json, fetched 2026-11-15): on sale 2010-01-27"
+    }
+   },
+   "order": 61,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
+  },
+  {
+   "issueId": "blackest-night-jsa-2010-2",
+   "series": "Blackest Night: JSA",
+   "vol": "2010",
+   "num": "2",
+   "title": "Blackest Night: JSA (2010) #2",
+   "date": {
+    "cover": "2010-03",
+    "source": "DC Database, \"Blackest Night: JSA Vol 1 2\" (rev 3352854, fetched 2026-12-02): cover date 2010-03",
+    "order": {
+     "date": "2010-01-27",
+     "source": "Grand Comics Database, \"Blackest Night: JSA #2\" (https://www.comics.org/api/issue/705479/?format=json, fetched 2026-12-02): on sale 2010-01-27"
+    }
+   },
+   "order": 62,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "James Robinson",
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Eddy Barrows",
+     "Marcos Marz"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "the-atom-and-hawkman-1968-46",
+   "series": "The Atom and Hawkman",
+   "vol": "1968",
+   "num": "46",
+   "title": "The Atom and Hawkman (1968) #46",
+   "date": {
+    "cover": "2010-03",
+    "source": "DC Database, \"The Atom and Hawkman Vol 1 46\" (rev 3635742, fetched 2026-12-02): cover date 2010-03",
+    "order": {
+     "date": "2010-01-27",
+     "source": "Grand Comics Database, \"The Atom & Hawkman #46\" (https://www.comics.org/api/issue/705428/?format=json, fetched 2026-12-02): on sale 2010-01-27"
+    }
+   },
+   "order": 63,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ryan Sook",
+     "Fernando Pasarin"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "the-question-1987-37",
+   "series": "The Question",
+   "vol": "1987",
+   "num": "37",
+   "title": "The Question (1987) #37",
+   "date": {
+    "cover": "2010-03",
+    "source": "DC Database, \"The Question Vol 1 37\" (rev 3352950, fetched 2026-12-02): cover date 2010-03",
+    "order": {
+     "date": "2010-02-03",
+     "source": "Grand Comics Database, \"The Question #37\" (https://www.comics.org/api/issue/713084/?format=json, fetched 2026-12-02): on sale 2010-02-03"
+    }
+   },
+   "order": 64,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Dennis O'Neil",
+     "Greg Rucka"
+    ],
+    "artists": [
+     "Denys Cowan"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "blackest-night-wonder-woman-2010-3",
+   "series": "Blackest Night: Wonder Woman",
+   "vol": "2010",
+   "num": "3",
+   "title": "Blackest Night: Wonder Woman (2010) #3",
+   "date": {
+    "cover": "2010-04",
+    "source": "DC Database, \"Blackest Night: Wonder Woman Vol 1 3\" (rev 3655393, fetched 2026-12-02): cover date 2010-04",
+    "order": {
+     "date": "2010-02-03",
+     "source": "Grand Comics Database, \"Blackest Night: Wonder Woman #3\" (https://www.comics.org/api/issue/713047/?format=json, fetched 2026-12-02): on sale 2010-02-03"
+    }
+   },
+   "order": 65,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Greg Rucka"
+    ],
+    "artists": [
+     "Nicola Scott"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "adventure-comics-2009-7",
+   "series": "Adventure Comics",
+   "vol": "2009",
+   "num": "7",
+   "title": "Adventure Comics (2009) #7",
+   "date": {
+    "cover": "2010-04",
+    "source": "DC Database, \"Adventure Comics Vol 2 7\" (rev 3353031, fetched 2026-12-02): cover date 2010-04",
+    "order": {
+     "date": "2010-02-10",
+     "source": "Grand Comics Database, \"Adventure Comics #7 / 510 [7 Cover]\" (https://www.comics.org/api/issue/716816/?format=json, fetched 2026-12-02): on sale 2010-02-10"
+    }
+   },
+   "order": 66,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Travis Moore"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "secret-six-2008-18",
+   "series": "Secret Six",
+   "vol": "2008",
+   "num": "18",
+   "title": "Secret Six (2008) #18",
+   "date": {
+    "cover": "2010-04",
+    "source": "DC Database, \"Secret Six Vol 3 18\" (rev 3711334, fetched 2026-12-02): cover date 2010-04",
+    "order": {
+     "date": "2010-02-10",
+     "source": "Grand Comics Database, \"Secret Six #18\" (https://www.comics.org/api/issue/715098/?format=json, fetched 2026-12-02): on sale 2010-02-10"
+    }
+   },
+   "order": 67,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Gail Simone",
+     "John Ostrander"
+    ],
+    "artists": [
+     "Jim Calafiore"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-2005-51",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "51",
+   "title": "Green Lantern (2005) #51",
+   "date": {
+    "cover": "2010-04",
+    "source": "DC Database, \"Green Lantern Vol 4 51\" (rev 3635098, fetched 2026-11-15): cover date 2010-04",
+    "order": {
+     "date": "2010-02-17",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #51 [Doug Mahnke / Christian Alamy Cover]\" (https://www.comics.org/api/issue/721989/?format=json, fetched 2026-11-15): on sale 2010-02-17"
+    }
+   },
+   "order": 68,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2006-45",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "45",
+   "title": "Green Lantern Corps (2006) #45",
+   "date": {
+    "cover": "2010-04",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 45\" (rev 3635031, fetched 2026-11-15): cover date 2010-04",
+    "order": {
+     "date": "2010-02-17",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #45\" (https://www.comics.org/api/issue/721988/?format=json, fetched 2026-11-16): on sale 2010-02-17"
+    }
+   },
+   "order": 69,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
+   "issueId": "blackest-night-the-flash-2010-3",
+   "series": "Blackest Night: The Flash",
+   "vol": "2010",
+   "num": "3",
+   "title": "Blackest Night: The Flash (2010) #3",
+   "date": {
+    "cover": "2010-04",
+    "source": "DC Database, \"Blackest Night: The Flash Vol 1 3\" (rev 3353089, fetched 2026-12-02): cover date 2010-04",
+    "order": {
+     "date": "2010-02-17",
+     "source": "Grand Comics Database, \"Blackest Night: The Flash #3\" (https://www.comics.org/api/issue/721985/?format=json, fetched 2026-12-02): on sale 2010-02-17"
+    }
+   },
+   "order": 70,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Scott Kolins"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "blackest-night-2009-7",
+   "series": "Blackest Night",
+   "vol": "2009",
+   "num": "7",
+   "title": "Blackest Night (2009) #7",
+   "date": {
+    "cover": "2010-04",
+    "source": "DC Database, \"Blackest Night Vol 1 7\" (rev 3696484, fetched 2026-11-15): cover date 2010-04",
+    "order": {
+     "date": "2010-02-24",
+     "source": "Grand Comics Database, \"Blackest Night (2009 series) #7 [Ivan Reis / Oclair Albert Cover]\" (https://www.comics.org/api/issue/645098/?format=json, fetched 2026-11-16): on sale 2010-02-24"
+    }
+   },
+   "order": 71,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   }
+  },
+  {
+   "issueId": "blackest-night-jsa-2010-3",
+   "series": "Blackest Night: JSA",
+   "vol": "2010",
+   "num": "3",
+   "title": "Blackest Night: JSA (2010) #3",
+   "date": {
+    "cover": "2010-04",
+    "source": "DC Database, \"Blackest Night: JSA Vol 1 3\" (rev 3682011, fetched 2026-12-02): cover date 2010-04",
+    "order": {
+     "date": "2010-02-24",
+     "source": "Grand Comics Database, \"Blackest Night: JSA #3\" (https://www.comics.org/api/issue/728277/?format=json, fetched 2026-12-02): on sale 2010-02-24"
+    }
+   },
+   "order": 72,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Tony Bedard",
+     "James Robinson"
+    ],
+    "artists": [
+     "Eddy Barrows",
+     "Marcos Marz",
+     "Eduardo Pansica"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-arrow-and-black-canary-2007-30",
+   "series": "Green Arrow and Black Canary",
+   "vol": "2007",
+   "num": "30",
+   "title": "Green Arrow and Black Canary (2007) #30",
+   "date": {
+    "cover": "2010-04",
+    "source": "DC Database, \"Green Arrow and Black Canary Vol 1 30\" (rev 3353156, fetched 2026-12-02): cover date 2010-04",
+    "order": {
+     "date": "2010-02-24",
+     "source": "Grand Comics Database, \"Green Arrow #30\" (https://www.comics.org/api/issue/730677/?format=json, fetched 2026-12-02): on sale 2010-02-24"
+    }
+   },
+   "order": 73,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "J.T. Krul"
+    ],
+    "artists": [
+     "Diogenes Neves"
+    ]
+   },
+   "relevant": []
+  },
+  {
+   "issueId": "green-lantern-corps-2006-46",
+   "series": "Green Lantern Corps",
+   "vol": "2006",
+   "num": "46",
+   "title": "Green Lantern Corps (2006) #46",
+   "date": {
+    "cover": "2010-05",
+    "source": "DC Database, \"Green Lantern Corps Vol 2 46\" (rev 3635032, fetched 2026-11-15): cover date 2010-05",
+    "order": {
+     "date": "2010-03-17",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2006 series) #46\" (https://www.comics.org/api/issue/735004/?format=json, fetched 2026-11-16): on sale 2010-03-17"
+    }
+   },
+   "order": 74,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-2005-52",
+   "series": "Green Lantern",
+   "vol": "2005",
+   "num": "52",
+   "title": "Green Lantern (2005) #52",
+   "date": {
+    "cover": "2010-05",
+    "source": "DC Database, \"Green Lantern Vol 4 52\" (rev 3635099, fetched 2026-11-15): cover date 2010-05",
+    "order": {
+     "date": "2010-03-24",
+     "source": "Grand Comics Database, \"Green Lantern (2005 series) #52 [Doug Mahnke / Christian Alamy Cover]\" (https://www.comics.org/api/issue/739562/?format=json, fetched 2026-11-15): on sale 2010-03-24"
+    }
+   },
+   "order": 75,
+   "role": "tie-in",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke"
+    ]
+   }
+  },
+  {
+   "issueId": "blackest-night-2009-8",
+   "series": "Blackest Night",
+   "vol": "2009",
+   "num": "8",
+   "title": "Blackest Night (2009) #8",
+   "date": {
+    "cover": "2010-05",
+    "source": "DC Database, \"Blackest Night Vol 1 8\" (rev 3634793, fetched 2026-11-15): cover date 2010-05",
+    "order": {
+     "date": "2010-03-31",
+     "source": "Grand Comics Database, \"Blackest Night (2009 series) #8 [Ivan Reis / Oclair Albert Cover]\" (https://www.comics.org/api/issue/645099/?format=json, fetched 2026-11-16): on sale 2010-03-31"
+    }
+   },
+   "order": 76,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ivan Reis"
+    ]
+   }
+  },
+  {
+   "issueId": "untold-tales-of-blackest-night-2010-1",
+   "series": "Untold Tales of Blackest Night",
+   "vol": "2010",
+   "num": "1",
+   "title": "Untold Tales of Blackest Night (2010) #1",
+   "date": {
+    "cover": "2010-12",
+    "source": "DC Database, \"Untold Tales of Blackest Night Vol 1 1\" (rev 3965170, fetched 2026-12-02): cover date 2010-12",
+    "order": {
+     "date": "2010-10-13",
+     "source": "Grand Comics Database, \"Untold Tales of Blackest Night #1\" (https://www.comics.org/api/issue/782007/?format=json, fetched 2026-12-02): on sale 2010-10-13"
+    }
+   },
+   "order": 77,
+   "role": "tie-in",
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Patrick Gleason"
+    ]
+   },
+   "relevant": []
+  }
+ ]
+}

@@ -3,10 +3,24 @@
 Updated at the end of every step. The next session starts by reading this file,
 `CLAUDE.md`, and Master-Repo `starter/v3/V3-SPEC.md`.
 
-**Harness:** 1885 assertions, 0 failed, 39 suites (T9, 3 Dec: +5 in 50-events, +17 in 9d-story-filters). **Layout suite (real Chromium, in CI too):** 508 checks, 0 failed, 12 suites (T9, 3 Dec: +18 in 10-sweep).
+**Harness:** 1894 assertions, 0 failed, 39 suites (the event masters, 4 Dec: +9 in 10-schema). **Layout suite (real Chromium, in CI too):** 508 checks, 0 failed, 12 suites (T9, 3 Dec: +18 in 10-sweep).
 Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (+ 153 layout checks), session 5 at 1472 (+ 267 layout checks), session 6 at 1547 (+ 353), session 7 at 1645 (+ 409) and session 8's template work at 1720 (+ 468).
 
 ---
+
+## 4 Dec 2026 — the event masters: Green Lantern's nine events (John, from Green Lantern #2)
+
+- **Decided (John, 4 Dec):** "Open the template events PR now; it's in the approved stage 5 plan. Add the nine event files to
+  the template's events/, byte for byte identical to Green Lantern's."
+- **Added to `events/`:**
+  - Sinestro Corps War, Blackest Night, Brightest Day, War of the Green Lanterns, Wrath of the First Lantern, Rise of the Third
+    Army, Lights Out, Godhead and Uprising;
+  - 304 chapters in all;
+  - each byte for byte Green Lantern's copy at `6e9347d` (live as v4, build `142522a2cb6d`). Each file's sha256 starts with the
+    hash Green Lantern's build carries for it.
+- **`events/README.md`** lists the masters.
+- **Nothing else changes:** the demo has no events, so `data.js` and the build are as they were.
+- **Tests:** harness 1894 (+9: `10-schema` validates every master against `schema/event.schema.json`); layout 508, unchanged.
 
 ## 3 Dec 2026 — T9: the event note on its first chapter's arc (John, from Green Lantern #2)
 

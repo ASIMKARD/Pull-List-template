@@ -1,0 +1,467 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "wrath-of-the-first-lantern",
+ "name": "Wrath of the First Lantern",
+ "chapters": [
+  {
+   "issueId": "green-lantern-2011-17",
+   "series": "Green Lantern",
+   "vol": "2011",
+   "num": "17",
+   "title": "Green Lantern (2011) #17",
+   "date": {
+    "cover": "2013-04",
+    "source": "DC Database, \"Green Lantern Vol 5 17\" (rev 3925609, fetched 2026-11-15): cover date 2013-04",
+    "order": {
+     "date": "2013-02-20",
+     "source": "Grand Comics Database, \"Green Lantern (2011 series) #17 [Direct Sales]\" (https://www.comics.org/api/issue/1079792/?format=json, fetched 2026-11-15): on sale 2013-02-20"
+    }
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke",
+     "Dan Jurgens",
+     "Phil Jimenez"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2011-17",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "17",
+   "title": "Green Lantern Corps (2011) #17",
+   "date": {
+    "cover": "2013-04",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 17\" (rev 3712651, fetched 2026-11-15): cover date 2013-04",
+    "order": {
+     "date": "2013-02-20",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #17 [Direct Sales]\" (https://www.comics.org/api/issue/1079789/?format=json, fetched 2026-11-16): on sale 2013-02-20"
+    }
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-17",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "17",
+   "title": "Green Lantern: New Guardians (2011) #17",
+   "date": {
+    "cover": "2013-04",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 17\" (rev 3436543, fetched 2026-11-15): cover date 2013-04",
+    "order": {
+     "date": "2013-02-20",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #17 [Direct Sales]\" (https://www.comics.org/api/issue/1079790/?format=json, fetched 2026-11-16): on sale 2013-02-20"
+    }
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Aaron Kuder"
+    ]
+   }
+  },
+  {
+   "issueId": "red-lanterns-2011-17",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "17",
+   "title": "Red Lanterns (2011) #17",
+   "date": {
+    "cover": "2013-04",
+    "source": "DC Database, \"Red Lanterns Vol 1 17\" (rev 3635568, fetched 2026-11-15): cover date 2013-04",
+    "order": {
+     "date": "2013-02-27",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #17 [Direct Sales]\" (https://www.comics.org/api/issue/1087061/?format=json, fetched 2026-11-16): on sale 2013-02-27"
+    }
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Miguel Sepulveda"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-2011-18",
+   "series": "Green Lantern",
+   "vol": "2011",
+   "num": "18",
+   "title": "Green Lantern (2011) #18",
+   "date": {
+    "cover": "2013-05",
+    "source": "DC Database, \"Green Lantern Vol 5 18\" (rev 3925608, fetched 2026-11-15): cover date 2013-05",
+    "order": {
+     "date": "2013-03-06",
+     "source": "Grand Comics Database, \"Green Lantern (2011 series) #18 [Direct Sales]\" (https://www.comics.org/api/issue/1092237/?format=json, fetched 2026-11-15): on sale 2013-03-06"
+    }
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Szymon Kudranski",
+     "Ardian Syaf"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2011-18",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "18",
+   "title": "Green Lantern Corps (2011) #18",
+   "date": {
+    "cover": "2013-05",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 18\" (rev 3436400, fetched 2026-11-15): cover date 2013-05",
+    "order": {
+     "date": "2013-03-13",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #18\" (https://www.comics.org/api/issue/1094418/?format=json, fetched 2026-11-16): on sale 2013-03-13"
+    }
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "ChrisCross"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-18",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "18",
+   "title": "Green Lantern: New Guardians (2011) #18",
+   "date": {
+    "cover": "2013-05",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 18\" (rev 3669652, fetched 2026-11-15): cover date 2013-05",
+    "order": {
+     "date": "2013-03-20",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #18 [Direct Sales]\" (https://www.comics.org/api/issue/1095293/?format=json, fetched 2026-11-16): on sale 2013-03-20"
+    }
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Hendry Prasetya",
+     "Jim Calafiore",
+     "Javier Pulido"
+    ]
+   }
+  },
+  {
+   "issueId": "red-lanterns-2011-18",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "18",
+   "title": "Red Lanterns (2011) #18",
+   "date": {
+    "cover": "2013-05",
+    "source": "DC Database, \"Red Lanterns Vol 1 18\" (rev 3635569, fetched 2026-11-15): cover date 2013-05",
+    "order": {
+     "date": "2013-03-27",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #18 [Direct Sales]\" (https://www.comics.org/api/issue/1096720/?format=json, fetched 2026-11-16): on sale 2013-03-27"
+    }
+   },
+   "order": 8,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Miguel Sepulveda"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-2011-19",
+   "series": "Green Lantern",
+   "vol": "2011",
+   "num": "19",
+   "title": "Green Lantern (2011) #19",
+   "date": {
+    "cover": "2013-06",
+    "source": "DC Database, \"Green Lantern Vol 5 19\" (rev 3925607, fetched 2026-11-15): cover date 2013-06",
+    "order": {
+     "date": "2013-04-03",
+     "source": "Grand Comics Database, \"Green Lantern (2011 series) #19 [Direct Sales]\" (https://www.comics.org/api/issue/1098874/?format=json, fetched 2026-11-15): on sale 2013-04-03"
+    }
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Ardian Syaf",
+     "Szymon Kudranski"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2011-19",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "19",
+   "title": "Green Lantern Corps (2011) #19",
+   "date": {
+    "cover": "2013-06",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 19\" (rev 3436401, fetched 2026-11-15): cover date 2013-06",
+    "order": {
+     "date": "2013-04-10",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #19 [Direct Sales]\" (https://www.comics.org/api/issue/1100084/?format=json, fetched 2026-11-16): on sale 2013-04-10"
+    }
+   },
+   "order": 10,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-19",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "19",
+   "title": "Green Lantern: New Guardians (2011) #19",
+   "date": {
+    "cover": "2013-06",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 19\" (rev 3925617, fetched 2026-11-15): cover date 2013-06",
+    "order": {
+     "date": "2013-04-17",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #19 [Direct Sales]\" (https://www.comics.org/api/issue/1103237/?format=json, fetched 2026-11-16): on sale 2013-04-17"
+    }
+   },
+   "order": 11,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Andres Guinaldo"
+    ]
+   }
+  },
+  {
+   "issueId": "red-lanterns-2011-19",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "19",
+   "title": "Red Lanterns (2011) #19",
+   "date": {
+    "cover": "2013-06",
+    "source": "DC Database, \"Red Lanterns Vol 1 19\" (rev 3635570, fetched 2026-11-15): cover date 2013-06",
+    "order": {
+     "date": "2013-04-24",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #19\" (https://www.comics.org/api/issue/1105985/?format=json, fetched 2026-11-16): on sale 2013-04-24"
+    }
+   },
+   "order": 12,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Will Conrad"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-2011-20",
+   "series": "Green Lantern",
+   "vol": "2011",
+   "num": "20",
+   "title": "Green Lantern (2011) #20",
+   "date": {
+    "cover": "2013-07",
+    "source": "DC Database, \"Green Lantern Vol 5 20\" (rev 3925606, fetched 2026-11-15): cover date 2013-07",
+    "order": {
+     "date": "2013-05-22",
+     "source": "Grand Comics Database, \"Green Lantern (2011 series) #20 [Direct Sales]\" (https://www.comics.org/api/issue/1115024/?format=json, fetched 2026-11-15): on sale 2013-05-22"
+    }
+   },
+   "order": 13,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Geoff Johns"
+    ],
+    "artists": [
+     "Doug Mahnke",
+     "Patrick Gleason",
+     "Cully Hamner",
+     "Aaron Kuder",
+     "Jerry Ordway",
+     "Ivan Reis",
+     "Ethan Van Sciver"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2011-20",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "20",
+   "title": "Green Lantern Corps (2011) #20",
+   "date": {
+    "cover": "2013-07",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 20\" (rev 3688975, fetched 2026-11-15): cover date 2013-07",
+    "order": {
+     "date": "2013-05-08",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #20 [Direct Sales]\" (https://www.comics.org/api/issue/1110170/?format=json, fetched 2026-11-16): on sale 2013-05-08"
+    }
+   },
+   "order": 14,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Tomasi"
+    ],
+    "artists": [
+     "Fernando Pasarin"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-new-guardians-2011-20",
+   "series": "Green Lantern: New Guardians",
+   "vol": "2011",
+   "num": "20",
+   "title": "Green Lantern: New Guardians (2011) #20",
+   "date": {
+    "cover": "2013-07",
+    "source": "DC Database, \"Green Lantern: New Guardians Vol 1 20\" (rev 3669654, fetched 2026-11-15): cover date 2013-07",
+    "order": {
+     "date": "2013-05-22",
+     "source": "Grand Comics Database, \"Green Lantern: New Guardians (2011 series) #20 [Direct Sales]\" (https://www.comics.org/api/issue/1115046/?format=json, fetched 2026-11-16): on sale 2013-05-22"
+    }
+   },
+   "order": 15,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Andres Guinaldo"
+    ]
+   }
+  },
+  {
+   "issueId": "red-lanterns-2011-20",
+   "series": "Red Lanterns",
+   "vol": "2011",
+   "num": "20",
+   "title": "Red Lanterns (2011) #20",
+   "date": {
+    "cover": "2013-07",
+    "source": "DC Database, \"Red Lanterns Vol 1 20\" (rev 3439919, fetched 2026-11-15): cover date 2013-07",
+    "order": {
+     "date": "2013-05-22",
+     "source": "Grand Comics Database, \"Red Lanterns (2011 series) #20\" (https://www.comics.org/api/issue/1115043/?format=json, fetched 2026-11-16): on sale 2013-05-22"
+    }
+   },
+   "order": 16,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Will Conrad"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "uprising",
+ "name": "Uprising",
+ "chapters": [
+  {
+   "issueId": "green-lantern-2011-31",
+   "series": "Green Lantern",
+   "vol": "2011",
+   "num": "31",
+   "title": "Green Lantern (2011) #31",
+   "date": {
+    "cover": "2014-07",
+    "source": "DC Database, \"Green Lantern Vol 5 31\" (rev 3436476, fetched 2026-11-15): cover date 2014-07",
+    "order": {
+     "date": "2014-05-07",
+     "source": "Grand Comics Database, \"Green Lantern (2011 series) #31 [Direct Sales]\" (https://www.comics.org/api/issue/1204119/?format=json, fetched 2026-11-15): on sale 2014-05-07"
+    }
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Robert Venditti"
+    ],
+    "artists": [
+     "Billy Tan"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2011-31",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "31",
+   "title": "Green Lantern Corps (2011) #31",
+   "date": {
+    "cover": "2014-07",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 31\" (rev 3436425, fetched 2026-11-15): cover date 2014-07",
+    "order": {
+     "date": "2014-05-14",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #31 [Direct Sales]\" (https://www.comics.org/api/issue/1206051/?format=json, fetched 2026-11-16): on sale 2014-05-14"
+    }
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-2011-32",
+   "series": "Green Lantern",
+   "vol": "2011",
+   "num": "32",
+   "title": "Green Lantern (2011) #32",
+   "date": {
+    "cover": "2014-08",
+    "source": "DC Database, \"Green Lantern Vol 5 32\" (rev 3436477, fetched 2026-11-15): cover date 2014-08",
+    "order": {
+     "date": "2014-06-04",
+     "source": "Grand Comics Database, \"Green Lantern (2011 series) #32 [Direct Sales]\" (https://www.comics.org/api/issue/1211597/?format=json, fetched 2026-11-15): on sale 2014-06-04"
+    }
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Robert Venditti"
+    ],
+    "artists": [
+     "Billy Tan"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2011-32",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "32",
+   "title": "Green Lantern Corps (2011) #32",
+   "date": {
+    "cover": "2014-08",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 32\" (rev 3436427, fetched 2026-11-15): cover date 2014-08",
+    "order": {
+     "date": "2014-06-11",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #32 [Direct Sales]\" (https://www.comics.org/api/issue/1212815/?format=json, fetched 2026-11-16): on sale 2014-06-11"
+    }
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-2011-33",
+   "series": "Green Lantern",
+   "vol": "2011",
+   "num": "33",
+   "title": "Green Lantern (2011) #33",
+   "date": {
+    "cover": "2014-09",
+    "source": "DC Database, \"Green Lantern Vol 5 33\" (rev 3598190, fetched 2026-11-15): cover date 2014-09",
+    "order": {
+     "date": "2014-07-02",
+     "source": "Grand Comics Database, \"Green Lantern (2011 series) #33 [Direct Sales]\" (https://www.comics.org/api/issue/1225572/?format=json, fetched 2026-11-15): on sale 2014-07-02"
+    }
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Robert Venditti"
+    ],
+    "artists": [
+     "Billy Tan"
+    ]
+   }
+  },
+  {
+   "issueId": "green-lantern-corps-2011-33",
+   "series": "Green Lantern Corps",
+   "vol": "2011",
+   "num": "33",
+   "title": "Green Lantern Corps (2011) #33",
+   "date": {
+    "cover": "2014-09",
+    "source": "DC Database, \"Green Lantern Corps Vol 3 33\" (rev 3436429, fetched 2026-11-15): cover date 2014-09",
+    "order": {
+     "date": "2014-07-09",
+     "source": "Grand Comics Database, \"Green Lantern Corps (2011 series) #33 [Direct Sales]\" (https://www.comics.org/api/issue/1236818/?format=json, fetched 2026-11-16): on sale 2014-07-09"
+    }
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "green-lantern"
+   ],
+   "credits": {
+    "writers": [
+     "Van Jensen"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   }
+  }
+ ]
+}
