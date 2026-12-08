@@ -11,7 +11,7 @@
 (function start() {
   'use strict';
   var D = window.TRACKER_DATA;
-  var SKIN_OK = '5';            // the skin beacon (F-57): the token contract styles.css must declare (4: the era box's strip, session 7; 5: the x frame, session 8)
+  var SKIN_OK = '6';            // the skin beacon (F-57): the token contract styles.css must declare (4: the era box's strip, session 7; 5: the x frame, session 8; 6: the ring colours, T5)
   if (staleShell()) return;
   var N = D.issues.length;
   var FL = D.flagBits;
@@ -147,6 +147,7 @@
       gapNotes: D.issues.some(function (r) { return !!(r[6] & FL.GAPNOTE); }),
       lookup: !!D.franchise.searchUrl,
       skins: (D.franchise.skins || []).length + (D.signature ? 1 : 0) > 1,       // the skin control (the signature skin counts)
+      rings: !!D.rings,                      // the Ring colour row (T5): the data offers the rings (franchise.rings)
       legacy: !!(D.franchise.storage && D.franchise.storage.legacy)
     };
   }
@@ -252,6 +253,16 @@
   }
   var PAPERS = [['default', 'Skin default'], ['warm', 'Warm'], ['grey', 'Grey'], ['rose', 'Rose'], ['mint', 'Mint'], ['sky', 'Sky'],
                 ['lilac', 'Lilac']];
+  /* RING COLOURS (T5, John, 8 Dec): "Skin default", then seven rings in spectrum order. The stored value is the colour id; the
+     label is the tracker's own (franchise.rings) or the plain colour name. An option's accessible name gives both when they
+     differ ("<label> (green)"). styles.css owns the colours, so a ring changes tokens only. */
+  var RING_IDS = ['red', 'orange', 'yellow', 'green', 'blue', 'indigo', 'violet'];
+  var RING_COLOUR = { red: 'Red', orange: 'Orange', yellow: 'Yellow', green: 'Green', blue: 'Blue', indigo: 'Indigo', violet: 'Violet' };
+  function ringLabel(id) { return id === 'default' ? 'Skin default' : (D.rings && D.rings.labels && D.rings.labels[id]) || RING_COLOUR[id]; }
+  function ringName(id) {
+    var l = ringLabel(id);
+    return id === 'default' || l.toLowerCase() === id ? l : l + ' (' + id + ')';
+  }
   var LOOK = [   // [setting, root attribute, label, options, default]
     ['eraHues', 'eras', 'Era colours', [['split', 'One per era'], ['mono', 'One colour']], 'split'],
     ['textSize', 'text', 'Text size', [['s', 'Small'], ['m', 'Medium'], ['l', 'Large']], 'm'],
@@ -293,6 +304,8 @@
     s.events = s.events === 'complete' && HAS.events ? 'complete' : 'essential';
     s.presets = Array.isArray(s.presets) ? s.presets : [];
     s.paper = PAPERS.some(function (p) { return p[0] === s.paper; }) ? s.paper : 'default';
+    /* a ring the data doesn't offer, or a save from before T5 with none, is "Skin default" (John, 8 Dec) */
+    s.ring = HAS.rings && RING_IDS.indexOf(s.ring) !== -1 ? s.ring : 'default';
     LOOK.forEach(function (l) { if (!lookOk(l, s[l[0]])) s[l[0]] = l[4]; });
     if (typeof s.dys !== 'boolean') s.dys = false;
     return s;
@@ -939,7 +952,9 @@
       return ';--' + p + '-l:' + c.tab[0] + ';--' + p + '-c:' + c.tab[1] + ';--' + p + '-h:' + c.tab[2] +
              ';--' + p + '-sl:' + c.strip[0] + ';--' + p + '-sc:' + c.strip[1] + ';--' + p + '-sh:' + c.strip[2];
     };
-    var era = D.eras[e], s = '--ei:' + e;
+    /* --ef (T5): the era's step, the fractional part of its index x 0.381966, the golden step the hue ramp takes
+       (137.508 = 360 x 0.381966), so a skin can step a shade the way the others step a hue; nothing in the template uses it */
+    var era = D.eras[e], s = '--ei:' + e + ';--ef:' + +((e * 0.381966) % 1).toFixed(6);
     if (ok(era.pull) && ok(D.pullMono)) s += ';--ec:1' + toks('ec', era.pull) + toks('em', D.pullMono);
     return s;
   }
@@ -1854,6 +1869,7 @@
     root.setAttribute('data-skin', settings.skin);
     root.setAttribute('data-frame', frameOf(settings.skin));
     root.setAttribute('data-paper', settings.paper);
+    root.setAttribute('data-ring', settings.ring);
     LOOK.forEach(function (l) { root.setAttribute('data-' + l[1], settings[l[0]]); });
     root.setAttribute('data-dys', settings.dys ? '1' : '0');
     root.setAttribute('data-table', settings.table ? '1' : '0');
@@ -1867,6 +1883,7 @@
     var was = frameOf(settings.skin);
     if (k === 'skin') { if (SKINS.indexOf(v) === -1) return; settings.skin = v; }
     else if (k === 'paper') { if (!PAPERS.some(function (p) { return p[0] === v; })) return; settings.paper = v; }
+    else if (k === 'ring') { if (!HAS.rings || (v !== 'default' && RING_IDS.indexOf(v) === -1)) return; settings.ring = v; }
     else { var l = lookOf(k); if (!l || !lookOk(l, v)) return; settings[k] = v; }
     saveSettings(); applyPrefs();
     if (frameOf(settings.skin) !== was) { rerenderAll(); if (activeTab === 'reading') renderReading(); }   // another arrangement: draw it all again
@@ -2319,6 +2336,7 @@
     } else if (k === 'look') {
       bits.push(SKIN_NAMES[settings.skin] + ' skin');
       if (settings.paper !== 'default') bits.push(PAPERS.filter(function (p) { return p[0] === settings.paper; })[0][1] + ' paper');
+      if (HAS.rings && settings.ring !== 'default') bits.push(ringLabel(settings.ring) + ' ring');
       LOOK.forEach(function (l) {
         if (settings[l[0]] === l[4] || (l[0] === 'eraHues' && !HAS.eras)) return;
         var o = l[3].filter(function (x) { return x[0] === settings[l[0]]; })[0];
@@ -2422,6 +2440,11 @@
         return '<button type="button" class="swatch" data-act="look" data-k="paper" data-v="' + p[0] + '" aria-pressed="' + (settings.paper === p[0]) +
           '" aria-label="' + escapeAttr(p[1] + ' paper') + '" title="' + escapeAttr(p[1]) + '"></button>';
       }).join('') + '</div>') +
+      (HAS.rings ? srow('Ring colour', '<div class="rings" role="group" aria-label="Ring colour">' + ['default'].concat(RING_IDS).map(function (id) {
+        return '<button type="button" class="chip ring-opt" data-act="look" data-k="ring" data-v="' + id + '" aria-pressed="' + (settings.ring === id) +
+          '" aria-label="' + escapeAttr(ringName(id)) + '"><span class="ring-dot" aria-hidden="true"></span><span class="ring-name">' +
+          escapeHtml(ringLabel(id)) + '</span></button>';
+      }).join('') + '</div>') : '') +
       LOOK.filter(function (l) { return l[0] !== 'eraHues' || HAS.eras; }).map(function (l) {
         return srow(l[2], lookSeg(l[0], l[2], l[3], settings[l[0]]));
       }).join('') +

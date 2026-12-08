@@ -3,10 +3,58 @@
 Updated at the end of every step. The next session starts by reading this file,
 `CLAUDE.md`, and Master-Repo `starter/v3/V3-SPEC.md`.
 
-**Harness:** 1894 assertions, 0 failed, 39 suites (the event masters, 4 Dec: +9 in 10-schema). **Layout suite (real Chromium, in CI too):** 508 checks, 0 failed, 12 suites (T9, 3 Dec: +18 in 10-sweep).
+**Harness:** 1936 assertions, 0 failed, 40 suites (T5, 8 Dec: +42 in the new 9o-rings). **Layout suite (real Chromium, in CI too):** 521 checks, 0 failed, 13 suites (T5, 8 Dec: +10 in the new 42-rings, +3 in 40-look).
 Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (+ 153 layout checks), session 5 at 1472 (+ 267 layout checks), session 6 at 1547 (+ 353), session 7 at 1645 (+ 409) and session 8's template work at 1720 (+ 468).
 
 ---
+
+## 8 Dec 2026 — T5: ring colours (John, from Green Lantern #2)
+
+- **Decided (John, 8 Dec):** T5's design note (Research-Repo `sessions/2026-11-26-green-lantern-2/t5-design.md`) is approved,
+  with three additions: (a) settings, backups and codes with no ring in them (v2 codes included) open as "Skin default" with no
+  error; (b) 47-frame-v9 unchanged, and "Skin default changes nothing" covers the sig-v9 fixture too; (c) "pale washes" by
+  scheme, with a self-test that a light skin with dark era washes is still caught: "Narrow the rule; don't weaken it."
+  "Start T5 now: template branch, then the PR for me to merge."
+- **The setting:** Settings → Look → "Ring colour": "Skin default" and seven rings (red, orange, yellow, green, blue, indigo,
+  violet), each a button with a dot in its colour. `settings.ring`, `data-ring`; saved, backed up and carried in codes with
+  the other Look settings. A save without a ring, an unknown ring, or a ring where none is offered opens as "Skin default".
+- **The data offers it:** `franchise.rings`: `true` (plain colour names) or the tracker's own seven labels, 1–16 characters
+  (`tools/build.py` and the schema). Without it there is no row: the `rings` capability, with its 9f-visibility row.
+  Accessible names give label and colour when they differ ("Leaf (green)"). The demo's labels are Ember, Amber, Sunlight,
+  Leaf, Tide, Nightfalls and Heather.
+- **Tokens (`styles.css`):** `--hue`, `--sat`, `--ring-dl`, `--ring-dlm` in `:root` (the accent's own hue and saturation, 0 %
+  offsets); `--accent`, `--accent-ink`, `--accent-wash`, `--bar-mark` and, by default, `--gold` read them. Seven token-only ring blocks,
+  and twelve per-skin offset blocks where a ring needs one for contrast. The ring owns its four tokens: a skin or a signature
+  that sets one fails the build and 80-guards.
+- **Era shades:** `--ef` (frac(era index × 0.381966), six places) beside every `--ei`, for a signature to step a shade the way
+  the shared skins step a hue. The shared skins don't use it.
+- **40-look:** contrast in every skin × paper × 8 ring settings (280 pages); the 64-era banners × both era settings × 8 ring
+  settings; "pale washes" judged by the skin's own `--scheme`, with the schemes it judged by recorded, a self-test drawn in
+  Chromium (a light skin with dark washes is caught, all 6 boxes; the same washes on a dark-scheme skin pass) and the rule's
+  edges. The in-page colour helpers moved to `test/layout/lib.js` (`PAGE_LIB`), shared with 42-rings.
+- **42-rings (new):** every `:root` colour token in all 70 skin × paper pairs of basic (x frame) and sig-v9 (v9 frame) equals the
+  capture from main `42883f2` (`test/layout/ref/skin-colours.json`, `capture-skin-colours.js`), for a save with no ring and for
+  "Skin default" chosen, with a self-test that a ring moves it; a signature's era boxes from `--hue` and `--ef` on 64 eras ×
+  8 ring settings × both era settings (neighbours differ, one colour is one colour, text at 4.5:1); the row at 320 px with
+  16-character labels in every skin, default and the largest text and buttons (nothing clipped, 24 × 24, wraps, no sideways scroll).
+- **9o-rings (new, jsdom, 42):** the build's checks, the row, labels and names, pressed state, store and reload, the summary,
+  the capability, older saves (settings, a pre-T5 code, a backup file, a v2 code), and `--ef`.
+- **Docs:** BUILD-NOTES "Ring colours (T5)", the signature slot and era colours; README's franchise fields; the Skill.
+- **Each new check proved by putting the bug back** (`t5-bugback.py` in the session's scratchpad; each in its own copy):
+
+  | The bug put back | Caught by |
+  |---|---|
+  | "Skin default" sets something (`--ring-dl: 1%` in `:root`) | 42-rings: 2 of 10 fail |
+  | the seven ring blocks gone (a ring changes nothing) | 42-rings: 2 of 10 fail |
+  | no `--ef` on an era (`eraStyle`) | 9o-rings: 2 of 42; 42-rings: 3 of 10 |
+  | an older save keeps no ring (`withDefaults`) | 9o-rings: 6 of 42; 9g-look: 3 of 33 |
+  | the build lets a signature stylesheet set a ring token | 9o-rings: 1 of 42 |
+  | the row offered without `franchise.rings` | 9f-visibility: 2 of 27; 9o-rings: 1 of 42 |
+  | the row scrolls sideways instead of wrapping | 42-rings: 2 of 10 |
+  | Paper's yellow offset gone | 40-look: 1 of 30 (contrast) |
+
+## Next
+- John reviews and merges T5's PR. Green Lantern then copies T5 (stage 8) and records the template commit.
 
 ## 4 Dec 2026 — the event masters: Green Lantern's nine events (John, from Green Lantern #2)
 

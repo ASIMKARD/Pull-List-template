@@ -8,6 +8,15 @@
   "strapline": "harness fixture · an invented franchise",
   "span": "1980–1995",
   "theme": "#22303F",
+  "rings": {
+   "red": "Ember",
+   "orange": "Amber",
+   "yellow": "Sunlight",
+   "green": "Leaf",
+   "blue": "Tide",
+   "indigo": "Nightfalls",
+   "violet": "Heather"
+  },
   "background": "#F2EFE8",
   "searchUrl": "https://example.invalid/search?q=",
   "dualOrder": {

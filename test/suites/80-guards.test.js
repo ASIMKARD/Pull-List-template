@@ -206,8 +206,9 @@ module.exports = async function (t) {
   t.ok('every colour in it is a custom property', coloured.length === 1 &&
        coloured[0].body.split(';').filter(d => COLOUR.test(d)).every(d => /^\s*--[\w-]+\s*:/.test(d)));
   // ---- skins and the Look settings are token sets (V-5: they never move or hide a control) ----
-  const LOOK_SEL = /^:root\[data-(skin|paper|eras|text|density|tap|marks|dys)="[\w-]+"\]$|^\.swatch\[data-v="[\w-]+"\]$/;
-  const lookBlocks = cssBlocks(css).filter(b => b.sel.split(',').some(x => LOOK_SEL.test(x.trim()) || /\[data-(skin|paper)=/.test(x)));
+  /* T5: a ring block colours the page and its own option, as a paper block does; a skin's ring offset is a skin and a ring at once */
+  const LOOK_SEL = /^:root\[data-(skin|paper|eras|text|density|tap|marks|dys|ring)="[\w-]+"\]$|^\.(swatch|ring-opt)\[data-v="[\w-]+"\]$|^:root\[data-skin="[\w-]+"\]\[data-ring="[\w-]+"\]$/;
+  const lookBlocks = cssBlocks(css).filter(b => b.sel.split(',').some(x => LOOK_SEL.test(x.trim()) || /\[data-(skin|paper|ring)=/.test(x)));
   const decls = b => b.body.split(';').map(x => x.trim()).filter(Boolean);
   t.ok('skin, paper and Look blocks are bare (no descendant selectors): ' + lookBlocks.length + ' blocks',
        lookBlocks.length >= 16 && lookBlocks.every(b => b.sel.split(',').every(x => LOOK_SEL.test(x.trim()))), lookBlocks.map(b => b.sel).join(' | '));

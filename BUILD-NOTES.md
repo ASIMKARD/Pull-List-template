@@ -202,9 +202,9 @@ John decided this for Green Lantern on 3 Dec ("Fix it, T9").
     off by default, as the reference tracker's (John, 13, 24 and 28 Oct). The
     Display summary names the mini bar only when it isn't its frame's default.
   - Within a frame a skin still never moves a control.
-- The Look settings (paper, era colours, text size, density, button size,
-  marks, the dyslexia-friendly font) own their tokens; a skin can't override
-  them.
+- The Look settings (paper, ring colour, era colours, text size, density, button
+  size, marks, the dyslexia-friendly font) own their tokens; a skin can't
+  override them.
 - `franchise.skins` lists the skins a tracker offers; with two or more (the
   signature skin counts), the skin control appears.
 - **The skin choice is "last used", per tracker.** A first visit opens in the
@@ -230,7 +230,8 @@ One skin of the tracker's own, from `franchise.signature`:
 
 - `tokens` must be input tokens from `styles.css` `:root`. Tokens a Look
   setting owns are read from `styles.css` and refused, as are the page's own
-  and Pull's layout tokens (`PULL_ONLY`).
+  and Pull's layout tokens (`PULL_ONLY`) and the ring colour's (`RING_TOKENS`;
+  a signature reads them to follow the ring: "Ring colours", below).
 - `fonts` are woff2 files in `fonts/`, so the service worker precaches them;
   each face swaps.
 - `stylesheet` (relative to `dataset.json`) may only hold rules whose every
@@ -274,7 +275,8 @@ One skin of the tracker's own, from `franchise.signature`:
 - An era may have its own colour: `"colour": "#RRGGBB"` in `dataset.json`'s
   `eras`. Pull draws it exactly as given, with white text (John, 9 and 12 Oct).
   - The strip under the tab is the X-Men tracker's rule: each channel 25 darker.
-  - The other skins ignore it and keep their pale washes from the era's index.
+  - The other skins ignore it and keep their washes from the era's index: pale on a
+    light skin, dark on a dark one (by the skin's own `--scheme`; T-39, T5).
 - **The build never refuses or changes a colour.** It reports the ratios of
   white text, of the 85 % years and of white text on the strip. When any is
   under 4.5:1 it warns, and gives the nearest shade of the hue where all three
@@ -320,6 +322,50 @@ One skin of the tracker's own, from `franchise.signature`:
   tracker's colour under 4.5:1 is the one exception the contrast suites allow.
   It must measure exactly what the build reported (40-look, and
   `test/layout/45-root.test.js` on a tracker's own data).
+
+### Ring colours (T5)
+
+A tracker can offer a Ring colour row in Settings → Look (John, 8 Dec): "Skin default", then seven rings in
+spectrum order. Each re-colours the accent; a signature skin can let its whole look follow it.
+
+- **The data offers it:** `franchise.rings`.
+  - `true` gives the plain colour names (Red … Violet).
+  - An object gives the tracker's own labels, exactly the seven ids `red`, `orange`, `yellow`, `green`, `blue`,
+    `indigo`, `violet`, each 1–16 characters with no space at either end. The build and the schema refuse anything else.
+  - Without it there is no row (the `rings` capability, with its row in `9f-visibility`), and nothing changes.
+- **The setting:** `settings.ring`, saved, restored, backed up and carried in codes with the other Look settings, and
+  set on the root as `data-ring`. The stored value is always the colour id; labels come from the data.
+  - A save with no ring in it (every save before T5, v2 codes included), an unknown ring, or a ring on a tracker
+    that doesn't offer them, opens as "Skin default", with no error (`9o-rings`).
+  - Each option is a button with a dot in its colour and its label. Its accessible name gives both when they differ
+    ("Leaf (green)"), else the colour alone ("Red"). The Look summary names a ring that isn't the default.
+  - The row wraps rather than scrolls. `42-rings` measures it at 320 px with 16-character labels, in every skin,
+    with the largest text and buttons; `10-sweep` checks it with the fixture's own.
+- **Tokens, the paper swatches' pattern.** `:root` holds `--hue: var(--accent-h)`, `--sat: var(--accent-s)` and two
+  lightness offsets, `--ring-dl` and `--ring-dlm` (0 %). Every derived accent colour (`--accent`, `--accent-ink`,
+  `--accent-wash`, `--bar-mark`, and `--gold` by default) reads `--hue` and `--sat`, at the skin's lightness plus the offset.
+  - **"Skin default" sets nothing**, so every skin draws exactly as it did before T5. `42-rings` compares every `:root`
+    colour token in every skin × paper of the basic (x frame) and sig-v9 (v9 frame) fixtures with a capture taken
+    before T5 (`test/layout/ref/skin-colours.json`, by `node test/layout/ref/capture-skin-colours.js`). Re-capture
+    only when John has seen the difference.
+  - **Seven ring blocks,** token-only: red 2 / 72 %, orange 24 / 88 %, yellow 46 / 92 %, green 148 / 64 %, blue 212 / 68 %,
+    indigo 238 / 52 %, violet 276 / 50 % (hue / saturation).
+  - **A per-skin offset only where a ring needs one** to keep every text at 4.5:1 and every outline at 3:1 on every
+    paper (`:root[data-skin="paper"][data-ring="yellow"] { --ring-dl: -13%; --ring-dlm: -6%; }`), twelve in all.
+    `40-look` measures every skin × paper × ring setting.
+  - **The ring setting owns `--hue`, `--sat`, `--ring-dl` and `--ring-dlm`.** A skin or a signature reads them and
+    never sets them: the build and `80-guards` refuse it.
+- **A signature that follows the ring** draws from `var(--hue)` and `var(--sat)`: `"--bar-h": "var(--hue)"` in its
+  tokens, or `hsl(var(--hue) …)` in its stylesheet. It may set its own lightness per ring with
+  `:root[data-skin="signature"][data-ring="red"] { --l-accent: 66%; }`.
+- **Era shades: `--ef`.** Every element that carries an era's `--ei` (its box, Reading's era chip, the review cards)
+  also carries `--ef`, the fractional part of the era index × 0.381966, to six places: the golden step the shared
+  skins use for hue (137.508° = 360° × 0.381966). A skin can step a shade by it the way the others step a hue, and
+  neighbouring eras never share one; `--era-split` (0 under "One colour") turns it off. The shared skins don't use it.
+  `42-rings` draws a signature's era boxes from `--hue` and `--ef` on 64 eras under every ring: neighbours differ, "One
+  colour" is one colour, every text clears 4.5:1.
+- **Pale washes go by scheme.** `40-look`'s rule is the skin's own `--scheme`, not its name: a light skin's era washes
+  are pale (luminance ≥ 0.7), a dark skin's dark (≤ 0.08). Its self-test still catches a light skin with dark washes.
 
 ### Pull matches the X-Men tracker
 

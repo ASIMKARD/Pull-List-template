@@ -17,58 +17,21 @@ const path = require('path');
 const { spawnSync } = require('child_process');
 const { ROOT, FIX, basic, stress, readJSON, writeJSON, build, loadData, tmpdir, copyFixture } = require('../lib/helpers');
 const C = require('../lib/colour');
-const { serve, open, openAll, openSettings, reachability, closeBrowser } = require('./lib');
+const { serve, open, openAll, openSettings, reachability, closeBrowser, PAGE_LIB } = require('./lib');
 
 const SKINS = ['signature', 'paper', 'newsprint', 'pull', 'night'];     // the basic fixture's demo signature skin first
 const PAPERS = ['default', 'warm', 'grey', 'rose', 'mint', 'sky', 'lilac'];
+const RINGS = ['default', 'red', 'orange', 'yellow', 'green', 'blue', 'indigo', 'violet'];   // T5: "Skin default" and the seven rings
+/* the pale-wash rule (T-39), by the skin's colour scheme (T5, John, 8 Dec): a light skin's era washes are pale, a dark skin's dark */
+const notPale = (scheme, lum) => scheme === 'dark' ? lum > 0.08 : lum < 0.7;
 const LARGEST = { textSize: 'l', tap: 'large', density: 'roomy', dys: true };
 const seed = (key, s) => ({ [key + ':v3:settings']: JSON.stringify(Object.assign({ v: 3, migrated: { format: 'v2' } }, s)) });
-
-/* In-page helpers: any CSS colour to sRGB through a canvas, the effective
-   background behind an element, and the WCAG contrast ratio. */
-const PAGE_LIB = () => {
-  const cv = document.createElement('canvas'); cv.width = cv.height = 1;
-  const cx = cv.getContext('2d', { willReadFrequently: true });
-  window.__rgb = c => { cx.clearRect(0, 0, 1, 1); cx.fillStyle = '#000'; cx.fillStyle = c; cx.fillRect(0, 0, 1, 1); return [...cx.getImageData(0, 0, 1, 1).data]; };
-  /* the colour behind an element: translucent backgrounds (a type badge's tint) painted, bottom up, over what is
-     under them, the way the page paints them (reading a translucent colour back first would lose its precision) */
-  window.__bg = el => {
-    const layers = [];
-    for (let e = el; e; e = e.parentElement) {
-      const css = getComputedStyle(e).backgroundColor, c = window.__rgb(css);
-      if (c[3] === 0) continue;
-      layers.push(css);
-      if (c[3] === 255) break;
-    }
-    if (!layers.length || window.__rgb(layers[layers.length - 1])[3] !== 255) layers.push('#ffffff');
-    cx.clearRect(0, 0, 1, 1);
-    for (let k = layers.length - 1; k >= 0; k--) { cx.fillStyle = '#000'; cx.fillStyle = layers[k]; cx.fillRect(0, 0, 1, 1); }
-    return [...cx.getImageData(0, 0, 1, 1).data];
-  };
-  const lum = c => { const f = v => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }; return 0.2126 * f(c[0]) + 0.7152 * f(c[1]) + 0.0722 * f(c[2]); };
-  window.__lum = lum;
-  window.__ratio = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
-  /* the text colour as it lands on bg: its alpha blended in (Pull's years are white at 85 %) */
-  window.__text = (el, bg) => { const c = window.__rgb(getComputedStyle(el).color), a = c[3] / 255; return [0, 1, 2].map(i => Math.round(a * c[i] + (1 - a) * bg[i])); };
-  /* what is painted behind an era text: an opaque background colour, or a solid last background layer (Pull's
-     folder tab paints its colour as linear-gradient(C, C) under the cut). Returns [rgba, the colour as written]. */
-  const SOLID_LAYER = /linear-gradient\(((?:oklch|rgba?|hsla?|color)\([^()]*\)), \1\)$/;
-  window.__eraBg = el => {
-    for (let e = el; e; e = e.parentElement) {
-      const cs = getComputedStyle(e), c = window.__rgb(cs.backgroundColor);
-      if (c[3] > 0) return [c, cs.backgroundColor];
-      const m = SOLID_LAYER.exec(cs.backgroundImage);
-      if (m && window.__rgb(m[1])[3] > 0) return [window.__rgb(m[1]), m[1]];
-    }
-    return [[255, 255, 255, 255], 'white'];
-  };
-};
 
 module.exports = async function (t) {
   try {
     const b = basic(), srv = await serve(b.out), BD = loadData(b.out);
 
-    // ------------------------------------------------ contrast: 4 skins × 7 papers
+    // ------------------------------------------------ contrast: every skin × 7 papers × 8 ring settings (T5)
     const TEXT = [['body text on paper', 'body'], ['header meta on paper', '.pmeta'], ['offline line on paper (x frame, the ink at 64 %)', '.pbadge'], ['Next unread (x frame)', '.fbar .jump'], ['type badge on its tint (x frame)', '.card .type-badge'], ['card text', '#fsecs .sec-name'], ['soft text on card', '#fshow'],
       ['link on card', '.fhead .linkbtn'], ['pressed chip', '#fsecs .chip[aria-pressed="true"]'], ['unpressed chip', '#fsecs .chip[aria-pressed="false"]'],
       ['tab', '.tab[aria-selected="false"]'], ['selected tab', '.tab[aria-selected="true"]'], ['band name', '.band-head .bname'],
@@ -99,8 +62,9 @@ module.exports = async function (t) {
       .matchAll(/'(\w+)': \((\d+), (\d+), (\d+)\)/g)].map(m => [m[1], [+m[2], +m[3], +m[4]]]));
     let worst = { r: 99 };
     for (const skin of SKINS) {
-      for (const paper of PAPERS) {
-        const pg = await open(srv.url, { width: 390, reducedMotion: 'reduce', storage: Object.assign(seed('fixture', { skin, paper }),
+      for (const paper of PAPERS) for (const ring of RINGS) {
+        const at = skin + '/' + paper + (ring === 'default' ? '' : '/' + ring);
+        const pg = await open(srv.url, { width: 390, reducedMotion: 'reduce', storage: Object.assign(seed('fixture', { skin, paper, ring }),
           { 'fixture:v3:issue-reviews': JSON.stringify({ 'fixture-hero-1980-1': { r: 4, t: 'A review to measure.' } }) }) });
         await openAll(pg.page);
         await pg.page.evaluate(() => { document.querySelector('#tab-reading').click(); document.querySelector('#tab-reviews').click(); });   // both drawn, then left
@@ -132,7 +96,7 @@ module.exports = async function (t) {
                    tagEi: item ? +((item.getAttribute('style').match(/--ei:(\d+)/) || [])[1]) : -1, chipEi: chip ? +((chip.getAttribute('style').match(/--ei:(\d+)/) || [])[1]) : -1,
                    card: window.__rgb(getComputedStyle(document.querySelector('.card')).backgroundColor).slice(0, 3),
                    meta: document.querySelector('meta[name="theme-color"]').content, body: getComputedStyle(document.body).backgroundColor,
-                   skin: document.documentElement.getAttribute('data-skin') };
+                   skin: document.documentElement.getAttribute('data-skin'), ring: document.documentElement.getAttribute('data-ring') };
         }, [PAGE_LIB.toString(), TEXT, EDGE]);
         for (const [what, ratio, need] of r.out) {
           /* Reading's era chip is white on its era, as the tab is: a tracker's own colour under 4.5:1 is drawn as given in Pull
@@ -143,21 +107,22 @@ module.exports = async function (t) {
              as text on the card passes only at exactly the ratio the build reported for this paper */
           const tagOwn = skin === 'pull' && /^review era tag/.test(what) && BD.eras[r.tagEi] && BD.eras[r.tagEi].colour;
           if (tagOwn && tagOwn.onCard && tagOwn.onCard[paper] < 4.5 && Math.abs(ratio - tagOwn.onCard[paper]) < 0.01) continue;
-          if (need === 'missing' || ratio < need) fails.push(skin + '/' + paper + ': ' + what + ' ' + (need === 'missing' ? 'missing' : ratio.toFixed(2) + ' < ' + need));
-          if (need === 4.5 && ratio < worst.r) worst = { r: ratio, at: skin + '/' + paper + ' ' + what };
+          if (need === 'missing' || ratio < need) fails.push(at + ': ' + what + ' ' + (need === 'missing' ? 'missing' : ratio.toFixed(2) + ' < ' + need));
+          if (need === 4.5 && ratio < worst.r) worst = { r: ratio, at: at + ' ' + what };
         }
         const want = BD.eras[r.tagEi] && require('../lib/colour').hexRgb(BD.eras[r.tagEi].pull.hex);
         if (skin === 'pull' && (!r.tag || !want || r.tag.some((v, k) => Math.abs(v - want[k]) > 1)))
           asGiven.push(paper + ': ' + (r.tag ? r.tag.join(',') : 'no tag') + ' for ' + (want ? BD.eras[r.tagEi].pull.hex : 'no era'));
-        if (new Set(r.golds).size !== 1) oneGold.push(skin + '/' + paper + ': ' + r.golds.join(' | '));
-        if (r.meta !== r.body) theme.push(skin + '/' + paper + ': ' + r.meta + ' vs ' + r.body);
+        if (new Set(r.golds).size !== 1) oneGold.push(at + ': ' + r.golds.join(' | '));
+        if (r.meta !== r.body) theme.push(at + ': ' + r.meta + ' vs ' + r.body);
         if (skin === 'pull' && JSON.stringify(r.card) !== JSON.stringify(PULL_CARDS[paper])) cardsDrift.push(paper + ': ' + r.card.join(',') + ' vs the build\'s ' + PULL_CARDS[paper]);
-        if (r.skin !== skin) fails.push(skin + '/' + paper + ': the page is in ' + r.skin);
-        if (pg.errors.length) fails.push(skin + '/' + paper + ': errors ' + pg.errors.join(' | '));
+        if (r.skin !== skin) fails.push(at + ': the page is in ' + r.skin);
+        if (r.ring !== ring) fails.push(at + ': the ring is ' + r.ring);
+        if (pg.errors.length) fails.push(at + ': errors ' + pg.errors.join(' | '));
         await pg.close();
       }
     }
-    t.eq('contrast in every skin × paper: ' + TEXT.length + ' text pairs at 4.5:1 and ' + EDGE.length + ' outlines at 3:1 (worst text ' +
+    t.eq('contrast in every skin × paper × ring setting (T5): ' + TEXT.length + ' text pairs at 4.5:1 and ' + EDGE.length + ' outlines at 3:1 (worst text ' +
          worst.r.toFixed(2) + ', ' + worst.at + ')', fails, []);
     t.eq('the browser chrome (theme-color) follows each skin\'s paper (F-39)', theme, []);
     t.eq('the core star, a bookmark that is on and the review stars are one gold, in every skin × paper (x frame; B, John, 29 Oct)', oneGold, []);
@@ -170,54 +135,83 @@ module.exports = async function (t) {
     // (John, 9 Oct); every other skin's are pale washes (T-39).
     const sig = readJSON(path.join(FIX, 'basic', 'dataset.json')).franchise.signature;
     sig.stylesheet = path.join(FIX, 'basic', sig.stylesheet);              // the same demo signature skin, 64 eras
-    const big = stress(64, 2, { signature: sig }), bsrv = await serve(big.out);
+    const big = stress(64, 2, { signature: sig, rings: true }), bsrv = await serve(big.out);
     const done = { 'big:v3:progress': JSON.stringify({ marks: { 'series0-1960-1': 'read', 'series0-1960-2': 'read' }, bookmarks: [] }) };
     const ERA_TEXT = '.bname, .byears, .bcount, .bleft, .bfinish, .bdone, .buntimed, .bfiltered';
-    const eraFails = [], pale = [], solid = [];
+    const eraRead = pg => pg.page.evaluate(([lib, sel]) => {             // every era banner as drawn, and the skin's scheme
+      eval('(' + lib + ')')();
+      const heads = [...document.querySelectorAll('.era-head')];
+      window.__skin = document.documentElement.getAttribute('data-skin');
+      window.__scheme = getComputedStyle(document.documentElement).getPropertyValue('--scheme').trim();
+      return heads.map(h => {
+        const bg = window.__eraBg(h.querySelector('.bname'))[0];          // the era's colour: the box, or Pull's tab
+        const parts = [...h.querySelectorAll(sel)];
+        return { bg, lum: window.__lum(bg), min: Math.min.apply(null, parts.map(p => { const pb = window.__eraBg(p)[0]; return window.__ratio(window.__text(p, pb), pb); })),
+                 strip: window.__lum(window.__eraBg(h.querySelector('.bcount'))[0]),
+                 tick: !!h.querySelector('.bdone'), ink: parts.map(p => [p.className, window.__rgb(getComputedStyle(p).color).join(',')]) };
+      });
+    }, [PAGE_LIB.toString(), ERA_TEXT]);
+    const paleFails = (r, scheme, at) => r.map((e, i) => notPale(scheme, e.lum) ? at + ' era ' + i + ' (' + scheme + ') luminance ' + e.lum.toFixed(2) : null).filter(Boolean);
+    const eraFails = [], pale = [], solid = [], schemes = {};
     let ticks = 0;
     for (const skin of SKINS) {
-      for (const eraHues of ['split', 'mono']) {
-        const pg = await open(bsrv.url, { width: 390, reducedMotion: 'reduce', storage: Object.assign(seed('big', { skin, eraHues }), done) });
-        const r = await pg.page.evaluate(([lib, sel]) => {
-          eval('(' + lib + ')')();
-          const heads = [...document.querySelectorAll('.era-head')];
-          window.__skin = document.documentElement.getAttribute('data-skin');
-          return heads.map(h => {
-            const bg = window.__eraBg(h.querySelector('.bname'))[0];          // the era's colour: the box, or Pull's tab
-            const parts = [...h.querySelectorAll(sel)];
-            return { bg, lum: window.__lum(bg), min: Math.min.apply(null, parts.map(p => { const pb = window.__eraBg(p)[0]; return window.__ratio(window.__text(p, pb), pb); })),
-                     strip: window.__lum(window.__eraBg(h.querySelector('.bcount'))[0]),
-                     tick: !!h.querySelector('.bdone'), ink: parts.map(p => [p.className, window.__rgb(getComputedStyle(p).color).join(',')]) };
-          });
-        }, [PAGE_LIB.toString(), ERA_TEXT]);
-        if (r.length !== 64) eraFails.push(skin + '/' + eraHues + ': ' + r.length + ' era banners');
-        const inSkin = await pg.page.evaluate(() => window.__skin);
-        if (inSkin !== skin) eraFails.push(skin + '/' + eraHues + ': the page is in ' + inSkin);
+      for (const eraHues of ['split', 'mono']) for (const ring of RINGS) {
+        const pg = await open(bsrv.url, { width: 390, reducedMotion: 'reduce', storage: Object.assign(seed('big', { skin, eraHues, ring }), done) });
+        const r = await eraRead(pg);
+        const at = skin + '/' + eraHues + (ring === 'default' ? '' : '/' + ring);
+        if (r.length !== 64) eraFails.push(at + ': ' + r.length + ' era banners');
+        const [inSkin, inRing, scheme] = await pg.page.evaluate(() => [window.__skin, document.documentElement.getAttribute('data-ring'), window.__scheme]);
+        if (inSkin !== skin) eraFails.push(at + ': the page is in ' + inSkin);
+        if (inRing !== ring) eraFails.push(at + ': the ring is ' + inRing);
+        schemes[skin] = scheme;
         ticks += r.filter(e => e.tick).length;
-        r.forEach((e, i) => { if (e.min < 4.5) eraFails.push(skin + '/' + eraHues + ' era ' + i + ': ' + e.min.toFixed(2)); });
+        r.forEach((e, i) => { if (e.min < 4.5) eraFails.push(at + ' era ' + i + ': ' + e.min.toFixed(2)); });
         if (skin === 'pull') {
           r.forEach((e, i) => {
-            if (e.lum > 0.1833) solid.push('pull/' + eraHues + ' era ' + i + ' luminance ' + e.lum.toFixed(3));
-            if (!(e.strip < e.lum)) solid.push('pull/' + eraHues + ' era ' + i + ': its strip is not darker than its tab');
-            e.ink.forEach(([cls, c]) => { if (c !== (cls === 'byears' ? '255,255,255,217' : '255,255,255,255')) solid.push('pull/' + eraHues + ' era ' + i + ' .' + cls + ' is ' + c); });
+            if (e.lum > 0.1833) solid.push(at + ' era ' + i + ' luminance ' + e.lum.toFixed(3));
+            if (!(e.strip < e.lum)) solid.push(at + ' era ' + i + ': its strip is not darker than its tab');
+            e.ink.forEach(([cls, c]) => { if (c !== (cls === 'byears' ? '255,255,255,217' : '255,255,255,255')) solid.push(at + ' era ' + i + ' .' + cls + ' is ' + c); });
           });
         } else {
-          const dark = skin === 'night';
-          r.forEach((e, i) => { if (dark ? e.lum > 0.08 : e.lum < 0.7) pale.push(skin + '/' + eraHues + ' era ' + i + ' luminance ' + e.lum.toFixed(2)); });
+          pale.push(...paleFails(r, scheme, at));
         }
         const same = (x, y) => x.bg.slice(0, 3).every((v, k) => Math.abs(v - y.bg[k]) <= 2);
         if (eraHues === 'split') {
           const twins = r.slice(1).filter((e, i) => same(e, r[i])).length;
-          if (twins) eraFails.push(skin + ': ' + twins + ' neighbouring eras share a colour');
-        } else if (!r.every(e => same(e, r[0]))) eraFails.push(skin + '/mono: the eras are not one colour');
+          if (twins) eraFails.push(at + ': ' + twins + ' neighbouring eras share a colour');
+        } else if (!r.every(e => same(e, r[0]))) eraFails.push(at + ': the eras are not one colour');
         await pg.close();
       }
     }
-    t.eq('era banners, 64 eras × ' + SKINS.length + ' skins × split and one colour: every text in the box clears 4.5:1 (the years as drawn, ✓ included), neighbours differ, one colour is one colour (D-12, T-38)', eraFails, []);
-    t.ok('…the ✓ of a complete era was measured in every case', ticks === SKINS.length * 2, String(ticks));
-    t.eq('…and the washes are pale in every skin but Pull (luminance ≥ 0.7, or ≤ 0.08 on the dark skin; T-39)', pale, []);
+    t.eq('era banners, 64 eras × ' + SKINS.length + ' skins × split and one colour × ' + RINGS.length + ' ring settings (T5): every text in the box clears 4.5:1 (the years as drawn, ✓ included), neighbours differ, one colour is one colour (D-12, T-38)', eraFails, []);
+    t.ok('…the ✓ of a complete era was measured in every case', ticks === SKINS.length * 2 * RINGS.length, String(ticks));
+    t.eq('…and the washes are pale in every skin but Pull, by the skin\'s own scheme: luminance ≥ 0.7 on a light skin, ≤ 0.08 on a dark one (T-39; T5, John, 8 Dec)', pale, []);
+    t.eq('…the schemes it judged by: Night dark, every other skin light', schemes,
+         { signature: 'light', paper: 'light', newsprint: 'light', pull: 'light', night: 'dark' });
     t.eq('…Pull\'s are solid, dark enough for white text, each strip darker than its tab, and all their text is white, the years at 85 % (John, 9 Oct)', solid, []);
     await bsrv.close();
+
+    // ------------------------------------------------ the pale-wash rule by scheme is narrowed, not weakened (T5, John, 8 Dec)
+    // A light skin that paints its era boxes dark is still caught, through the same reading; the same boxes on a skin whose
+    // own scheme is dark pass. The rule itself, at its edges, both ways round.
+    {
+      const darkBoxes = path.join(tmpdir('pale-self'), 'dark-boxes.css');
+      require('fs').writeFileSync(darkBoxes, ':root[data-skin="signature"] .era-head { background-color: hsl(var(--accent-h) var(--accent-s) calc(var(--l-paper) - 88%)); }\n');
+      const probe = {};
+      for (const scheme of ['light', 'dark']) {
+        const s2 = Object.assign({}, sig, { stylesheet: darkBoxes, tokens: Object.assign({}, sig.tokens, scheme === 'dark' ? { '--scheme': 'dark' } : {}) });
+        const b = stress(6, 1, { signature: s2 }), srv = await serve(b.out);
+        const pg = await open(srv.url, { width: 390, reducedMotion: 'reduce', storage: seed('big', { skin: 'signature' }) });
+        const r = await eraRead(pg), got = await pg.page.evaluate(() => window.__scheme);
+        probe[scheme] = { scheme: got, boxes: r.length, darkest: Math.max.apply(null, r.map(e => e.lum)) <= 0.08, caught: paleFails(r, got, 'probe').length };
+        await pg.close(); await srv.close();
+      }
+      t.eq('self-test: a light skin with dark era washes is caught by the scheme rule (all 6 boxes), the same washes on a dark-scheme skin are not',
+           probe, { light: { scheme: 'light', boxes: 6, darkest: true, caught: 6 }, dark: { scheme: 'dark', boxes: 6, darkest: true, caught: 0 } });
+      t.eq('self-test: the rule at its edges (light 0.70 passes, 0.69 caught; dark 0.08 passes, 0.09 caught; anything but "dark" is judged light)',
+           [notPale('light', 0.70), notPale('light', 0.69), notPale('dark', 0.08), notPale('dark', 0.09), notPale('', 0.05), notPale('Dark', 0.05)],
+           [false, true, false, true, true, true]);
+    }
 
     // ------------------------------------------------ Pull's default palette (John, 13 Oct), drawn in Chromium
     // The reference tracker's eleven era colours, nudged where they fail: era i in colour i mod 11, past eleven eras (52).
