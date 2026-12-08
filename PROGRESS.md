@@ -3,7 +3,7 @@
 Updated at the end of every step. The next session starts by reading this file,
 `CLAUDE.md`, and Master-Repo `starter/v3/V3-SPEC.md`.
 
-**Harness:** 1936 assertions, 0 failed, 40 suites (T5, 8 Dec: +42 in the new 9o-rings). **Layout suite (real Chromium, in CI too):** 521 checks, 0 failed, 13 suites (T5, 8 Dec: +10 in the new 42-rings, +3 in 40-look).
+**Harness:** 1941 assertions, 0 failed, 40 suites (T5, 8 and 9 Dec: +42 in the new 9o-rings, +5 in 9e-sync for the merge redraw). **Layout suite (real Chromium, in CI too):** 521 checks, 0 failed, 13 suites (T5, 8 Dec: +10 in the new 42-rings, +3 in 40-look).
 Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (+ 153 layout checks), session 5 at 1472 (+ 267 layout checks), session 6 at 1547 (+ 353), session 7 at 1645 (+ 409) and session 8's template work at 1720 (+ 468).
 
 ---
@@ -42,6 +42,19 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
   follows the ring is measured in every ring before it goes live. Without `franchise.rings` (the demo, every other tracker) it is
   unchanged. Run on Green Lantern's data with T5 and its Lantern skin (a scratch copy): 280 pages, 28 pairs, worst text 4.51:1;
   1,440 era banners; 74,070 reachability checks; 0 failed.
+- **A merge brings drawn rows up to date** (John, 9 Dec: "fix the bookmark bug in T5's PR (#19), not a separate PR"; found by
+  Green Lantern's v6 -> v7 upgrade proof, and in v6 too).
+  - **The bug:** after a sync-code merge, `mergeIn()` saved a new bookmark and redrew the pinned bar, but a row already drawn
+    kept its star unpressed until a reload. A merged review was stale the same way: the drawn row's ✎ showed no stars and its
+    name had no "(N of 5 stars)". Marks were already right: `applyMark` updates every drawn row.
+  - **The fix (`app.js`):** `drawBookmark(i)` and `drawReview(i)` bring every drawn copy of a row up to date. `mergeIn` calls them
+    for each bookmark and review it adds, through one `renderedRows()` map. A tap on a star and the review editor use the same two,
+    so a row drawn twice stays in step.
+  - **The test (`9e-sync`, +5):** every row drawn first, then device A's code merged. With no reload, the star is pressed, the ✎
+    shows ★★★★★ and "(5 of 5 stars)", and the star still takes the bookmark off.
+  - **The bug put back** (each in its own scratch copy): no redraw at all fails 2 of 75; the star alone fails 1; the ✎ alone fails 1.
+  - **Green Lantern's upgrade proof** now draws every row on the second device before the merge and expects the star pressed and
+    the ✎ updated: against a v7 built before the fix it fails 3 checks, and with the fix it passes 35 of 35.
 - **9o-rings (new, jsdom, 42):** the build's checks, the row, labels and names, pressed state, store and reload, the summary,
   the capability, older saves (settings, a pre-T5 code, a backup file, a v2 code), and `--ef`.
 - **Docs:** BUILD-NOTES "Ring colours (T5)", the signature slot and era colours; README's franchise fields; the Skill.
@@ -58,6 +71,7 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
   | the row scrolls sideways instead of wrapping | 42-rings: 2 of 10 |
   | Paper's yellow offset gone | 40-look: 1 of 30 (contrast) |
   | Paper's orange offset gone, on Green Lantern's data with `franchise.rings` (a scratch copy) | 45-root: 1 of 6 (3.96:1) |
+  | a merge that doesn't redraw the drawn rows (both halves; each half alone) | 9e-sync: 2 of 75 (1 and 1) |
 
 ## Next
 - John reviews and merges T5's PR. Green Lantern then copies T5 (stage 8) and records the template commit.

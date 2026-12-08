@@ -153,6 +153,31 @@ module.exports = async function (t) {
        $('#toastMsg').textContent);
   app.window.close();
 
+  // a merge brings every drawn row up to date, without a reload (John, 9 Dec): the bookmark star and the review button
+  app = boot(b.out, { now: NOW, storage: store(B) });
+  d = app.document;
+  await wait(20);
+  d.querySelector('[data-act="expand-all"]').click();
+  await wait(20);
+  const bmOf = id => [...d.querySelectorAll('.row[data-id="' + id + '"] .b.bm')].map(x => x.getAttribute('aria-pressed') + ' ' + x.textContent);
+  const rvOf = id => [...d.querySelectorAll('.row[data-id="' + id + '"] .b.rv')].map(x => x.getAttribute('aria-label') + ' | ' + x.textContent);
+  const drawnBefore = { bm: bmOf('fixture-hero-1980-4'), rv: rvOf('fixture-hero-1980-1') };
+  t.ok('before the merge: the rows are drawn, the star unpressed and no review on the button',
+       drawnBefore.bm.length >= 1 && drawnBefore.bm.every(x => x === 'false ☆') && drawnBefore.rv.length >= 1 && drawnBefore.rv.every(x => /of 5 stars|\(notes\)|★/.test(x) === false), JSON.stringify(drawnBefore));
+  $('#tab-settings').click();
+  paste(codeA.full);
+  $('[data-act="sync-merge"]').click();
+  $('#tab-list').click();
+  t.ok('after merging a code that holds its bookmark, the drawn row\'s star is pressed, with no reload',
+       bmOf('fixture-hero-1980-4').length >= 1 && bmOf('fixture-hero-1980-4').every(x => x === 'true ★'), JSON.stringify(bmOf('fixture-hero-1980-4')));
+  t.ok('…and a merged review shows on the drawn row\'s ✎ (its stars, and "5 of 5 stars" in its name)',
+       rvOf('fixture-hero-1980-1').length >= 1 && rvOf('fixture-hero-1980-1').every(x => /\(5 of 5 stars\) \| ✎ ★★★★★$/.test(x)), JSON.stringify(rvOf('fixture-hero-1980-1')));
+  d.querySelector('.row[data-id="fixture-hero-1980-4"] .b.bm').click();
+  t.ok('…and the star still works: a tap after the merge takes the bookmark off', bmOf('fixture-hero-1980-4').every(x => x === 'false ☆') && !stored().progress.bookmarks.includes('fixture-hero-1980-4'),
+       JSON.stringify([bmOf('fixture-hero-1980-4'), stored().progress.bookmarks]));
+  t.ok('no runtime errors (a merge over drawn rows)', app.errors.length === 0, app.errors.join(' | '));
+  app.window.close();
+
   // Replace restores exactly; Undo restores the previous state exactly
   app = boot(b.out, { now: NOW, storage: store(B) });
   d = app.document;

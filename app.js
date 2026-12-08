@@ -1427,6 +1427,7 @@
     if (at === -1) progress.bookmarks.push(id); else progress.bookmarks.splice(at, 1);
     btn.setAttribute('aria-pressed', at === -1 ? 'true' : 'false');
     btn.textContent = at === -1 ? '★' : '☆';
+    drawBookmark(i);                          // any other place the row is drawn
     saveProgress();
     renderPinbar();
   }
@@ -1528,6 +1529,19 @@
     var tag = rvTag(reviews[D.ids[i]]);
     return '✎' + (tag ? '<span class="b-t">' + escapeHtml(tag) + '</span>' : '');
   }
+  /* A drawn row's ✎ and bookmark star, brought up to date wherever the row is drawn: after an edit, a tap, or a merge
+     (John, 9 Dec: a merged bookmark or review showed only after a reload). rendered: renderedRows(), for many at once. */
+  function drawReview(i, rendered) {
+    (rendered ? rendered[i] || [] : $$('.row[data-i="' + i + '"]')).forEach(function (row) {
+      row.querySelectorAll('.b.rv').forEach(function (b) { b.innerHTML = rvInner(i); b.setAttribute('aria-label', rvLabel(i)); });
+    });
+  }
+  function drawBookmark(i, rendered) {
+    var on = progress.bookmarks.indexOf(D.ids[i]) !== -1;
+    (rendered ? rendered[i] || [] : $$('.row[data-i="' + i + '"]')).forEach(function (row) {
+      row.querySelectorAll('.b.bm').forEach(function (b) { b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.textContent = on ? '★' : '☆'; });
+    });
+  }
   function rvButton(i) {
     return '<button type="button" class="b rv" data-act="rv" data-i="' + i + '" aria-expanded="false" aria-label="' +
       escapeAttr(rvLabel(i)) + '">' + rvInner(i) + '</button>';
@@ -1556,10 +1570,7 @@
     if (t !== undefined) cur.t = t;
     if (!cur.r && !cur.t) delete reviews[id]; else reviews[id] = cur;
     save(REVIEWS_KEY, reviews);
-    $$('.b.rv[data-i="' + i + '"]').forEach(function (b) {
-      b.innerHTML = rvInner(i);
-      b.setAttribute('aria-label', rvLabel(i));
-    });
+    drawReview(i);
     $$('.review[data-i="' + i + '"] .star').forEach(function (b) { b.setAttribute('aria-pressed', +b.dataset.n <= cur.r ? 'true' : 'false'); });
   }
   /* The Reviews tab (F-3): in reading order, tap to jump. Reviews this list
@@ -2146,7 +2157,7 @@
 
   /* ---- Merge: fills in, never downgrades a read mark ---- */
   function mergeIn(data) {
-    var res = { marks: 0, kept: 0, unknown: 0, bookmarks: 0, reviews: 0 };
+    var res = { marks: 0, kept: 0, unknown: 0, bookmarks: 0, reviews: 0 }, newBm = [], newRv = [];
     Object.keys(data.marks || {}).forEach(function (id) {
       var st = data.marks[id], i = ID_I[id];
       if (CYCLE.indexOf(st) < 1) return;
@@ -2157,13 +2168,18 @@
       applyMark(i, st); res.marks++;
     });
     (data.bookmarks || []).forEach(function (id) {
-      if (ID_I[id] !== undefined && progress.bookmarks.indexOf(id) === -1) { progress.bookmarks.push(id); res.bookmarks++; }
+      if (ID_I[id] !== undefined && progress.bookmarks.indexOf(id) === -1) { progress.bookmarks.push(id); res.bookmarks++; newBm.push(ID_I[id]); }
     });
     Object.keys(data.reviews || {}).forEach(function (id) {
       var r = data.reviews[id], i = ID_I[id];
       if (i === undefined || isInert(i) || reviews[id] || !r || (!r.r && !r.t)) return;
-      reviews[id] = { r: +r.r || 0, t: String(r.t || '') }; res.reviews++;
+      reviews[id] = { r: +r.r || 0, t: String(r.t || '') }; res.reviews++; newRv.push(i);
     });
+    if (newBm.length || newRv.length) {                 // the rows already drawn show them now, not after a reload
+      var rendered = renderedRows();
+      newBm.forEach(function (i) { drawBookmark(i, rendered); });
+      newRv.forEach(function (i) { drawReview(i, rendered); });
+    }
     afterMarks();
     save(REVIEWS_KEY, reviews);
     renderPinbar();
