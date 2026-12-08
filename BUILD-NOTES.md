@@ -352,7 +352,8 @@ spectrum order. Each re-colours the accent; a signature skin can let its whole l
     indigo 238 / 52 %, violet 276 / 50 % (hue / saturation).
   - **A per-skin offset only where a ring needs one** to keep every text at 4.5:1 and every outline at 3:1 on every
     paper (`:root[data-skin="paper"][data-ring="yellow"] { --ring-dl: -13%; --ring-dlm: -6%; }`), twelve in all.
-    `40-look` measures every skin × paper × ring setting.
+    `40-look` measures every skin × paper × ring setting on the demo, and `45-root` on a tracker's own data when it offers
+    the rings (its signature included, with its era banners).
   - **The ring setting owns `--hue`, `--sat`, `--ring-dl` and `--ring-dlm`.** A skin or a signature reads them and
     never sets them: the build and `80-guards` refuse it.
 - **A signature that follows the ring** draws from `var(--hue)` and `var(--sat)`: `"--bar-h": "var(--hue)"` in its

@@ -37,6 +37,11 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
   "Skin default" chosen, with a self-test that a ring moves it; a signature's era boxes from `--hue` and `--ef` on 64 eras ×
   8 ring settings × both era settings (neighbours differ, one colour is one colour, text at 4.5:1); the row at 320 px with
   16-character labels in every skin, default and the largest text and buttons (nothing clipped, 24 × 24, wraps, no sideways scroll).
+- **45-root, a ring axis on the tracker's own data** (added after the PR opened, 8 Dec): when the data offers the rings, its contrast
+  (every skin × paper) and era banners (split and one colour) run under all 8 ring settings, so a tracker's own signature that
+  follows the ring is measured in every ring before it goes live. Without `franchise.rings` (the demo, every other tracker) it is
+  unchanged. Run on Green Lantern's data with T5 and its Lantern skin (a scratch copy): 280 pages, 28 pairs, worst text 4.51:1;
+  1,440 era banners; 74,070 reachability checks; 0 failed.
 - **9o-rings (new, jsdom, 42):** the build's checks, the row, labels and names, pressed state, store and reload, the summary,
   the capability, older saves (settings, a pre-T5 code, a backup file, a v2 code), and `--ef`.
 - **Docs:** BUILD-NOTES "Ring colours (T5)", the signature slot and era colours; README's franchise fields; the Skill.
@@ -52,6 +57,7 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
   | the row offered without `franchise.rings` | 9f-visibility: 2 of 27; 9o-rings: 1 of 42 |
   | the row scrolls sideways instead of wrapping | 42-rings: 2 of 10 |
   | Paper's yellow offset gone | 40-look: 1 of 30 (contrast) |
+  | Paper's orange offset gone, on Green Lantern's data with `franchise.rings` (a scratch copy) | 45-root: 1 of 6 (3.96:1) |
 
 ## Next
 - John reviews and merges T5's PR. Green Lantern then copies T5 (stage 8) and records the template commit.
