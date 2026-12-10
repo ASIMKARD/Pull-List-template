@@ -3,7 +3,7 @@
 Updated at the end of every step. The next session starts by reading this file,
 `CLAUDE.md`, and Master-Repo `starter/v3/V3-SPEC.md`.
 
-**Harness:** 1968 assertions, 0 failed, 41 suites (T10, 10 Dec: +25 in the new 9p-paper-off, +2 in 9f). **Layout suite (real Chromium, in CI too):** 574 checks, 0 failed, 14 suites (T10, 10 Dec: +5 in the new 43-paper-off, +48 in 10-sweep).
+**Harness:** 2017 assertions, 0 failed, 42 suites (Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 599 checks, 0 failed, 15 suites (Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
 Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (+ 153 layout checks), session 5 at 1472 (+ 267 layout checks), session 6 at 1547 (+ 353), session 7 at 1645 (+ 409) and session 8's template work at 1720 (+ 468).
 
 ---
@@ -37,7 +37,63 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
   - **`.nojekyll`:** empty, as MIGRATING.md step 8 already expects, Absolute has and Green Lantern added on 27 Nov.
   - **`harness.yml`:** `timeout-minutes: 25`, with the reason in a comment.
   - Nothing else changes. The build, the data and every suite are as they were.
-- **Next:** the mock-ups of the regions map on the demo data, a second short form, then the design note for John's approval.
+- **Step 2, the design (10 Dec):**
+  - **Mock-ups on the demo data** (Research-Repo `sessions/2026-12-10-template-6/`).
+  - **John's second answers:** the map names only what moves; no tab bar at the screen's foot ("Skip this we don't need
+    this feature"); every width; the charging effect stays a mock-up.
+  - **The design note** (`design-note.md` there) was approved by John on 10 Dec, with the Master Chat's two additions:
+    - test each move on its own: for every part in each of its non-home slots, every control drawn once, reachable, and
+      fitting at 320 px;
+    - write down, and test in 60-stack, what the pinned stack does when the chrome reorders. A sticky offset must never
+      become a displacement or a gap.
+- **Step 3, the build (this PR):** `franchise.signature.arrange`, a signature skin's regions map (`BUILD-NOTES.md`, "A
+  signature skin's regions map").
+  - **The build** (`tools/build.py` `ARRANGE`, `arrange_map`; the schema):
+    - It refuses an unknown area, slot or part, a part placed twice, a slot that isn't a list of names, a chrome part out
+      of its own slot, and any map on the v9 frame.
+    - It writes the map only when it moves something.
+  - **The app** (`app.js`):
+    - `slotsOf` and `layoutOf`.
+    - `placeChrome` → `placeArranged` and `placeHeader`. Whole parts move, and leaving the map puts each back.
+    - The header's bar and figures are redrawn where they sit.
+    - `eraHeadArranged` (an era box redrawn whole after a mark) and `cardTitleParts`.
+    - `measureStack` tucks a rearranged header under the tab bar at the first whole part's boundary at or below its foot.
+      `--head-top` is never above 0.
+  - **The slot styles** (`styles.css`): scoped `:root[data-frame="x"][data-arrange]`.
+  - **Tests:**
+    - `9q-arrange` (49): the refusals; `data.js` unchanged without a map; all 18 moves on their own and the map that moves
+      everything (placement, every control once, redrawn in place after a mark); the shared skins element for element;
+      four self-tests.
+    - `48-arrange` (20): the 18 moves and the map that moves everything, at 320 px on every tab. Every control is
+      reachable and fits, 9405 reached.
+    - `60-stack` (+3): the chrome's two reorders, a rearranged header, both together and the map that moves everything:
+      120 views, the tuck measured in 12, and jumps below what's pinned.
+    - `40-look` (+2): the map that moves everything, 896 pairs on every paper and ring setting, and 1024 era-box texts over
+      64 eras.
+    - `test/lib/arrange.js` reads the moves from `app.js`. `10-sweep`'s fit check moved into `test/layout/lib.js` (`fit`),
+      unchanged, so 48-arrange uses the same one.
+  - **Each new check, its bug put back:**
+    - In 9q's self-tests: a part drawn twice, a stale strip, a lost control, a map leaking into a shared skin.
+    - In Chromium, each caught and the file restored:
+      - 48-arrange: a card's toggle covered, its ⓘ clipped, an era side column too wide;
+      - 60-stack: a positive tuck offset (the header pushed down), no tuck, and `position: relative` on the header;
+      - 40-look: a faint fraction, a faint side count.
+    - Two first tries weren't bugs on this data and were replaced:
+      - the header's line not wrapping (the title wraps its two words instead);
+      - a card's line pulled up 30 px (it overlaps the toggle without covering its centre).
+    - The record is in the Research-Repo folder, `bug-backs.md`.
+  - **The first 60-stack run caught a real bug.** With the banner on, the tab bar is taller than the header's top line,
+    and the first tuck gave a positive offset. That pushed the header 9.2 px down at the top of the page: the v2 trap.
+    Fixed as above, and the bug, put back, is caught.
+  - **Unchanged:**
+    - **The shared skins' x frame:** the basic fixture with main's shell and with this one, measured by 47-frame-v9's own
+      measurer in five skins × 320, 390 and 1024 px × six views. 0 differences in 7844 elements. The same comparison with
+      a 2 px nudge put in shows 83.
+    - **Absolute:** its data built with main's template and with this one is identical apart from the build stamp (the
+      shell's hash). Its frame-ref passes with this shell: 982 elements in 15 views.
+    - **47-frame-v9** passes.
+- **Next:** the Master Chat's check, then John's merge. Then Green Lantern's lantern layout, its own step: copy Template #6
+  into Green Lantern and draw its map.
 
 ## 10 Dec 2026 — T10: a signature skin may switch the Paper row off (John, from Green Lantern #2)
 

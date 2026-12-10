@@ -60,6 +60,36 @@ module.exports = async function (t) {
     /* the build nudges Pull's type badges against its card on every paper (tools/build.py PULL_CARDS): they must be the cards drawn here */
     const PULL_CARDS = Object.fromEntries([...(require('fs').readFileSync(path.join(ROOT, 'tools', 'build.py'), 'utf8').match(/^PULL_CARDS = \{([^}]*)\}/m) || ['', ''])[1]
       .matchAll(/'(\w+)': \((\d+), (\d+), (\d+)\)/g)].map(m => [m[1], [+m[2], +m[3], +m[4]]]));
+    /* one page's contrast, as drawn: each text pair and outline (a row marked read and a bookmark set first) */
+    const measureLook = ([lib, TEXT, EDGE]) => {
+      eval('(' + lib + ')')();
+      const row = document.querySelector('.row:not(.inert) .mark');
+      row.click(); row.click();                                   // unread → reading → read
+      document.querySelector('.row:not(.inert) .b.bm').click();   // a bookmark: the pinned bar shows
+      const out = [];
+      for (const [what, sel] of TEXT) {
+        const el = document.querySelector(sel);
+        if (!el) { out.push([what, 0, 'missing']); continue; }
+        const bg = window.__bg(el);
+        out.push([what, window.__ratio(window.__text(el, bg), bg), 4.5]);
+      }
+      const badges = [...document.querySelectorAll('.card .type-badge')];   // every arc type, not only the first card's
+      out.push(['every type badge on its tint (x frame, ' + badges.length + ')', badges.length ? Math.min(...badges.map(b => { const bg = window.__bg(b); return window.__ratio(window.__text(b, bg), bg); })) : 0,
+                badges.length ? 4.5 : 'missing']);
+      for (const [what, sel, prop] of EDGE) {
+        const el = document.querySelector(sel);
+        if (!el) { out.push([what, 0, 'missing']); continue; }
+        out.push([what, window.__ratio(window.__rgb(getComputedStyle(el)[prop]), window.__bg(el.parentElement)), 3]);
+      }
+      const chip = document.querySelector('#reader .rpill.eratok');
+      const golds = ['.row .core-star', '.row .b.bm[aria-pressed="true"]', '#reviews .rev-stars'].map(q => { const el = document.querySelector(q); return el ? getComputedStyle(el).color : 'missing ' + q; });
+      const tag = document.querySelector('#reviews .rev-era'), item = tag && tag.closest('.rev-item');
+      return { out, golds, tag: tag ? window.__rgb(getComputedStyle(tag).color).slice(0, 3) : null,
+               tagEi: item ? +((item.getAttribute('style').match(/--ei:(\d+)/) || [])[1]) : -1, chipEi: chip ? +((chip.getAttribute('style').match(/--ei:(\d+)/) || [])[1]) : -1,
+               card: window.__rgb(getComputedStyle(document.querySelector('.card')).backgroundColor).slice(0, 3),
+               meta: document.querySelector('meta[name="theme-color"]').content, body: getComputedStyle(document.body).backgroundColor,
+               skin: document.documentElement.getAttribute('data-skin'), ring: document.documentElement.getAttribute('data-ring') };
+    };
     let worst = { r: 99 };
     for (const skin of SKINS) {
       for (const paper of PAPERS) for (const ring of RINGS) {
@@ -69,35 +99,7 @@ module.exports = async function (t) {
         await openAll(pg.page);
         await pg.page.evaluate(() => { document.querySelector('#tab-reading').click(); document.querySelector('#tab-reviews').click(); });   // both drawn, then left
         await openSettings(pg.page);
-        const r = await pg.page.evaluate(([lib, TEXT, EDGE]) => {
-          eval('(' + lib + ')')();
-          const row = document.querySelector('.row:not(.inert) .mark');
-          row.click(); row.click();                                   // unread → reading → read
-          document.querySelector('.row:not(.inert) .b.bm').click();   // a bookmark: the pinned bar shows
-          const out = [];
-          for (const [what, sel] of TEXT) {
-            const el = document.querySelector(sel);
-            if (!el) { out.push([what, 0, 'missing']); continue; }
-            const bg = window.__bg(el);
-            out.push([what, window.__ratio(window.__text(el, bg), bg), 4.5]);
-          }
-          const badges = [...document.querySelectorAll('.card .type-badge')];   // every arc type, not only the first card's
-          out.push(['every type badge on its tint (x frame, ' + badges.length + ')', badges.length ? Math.min(...badges.map(b => { const bg = window.__bg(b); return window.__ratio(window.__text(b, bg), bg); })) : 0,
-                    badges.length ? 4.5 : 'missing']);
-          for (const [what, sel, prop] of EDGE) {
-            const el = document.querySelector(sel);
-            if (!el) { out.push([what, 0, 'missing']); continue; }
-            out.push([what, window.__ratio(window.__rgb(getComputedStyle(el)[prop]), window.__bg(el.parentElement)), 3]);
-          }
-          const chip = document.querySelector('#reader .rpill.eratok');
-          const golds = ['.row .core-star', '.row .b.bm[aria-pressed="true"]', '#reviews .rev-stars'].map(q => { const el = document.querySelector(q); return el ? getComputedStyle(el).color : 'missing ' + q; });
-          const tag = document.querySelector('#reviews .rev-era'), item = tag && tag.closest('.rev-item');
-          return { out, golds, tag: tag ? window.__rgb(getComputedStyle(tag).color).slice(0, 3) : null,
-                   tagEi: item ? +((item.getAttribute('style').match(/--ei:(\d+)/) || [])[1]) : -1, chipEi: chip ? +((chip.getAttribute('style').match(/--ei:(\d+)/) || [])[1]) : -1,
-                   card: window.__rgb(getComputedStyle(document.querySelector('.card')).backgroundColor).slice(0, 3),
-                   meta: document.querySelector('meta[name="theme-color"]').content, body: getComputedStyle(document.body).backgroundColor,
-                   skin: document.documentElement.getAttribute('data-skin'), ring: document.documentElement.getAttribute('data-ring') };
-        }, [PAGE_LIB.toString(), TEXT, EDGE]);
+        const r = await pg.page.evaluate(measureLook, [PAGE_LIB.toString(), TEXT, EDGE]);
         for (const [what, ratio, need] of r.out) {
           /* Reading's era chip is white on its era, as the tab is: a tracker's own colour under 4.5:1 is drawn as given in Pull
              (John, 12 Oct) and passes only at exactly the ratio the build reported (as the era banners below) */
@@ -129,6 +131,41 @@ module.exports = async function (t) {
     t.eq('Pull draws the review era tag in its era\'s own colour, exactly as given, on every paper (John, 29 Oct)', asGiven, []);
     t.eq('Pull\'s card on every paper is the one the build darkens the type badges against (tools/build.py PULL_CARDS, ' + Object.keys(PULL_CARDS).length + ')',
          Object.keys(PULL_CARDS).length === PAPERS.length ? cardsDrift : ['PULL_CARDS names ' + Object.keys(PULL_CARDS).join(', ')], []);
+
+    // ------------------------------------------------ under a skin's map (Template #6): the map that moves every part
+    // The signature skin on every paper and every ring setting, each text pair and outline where the map puts it: the same
+    // pairs, and the header's parts beside the title and a card's fraction and ⓘ under its title.
+    {
+      const { ALL, buildWith } = require('../lib/arrange');
+      const ab = buildWith(ALL, 'look-arr'), asrv = await serve(ab.out);
+      const ARR_TEXT = TEXT.concat([['the header\'s figures beside the title (arranged)', '.hrow .pcount'], ['the offline line beside the title (arranged)', '.hrow .pbadge'],
+        ['the strapline beside the title (arranged)', '.hrow .pmeta'], ['a card\'s fraction under its title (arranged)', '.arc-under .arc-frac']]);
+      const ARR_EDGE = EDGE.concat([['ⓘ outline under its title (arranged)', '.arc-under .info-btn', 'borderTopColor']]);
+      const arrFails = [];
+      let n = 0, aworst = { r: 99 };
+      for (const [paper, ring] of PAPERS.map(p => [p, 'default']).concat(RINGS.slice(1).map(r => ['default', r]))) {
+        const at = 'signature, arranged/' + paper + (ring === 'default' ? '' : '/' + ring);
+        const pg = await open(asrv.url, { width: 390, reducedMotion: 'reduce', storage: Object.assign(seed('fixture', { skin: 'signature', paper, ring }),
+          { 'fixture:v3:issue-reviews': JSON.stringify({ 'fixture-hero-1980-1': { r: 4, t: 'A review to measure.' } }) }) });
+        await openAll(pg.page);
+        await pg.page.evaluate(() => { document.querySelector('#tab-reading').click(); document.querySelector('#tab-reviews').click(); });
+        await openSettings(pg.page);
+        const r = await pg.page.evaluate(measureLook, [PAGE_LIB.toString(), ARR_TEXT, ARR_EDGE]);
+        const flag = await pg.page.evaluate(() => document.documentElement.getAttribute('data-arrange'));
+        if (flag !== '1') arrFails.push(at + ': not under the map');
+        for (const [what, ratio, need] of r.out) {
+          n++;
+          if (need === 'missing' || ratio < need) arrFails.push(at + ': ' + what + ' ' + (need === 'missing' ? 'missing' : ratio.toFixed(2) + ' < ' + need));
+          if (need === 4.5 && ratio < aworst.r) aworst = { r: ratio, at: at + ' ' + what };
+        }
+        if (r.skin !== 'signature' || r.ring !== ring) arrFails.push(at + ': the page is in ' + r.skin + '/' + r.ring);
+        if (pg.errors.length) arrFails.push(at + ': errors ' + pg.errors.join(' | '));
+        await pg.close();
+      }
+      await asrv.close();
+      t.eq('under the map that moves every part (Template #6): the signature skin on ' + PAPERS.length + ' papers and ' + RINGS.length + ' ring settings, ' + ARR_TEXT.length +
+           ' text pairs at 4.5:1 and ' + ARR_EDGE.length + ' outlines at 3:1 where the map puts them (' + n + ' measured; worst text ' + aworst.r.toFixed(2) + ', ' + aworst.at + ')', arrFails, []);
+    }
 
     // ------------------------------------------------ era banners: 64 eras, every skin, split and one colour
     // Every text in the box (the first era complete, so its ✓ shows). Pull's are solid with white text
@@ -190,6 +227,28 @@ module.exports = async function (t) {
          { signature: 'light', paper: 'light', newsprint: 'light', pull: 'light', night: 'dark' });
     t.eq('…Pull\'s are solid, dark enough for white text, each strip darker than its tab, and all their text is white, the years at 85 % (John, 9 Oct)', solid, []);
     await bsrv.close();
+    {
+      // …and under the map that moves every part (Template #6): the signature skin's era boxes, each text where the map puts it
+      const { ALL } = require('../lib/arrange');
+      const abig = stress(64, 2, { signature: Object.assign({}, sig, { arrange: ALL }), rings: true }), asrv = await serve(abig.out);
+      const arrEra = [];
+      let n = 0;
+      for (const eraHues of ['split', 'mono']) for (const ring of RINGS) {
+        const pg = await open(asrv.url, { width: 390, reducedMotion: 'reduce', storage: Object.assign(seed('big', { skin: 'signature', eraHues, ring }), done) });
+        const r = await eraRead(pg);
+        const at = 'signature, arranged/' + eraHues + (ring === 'default' ? '' : '/' + ring);
+        const on = await pg.page.evaluate(() => [document.documentElement.getAttribute('data-arrange'), document.querySelectorAll('.era-head > .bside .bcount').length,
+                                                 document.querySelectorAll('.era-head > .bfoot .bname').length]);
+        if (on[0] !== '1' || on[1] !== 64 || on[2] !== 64) arrEra.push(at + ': not under the map (' + on.join(', ') + ')');
+        if (r.length !== 64) arrEra.push(at + ': ' + r.length + ' era banners');
+        r.forEach((e, i) => { if (e.min < 4.5) arrEra.push(at + ' era ' + i + ': ' + e.min.toFixed(2)); });
+        n += r.length;
+        await pg.close();
+      }
+      await asrv.close();
+      t.eq('…under the map that moves every part (Template #6), the signature skin\'s era boxes, 64 eras × split and one colour × ' + RINGS.length + ' ring settings (' + n +
+           '): every text in the box clears 4.5:1 where the map puts it (the figures in the side column, the name and years in the strip)', arrEra, []);
+    }
 
     // ------------------------------------------------ the pale-wash rule by scheme is narrowed, not weakened (T5, John, 8 Dec)
     // A light skin that paints its era boxes dark is still caught, through the same reading; the same boxes on a skin whose

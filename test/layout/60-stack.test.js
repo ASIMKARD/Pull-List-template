@@ -157,5 +157,100 @@ module.exports = async function (t) {
     t.ok('a row mid-swipe moves past its card\'s edge (28 px), but what pokes out is clipped', clip.moved > 20 && !clip.hitRow, JSON.stringify(clip));
     await pg.close();
     await srv.close();
+
+    // ------------------------------------------------ a signature skin's regions map (Template #6; the Master Chat, 10 Dec)
+    // What the pinned stack does when a map reorders the page's top (the tab bar above the header), the list's top (the
+    // pinned bar above the tools row) or the header. Every sticky offset is a stick, never a displacement or a gap (the v2
+    // lesson, CLAUDE.md): at the top every part sits where the flow puts it, touching the next; scrolling, the second of the
+    // page's top slides under the first and never leaves a gap; pinned, the tab bar is at the top, a rearranged header
+    // tucks its whole top line under it (the cover between whole parts), an unarranged one pins at 0 as the x frame's, and
+    // --stack-h is what stays on screen; jumps land below it.
+    const { ALL, buildWith } = require('../lib/arrange');
+    const ARR = [['the tab bar above the header', { chrome: { top: ['tabs', 'header'] } }],
+                 ['the pinned bar above the tools row', { chrome: { list: ['pins', 'tools'] } }],
+                 ['the header rearranged (its figures beside the title)', { header: { row: ['stats'], below: ['bar', 'strapline', 'badge'] } }],
+                 ['the tab bar above a rearranged header', { chrome: { top: ['tabs', 'header'] }, header: { row: ['stats'] } }],
+                 ['the map that moves every part', ALL]];
+    const arrSeed = Object.assign(seed({ banner: true }), { 'fixture:v3:progress': JSON.stringify({ marks: {}, bookmarks: ['fixture-hero-1980-1'] }) });
+    const arrGeo = () => {
+      const r = el => { const b = el.getBoundingClientRect(); return { top: b.top, bottom: b.bottom, pos: getComputedStyle(el).position }; };
+      const head = document.querySelector('#phead'), stack = document.querySelector('#stack'), row = document.querySelector('#phead > .hrow');
+      const top = [head, stack].sort((a, b) => a.compareDocumentPosition(b) & 4 ? -1 : 1);
+      const list = [document.querySelector('#fpanel'), document.querySelector('#pinbar')].sort((a, b) => a.compareDocumentPosition(b) & 4 ? -1 : 1);
+      return { y: scrollY, top: top.map(r), topIds: top.map(e => e.id), list: list.map(r), listIds: list.map(e => e.id), pane: r(document.querySelector('#pane-list')),
+               head: r(head), stack: r(stack), row: row ? r(row) : null, headpin: document.documentElement.getAttribute('data-headpin') === '1',
+               parts: row ? [row, ...document.querySelector('#phead > .hbelow').children, document.querySelector('#pprog')].filter(e => e.getBoundingClientRect().height)
+                 .map(e => [e.className || e.id, e.getBoundingClientRect().top, e.getBoundingClientRect().bottom]) : [],
+               h: parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--stack-h')), listOn: !document.querySelector('#pane-list').hidden };
+    };
+    const arrFails = [], arrJumps = [];
+    let arrViews = 0, tucked = 0;
+    for (const [name, map] of ARR) {
+      const ab = buildWith(map, 'arr-stack'), asrv = await serve(ab.out);
+      for (const [w, h] of [[390, 844], [320, 568]]) {
+        for (const tab of ['list', 'settings']) {
+          const pg = await open(asrv.url, { width: w, height: h, reducedMotion: 'reduce', storage: arrSeed });
+          if (tab === 'list') await openAll(pg.page); else await openSettings(pg.page);
+          const at = name + ', ' + tab + ' @' + w + '×' + h;
+          for (const d of [0, 10, 40, 120, 300, 700]) {
+            await pg.page.evaluate(y => window.scrollTo(0, y), d);
+            await pg.page.waitForTimeout(30);
+            const m = await pg.page.evaluate(arrGeo);
+            const [first, second] = m.top, here = at + ' at ' + Math.round(m.y);
+            arrViews++;
+            if (m.stack.pos !== 'sticky') arrFails.push(here + ': the stack is ' + m.stack.pos);
+            if (!['sticky', 'static'].includes(m.head.pos)) arrFails.push(here + ': the header is ' + m.head.pos + ' (a sticky offset would shift it)');
+            if (second.top > first.bottom + 0.5) arrFails.push(here + ': a gap of ' + (second.top - first.bottom).toFixed(1) + ' px between ' + m.topIds.join(' and '));
+            if (d === 0) {
+              if (Math.abs(first.top) >= 0.5 || Math.abs(second.top - first.bottom) >= 0.5) arrFails.push(here + ': ' + m.topIds.join(', ') + ' not where the flow puts them (' +
+                [first.top, first.bottom, second.top].map(v => v.toFixed(1)).join(', ') + ')');
+              if (m.listOn) {
+                const [a, b2] = m.list;
+                if (Math.abs(a.top - m.pane.top) >= 0.5 || Math.abs(b2.top - a.bottom) >= 0.5 || a.pos !== 'static' || b2.pos !== 'static')
+                  arrFails.push(here + ': ' + m.listIds.join(', ') + ' not where the flow puts them (' + [m.pane.top, a.top, a.bottom, b2.top].map(v => v.toFixed(1)).join(', ') + '; ' + a.pos + ', ' + b2.pos + ')');
+              }
+            }
+            if (d === 700) {
+              if (m.y < 600 || Math.abs(m.stack.top) >= 1) arrFails.push(here + ': the tab bar is at ' + m.stack.top.toFixed(1) + ', not pinned');
+              const pinned = m.headpin && m.head.pos === 'sticky';
+              if (pinned && m.row) {
+                tucked++;
+                const cut = m.parts.filter(([, pt, pb]) => pt < m.stack.bottom - 1 && pb > m.stack.bottom + 1);
+                if (cut.length) arrFails.push(here + ': the tab bar\'s foot cuts through ' + cut.map(c => c[0]).join(', ') + ' (a part half hidden)');
+                if (m.row.bottom > m.stack.bottom + 1) arrFails.push(here + ': the header\'s top line shows under the tab bar');
+                if (m.head.top > 0.5) arrFails.push(here + ': the header pins ' + m.head.top.toFixed(1) + ' px down (a displacement)');
+              } else if (pinned && Math.abs(m.head.top) >= 1) arrFails.push(here + ': the header pins at ' + m.head.top.toFixed(1) + ', not 0 (the x frame)');
+              const want = Math.max(m.stack.bottom, pinned ? m.head.bottom : 0);
+              if (Math.abs(m.h - want) > 0.5) arrFails.push(here + ': --stack-h ' + m.h + ' but ' + want.toFixed(1) + ' stays on screen');
+            }
+          }
+          if (tab === 'list' && w === 390) {
+            const land = await pg.page.evaluate(async () => {
+              const out = [], pinnedBottom = () => Math.max(document.querySelector('#stack').getBoundingClientRect().bottom,
+                getComputedStyle(document.querySelector('#phead')).position === 'sticky' ? document.querySelector('#phead').getBoundingClientRect().bottom : 0);
+              document.querySelector('[data-act="collapse-all"]').click();
+              for (const e of [...document.querySelectorAll('.era')].slice(1).map(x => +x.dataset.e)) {
+                window.scrollTo(0, 0);
+                const id = window.TRACKER_DATA.ids[window.TRACKER_DATA.issueEra.indexOf(e)];
+                window.PullList.jumpToIssue(id);
+                await new Promise(r => setTimeout(r, 30));
+                const row = document.querySelector('.row[data-id="' + CSS.escape(id) + '"]');
+                if (row) out.push(Math.round(row.getBoundingClientRect().top - pinnedBottom()));
+              }
+              return out;
+            });
+            if (land.length < 3 || land.some(g => g < 0)) arrJumps.push(name + ': ' + JSON.stringify(land));
+          }
+          if (pg.errors.length) arrFails.push(at + ': errors ' + pg.errors.join(' | '));
+          await pg.close();
+        }
+      }
+      await asrv.close();
+    }
+    t.eq('under a skin\'s map (Template #6), ' + ARR.length + ' arrangements × 2 phones × Checklist and Settings, scrolled 0 to 700 px (' + arrViews + ' views): ' +
+         'every part where the flow puts it at the top, no gap between the header and the tab bar while scrolling, the tab bar pinned, a rearranged header ' +
+         'tucking its whole top line under it, and no part of it cut by the tab bar\'s foot (' + tucked + ' views), an unarranged one at 0, and --stack-h what stays on screen', arrFails, []);
+    t.ok('…the tuck was measured: a pinned, rearranged header in every arrangement that rearranges it, on the tall phone at least', tucked >= 3 * 2, String(tucked));
+    t.eq('…and jumping to a row lands it below what is pinned, never under it, in every arrangement', arrJumps, []);
   } finally { await closeBrowser(); }
 };

@@ -343,6 +343,144 @@
       "paper": {
        "type": "boolean",
        "description": "false switches the Paper row off while this skin is active: its look owns the page colour (T10; John, 10 Dec: \"Ring colour replaces paper for emerald skin only\"). The saved paper is kept, and returns in the other skins. Only a signature skin may do this; the shared skins never hide a control."
+      },
+      "arrange": {
+       "type": "object",
+       "additionalProperties": false,
+       "description": "A regions map (Template #6; John, 10 Dec): the parts this skin moves and the slot each goes to, in order. Every part not named stays in its home slot, where the x frame draws it. The app moves whole parts into slots the template owns; no control is created, removed or hidden. Only on the x frame. The build refuses an unknown area, slot or part, and a part placed twice.",
+       "properties": {
+        "chrome": {
+         "type": "object",
+         "additionalProperties": false,
+         "description": "The page's top (the header and the tab bar) and the list's top (the tools row and the pinned bar). Each part reorders within its own slot only.",
+         "properties": {
+          "top": {
+           "type": "array",
+           "items": {
+            "enum": [
+             "header",
+             "tabs"
+            ]
+           },
+           "uniqueItems": true
+          },
+          "list": {
+           "type": "array",
+           "items": {
+            "enum": [
+             "tools",
+             "pins"
+            ]
+           },
+           "uniqueItems": true
+          }
+         }
+        },
+        "header": {
+         "type": "object",
+         "additionalProperties": false,
+         "description": "Inside the header: row is on the title's line, at its right; below is stacked under it (home).",
+         "properties": {
+          "below": {
+           "type": "array",
+           "items": {
+            "enum": [
+             "badge",
+             "strapline",
+             "bar",
+             "stats"
+            ]
+           },
+           "uniqueItems": true
+          },
+          "row": {
+           "type": "array",
+           "items": {
+            "enum": [
+             "badge",
+             "strapline",
+             "bar",
+             "stats"
+            ]
+           },
+           "uniqueItems": true
+          }
+         }
+        },
+        "eraBox": {
+         "type": "object",
+         "additionalProperties": false,
+         "description": "An era box: top is the name line (home of name and years), foot the strip (home of count, bar and left), side a column at the right.",
+         "properties": {
+          "top": {
+           "type": "array",
+           "items": {
+            "enum": [
+             "name",
+             "years",
+             "count",
+             "bar",
+             "left"
+            ]
+           },
+           "uniqueItems": true
+          },
+          "foot": {
+           "type": "array",
+           "items": {
+            "enum": [
+             "name",
+             "years",
+             "count",
+             "bar",
+             "left"
+            ]
+           },
+           "uniqueItems": true
+          },
+          "side": {
+           "type": "array",
+           "items": {
+            "enum": [
+             "name",
+             "years",
+             "count",
+             "bar",
+             "left"
+            ]
+           },
+           "uniqueItems": true
+          }
+         }
+        },
+        "arcCard": {
+         "type": "object",
+         "additionalProperties": false,
+         "description": "An arc card: head is the title line (home), under is under the title.",
+         "properties": {
+          "head": {
+           "type": "array",
+           "items": {
+            "enum": [
+             "frac",
+             "info"
+            ]
+           },
+           "uniqueItems": true
+          },
+          "under": {
+           "type": "array",
+           "items": {
+            "enum": [
+             "frac",
+             "info"
+            ]
+           },
+           "uniqueItems": true
+          }
+         }
+        }
+       }
       }
      }
     },
