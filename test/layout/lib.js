@@ -190,4 +190,44 @@ async function poll(page, fn, arg, ms) {
   }
 }
 
-module.exports = { browser, closeBrowser, serve, open, openAll, openSettings, rulesFor, reachability, eachTab, poll };
+/* In-page helpers (40-look, 42-rings), run in the page as eval('(' + PAGE_LIB + ')')(): any CSS colour to sRGB through a canvas, the effective
+   background behind an element, and the WCAG contrast ratio. */
+const PAGE_LIB = () => {
+  const cv = document.createElement('canvas'); cv.width = cv.height = 1;
+  const cx = cv.getContext('2d', { willReadFrequently: true });
+  window.__rgb = c => { cx.clearRect(0, 0, 1, 1); cx.fillStyle = '#000'; cx.fillStyle = c; cx.fillRect(0, 0, 1, 1); return [...cx.getImageData(0, 0, 1, 1).data]; };
+  /* the colour behind an element: translucent backgrounds (a type badge's tint) painted, bottom up, over what is
+     under them, the way the page paints them (reading a translucent colour back first would lose its precision) */
+  window.__bg = el => {
+    const layers = [];
+    for (let e = el; e; e = e.parentElement) {
+      const css = getComputedStyle(e).backgroundColor, c = window.__rgb(css);
+      if (c[3] === 0) continue;
+      layers.push(css);
+      if (c[3] === 255) break;
+    }
+    if (!layers.length || window.__rgb(layers[layers.length - 1])[3] !== 255) layers.push('#ffffff');
+    cx.clearRect(0, 0, 1, 1);
+    for (let k = layers.length - 1; k >= 0; k--) { cx.fillStyle = '#000'; cx.fillStyle = layers[k]; cx.fillRect(0, 0, 1, 1); }
+    return [...cx.getImageData(0, 0, 1, 1).data];
+  };
+  const lum = c => { const f = v => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }; return 0.2126 * f(c[0]) + 0.7152 * f(c[1]) + 0.0722 * f(c[2]); };
+  window.__lum = lum;
+  window.__ratio = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+  /* the text colour as it lands on bg: its alpha blended in (Pull's years are white at 85 %) */
+  window.__text = (el, bg) => { const c = window.__rgb(getComputedStyle(el).color), a = c[3] / 255; return [0, 1, 2].map(i => Math.round(a * c[i] + (1 - a) * bg[i])); };
+  /* what is painted behind an era text: an opaque background colour, or a solid last background layer (Pull's
+     folder tab paints its colour as linear-gradient(C, C) under the cut). Returns [rgba, the colour as written]. */
+  const SOLID_LAYER = /linear-gradient\(((?:oklch|rgba?|hsla?|color)\([^()]*\)), \1\)$/;
+  window.__eraBg = el => {
+    for (let e = el; e; e = e.parentElement) {
+      const cs = getComputedStyle(e), c = window.__rgb(cs.backgroundColor);
+      if (c[3] > 0) return [c, cs.backgroundColor];
+      const m = SOLID_LAYER.exec(cs.backgroundImage);
+      if (m && window.__rgb(m[1])[3] > 0) return [window.__rgb(m[1]), m[1]];
+    }
+    return [[255, 255, 255, 255], 'white'];
+  };
+};
+
+module.exports = { browser, closeBrowser, serve, open, openAll, openSettings, rulesFor, reachability, eachTab, poll, PAGE_LIB };

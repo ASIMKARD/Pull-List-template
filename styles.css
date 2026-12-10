@@ -41,6 +41,10 @@
   /* accent and states */
   --accent-h: 215; --accent-s: 54%; --l-accent: 40%; --l-accent-ink: 100%; --l-wash: 93%; --l-bar-mark: 40%;
   --l-good: 32%; --l-danger: 40%; --l-shadow: 10%;
+  /* the ring colour (T5, John, 8 Dec): the accent's hue and saturation, the skin's own until a reader picks a ring (the paper
+     swatches' pattern). The ring setting owns these four: a skin or a signature reads them, never sets them. The two
+     offsets move the accent's and the tab underline's lightness only where a ring needs it to keep its contrast. */
+  --hue: var(--accent-h); --sat: var(--accent-s); --ring-dl: 0%; --ring-dlm: 0%;
   /* per-role hue and saturation (session 5, for Pull). Each follows the
      paper or the ink unless a skin says otherwise, so the other skins and the
      paper swatches are unchanged */
@@ -55,7 +59,7 @@
   --soft-edge-h: var(--ink-h); --soft-edge-s: calc(var(--ink-s) * .5); --l-soft-edge: var(--l-edge);   /* an outline on a card (x frame): a control outline unless a skin says otherwise */
   --type-h0: 230; --type-step: 137.508; --type-tint-a: .1333;   /* arc types (x frame): hue by type, the badge's tint at 0x22 as the reference */
   --quiet-h: var(--soft-h); --quiet-s: var(--soft-s); --l-quiet: var(--l-soft);       /* a row's quiet controls (x frame: ☆, ✎, look up): the soft ink unless a skin says otherwise */
-  --gold-h: var(--accent-h); --gold-s: var(--accent-s); --l-gold: var(--l-accent);   /* the core star and a bookmark that is on (x frame): the accent unless a skin says otherwise */
+  --gold-h: var(--hue); --gold-s: var(--sat); --l-gold: calc(var(--l-accent) + var(--ring-dl));   /* the core star and a bookmark that is on (x frame): the accent unless a skin says otherwise */
   --offline-a: .64;      /* the x frame's offline line: the reference tracker's 60 % made to pass in every skin × paper, which needs 63.1 %;
                             64 % keeps a step in hand (John, 28 Oct; 40-look) */
   /* era ramp (OKLCH, so one lightness reads the same at every hue): pale
@@ -88,14 +92,14 @@
   --bar: hsl(var(--bar-h) var(--bar-s) var(--l-bar));                       /* the tab bar */
   --bar-ink: hsl(var(--ink-h) var(--ink-s) var(--l-bar-ink));
   --bar-soft: hsl(var(--bar-soft-h) var(--bar-soft-s) var(--l-bar-soft));
-  --bar-mark: hsl(var(--accent-h) var(--accent-s) var(--l-bar-mark));
+  --bar-mark: hsl(var(--hue) var(--sat) calc(var(--l-bar-mark) + var(--ring-dlm)));
   --ink: hsl(var(--ink-h) var(--ink-s) var(--l-ink));
   --ink-soft: hsl(var(--soft-h) var(--soft-s) var(--l-soft));
   --field: hsl(var(--field-h) var(--field-s) var(--l-field));
   --inset: hsl(var(--inset-h) var(--inset-s) var(--l-inset) / var(--inset-a));
-  --accent: hsl(var(--accent-h) var(--accent-s) var(--l-accent));
-  --accent-ink: hsl(var(--accent-h) var(--accent-s) var(--l-accent-ink));
-  --accent-wash: hsl(var(--accent-h) var(--accent-s) var(--l-wash));
+  --accent: hsl(var(--hue) var(--sat) calc(var(--l-accent) + var(--ring-dl)));
+  --accent-ink: hsl(var(--hue) var(--sat) var(--l-accent-ink));
+  --accent-wash: hsl(var(--hue) var(--sat) var(--l-wash));
   --good: hsl(145 46% var(--l-good));
   --danger: hsl(6 59% var(--l-danger));
   --shadow: hsl(var(--ink-h) var(--ink-s) var(--l-shadow) / .2);
@@ -150,7 +154,7 @@
   --era-frame: 0px; --era-frame-r: 0px; --era-body-pad: 0;               /* an open era's body */
   --stack-h: 0px;        /* the sticky stack's height, measured at runtime (F-58) */
   --motion: 1;           /* every transition's duration is multiplied by this; reduced motion sets 0 */
-  --skin-ok: 5;          /* the skin beacon (F-57): app.js warns when the stylesheet it loaded is older */
+  --skin-ok: 6;          /* the skin beacon (F-57): app.js warns when the stylesheet it loaded is older */
 }
 
 /* ---- skins (V-5): token sets only. A skin never moves or hides a control,
@@ -239,6 +243,30 @@
 :root[data-paper="mint"], .swatch[data-v="mint"] { --paper-h: 150; --paper-s: 28%; }
 :root[data-paper="sky"], .swatch[data-v="sky"] { --paper-h: 205; --paper-s: 42%; }
 :root[data-paper="lilac"], .swatch[data-v="lilac"] { --paper-h: 268; --paper-s: 32%; }
+/* ---- ring colours (T5, John, 8 Dec): seven, in spectrum order, offered when the data asks for them (franchise.rings).
+   "Skin default" has no block. The same declaration colours the option's own dot, as the paper swatches do. ---- */
+.ring-opt[data-v="default"] { --hue: var(--accent-h); --sat: var(--accent-s); }
+:root[data-ring="red"], .ring-opt[data-v="red"] { --hue: 2; --sat: 72%; }
+:root[data-ring="orange"], .ring-opt[data-v="orange"] { --hue: 24; --sat: 88%; }
+:root[data-ring="yellow"], .ring-opt[data-v="yellow"] { --hue: 46; --sat: 92%; }
+:root[data-ring="green"], .ring-opt[data-v="green"] { --hue: 148; --sat: 64%; }
+:root[data-ring="blue"], .ring-opt[data-v="blue"] { --hue: 212; --sat: 68%; }
+:root[data-ring="indigo"], .ring-opt[data-v="indigo"] { --hue: 238; --sat: 52%; }
+:root[data-ring="violet"], .ring-opt[data-v="violet"] { --hue: 276; --sat: 50%; }
+/* where a ring needs it, a skin's accent (--ring-dl) and tab underline (--ring-dlm) move in lightness, as far as every paper
+   needs them to keep each text at 4.5:1 and each outline at 3:1; each was measured (test/layout/40-look's ring axis) */
+:root[data-skin="paper"][data-ring="orange"] { --ring-dl: -3%; }
+:root[data-skin="paper"][data-ring="yellow"] { --ring-dl: -13%; --ring-dlm: -6%; }
+:root[data-skin="paper"][data-ring="green"] { --ring-dl: -11%; --ring-dlm: -3%; }
+:root[data-skin="newsprint"][data-ring="orange"] { --ring-dl: -2%; }
+:root[data-skin="newsprint"][data-ring="yellow"] { --ring-dl: -11%; }
+:root[data-skin="newsprint"][data-ring="green"] { --ring-dl: -9%; }
+:root[data-skin="pull"][data-ring="red"] { --ring-dlm: 1%; }
+:root[data-skin="pull"][data-ring="indigo"] { --ring-dlm: 12%; }
+:root[data-skin="pull"][data-ring="violet"] { --ring-dlm: 6%; }
+:root[data-skin="night"][data-ring="red"] { --ring-dl: 4%; }
+:root[data-skin="night"][data-ring="indigo"] { --ring-dl: 9%; }
+:root[data-skin="night"][data-ring="violet"] { --ring-dl: 5%; }
 /* ---- the other Look settings: tokens only, like the skins ---- */
 :root[data-eras="mono"] { --era-h0: var(--era-mono-h); --era-step: 0; --era-split: 0; }
 :root[data-text="s"] { --scale: .9; }
@@ -637,6 +665,11 @@ progress.bar::-moz-progress-bar { background: var(--accent); border-radius: 3px;
   background: hsl(var(--paper-h) var(--paper-s) var(--l-paper));
 }
 .swatch[aria-pressed="true"] { outline: 3px solid var(--accent); outline-offset: 2px; }
+/* the ring colours (T5): each option a dot in its ring's colour and its name; the row wraps, never scrolls */
+.rings { display: flex; flex-wrap: wrap; gap: 6px; }
+.ring-opt { margin: 0; min-height: var(--b-min); }
+.ring-dot { flex: none; width: 12px; height: 12px; border-radius: 50%; border: 1px solid var(--edge);
+  background: hsl(var(--hue) var(--sat) calc(var(--l-accent) + var(--ring-dl))); }
 /* the x frame's Settings (session 8, step 6b), as the reference's, in the collapsible sections (John, 24 Oct): each
    section a band with a rule under it and a mono heading; rows 9 px apart with the label and its control at either
    end; on/off as switches, off in the line colour exactly (F); the segmented control one joined pill whose segments

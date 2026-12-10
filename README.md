@@ -23,7 +23,8 @@ one build step, an offline web app, a generated workbook, and two test suites
    - `franchise`: `key` (unique across every tracker you host: it namespaces
      saved progress, the QR prefix and the cache name), `wordmark`, `title`,
      `strapline`, `span`, `theme`, and optionally `background`, `accent` (Pull's "One
-     colour"), `searchUrl`, `icons`, `skins` / `skin`, `signature`, `storage`, `versionStart`.
+     colour"), `searchUrl`, `icons`, `skins` / `skin`, `signature`, `rings` (the Ring colour
+     row, `BUILD-NOTES.md`, "Ring colours"), `storage`, `versionStart`.
    - `eras` with ranks from 5000, spaced 10; `periods` (optional bands);
      `strands`, `types`, `tiers`, `media`; `arcs`.
    - Rows inline (`rows`) or one file per era (`sources`, schema

@@ -70,6 +70,7 @@ const ROWS = [
   { cap: 'place', tab: 'settings', what: 'help copy on placements (T6)', has: d => any(d, '#settings .placed-help') },
   { cap: 'legacy', tab: 'settings', what: 'Import from previous version', has: d => any(d, '[data-act="import-legacy"]') },
   { cap: 'skins', tab: 'settings', what: 'skin control (more than one skin offered)', has: d => any(d, '[data-act="look"][data-k="skin"]') },
+  { cap: 'rings', tab: 'settings', what: 'Ring colour row (T5: the data offers the rings)', has: d => any(d, '[data-act="look"][data-k="ring"]') },
   { cap: 'eras', tab: 'settings', what: 'era colours setting', has: d => any(d, '[data-act="look"][data-k="eraHues"]') }
 ];
 /* Shown by the data itself rather than a capability: no flag to force. */

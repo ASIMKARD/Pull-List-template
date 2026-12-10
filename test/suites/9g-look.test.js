@@ -8,7 +8,7 @@ const fs = require('fs');
 const path = require('path');
 const { ROOT, FIX, build, boot, wait, basic, loadData, copyFixture, readJSON, writeJSON, openSettings, openCards } = require('../lib/helpers');
 
-const ATTRS = ['data-skin', 'data-paper', 'data-eras', 'data-text', 'data-density', 'data-tap', 'data-marks', 'data-dys'];
+const ATTRS = ['data-skin', 'data-paper', 'data-eras', 'data-text', 'data-density', 'data-tap', 'data-marks', 'data-dys', 'data-ring'];
 
 module.exports = async function (t) {
   const b = basic(), D = loadData(b.out), ns = D.franchise.key + ':v3:';
@@ -24,8 +24,8 @@ module.exports = async function (t) {
     .map(el => el.tagName + '.' + el.className + '#' + el.id + (el.hidden ? '[hidden]' : '') + (el.hasAttribute('inert') ? '[inert]' : '')).join('|');
 
   // ------------------------------------------------ first visit
-  t.eq('first visit: the tracker\'s signature skin, the skin\'s own paper, split era colours, medium text, normal density, standard buttons, box marks, no dyslexia font',
-       attrs(), ['signature', 'default', 'split', 'm', 'normal', 'standard', 'box', '0']);
+  t.eq('first visit: the tracker\'s signature skin, the skin\'s own paper, split era colours, medium text, normal density, standard buttons, box marks, no dyslexia font, the skin\'s own ring colour (T5)',
+       attrs(), ['signature', 'default', 'split', 'm', 'normal', 'standard', 'box', '0', 'default']);
   t.eq('the browser chrome falls back to the franchise colour when no paper is computed (jsdom)', $('meta[name="theme-color"]').content, D.franchise.theme);
   openSettings(app, ['look']);
   t.eq('the skin control offers the signature skin first, by its own name, then one option per configured skin, in order (T-97)',
@@ -54,7 +54,7 @@ module.exports = async function (t) {
   const wrong = [];
   for (const [k, v] of opts) {
     look(k, v);
-    const attr = { skin: 'data-skin', paper: 'data-paper', eraHues: 'data-eras', textSize: 'data-text', density: 'data-density', tap: 'data-tap', marks: 'data-marks' }[k];
+    const attr = { skin: 'data-skin', paper: 'data-paper', ring: 'data-ring', eraHues: 'data-eras', textSize: 'data-text', density: 'data-density', tap: 'data-tap', marks: 'data-marks' }[k];
     if (d.documentElement.getAttribute(attr) !== v) wrong.push(k + '=' + v + ' → ' + d.documentElement.getAttribute(attr));
     if (k !== 'marks' && skeleton() !== before) wrong.push(k + '=' + v + ' changed the page');
   }
@@ -62,7 +62,7 @@ module.exports = async function (t) {
   t.ok('the pressed option follows the setting', $('[data-act="look"][data-k="paper"][data-v="lilac"]').getAttribute('aria-pressed') === 'true' &&
        $('[data-act="look"][data-k="marks"][data-v="tick"]').getAttribute('aria-pressed') === 'true');
   t.eq('the summary lists what differs from the defaults', $('.sset[data-k="look"] .sec-sum').textContent,
-       'Night skin · Lilac paper · one era colour · large text · roomy · large buttons · tick and cross marks');
+       'Night skin · Lilac paper · Heather ring · one era colour · large text · roomy · large buttons · tick and cross marks');
   $('[data-act="pref"][data-k="dys"]').click();
   t.eq('the dyslexia-friendly font is a root attribute too', d.documentElement.getAttribute('data-dys'), '1');
   t.ok('…and joins the summary', /dyslexia-friendly font$/.test($('.sset[data-k="look"] .sec-sum').textContent));
@@ -100,8 +100,8 @@ module.exports = async function (t) {
   // ------------------------------------------------ the one store, and the next visit
   await wait(450);
   const st = JSON.parse(app.window.localStorage.getItem(ns + 'settings'));
-  t.eq('the Look lives in the one settings store (after the debounce)', [st.skin, st.paper, st.eraHues, st.textSize, st.density, st.tap, st.marks, st.dys],
-       ['night', 'lilac', 'mono', 'l', 'roomy', 'large', 'tick', true]);
+  t.eq('the Look lives in the one settings store (after the debounce)', [st.skin, st.paper, st.eraHues, st.textSize, st.density, st.tap, st.marks, st.dys, st.ring],
+       ['night', 'lilac', 'mono', 'l', 'roomy', 'large', 'tick', true, 'violet']);
   const keep = {};
   for (const k of Object.keys(app.window.localStorage)) keep[k] = app.window.localStorage.getItem(k);
   t.eq('no runtime errors (Look)', app.errors, []);
@@ -109,12 +109,12 @@ module.exports = async function (t) {
   app = boot(b.out, { storage: keep });
   d = app.document;
   await wait(20);
-  t.eq('the next visit opens in the same Look', attrs(), ['night', 'lilac', 'mono', 'l', 'roomy', 'large', 'tick', '1']);
+  t.eq('the next visit opens in the same Look', attrs(), ['night', 'lilac', 'mono', 'l', 'roomy', 'large', 'tick', '1', 'violet']);
   app.window.close();
-  app = boot(b.out, { storage: { [ns + 'settings']: JSON.stringify({ v: 3, migrated: { format: 'v2' }, skin: 'midnight', paper: 'neon', textSize: 'xl', marks: 'stars', tap: 9, dys: 'yes' }) } });
+  app = boot(b.out, { storage: { [ns + 'settings']: JSON.stringify({ v: 3, migrated: { format: 'v2' }, skin: 'midnight', paper: 'neon', textSize: 'xl', marks: 'stars', tap: 9, dys: 'yes', ring: 'chartreuse' }) } });
   d = app.document;
   await wait(20);
-  t.eq('values the template doesn\'t know fall back to the defaults', attrs(), ['signature', 'default', 'split', 'm', 'normal', 'standard', 'box', '0']);
+  t.eq('values the template doesn\'t know fall back to the defaults', attrs(), ['signature', 'default', 'split', 'm', 'normal', 'standard', 'box', '0', 'default']);
   app.window.close();
 
   // ------------------------------------------------ skins come from the data (T-104, T-97)

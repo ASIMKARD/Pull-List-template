@@ -6,6 +6,7 @@
    - contrast on every paper swatch: each text pair this data puts on screen at
      4.5:1, control outlines at 3:1 (a glyph mark with no outline: its glyph);
    - its era banners, split and one colour: every text on the banner at 4.5:1;
+   - both of those under every ring setting too, when the data offers the rings (T5);
    - reachability: every control on every tab, at 390 and 320 px and with the
      largest text and buttons (V-5). */
 'use strict';
@@ -15,6 +16,10 @@ const { serve, open, openAll, openSettings, reachability, closeBrowser } = requi
 const RF = ROOT_DATASET.franchise, KEY = RF.key;
 const SKINS = (RF.signature ? ['signature'] : []).concat(RF.skins || ['paper', 'newsprint', 'pull', 'night']);
 const PAPERS = ['default', 'warm', 'grey', 'rose', 'mint', 'sky', 'lilac'];
+/* the ring colours, when this data offers them (T5): "Skin default" and the seven; else the skin's own colours alone */
+const RINGS = RF.rings ? ['default', 'red', 'orange', 'yellow', 'green', 'blue', 'indigo', 'violet'] : [null];
+const withRing = (s, ring) => ring ? Object.assign({ ring }, s) : s;
+const where = (a, b, ring) => a + '/' + b + (ring && ring !== 'default' ? '/' + ring : '');
 const LARGEST = { textSize: 'l', tap: 'large', density: 'roomy', dys: true };
 const seed = s => ({ [KEY + ':v3:settings']: JSON.stringify(Object.assign({ v: 3, migrated: { format: 'v2' } }, s)) });
 
@@ -66,8 +71,9 @@ module.exports = async function (t) {
     const fails = [], measured = new Set();
     let worst = { r: 99 };
     for (const skin of SKINS) {
-      for (const paper of PAPERS) {
-        const pg = await open(srv.url, { width: 390, reducedMotion: 'reduce', storage: seed({ skin, paper }) });
+      for (const paper of PAPERS) for (const ring of RINGS) {
+        const at = where(skin, paper, ring);
+        const pg = await open(srv.url, { width: 390, reducedMotion: 'reduce', storage: seed(withRing({ skin, paper }, ring)) });
         await openAll(pg.page);
         await openSettings(pg.page);
         await pg.page.click('#tab-list');
@@ -91,19 +97,20 @@ module.exports = async function (t) {
             const glyph = g.content && g.content !== 'none' && g.content !== 'normal' && /"[^"]*\S[^"]*"/.test(g.content);
             out.push([what, noLine && glyph ? window.__ratio(window.__rgb(g.color), window.__bg(el)) : window.__ratio(window.__rgb(cs[prop]), window.__bg(el.parentElement)), 3]);
           }
-          return { out, skin: document.documentElement.getAttribute('data-skin') };
+          return { out, skin: document.documentElement.getAttribute('data-skin'), ring: document.documentElement.getAttribute('data-ring') };
         }, [PAGE_LIB.toString(), TEXT, EDGE]);
         for (const [what, ratio, need] of r.out) {
           measured.add(what);
-          if (ratio < need) fails.push(skin + '/' + paper + ': ' + what + ' ' + ratio.toFixed(2) + ' < ' + need);
-          if (need === 4.5 && ratio < worst.r) worst = { r: ratio, at: skin + '/' + paper + ' ' + what };
+          if (ratio < need) fails.push(at + ': ' + what + ' ' + ratio.toFixed(2) + ' < ' + need);
+          if (need === 4.5 && ratio < worst.r) worst = { r: ratio, at: at + ' ' + what };
         }
-        if (r.skin !== skin) fails.push(skin + '/' + paper + ': the page is in ' + r.skin);
-        if (pg.errors.length) fails.push(skin + '/' + paper + ': errors ' + pg.errors.join(' | '));
+        if (r.skin !== skin) fails.push(at + ': the page is in ' + r.skin);
+        if (ring && r.ring !== ring) fails.push(at + ': the ring is ' + r.ring);
+        if (pg.errors.length) fails.push(at + ': errors ' + pg.errors.join(' | '));
         await pg.close();
       }
     }
-    t.eq(name + ': contrast in ' + SKINS.join(', ') + ' × ' + PAPERS.length + ' papers, ' + measured.size + ' pairs this data shows (worst text ' +
+    t.eq(name + ': contrast in ' + SKINS.join(', ') + ' × ' + PAPERS.length + ' papers' + (RF.rings ? ' × ' + RINGS.length + ' ring settings (T5)' : '') + ', ' + measured.size + ' pairs this data shows (worst text ' +
          worst.r.toFixed(2) + ', ' + worst.at + ')', fails, []);
     t.ok('…which measures most of them: at least 18 of the ' + (TEXT.length + EDGE.length) + ' pairs, every outline among them',
          measured.size >= 18 && EDGE.every(([w]) => measured.has(w)), [...measured].join(', '));
@@ -112,8 +119,9 @@ module.exports = async function (t) {
     const eraFails = [], RD = loadData(ROOT);
     let banners = 0, flaggedSeen = 0;
     for (const skin of SKINS) {
-      for (const eraHues of ['split', 'mono']) {
-        const pg = await open(srv.url, { width: 390, reducedMotion: 'reduce', storage: seed({ skin, eraHues }) });
+      for (const eraHues of ['split', 'mono']) for (const ring of RINGS) {
+        const at = where(skin, eraHues, ring);
+        const pg = await open(srv.url, { width: 390, reducedMotion: 'reduce', storage: seed(withRing({ skin, eraHues }, ring)) });
         const r = await pg.page.evaluate(lib => {
           eval('(' + lib + ')')();
           return [...document.querySelectorAll('.era-head')].map(h => {
@@ -125,14 +133,14 @@ module.exports = async function (t) {
         r.forEach((parts, i) => parts.forEach(([cls, ratio, onStrip]) => {
           /* a tracker colour under 4.5:1 is drawn as given in Pull (John, 12 Oct): it must measure exactly what the build reported */
           const c = RD.eras[i].colour, want = c && (onStrip ? c.stripWhite : cls === 'byears' ? c.years : c.white);
-          if (skin === 'pull' && eraHues === 'split' && c && want < 4.5) { if (Math.abs(ratio - want) > 0.01) eraFails.push(skin + ' era ' + i + ' .' + cls + ': ' + ratio.toFixed(3) + ', the build reported ' + want); flaggedSeen++; }
-          else if (ratio < 4.5) eraFails.push(skin + '/' + eraHues + ' era ' + i + ' .' + cls + ': ' + ratio.toFixed(2));
+          if (skin === 'pull' && eraHues === 'split' && c && want < 4.5) { if (Math.abs(ratio - want) > 0.01) eraFails.push(at + ' era ' + i + ' .' + cls + ': ' + ratio.toFixed(3) + ', the build reported ' + want); flaggedSeen++; }
+          else if (ratio < 4.5) eraFails.push(at + ' era ' + i + ' .' + cls + ': ' + ratio.toFixed(2));
         }));
         await pg.close();
       }
     }
-    t.eq(name + ': every text on its ' + ROOT_DATASET.eras.length + ' era banners clears 4.5:1 in every skin, split and one colour (' + banners + ' banners)', eraFails, []);
-    t.ok('…every era measured in every case', banners === ROOT_DATASET.eras.length * SKINS.length * 2, String(banners));
+    t.eq(name + ': every text on its ' + ROOT_DATASET.eras.length + ' era banners clears 4.5:1 in every skin, split and one colour' + (RF.rings ? ', every ring setting' : '') + ' (' + banners + ' banners)', eraFails, []);
+    t.ok('…every era measured in every case', banners === ROOT_DATASET.eras.length * SKINS.length * 2 * RINGS.length, String(banners));
     const flaggedEras = RD.eras.filter(e => e.colour && Math.min(e.colour.white, e.colour.years, e.colour.stripWhite) < 4.5).map(e => e.id);
     t.ok('…a tracker colour under 4.5:1 (' + (flaggedEras.join(', ') || 'none here') + ') is the only exception, in Pull, and measures what the build reported',
          flaggedEras.length === 0 || (SKINS.includes('pull') && flaggedSeen > 0), String(flaggedSeen));

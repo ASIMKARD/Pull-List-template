@@ -67,6 +67,11 @@ hand-edit what the build writes. Commit and push only when every run is clean.
   build warns when white text on it is under 4.5:1 and never changes it. Without
   one, Pull uses its default palette (the X-Men tracker's eleven, era i taking
   colour i mod 11, each nudged darker only as far as it must to pass).
+- **Ring colours (T5) are offered by the data** (`franchise.rings`: `true`, or the
+  tracker's own seven labels). "Skin default" changes nothing, and a save without a
+  ring opens on it. The ring owns `--hue`, `--sat`, `--ring-dl` and `--ring-dlm`: a
+  signature reads them to follow the ring, never sets them (`BUILD-NOTES.md`,
+  "Ring colours").
 - **Measure anything visual in real Chromium** (`test/layout/`). jsdom has no
   layout engine. Contrast is measured, never eyeballed.
 - **Wait out the 400 ms save debounce** before reading storage in a test; seed
