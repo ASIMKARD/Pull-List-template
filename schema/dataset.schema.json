@@ -339,6 +339,10 @@
       "stylesheet": {
        "type": "string",
        "description": "A look-only stylesheet, relative to dataset.json. Every selector starts with :root[data-skin=\"signature\"]; only colours from tokens, background images, borders, radii, shadows and font settings."
+      },
+      "paper": {
+       "type": "boolean",
+       "description": "false switches the Paper row off while this skin is active: its look owns the page colour (T10; John, 10 Dec: \"Ring colour replaces paper for emerald skin only\"). The saved paper is kept, and returns in the other skins. Only a signature skin may do this; the shared skins never hide a control."
       }
      }
     },

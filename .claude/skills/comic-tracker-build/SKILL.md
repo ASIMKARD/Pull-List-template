@@ -59,6 +59,10 @@ hand-edit what the build writes. Commit and push only when every run is clean.
   `test/suites/80-guards.test.js` refuse the rest. The one exception is Pull's
   folder-tab era boxes and edge-to-edge tab bar (John, 9 Oct). Only Pull's
   block sets the tokens named in `PULL_ONLY` (`tools/build.py`).
+- **Skins never hide a control, but one may switch Paper off (T10; John, 10 Dec).**
+  A signature skin may set `"paper": false`, so there is no Paper row while it is
+  active. The saved paper is kept for the other skins, and the build refuses the
+  setting anywhere else (`BUILD-NOTES.md`, "Skins").
 - **Two frames (John, 25 Oct).** The shared skins are drawn on the x frame, the
   X-Men tracker's arrangement; x-only rules are scoped `:root[data-frame="x"]`. A
   signature skin may keep the v9 frame (`franchise.signature.frame`, `"v9"`), and

@@ -359,7 +359,15 @@ def signature_skin(sig, base, shell_root, errs):
     if frame not in FRAMES:
         errs.append('%s.frame must be one of %s: %r' % (w, ', '.join(FRAMES), frame))
         frame = 'x'
-    return {'name': name, 'css': css, 'frame': frame}
+    out = {'name': name, 'css': css, 'frame': frame}
+    # the Paper row (T10; John, 10 Dec: "Ring colour replaces paper for emerald skin only"): a signature skin may switch it
+    # off while it is active. Written only when off, so every other tracker's data is as it was.
+    paper = sig.get('paper', True)
+    if not isinstance(paper, bool):
+        errs.append('%s.paper must be true or false (false: no Paper row while this skin is active; T10)' % w)
+    elif paper is False:
+        out['paper'] = False
+    return out
 
 
 def signature_rules(css, rel, inputs, shell_root, errs):
@@ -801,6 +809,10 @@ def build(dataset_path, previous_datajs=None, keep=None):
         errs.append('franchise.skin "%s" must be one of franchise.skins (%s)' % (skin, ', '.join(skins)))
     # the signature skin (John, 6 Oct): offered first, and a first visit opens in it
     signature = signature_skin(fr['signature'], base, ROOT, errs) if 'signature' in fr else None
+    # only a signature skin may switch the Paper row off (T10): never the tracker as a whole, and never a shared skin
+    if 'paper' in fr:
+        errs.append('franchise.paper: only a signature skin may switch the Paper row off: franchise.signature.paper: false '
+                    '(T10; John, 10 Dec)')
     # the ring colours (T5): true gives the plain colour names; an object gives the tracker's own label for each ring
     rings = None
     if fr.get('rings') is not None:
