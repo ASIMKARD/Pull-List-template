@@ -13,7 +13,9 @@ jobs:
   harness:
     # Pinned (28 Oct): ubuntu-latest moved to 26.04, where playwright-core 1.56 can't install Chromium.
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    # 25 minutes (John, 10 Dec; Template #6): a tracker's layout suite measures its own data under every ring setting,
+    # and Green Lantern's v7 go-live run took 12 min 46 s against the old limit of 15.
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v5
 

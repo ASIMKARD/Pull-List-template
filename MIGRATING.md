@@ -82,17 +82,24 @@ Keep the old `franchise.key` (e.g. `absolute`): v3 stores progress under
 - **A signature skin that must keep its old arrangement** (Absolute's, John 25 Oct)
   sets `franchise.signature.frame` to `"v9"`: the template's arrangement as it was up
   to v9, exactly (`BUILD-NOTES.md`, "Two frames"). The shared skins still get the
-  X-Men layout. Capture its reference from the old version's tag, into frame-ref.json
-  beside `dataset.json`:
-
-  ```
-  git archive vN-final | tar -x -C DIR
-  node test/layout/ref/capture-frame.js --dir DIR --out frame-ref.json
-  ```
+  X-Men layout.
+- **Its reference is the old version's shell on the tracker's current data** (Template #6; Absolute v10's,
+  30 Oct). A reference captured from the old tag alone holds the old rows, so the first data update would
+  trip it. Capture it into frame-ref.json beside `dataset.json`:
+  1. `git archive vN-final | tar -x -C DIR` gives the old version's shell.
+  2. Copy the tracker's current `dataset.json`, and its per-era files if it has them, over DIR's.
+  3. In DIR's copy only, drop the keys the old version doesn't know (Absolute v10 dropped two: its signature's
+     `frame` and `franchise.accent`).
+  4. Build in DIR with the old version's own build: `python3 tools/build.py`.
+  5. `node test/layout/ref/capture-frame.js --dir DIR --out frame-ref.json`
 
   From then on `test/layout/47-frame-v9.test.js` holds the skin there in CI: every
-  visible element, in five views at 320, 390 and 1024 px. Re-capture only after John
-  has seen a difference (on Absolute's data, session 8 measured 982 elements in 15 views; none changed).
+  visible element, in five views at 320, 390 and 1024 px. It compares the new version with exactly "the old
+  look, today's rows".
+  - **When the rows change,** re-capture the same way, with the same old shell and the new data. A new row then
+    can't trip the guard, and a change to the look still does.
+  - **For any other reason,** re-capture only after John has seen the difference (on Absolute's data, session 8
+    measured 982 elements in 15 views; none changed).
 - **Era colours carry over exactly** (`eras[].colour`, `BUILD-NOTES.md`, "Era
   colours"). Pull draws them as given (John, 12 Oct).
   - The build warns, and never fails, for any colour that puts white text under

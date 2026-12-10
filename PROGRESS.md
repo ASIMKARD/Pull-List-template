@@ -8,6 +8,37 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
 
 ---
 
+## 10 Dec 2026 — Template #6 (session "Template #6")
+
+- **Scope (John, 8 and 10 Dec):**
+  1. **Signature skins that rearrange:** a signature skin may arrange the app its own way, beyond the x and v9 frames.
+     - Design first: a short plan, design questions as multiple-choice forms with each concept explained, and mock-ups before
+       any code.
+     - The shared skins stay on the x frame, 47-frame-v9 stays unchanged, and Absolute must not change.
+     - Every control stays reachable through the capability map.
+  2. The fix to MIGRATING.md §5's reference capture.
+  3. An empty `.nojekyll`.
+  4. `harness.yml`: `timeout-minutes` 15 → 25 (Green Lantern's v7 go-live run took 12 min 46 s).
+
+  Not in this session: Green Lantern's lantern layout, which is its own step after Template #6 merges. The moving
+  "charging" effect is only an idea.
+- **John's answers (10 Dec, the first form):**
+  - the Master-Repo log and archive for "Template #6" (`template-6`): approved;
+  - **the mechanism: a regions map in the skin's data.** The app moves whole controls, as the x frame already does with
+    `placeChrome`. The build refuses a map that loses or doubles a control, and the stylesheet stays look-only.
+  - **what may move:** the page chrome, inside the header, and era boxes and arc cards. Rows, the Reading card and Settings
+    stay as they are;
+  - **the "charging" effect:** mock it up only; nothing is built.
+- **Step 1, the three small items (this PR):**
+  - **MIGRATING.md §5:** a v9-frame reference is the old version's shell on the tracker's current data, captured in five steps:
+    `git archive`, today's `dataset.json` over it, drop the keys the old version doesn't know, build with the old build, then
+    capture. This is how Absolute v10's reference was made (Absolute's PROGRESS, 30 Oct).
+    - When the rows change, it is re-captured the same way. For any other reason, only after John has seen the difference.
+  - **`.nojekyll`:** empty, as MIGRATING.md step 8 already expects, Absolute has and Green Lantern added on 27 Nov.
+  - **`harness.yml`:** `timeout-minutes: 25`, with the reason in a comment.
+  - Nothing else changes. The build, the data and every suite are as they were.
+- **Next:** the mock-ups of the regions map on the demo data, a second short form, then the design note for John's approval.
+
 ## 10 Dec 2026 — T10: a signature skin may switch the Paper row off (John, from Green Lantern #2)
 
 - **Decided (John, 10 Dec):** "Ring colour replaces paper for emerald skin only."
