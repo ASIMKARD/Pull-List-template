@@ -174,6 +174,12 @@ a running log of what it did, and a word-for-word archive of the session.
 - **Data-driven visibility: a rule, not a one-off (decided 4 Oct).** A control or
   section renders only when the dataset gives it something to do. The data
   decides this, never a setting or a skin; skins never hide a control.
+  - **The one exception (T10; John, 10 Dec): "Ring colour replaces paper for emerald skin only."**
+    - A signature skin may switch off the Paper row in its own data (`franchise.signature.paper: false`).
+    - While that skin is active, the row isn't rendered: the capability map's `sigPaperOff` decides it, never CSS. The page
+      takes the skin's own paper.
+    - The saved paper is kept, never overwritten. It returns with the row in the other skins.
+    - The shared skins never hide a control, and the build refuses the setting anywhere but a signature skin.
   - **One medium:** no per-format header lines, no format filter, no progress-mode
     setting, no duration copy and no "+N untimed". Verbs are that medium's own; for
     comics that is plain "Read".

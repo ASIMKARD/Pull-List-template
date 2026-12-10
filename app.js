@@ -148,6 +148,7 @@
       lookup: !!D.franchise.searchUrl,
       skins: (D.franchise.skins || []).length + (D.signature ? 1 : 0) > 1,       // the skin control (the signature skin counts)
       rings: !!D.rings,                      // the Ring colour row (T5): the data offers the rings (franchise.rings)
+      sigPaperOff: !!(D.signature && D.signature.paper === false),   // T10: the signature skin switches the Paper row off
       legacy: !!(D.franchise.storage && D.franchise.storage.legacy)
     };
   }
@@ -239,6 +240,10 @@
      arrangement as it was up to v9, exactly (a live tracker's own skin; 47-frame-v9).
      The root carries it as data-frame, and the list remembers which frame it was
      drawn for, so a skin change that crosses frames draws everything again. */
+  /* The Paper row (T10; John, 10 Dec: "Ring colour replaces paper for emerald skin only"): a signature skin's data may
+     switch it off. While that skin is active the row isn't drawn, the page takes the skin's own paper, and the saved paper
+     is kept for the other skins. The one exception to "skins never hide a control": the shared skins never do. */
+  function paperOn() { return !(HAS.sigPaperOff && settings.skin === 'signature'); }
   function frameOf(skin) { return skin === 'signature' && D.signature && D.signature.frame === 'v9' ? 'v9' : 'x'; }
   /* A first visit opens in the skin picked on the old tracker (its saved
      settings, read only, through the data's own map), else the signature
@@ -1879,7 +1884,7 @@
     root.setAttribute('data-layout', settings.layout);
     root.setAttribute('data-skin', settings.skin);
     root.setAttribute('data-frame', frameOf(settings.skin));
-    root.setAttribute('data-paper', settings.paper);
+    root.setAttribute('data-paper', paperOn() ? settings.paper : 'default');   // T10: off, the skin's own page; the saved paper kept
     root.setAttribute('data-ring', settings.ring);
     LOOK.forEach(function (l) { root.setAttribute('data-' + l[1], settings[l[0]]); });
     root.setAttribute('data-dys', settings.dys ? '1' : '0');
@@ -1893,7 +1898,7 @@
   function setLook(k, v) {
     var was = frameOf(settings.skin);
     if (k === 'skin') { if (SKINS.indexOf(v) === -1) return; settings.skin = v; }
-    else if (k === 'paper') { if (!PAPERS.some(function (p) { return p[0] === v; })) return; settings.paper = v; }
+    else if (k === 'paper') { if (!paperOn() || !PAPERS.some(function (p) { return p[0] === v; })) return; settings.paper = v; }
     else if (k === 'ring') { if (!HAS.rings || (v !== 'default' && RING_IDS.indexOf(v) === -1)) return; settings.ring = v; }
     else { var l = lookOf(k); if (!l || !lookOk(l, v)) return; settings[k] = v; }
     saveSettings(); applyPrefs();
@@ -2351,7 +2356,7 @@
       if (!settings.showJump) bits.push('no Next unread');
     } else if (k === 'look') {
       bits.push(SKIN_NAMES[settings.skin] + ' skin');
-      if (settings.paper !== 'default') bits.push(PAPERS.filter(function (p) { return p[0] === settings.paper; })[0][1] + ' paper');
+      if (paperOn() && settings.paper !== 'default') bits.push(PAPERS.filter(function (p) { return p[0] === settings.paper; })[0][1] + ' paper');
       if (HAS.rings && settings.ring !== 'default') bits.push(ringLabel(settings.ring) + ' ring');
       LOOK.forEach(function (l) {
         if (settings[l[0]] === l[4] || (l[0] === 'eraHues' && !HAS.eras)) return;
@@ -2452,10 +2457,10 @@
     };
     h += sset('look',
       (HAS.skins ? srow('Skin', lookSeg('skin', 'Skin', SKINS.map(function (k) { return [k, SKIN_NAMES[k]]; }), settings.skin)) : '') +
-      srow('Paper', '<div class="swatches" role="group" aria-label="Paper">' + PAPERS.map(function (p) {
+      (paperOn() ? srow('Paper', '<div class="swatches" role="group" aria-label="Paper">' + PAPERS.map(function (p) {
         return '<button type="button" class="swatch" data-act="look" data-k="paper" data-v="' + p[0] + '" aria-pressed="' + (settings.paper === p[0]) +
           '" aria-label="' + escapeAttr(p[1] + ' paper') + '" title="' + escapeAttr(p[1]) + '"></button>';
-      }).join('') + '</div>') +
+      }).join('') + '</div>') : '') +
       (HAS.rings ? srow('Ring colour', '<div class="rings" role="group" aria-label="Ring colour">' + ['default'].concat(RING_IDS).map(function (id) {
         return '<button type="button" class="chip ring-opt" data-act="look" data-k="ring" data-v="' + id + '" aria-pressed="' + (settings.ring === id) +
           '" aria-label="' + escapeAttr(ringName(id)) + '"><span class="ring-dot" aria-hidden="true"></span><span class="ring-name">' +

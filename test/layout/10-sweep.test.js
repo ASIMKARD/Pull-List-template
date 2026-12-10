@@ -100,12 +100,19 @@ async function fit(page) {
 
 module.exports = async function (t) {
   const minimal = build(path.join(FIX, 'minimal', 'dataset.json'), { label: 'layout-minimal' });
+  // T10: the signature skin with its Paper row switched off (John, 10 Dec): Look fits at 320 px without it, a paper saved
+  const noPaperDir = copyFixture('basic', 'sweep-no-paper'), noPaperDs = readJSON(path.join(noPaperDir, 'dataset.json'));
+  noPaperDs.franchise.signature.paper = false;
+  writeJSON(path.join(noPaperDir, 'dataset.json'), noPaperDs);
+  const noPaper = build(path.join(noPaperDir, 'dataset.json'), { label: 'sweep-no-paper-out' });
   const FK = 'fixture', RF = ROOT_DATASET.franchise, RK = RF.key, rn = IS_TEMPLATE ? 'starter' : RK;
   // the root opens in its signature skin if it has one, else the first it offers; then every other skin it offers
   const rootSkins = (RF.skins || ['paper', 'newsprint', 'pull', 'night']).filter((s, i) => RF.signature || i > 0);
   const sets = [['basic', basic().out], ['mixed', mixed().out], ['minimal', minimal.out], [rn, ROOT]]
     .concat(['paper', 'newsprint', 'pull', 'night'].map(skin => ['basic in ' + skin, basic().out, { skin }, FK]))   // 'basic' itself opens in its signature skin
     .concat([['basic, large text and buttons', basic().out, { textSize: 'l', tap: 'large' }, FK]])
+    .concat([['basic, the signature skin with Paper off (T10)', noPaper.out, { skin: 'signature', paper: 'rose' }, FK],
+             ['basic, the signature skin with Paper off, large text and buttons', noPaper.out, { skin: 'signature', paper: 'rose', textSize: 'l', tap: 'large' }, FK]])
     .concat(rootSkins.map(skin => [rn + ' in ' + skin, ROOT, { skin }, RK]))
     .concat([[rn + ', large text and buttons', ROOT, { textSize: 'l', tap: 'large' }, RK]]);
   try {

@@ -3,10 +3,59 @@
 Updated at the end of every step. The next session starts by reading this file,
 `CLAUDE.md`, and Master-Repo `starter/v3/V3-SPEC.md`.
 
-**Harness:** 1941 assertions, 0 failed, 40 suites (T5, 8 and 9 Dec: +42 in the new 9o-rings, +5 in 9e-sync for the merge redraw). **Layout suite (real Chromium, in CI too):** 521 checks, 0 failed, 13 suites (T5, 8 Dec: +10 in the new 42-rings, +3 in 40-look).
+**Harness:** 1968 assertions, 0 failed, 41 suites (T10, 10 Dec: +25 in the new 9p-paper-off, +2 in 9f). **Layout suite (real Chromium, in CI too):** 574 checks, 0 failed, 14 suites (T10, 10 Dec: +5 in the new 43-paper-off, +48 in 10-sweep).
 Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (+ 153 layout checks), session 5 at 1472 (+ 267 layout checks), session 6 at 1547 (+ 353), session 7 at 1645 (+ 409) and session 8's template work at 1720 (+ 468).
 
 ---
+
+## 10 Dec 2026 — T10: a signature skin may switch the Paper row off (John, from Green Lantern #2)
+
+- **Decided (John, 10 Dec):** "Ring colour replaces paper for emerald skin only."
+  - In Green Lantern's Lantern skin the Paper row isn't shown; Ring colour stays as it is. Every other skin keeps Paper.
+  - A narrow exception to the 4 Oct rule "skins never hide a control", approved by John: a signature skin may switch off the
+    Paper row in its own data. Shared skins never hide a control.
+  - Its own template PR, merged before Green Lantern's v7.
+- **The build (`tools/build.py`, schema):**
+  - `franchise.signature.paper` is true (the default) or false, and is written to `data.js` only when false, so every other
+    tracker's data is as it was.
+  - A `paper` setting on the franchise as a whole is refused: only a signature skin may do this.
+- **The app (`app.js`):**
+  - the capability `sigPaperOff`, and `paperOn()`, which is false only while that signature skin is active;
+  - then the Paper row isn't rendered, the root's `data-paper` is `default` (the skin's own page), and the Look summary names
+    no paper;
+  - `settings.paper` is kept, never overwritten, and returns with its row in Paper, Newsprint, Pull and Night.
+- **Tests:**
+  - `9p-paper-off` (new, 25): the build, the row, the page, the summary, the kept paper in all four shared skins, a paper picked
+    there, the next visit, a backup and Replace, a first visit, and a signature that keeps its row;
+  - `9f-visibility` (+2): the row for `sigPaperOff`. The full fixture switches Paper off in its own copy, so basic keeps its row
+    and "Skin default changes nothing" still compares basic.
+    - The self-test forces it on minimal given basic's signature skin, and checks first that unforced it keeps its row.
+    - The "every tracker has" Paper check is narrowed to exactly this exception.
+  - `43-paper-off` (new layout, 5):
+    - in Chromium, the signature skin draws the same with each of the seven papers saved, on "Skin default" and under a ring:
+      32 colour tokens, the page and `data-paper`;
+    - on the default paper it draws exactly the pre-T5 reference;
+    - switching to each shared skin brings Rose back, pressed, drawn exactly as the reference draws Rose.
+  - `10-sweep` (+48): the signature skin with Paper off and a paper saved, at 320, 360 and 390 px, default and the largest text and
+    buttons.
+  - 47-frame-v9 and 42-rings' "Skin default changes nothing" are unchanged, and pass.
+- **Each new check proved by putting the bug back** (each in its own scratch copy):
+
+  | The bug put back | Caught by |
+  |---|---|
+  | the Paper row never switched off | 9p: 7 of 25; 9f: 3 of 29; 43: 2 of 5 |
+  | the row off, but the saved paper still drawn | 9p: 4 of 25; 43: 1 of 5 |
+  | the saved paper overwritten while the row is off | 9p: 11 of 25; 43: 1 of 5 |
+  | the Look summary names the paper in that skin | 9p: 1 of 25 |
+  | the row always rendered | 9p: 5 of 25; 9f: 3 of 29 |
+  | the build lets a franchise-wide `paper` through | 9p: 1 of 25 |
+  | `paper` written for every signature (other trackers' data changes) | 9p: 2 of 25 |
+- **Docs:**
+  - CLAUDE.md's UI rules record the exception in John's words;
+  - BUILD-NOTES has "Skins never hide a control, with one exception" and the signature slot's `paper`;
+  - the Skill.
+  - 25-docs caught a first draft that named the refused setting as a dataset key.
+- **Tests:** harness 1968, 0 failed, 41 suites; layout 574, 0 failed, 14 suites.
 
 ## 8 Dec 2026 — T5: ring colours (John, from Green Lantern #2)
 

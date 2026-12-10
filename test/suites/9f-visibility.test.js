@@ -17,6 +17,8 @@ const { ROOT, FIX, build, boot, wait, mixed, copyFixture, readJSON, writeJSON } 
 
 const text = (d, sel) => [...d.querySelectorAll(sel)].map(e => e.textContent).join(' ');
 const any = (d, sel) => !!d.querySelector(sel);
+/* T10: the Paper row is off exactly while a signature skin whose data switches it off is active */
+const paperOff = d => d.documentElement.getAttribute('data-skin') === 'signature' && d.defaultView.PullList.has.sigPaperOff;
 const label = (d, name) => [...d.querySelectorAll('#fsecs .flabel')].some(l => l.textContent === name);
 
 /* tab: where the control lives. cap: the capability that offers it (an array
@@ -71,6 +73,9 @@ const ROWS = [
   { cap: 'legacy', tab: 'settings', what: 'Import from previous version', has: d => any(d, '[data-act="import-legacy"]') },
   { cap: 'skins', tab: 'settings', what: 'skin control (more than one skin offered)', has: d => any(d, '[data-act="look"][data-k="skin"]') },
   { cap: 'rings', tab: 'settings', what: 'Ring colour row (T5: the data offers the rings)', has: d => any(d, '[data-act="look"][data-k="ring"]') },
+  // the one control a skin may switch off (T10; John, 10 Dec: "Ring colour replaces paper for emerald skin only"): in its own data
+  { cap: 'sigPaperOff', tab: 'settings', what: 'the Paper row switched off while the signature skin is active (T10)',
+    has: d => d.documentElement.getAttribute('data-skin') === 'signature' && !any(d, '.swatch[data-act="look"]') && any(d, '[data-act="look"][data-k="textSize"]') },
   { cap: 'eras', tab: 'settings', what: 'era colours setting', has: d => any(d, '[data-act="look"][data-k="eraHues"]') }
 ];
 /* Shown by the data itself rather than a capability: no flag to force. */
@@ -97,8 +102,8 @@ const ALWAYS = [
   { tab: 'settings', what: 'Data: refresh reminder, Clear all progress', has: d => any(d, '[data-act="refresh"]') && any(d, '[data-act="clear-ask"]') },
   { tab: 'settings', what: 'Backup: sync code, export', has: d => any(d, '[data-act="sync-show"]') && any(d, '[data-act="backup-export"]') },
   { tab: 'settings', what: 'Offline: readiness, connection, version', has: d => any(d, '#offState') && any(d, '#netLine') && /Version\s*v\d+/.test(text(d, '#set-offline')) },
-  { tab: 'settings', what: 'Look: seven paper swatches, text size, density, button size, marks, dyslexia font',
-    has: d => d.querySelectorAll('.swatch[data-act="look"]').length === 7 && ['textSize', 'density', 'tap', 'marks'].every(k => any(d, '[data-act="look"][data-k="' + k + '"]')) &&
+  { tab: 'settings', what: 'Look: seven paper swatches (none only while a signature skin that switches them off is active: T10), text size, density, button size, marks, dyslexia font',
+    has: d => d.querySelectorAll('.swatch[data-act="look"]').length === (paperOff(d) ? 0 : 7) && ['textSize', 'density', 'tap', 'marks'].every(k => any(d, '[data-act="look"][data-k="' + k + '"]')) &&
              any(d, '[data-act="pref"][data-k="dys"]') }
 ];
 /* A capability whose controls live inside another's section is forced
@@ -139,8 +144,18 @@ module.exports = async function (t) {
   era.rows.splice(at + 1, 0, { issueId: 'fixture-quest-ii-1987', series: 'Fixture Quest II', vol: '1987', title: 'Fixture Quest II (1987)',
     arc: 'fixture-quest', date: { cover: '1987-04', source: 'fixture ledger (invented)' }, type: 'GAME', medium: 'game' });
   writeJSON(storm, era);
+  const fullDs = readJSON(path.join(fullDir, 'dataset.json'));
+  fullDs.franchise.signature.paper = false;                  // T10: its signature skin switches the Paper row off (here only)
+  writeJSON(path.join(fullDir, 'dataset.json'), fullDs);
   const full = build(path.join(fullDir, 'dataset.json'), { label: 'full-out' });
-  t.ok('the full fixture builds (basic + one untimed game)', full.status === 0, full.stderr);
+  t.ok('the full fixture builds (basic + one untimed game, its signature switching Paper off)', full.status === 0, full.stderr);
+  /* T10's self-test needs a signature skin to switch: minimal plus basic's signature (which keeps its Paper row) */
+  const minSigDir = copyFixture('minimal', 'minimal-sig'), minSigDs = readJSON(path.join(minSigDir, 'dataset.json'));
+  const basicSig = readJSON(path.join(FIX, 'basic', 'dataset.json')).franchise.signature;
+  minSigDs.franchise.signature = Object.assign({}, basicSig, { stylesheet: path.join(FIX, 'basic', basicSig.stylesheet) });
+  writeJSON(path.join(minSigDir, 'dataset.json'), minSigDs);
+  const minSig = build(path.join(minSigDir, 'dataset.json'), { label: 'minimal-sig-out' });
+  t.ok('minimal with a signature skin builds (for T10\'s self-test)', minSig.status === 0, minSig.stderr);
 
   // ---------------------------------------------------------------- the capability map
   let app = boot(full.out, { storage: seeded('fixture') });
@@ -210,11 +225,17 @@ module.exports = async function (t) {
   const src = fs.readFileSync(path.join(ROOT, 'app.js'), 'utf8');
   const HOOK = 'var HAS = buildHas();';
   t.ok('the self-test can inject (app.js builds HAS in exactly one place)', src.split(HOOK).length === 2);
+  /* T10's row needs a signature skin to switch off: on minimal with one, it is absent unforced (its Paper row shows) */
+  const SELF_ON = { sigPaperOff: minSig.out };
+  const unforced = boot(minSig.out, { storage: seeded('minimal') });
+  await wait(10);
+  t.eq('minimal with a signature skin, unforced: the signature skin is active and keeps its Paper row (so forcing T10 on is a real test)',
+       [unforced.document.documentElement.getAttribute('data-skin'), audit(unforced, ROWS.filter(r => r.cap === 'sigPaperOff'))], ['signature', [false]]);
   const missed = [];
   for (const cap of caps) {
     const force = [cap].concat(REQUIRES[cap] || []);
     const mutated = src.replace(HOOK, HOOK + ' ' + force.map(c => 'HAS.' + c + ' = true;').join(' '));
-    const m2 = boot(bare.out, { appSrc: mutated, storage: seeded('minimal') });
+    const m2 = boot(SELF_ON[cap] || bare.out, { appSrc: mutated, storage: seeded('minimal') });
     await wait(10);
     const f2 = audit(m2, ROWS);
     const own = ROWS.map((r, k) => [].concat(r.cap).includes(cap) && f2[k]).some(Boolean);

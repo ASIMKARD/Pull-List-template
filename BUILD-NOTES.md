@@ -205,6 +205,24 @@ John decided this for Green Lantern on 3 Dec ("Fix it, T9").
 - The Look settings (paper, ring colour, era colours, text size, density, button
   size, marks, the dyslexia-friendly font) own their tokens; a skin can't
   override them.
+- **Skins never hide a control, with one exception (T10; John, 10 Dec: "Ring colour replaces paper for emerald skin
+  only").**
+  - A signature skin may switch off the Paper row in its own data: `"paper": false` in `franchise.signature`. The
+    approval was for a skin whose whole look follows the ring.
+  - **While that skin is active:**
+    - the row isn't rendered (`paperOn()` in `app.js`, from the capability `sigPaperOff`; never hidden with CSS);
+    - the root's `data-paper` is `default`, so the page takes the skin's own paper;
+    - the Look summary names no paper.
+  - **The saved paper is kept, never overwritten.** It is carried in backups and codes, and returns with its row and its swatch
+    pressed in Paper, Newsprint, Pull and Night.
+  - **The shared skins never hide a control.** The build refuses a `paper` setting on the franchise as a whole: only a signature skin may do this.
+  - `paper` is written to `data.js` only when it is false, so every other tracker's data is as it was.
+  - **Tests:**
+    - `9p-paper-off`: the build, the row, the kept paper, the summary, the next visit and Replace;
+    - `9f-visibility`: the row, with its self-test on a minimal fixture that has a signature skin;
+    - `43-paper-off`: in Chromium, the skin draws the same with each of the seven papers saved, and the shared skins bring the
+      saved paper back exactly;
+    - `10-sweep`: the Look section at 320 px with the row off.
 - `franchise.skins` lists the skins a tracker offers; with two or more (the
   signature skin counts), the skin control appears.
 - **The skin choice is "last used", per tracker.** A first visit opens in the
@@ -227,6 +245,8 @@ One skin of the tracker's own, from `franchise.signature`:
 
 - `frame` is `"x"` (the default: the shared skins' layout) or `"v9"` (keep v9's
   arrangement; see "Two frames" above).
+- `paper` is `true` (the default) or `false`: false switches the Paper row off while this skin is active (T10; see
+  "Skins never hide a control, with one exception" above).
 
 - `tokens` must be input tokens from `styles.css` `:root`. Tokens a Look
   setting owns are read from `styles.css` and refused, as are the page's own
