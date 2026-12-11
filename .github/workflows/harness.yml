@@ -50,6 +50,10 @@ jobs:
           set -o pipefail
           node test/run.js | tee "$RUNNER_TEMP/harness.log"
 
+      # 11 Dec: the runner image's Microsoft package source answered 403 ("no longer signed") and stopped the install below.
+      - name: Skip the Microsoft package source (the install below doesn't need it)
+        run: grep -rlF 'https://packages.microsoft.com/ubuntu/24.04/prod' /etc/apt/sources.list.d | xargs -r sudo rm -fv
+
       - name: Install Chromium for the layout suite (the version playwright-core pins)
         run: npx playwright-core install --with-deps chromium
 
