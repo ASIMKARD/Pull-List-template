@@ -201,7 +201,8 @@ John decided this for Green Lantern on 3 Dec ("Fix it, T9").
   - The v9 frame keeps v9's 6 px mini bar, on by default; the x frame's is 3 px and
     off by default, as the reference tracker's (John, 13, 24 and 28 Oct). The
     Display summary names the mini bar only when it isn't its frame's default.
-  - Within a frame a skin still never moves a control.
+  - Within a frame a skin still never moves a control, except a signature skin's regions map on the x frame
+    (Template #6; "A signature skin's regions map", below).
 - The Look settings (paper, ring colour, era colours, text size, density, button
   size, marks, the dyslexia-friendly font) own their tokens; a skin can't
   override them.
@@ -247,6 +248,8 @@ One skin of the tracker's own, from `franchise.signature`:
   arrangement; see "Two frames" above).
 - `paper` is `true` (the default) or `false`: false switches the Paper row off while this skin is active (T10; see
   "Skins never hide a control, with one exception" above).
+- `arrange` is a regions map that rearranges the x frame while this skin is active (Template #6; see "A signature
+  skin's regions map", below).
 
 - `tokens` must be input tokens from `styles.css` `:root`. Tokens a Look
   setting owns are read from `styles.css` and refused, as are the page's own
@@ -289,6 +292,95 @@ One skin of the tracker's own, from `franchise.signature`:
   eras, reachability, the sweep, the stack, motion and fonts
   (`test/layout/40-look.test.js` and friends). The demo is "Signal" in
   `test/fixtures/basic/`.
+
+### A signature skin's regions map (Template #6)
+
+John, 10 Dec: a signature skin may arrange the app its own way. The design note was approved with the Master Chat's two
+additions: every move is tested on its own, and the pinned stack is written down and measured when the chrome reorders.
+
+```json
+"arrange": {
+  "header":  { "row": ["stats"], "below": ["bar", "strapline", "badge"] },
+  "eraBox":  { "side": ["count", "left"], "foot": ["bar"] },
+  "arcCard": { "under": ["frac"] }
+}
+```
+
+- **The map names only what moves.** Each part has a home slot, where the x frame draws it. A slot holds the parts the
+  map lists for it, in the map's order, then its unlisted home parts in the x frame's order. With no map, or an empty
+  one, the page is the x frame exactly.
+
+  | Area | Slots (home first) | Parts, in the x frame's order |
+  |---|---|---|
+  | `chrome` | `top` (the page's top); `list` (the list's top) | top: `header`, `tabs` (the stack holding the tab bar); list: `tools` (the tools row), `pins` (the pinned bar) |
+  | `header` | `below` (stacked under the title); `row` (on the title's line, at its right) | `badge` (the offline line and version), `strapline`, `bar`, `stats` (count, finish by, time left). The title stays first. |
+  | `eraBox` | `top` (the name line); `foot` (the strip); `side` (a column at the right) | top: `name`, `years`; foot: `count`, `bar`, `left` |
+  | `arcCard` | `head` (the title line); `under` (under the title) | `frac`, `info` |
+
+  - The chrome's parts reorder within their own slot only. The header and the tab bar are on every tab. The tools row and
+    the pinned bar act on the list, so they can't join the page's top, where they would show on every tab.
+  - Band heads, rows, the Reading card and Settings don't move. Nor does the list's rows layout: its arc heads have no
+    fraction or ⓘ.
+- **Only on the x frame, and only while the signature skin is active.**
+  - A v9-frame skin can't have a map, so Absolute's can't change.
+  - The shared skins never move a control: switching to one gives the x frame, element for element.
+- **The build refuses:**
+  - an unknown area, slot or part;
+  - a part placed twice;
+  - a slot that isn't a list of names;
+  - a chrome part out of its own slot;
+  - any map on the v9 frame.
+
+  It writes the map to `data.js` only when it moves something (its empty slots left out). So every other tracker's data,
+  Absolute's included, builds byte for byte as before.
+- **How the app applies it (`app.js`).** Whole parts move, so every control keeps its state and its listeners. No control
+  is created, removed or hidden, and the capability map still decides which exist.
+  - **Fixed parts** move at boot, with the x frame's own moves (`placeChrome` → `placeArranged`, `placeHeader`). Which:
+    the header, the stack, the tools row, the pinned bar, the offline line and the strapline. One already in place isn't
+    touched, and leaving the map puts each back in the x frame's place.
+  - **Drawn parts** go straight into their slots: the header's bar and figures, the era boxes (`eraHeadArranged`) and the
+    arc cards (`cardTitleParts`).
+  - **After a mark, each part is redrawn where it sits, once.**
+    - The header's bar and figures are redrawn in their slot, not in `#pprog`.
+    - An era box is redrawn whole, not as the x frame's strip.
+    - A card's fraction is updated in place.
+  - **A skin change that changes the layout draws the page again.** `layoutOf` tells "x", "x with a map" and "v9" apart.
+    The root carries `data-arrange` while a map is active.
+  - **The template owns the slots' layout:** `styles.css`, scoped `:root[data-frame="x"][data-arrange]`. The skin's
+    stylesheet stays look-only.
+- **The pinned stack (the Master Chat, 10 Dec).** A sticky offset is always a stick, never a displacement or a gap (the
+  v2 lesson; `60-stack`).
+  - **The tab bar above the header** (`"chrome": {"top": ["tabs", "header"]}`):
+    - At the top of the page, the tab bar comes first and the header sits right under it.
+    - Scrolling, the tab bar sticks at 0 and the header slides up under it, never leaving a gap.
+    - Pinned, the header is where it would be with the usual order. An unarranged header pins at 0, under the tab bar, as
+      the x frame's. A rearranged one tucks, as below.
+  - **The pinned bar above the tools row** (`"chrome": {"list": ["pins", "tools"]}`): both scroll with the list, and
+    neither sticks. The stack and `--stack-h` are as without a map.
+  - **A rearranged header tucks under the tab bar.**
+    - Pinned, the tab bar covers the header's whole top line: the title and anything the map puts beside it.
+    - When the tab bar is taller than that line, it covers the next whole parts too. Its foot always falls between two
+      parts, never through one.
+    - The header pins at `--head-top`, measured in `measureStack`. That value is never above 0, so it never pushes the
+      header down.
+    - `--stack-h` is what stays on screen, so jumps land below it.
+    - The 35 % rule still decides whether the header pins at all.
+- **Tests:**
+  - **`9q-arrange` (harness):**
+    - every refusal;
+    - `data.js` unchanged without a map;
+    - every move on its own (each part in each of its non-home slots, and each chrome slot reordered), plus the map that
+      moves every part. Each part is drawn there and only there, every other part at home, and every control drawn exactly
+      once. After a mark, each moved part is redrawn in place with its new figures;
+    - the shared skins give the x frame element for element, and back again;
+    - self-tests for a part drawn twice, a stale strip, a lost control and a map leaking into a shared skin.
+  - **`48-arrange` (Chromium):** every move on its own, and the map that moves every part, at 320 px on every tab. Every
+    control is reachable and inside every box that clips it, with no overflow.
+  - **`60-stack`:** the chrome's two reorders, a rearranged header, the two together and the map that moves every part,
+    at 390 × 844 and 320 × 568, on Checklist and Settings, scrolled from 0 to 700 px.
+  - **`40-look`:** the map that moves every part, on every paper and ring setting, and its era boxes over 64 eras.
+  - `test/lib/arrange.js` reads the areas, slots and parts from `app.js`. A part added there is tested at once, and the
+    harness checks that `app.js` and the build agree.
 
 ### Era colours
 

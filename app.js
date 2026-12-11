@@ -245,6 +245,30 @@
      is kept for the other skins. The one exception to "skins never hide a control": the shared skins never do. */
   function paperOn() { return !(HAS.sigPaperOff && settings.skin === 'signature'); }
   function frameOf(skin) { return skin === 'signature' && D.signature && D.signature.frame === 'v9' ? 'v9' : 'x'; }
+  /* A signature skin's regions map (Template #6; John, 10 Dec): its data names the parts it moves and the slot each goes
+     to, in order; every part it doesn't name stays in its home slot, where the x frame draws it. Only on the x frame and
+     only while that skin is active, so the shared skins keep the x frame exactly. The app moves whole parts into slots
+     the template owns: no control is created, removed or hidden, and the capability map still decides which exist.
+     Each area's slots, home first, and each part's home slot, in the x frame's order (tools/build.py ARRANGE). */
+  var ARR_HOME = {
+    chrome: { slots: ['top', 'list'], home: { header: 'top', tabs: 'top', tools: 'list', pins: 'list' } },
+    header: { slots: ['below', 'row'], home: { badge: 'below', strapline: 'below', bar: 'below', stats: 'below' } },
+    eraBox: { slots: ['top', 'foot', 'side'], home: { name: 'top', years: 'top', count: 'foot', bar: 'foot', left: 'foot' } },
+    arcCard: { slots: ['head', 'under'], home: { frac: 'head', info: 'head' } }
+  };
+  function arrangeOf(skin) { return skin === 'signature' && D.signature && D.signature.arrange && frameOf(skin) === 'x' ? D.signature.arrange : null; }
+  /* the layout a skin is drawn in: its frame, and on the x frame whether a map rearranges it */
+  function layoutOf(skin) { return arrangeOf(skin) ? 'x+' : frameOf(skin); }
+  /* an area's slots under the active map, each {slot: [parts in order]}: the parts the map lists for it, then its unlisted
+     home parts in the x frame's order. null when the map leaves the area alone. */
+  function slotsOf(area) {
+    var A = arrangeOf(settings.skin), m = A && A[area];
+    if (!m) return null;
+    var def = ARR_HOME[area], out = {}, placed = {};
+    def.slots.forEach(function (s) { out[s] = (m[s] || []).slice(); out[s].forEach(function (p) { placed[p] = 1; }); });
+    Object.keys(def.home).forEach(function (p) { if (!placed[p]) out[def.home[p]].push(p); });
+    return out;
+  }
   /* A first visit opens in the skin picked on the old tracker (its saved
      settings, read only, through the data's own map), else the signature
      skin, else the configured default. After that, the last one used. */
@@ -655,12 +679,27 @@
   /* The x frame's era strip, the reference tracker's: the count, the bar, the time
      left (or ✓). An era's finish-by date moves to the first line of its open body
      (John, 24 Oct); band heads keep theirs. */
-  function eraFootHtml(t) {
+  function eraFigs(t) {                  // the strip's three parts, each whole (a skin's map may move any of them; Template #6)
     var g = goal(t), done = remaining(t) === 0 && t.total > 0;
-    return '<span class="bfoot"><span class="bstats"><span class="bcount">' + t.read + '/' + g + ' read' + (t.skip ? ' · ' + t.skip + ' skipped' : '') + '</span>' +
-      (browsing() ? '<span class="bfiltered">filtered</span>' : '') + '</span>' +
-      '<progress class="bar" max="' + (g || 1) + '" value="' + t.read + '" aria-label="progress"></progress>' +
-      '<span class="bstats bend">' + (done ? '<span class="bdone" aria-label="complete">✓</span>' : leftHtml(t, 'bleft') + untimedHtml(t, 'buntimed')) + '</span></span>';
+    return {
+      count: '<span class="bstats"><span class="bcount">' + t.read + '/' + g + ' read' + (t.skip ? ' · ' + t.skip + ' skipped' : '') + '</span>' +
+        (browsing() ? '<span class="bfiltered">filtered</span>' : '') + '</span>',
+      bar: '<progress class="bar" max="' + (g || 1) + '" value="' + t.read + '" aria-label="progress"></progress>',
+      left: '<span class="bstats bend">' + (done ? '<span class="bdone" aria-label="complete">✓</span>' : leftHtml(t, 'bleft') + untimedHtml(t, 'buntimed')) + '</span>'
+    };
+  }
+  function eraFootHtml(t) {
+    var p = eraFigs(t);
+    return '<span class="bfoot">' + p.count + p.bar + p.left + '</span>';
+  }
+  /* An era box under a skin's map (Template #6): the name line, the column at the right and the strip, each holding its
+     parts in the map's order; a slot left empty isn't drawn. Its era head redraws it whole after a mark (refreshStats). */
+  function eraHeadArranged(e, t, es) {
+    var era = D.eras[e], p = eraFigs(t);
+    p.name = '<span class="bname" data-n="' + padN(e + 1, ERA_W) + '">' + escapeHtml(era.name) + '</span>';
+    p.years = era.years ? '<span class="byears">' + escapeHtml(era.years) + '</span>' : '';
+    var slot = function (s, cls) { var h = es[s].map(function (k) { return p[k]; }).join(''); return h ? '<span class="' + cls + '">' + h + '</span>' : ''; };
+    return slot('top', 'bhead') + slot('side', 'bside') + slot('foot', 'bfoot');
   }
   var eraFin = {};                       // each top-level era's finish-by date (none inside bands), for its body's first line
   function eraFinishHtml(e) {
@@ -683,16 +722,20 @@
     var t = S.all, done = remaining(t) === 0;
     var fin = done ? null : finishBy(minutesLeft(t));
     var finHtml = done ? '' : '<span class="pfinish" data-finish="' + fin.iso + '" data-weeks="' + fin.weeks + '">finish by ' + escapeHtml(fin.text) + '</span>';
-    $('#pprog').innerHTML =
-      '<progress class="bar pbar" max="' + (goal(t) || 1) + '" value="' + t.read + '" aria-label="Reading progress"></progress>' +
-      '<p class="pstats"><span class="pcount">' + t.read + ' / ' + goal(t) + ' read' +
+    var parts = [['pbar', '<progress class="bar pbar" max="' + (goal(t) || 1) + '" value="' + t.read + '" aria-label="Reading progress"></progress>'],
+      ['pstats', '<p class="pstats"><span class="pcount">' + t.read + ' / ' + goal(t) + ' read' +
       (t.skip ? ' · ' + t.skip + ' skipped' : '') + '</span>' +
       (browsing() ? '<span class="pfiltered" title="Counting only what your search or browse filters show">filtered view</span>' : '') +
       /* the x frame (John, 24 Oct): the count on the left; on the right the plan's finish-by date, then the
          time remaining at the edge, as the reference tracker's. The v9 frame keeps its order. */
       (done ? '<span class="pdone">All caught up ✓</span>'
             : frameOf(settings.skin) === 'x' ? '<span class="pright">' + finHtml + leftHtml(t, 'pleft', 'remaining') + untimedHtml(t, 'puntimed') + '</span>'
-            : leftHtml(t, 'pleft') + untimedHtml(t, 'puntimed') + finHtml) + '</p>' +
+            : leftHtml(t, 'pleft') + untimedHtml(t, 'puntimed') + finHtml) + '</p>']];
+    /* a part a skin's map moved out of #pprog (Template #6) is redrawn where it sits, so it is never drawn twice; on
+       the x frame nothing has moved and #pprog gets exactly what it always did */
+    var home = '';
+    parts.forEach(function (p) { var old = $('#phead .hslot > .' + p[0]); if (old) old.outerHTML = p[1]; else home += p[1]; });
+    $('#pprog').innerHTML = home +
       (perFormat() ? '<ul class="pmedia">' + MEDIA_USED.map(function (m) {
         var x = S.med[m];
         return '<li class="pmed" data-m="' + m + '"><span class="pmed-name">' + escapeHtml(mediumLabel(m)) + '</span>' +
@@ -873,16 +916,25 @@
     var blurb = arc.b && !again && arc.b !== D.eras[e].intro ? arc.b : '';
     var type = HAS.types && D.types[arc.t] ? '<span class="type-badge" data-t="' + arc.t + '">' + escapeHtml(D.types[arc.t]) + '</span>' : '';
     return '<div class="arc card' + (isOpen ? ' open' : '') + '" data-a="' + c.a + '" data-k="' + c.k + '" style="' + typeStyle(arc.t) + '"><div class="arc-head"><span class="arc-tab" aria-hidden="true"></span>' +
-      '<h3><button type="button" class="arc-toggle" data-act="arc" aria-expanded="' + isOpen + '" aria-controls="' + id + '-body">' +
+      cardTitleParts('<h3><button type="button" class="arc-toggle" data-act="arc" aria-expanded="' + isOpen + '" aria-controls="' + id + '-body">' +
       '<span class="arc-name">' + escapeHtml(arc.n) + (again ? ' · cont.' : '') + '</span>' +
       (type || meta ? '<span class="arc-sub">' + type + (meta ? '<span class="arc-meta">' + escapeHtml(meta) + '</span>' : '') + '</span>' : '') +
-      '</button></h3><span class="arc-frac">' + cardFrac(c.rows) + '</span>' +
-      (blurb || cred ? '<button type="button" class="info-btn" data-act="arc-info" aria-expanded="false" aria-controls="' + id + '-info" aria-label="' +
-        escapeAttr('About ' + arc.n) + '">i</button>' : '') +
+      '</button></h3>', arc, id, cardFrac(c.rows), blurb || cred) +
       '<span class="arc-chev" aria-hidden="true">▸</span></div>' +
       (blurb || cred ? '<div class="arc-info" id="' + id + '-info" hidden>' + (blurb ? '<p class="blurb">' + escapeHtml(blurb) + '</p>' : '') +
         (cred ? '<p class="credits">' + cred + '</p>' : '') + '</div>' : '') +
       '<div class="arc-body" id="' + id + '-body"' + (isOpen ? '' : ' hidden') + '>' + (isOpen ? cardBodyHtml(c) : '') + '</div></div>';
+  }
+  /* A card's title, then its fraction and its info button (the x frame), or as a skin's map puts them (Template #6): the
+     ones under the title go on a line under it, the title and that line in a column of their own. */
+  function cardTitleParts(title, arc, id, frac, info) {
+    var p = { frac: '<span class="arc-frac">' + frac + '</span>',
+              info: info ? '<button type="button" class="info-btn" data-act="arc-info" aria-expanded="false" aria-controls="' + id + '-info" aria-label="' +
+                escapeAttr('About ' + arc.n) + '">i</button>' : '' };
+    var cs = slotsOf('arcCard'), join = function (list) { return list.map(function (k) { return p[k]; }).join(''); };
+    if (!cs) return title + p.frac + p.info;
+    var under = join(cs.under);
+    return (under ? '<div class="arc-tcol">' + title + '<div class="arc-under">' + under + '</div></div>' : title) + join(cs.head);
   }
   function cardBodyHtml(c) {
     return (c.n ? '' : eventNote(c.a)) + '<div class="arc-acts">' +
@@ -965,13 +1017,15 @@
   }
 
   function eraHtml(e, S, fin, hidden) {
-    var era = D.eras[e], isOpen = !!open.e[e];
+    var era = D.eras[e], isOpen = !!open.e[e], es = slotsOf('eraBox');
     return '<section class="era" data-e="' + e + '" style="' + eraStyle(e) + '"' + (hidden ? ' hidden' : '') + '>' +
+      (es ? '<button type="button" class="era-head' + (es.side.length ? ' has-side' : '') + '" data-act="era" aria-expanded="' + isOpen + '" aria-controls="era-body-' + e + '">' +
+        eraHeadArranged(e, S.era[e], es) + '</button>' :
       '<button type="button" class="era-head" data-act="era" aria-expanded="' + isOpen + '" aria-controls="era-body-' + e + '">' +
       '<span class="bhead"><span class="bname" data-n="' + padN(e + 1, ERA_W) + '">' + escapeHtml(era.name) + '</span>' +
       (era.years ? '<span class="byears">' + escapeHtml(era.years) + '</span>' : '') + '</span>' +
       (frameOf(settings.skin) === 'v9' ? statsHtml(S.era[e], fin) :              // the v9 frame: v9's era head, exactly
-        eraFootHtml(S.era[e])) + '</button>' +                                    // the x frame: the strip under the tab
+        eraFootHtml(S.era[e])) + '</button>') +                                   // the x frame: the strip under the tab
       '<div class="era-body" id="era-body-' + e + '"' + (isOpen ? '' : ' hidden') + '>' +
       (isOpen ? eraBodyHtml(e) : eraFinishHtml(e)) + '</div></section>';
   }
@@ -1029,8 +1083,12 @@
       var tmp = document.createElement('div');
       if (x) {                                              // the strip, the finish-by line at the top of the body, and the cards' counts
         (CARDS[e] || []).forEach(function (c) { var f = $('.arc[data-k="' + c.k + '"] .arc-frac'); if (f) f.textContent = cardFrac(c.rows); });
-        tmp.innerHTML = eraFootHtml(S.era[e]);
-        head.querySelector('.bfoot').replaceWith(tmp.firstChild);
+        var es = slotsOf('eraBox');
+        if (es) head.innerHTML = eraHeadArranged(e, S.era[e], es);   // under a skin's map: each part redrawn in its slot, once
+        else {
+          tmp.innerHTML = eraFootHtml(S.era[e]);
+          head.querySelector('.bfoot').replaceWith(tmp.firstChild);
+        }
         var body = head.nextElementSibling, line = body.firstElementChild && body.firstElementChild.classList.contains('efinish') ? body.firstElementChild : null;
         tmp.innerHTML = eraFinishHtml(e);
         if (line && tmp.firstChild) line.replaceWith(tmp.firstChild);
@@ -1836,14 +1894,21 @@
   function placeChrome() {
     var x = frameOf(settings.skin) === 'x';
     if (!chrome) {
-      chrome = { x: false, tools: $('.ptools'), badge: document.createElement('p'), ver: document.createElement('span'), ftools: document.createElement('div') };
+      chrome = { x: false, a: '', tools: $('.ptools'), badge: document.createElement('p'), ver: document.createElement('span'), ftools: document.createElement('div') };
       chrome.badge.className = 'pbadge';
       chrome.badge.textContent = 'Offline Edition — progress saves in this browser only, no account needed';
       chrome.ver.className = 'pver';                       // "· vN" never wraps on its own
       chrome.badge.append(chrome.ver);
       chrome.ftools.className = 'ftools';
     }
-    if (x === chrome.x) return;
+    var a = x && arrangeOf(settings.skin) ? JSON.stringify(arrangeOf(settings.skin)) : '';   // a skin's regions map (Template #6)
+    if (x === chrome.x && a === chrome.a) return;
+    if (x !== chrome.x) placeFrame(x);
+    chrome.a = a;
+    if (x) placeArranged();
+    measureStack();
+  }
+  function placeFrame(x) {
     chrome.x = x;
     var tag = $('#buildtag'), net = $('#netState'), sep = tag.previousSibling, next = $('[data-act="next"]');
     var all = [$('[data-act="expand-all"]'), $('[data-act="collapse-all"]')], tog = $('.ftoggle'), fbar = $('.fbar'), pin = $('#pinbar');
@@ -1867,7 +1932,41 @@
     next.classList.toggle('jump', x);
     next.innerHTML = x ? 'Next unread<span aria-hidden="true"> →</span>' : 'Next unread';
     renderPinbar();
-    measureStack();
+  }
+  /* The x frame's parts where the active skin's map puts them, or back in the x frame's own places (Template #6). Whole
+     elements move, so every control keeps its state; one already in place isn't touched. The page's top: the header and
+     the stack holding the tab bar. The list's top: the tools row and the pinned bar. The header: its parts beside the
+     title or under it. Era boxes and arc cards are drawn into their slots (eraHeadArranged, cardTitleParts). */
+  function putBefore(els, anchor) {
+    for (var i = els.length - 1; i >= 0; i--) { if (els[i].nextElementSibling !== anchor) anchor.before(els[i]); anchor = els[i]; }
+  }
+  function placeArranged() {
+    var cs = slotsOf('chrome') || { top: ['header', 'tabs'], list: ['tools', 'pins'] };
+    var el = { header: $('#phead'), tabs: $('#stack'), tools: $('#fpanel'), pins: $('#pinbar') }, get = function (k) { return el[k]; };
+    putBefore(cs.top.map(get), $('#main'));
+    putBefore(cs.list.map(get), $('#eranav'));
+    placeHeader(slotsOf('header'));
+  }
+  function placeHeader(sl) {
+    var ph = $('#phead'), pp = $('#pprog'), title = $('#wordmark'), row = $('#phead > .hrow'), below = $('#phead > .hbelow');
+    var part = { badge: chrome.badge, strapline: $('#phead .pmeta'), bar: $('#phead .pbar'), stats: $('#phead .pstats') };
+    if (sl) {
+      if (!row) {
+        row = document.createElement('div'); row.className = 'hrow';
+        row.innerHTML = '<div class="hslot" data-slot="row"></div>';
+        below = document.createElement('div'); below.className = 'hslot hbelow'; below.setAttribute('data-slot', 'below');
+        ph.prepend(row); row.prepend(title); row.after(below);
+      }
+      sl.row.forEach(function (k) { if (part[k]) row.lastElementChild.append(part[k]); });
+      sl.below.forEach(function (k) { if (part[k]) below.append(part[k]); });
+      below.after(pp);                                       // #pprog keeps what no map moves (a per-format list)
+    } else if (row) {                                        // the x frame's order
+      ph.prepend(title);
+      title.after(part.badge); part.badge.after(part.strapline); part.strapline.after(pp);
+      if (part.stats) pp.prepend(part.stats);
+      if (part.bar) pp.prepend(part.bar);
+      row.remove(); below.remove();
+    }
   }
 
   /* ---- preferences: on/off settings. CSS-only ones become root flags in
@@ -1884,6 +1983,7 @@
     root.setAttribute('data-layout', settings.layout);
     root.setAttribute('data-skin', settings.skin);
     root.setAttribute('data-frame', frameOf(settings.skin));
+    if (arrangeOf(settings.skin)) root.setAttribute('data-arrange', '1'); else root.removeAttribute('data-arrange');   // Template #6
     root.setAttribute('data-paper', paperOn() ? settings.paper : 'default');   // T10: off, the skin's own page; the saved paper kept
     root.setAttribute('data-ring', settings.ring);
     LOOK.forEach(function (l) { root.setAttribute('data-' + l[1], settings[l[0]]); });
@@ -1896,13 +1996,13 @@
   /* a Look setting: validated, stored in the one store, applied as a root
      attribute. Mark style also changes the glyphs, so the rows re-render. */
   function setLook(k, v) {
-    var was = frameOf(settings.skin);
+    var was = layoutOf(settings.skin);
     if (k === 'skin') { if (SKINS.indexOf(v) === -1) return; settings.skin = v; }
     else if (k === 'paper') { if (!paperOn() || !PAPERS.some(function (p) { return p[0] === v; })) return; settings.paper = v; }
     else if (k === 'ring') { if (!HAS.rings || (v !== 'default' && RING_IDS.indexOf(v) === -1)) return; settings.ring = v; }
     else { var l = lookOf(k); if (!l || !lookOk(l, v)) return; settings[k] = v; }
     saveSettings(); applyPrefs();
-    if (frameOf(settings.skin) !== was) { rerenderAll(); if (activeTab === 'reading') renderReading(); }   // another arrangement: draw it all again
+    if (layoutOf(settings.skin) !== was) { rerenderAll(); if (activeTab === 'reading') renderReading(); }   // another arrangement: draw it all again
     else if (k === 'marks') { renderList(); if (activeTab === 'reading') renderReading(); }
     if (activeTab === 'settings') renderSettings();
   }
@@ -2925,9 +3025,24 @@
   function measureStack() {
     var st = $('#stack'), h = st ? st.offsetHeight : 0, root = document.documentElement;
     if (frameOf(settings.skin) === 'x') {
-      var ph = $('#phead').offsetHeight, pin = ph <= window.innerHeight * 0.35;
+      var head = $('#phead'), ph = head.offsetHeight, pin = ph <= window.innerHeight * 0.35, row = $('#phead > .hrow');
       root.setAttribute('data-headpin', pin ? '1' : '0');
-      if (pin) h = Math.max(h, ph);
+      if (pin && row) {
+        /* under a skin's header map (Template #6) the tab bar covers the header's whole top line, the title and anything
+           beside it, and never part of one: the header pins that far up under it (--head-top), and the rest stays in view.
+           When the tab bar is taller than that line it covers the next whole parts too, so the offset is never above 0:
+           a sticky offset that pushed the header down would be a displacement (the v2 lesson, 60-stack). */
+        var top = head.getBoundingClientRect().top, cut = ph, parts = [row].concat([].slice.call($('#phead > .hbelow').children), [$('#pprog')]);
+        for (var k = 0; k < parts.length; k++) {
+          var r = parts[k].getBoundingClientRect(), b = r.bottom - top;
+          if (r.height && b >= h) { cut = b; break; }
+        }
+        root.style.setProperty('--head-top', (h - cut) + 'px');
+        h = Math.max(h, h - cut + ph);
+      } else {
+        if (root.style.getPropertyValue('--head-top')) root.style.removeProperty('--head-top');
+        if (pin) h = Math.max(h, ph);
+      }
     }
     root.style.setProperty('--stack-h', h + 'px');
   }

@@ -73,11 +73,24 @@ SIGNATURE = 'signature'
 # rule to :root[data-frame="x"], so the v9 frame is today's rules, untouched.
 FRAMES = ('x', 'v9')
 SIG_SCOPE = ':root[data-skin="signature"]'
+# A signature skin's regions map (Template #6; John, 10 Dec): "arrange" names the parts it moves and the slot each goes
+# to, in order; every part it doesn't name stays in its home slot, where the x frame draws it. The app moves whole
+# parts (no control is created, removed or hidden) into slots the template owns, so a skin's stylesheet stays
+# look-only. Each area's slots, home first, and each part's home slot, in the x frame's order (app.js ARR_HOME):
+ARRANGE = {
+    'chrome': (('top', 'list'), (('header', 'top'), ('tabs', 'top'), ('tools', 'list'), ('pins', 'list'))),
+    'header': (('below', 'row'), (('badge', 'below'), ('strapline', 'below'), ('bar', 'below'), ('stats', 'below'))),
+    'eraBox': (('top', 'foot', 'side'), (('name', 'top'), ('years', 'top'), ('count', 'foot'), ('bar', 'foot'), ('left', 'foot'))),
+    'arcCard': (('head', 'under'), (('frac', 'head'), ('info', 'head'))),
+}
+# The chrome's parts reorder within their own slot only: the header and the tab bar are on every tab, and the tools row
+# and the pinned bar act on the list, so neither pair can move into the other's place.
+ARRANGE_HOME_ONLY = {'chrome'}
 # :root tokens a skin may not set. Every token a Look setting's block sets
 # (paper, era colours, text size, density, buttons, marks, the dyslexia font)
 # is read from styles.css: the signature's CSS comes later, so setting one would
 # override the person's choice. These the page itself owns:
-RUNTIME_TOKENS = {'--fs', '--stack-h', '--motion', '--skin-ok', '--qr-paper'}
+RUNTIME_TOKENS = {'--fs', '--stack-h', '--head-top', '--motion', '--skin-ok', '--qr-paper'}
 # The ring colours (T5, John, 8 Dec): seven rings in spectrum order, offered when the data asks (franchise.rings). The ring
 # setting owns its four tokens: a skin or a signature reads them (a signature drawn from --hue follows the ring), never sets them.
 RING_IDS = ['red', 'orange', 'yellow', 'green', 'blue', 'indigo', 'violet']
@@ -360,6 +373,12 @@ def signature_skin(sig, base, shell_root, errs):
         errs.append('%s.frame must be one of %s: %r' % (w, ', '.join(FRAMES), frame))
         frame = 'x'
     out = {'name': name, 'css': css, 'frame': frame}
+    # the regions map (Template #6): x frame only, so a v9-frame skin (Absolute's) can't be rearranged. Written only when
+    # present, so every other tracker's data is as it was.
+    if 'arrange' in sig:
+        arrange = arrange_map(sig['arrange'], frame, errs)
+        if arrange:
+            out['arrange'] = arrange
     # the Paper row (T10; John, 10 Dec: "Ring colour replaces paper for emerald skin only"): a signature skin may switch it
     # off while it is active. Written only when off, so every other tracker's data is as it was.
     paper = sig.get('paper', True)
@@ -368,6 +387,52 @@ def signature_skin(sig, base, shell_root, errs):
     elif paper is False:
         out['paper'] = False
     return out
+
+
+def arrange_map(arr, frame, errs):
+    """Validate franchise.signature.arrange (Template #6) and return it with its empty slots left out, or None. Refused:
+    an unknown area, slot or part, a part placed twice, a slot that isn't a list of names, and any map on the v9 frame."""
+    w = 'franchise.signature.arrange'
+    if frame != 'x':
+        errs.append('%s: only a skin on the x frame can be rearranged; the v9 frame is kept exactly (frame %r)' % (w, frame))
+        return None
+    if not isinstance(arr, dict):
+        errs.append('%s must be an object of areas (%s), each {slot: [parts]}' % (w, ', '.join(ARRANGE)))
+        return None
+    out = {}
+    for area in arr:                            # in the data's order; the app reads each by name
+        if area not in ARRANGE:
+            errs.append('%s: unknown area %r (one of %s)' % (w, area, ', '.join(ARRANGE)))
+            continue
+        slots, home = ARRANGE[area]
+        parts = [p for p, _ in home]
+        m = arr[area]
+        if not isinstance(m, dict):
+            errs.append('%s.%s must be an object {slot: [parts]} (slots: %s)' % (w, area, ', '.join(slots)))
+            continue
+        seen, keep = {}, {}
+        for slot in m:
+            names = m[slot]
+            if slot not in slots:
+                errs.append('%s.%s: unknown slot %r (one of %s)' % (w, area, slot, ', '.join(slots)))
+                continue
+            if not isinstance(names, list) or not all(isinstance(n, str) for n in names):
+                errs.append('%s.%s.%s must be a list of part names (%s)' % (w, area, slot, ', '.join(parts)))
+                continue
+            for n in names:
+                if n not in parts:
+                    errs.append('%s.%s.%s: unknown part %r (one of %s)' % (w, area, slot, n, ', '.join(parts)))
+                elif area in ARRANGE_HOME_ONLY and dict(home)[n] != slot:
+                    errs.append('%s.%s.%s: %r reorders within its own slot (%s) only' % (w, area, slot, n, dict(home)[n]))
+                elif n in seen:
+                    errs.append('%s.%s: %r is placed twice (%s and %s); a part has one place' % (w, area, n, seen[n], slot))
+                else:
+                    seen[n] = slot
+            if names:
+                keep[slot] = names
+        if keep:
+            out[area] = keep
+    return out or None
 
 
 def signature_rules(css, rel, inputs, shell_root, errs):
