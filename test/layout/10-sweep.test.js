@@ -222,6 +222,70 @@ module.exports = async function (t) {
     t.eq('…and nothing else on an open card moves: its stripe, fraction, info button and chevron where they are with the name on one line', still, []);
     t.eq('…and shut again, each card is back to one line with "…"', back, []);
 
+    // …and while a card stays open, the page changes under it (the Master Chat, 12 Dec): a card with a two-line name opened at
+    // 390 px, then the text size switched to Large, the screen narrowed to 320 px, and the skin switched, each by its own
+    // control, the card never shut. After each step its count, ⓘ and chevron are exactly where a shut card has them (the card
+    // cloned and shut beside it; centres, as the open chevron is turned) and its name is cut off nowhere: the name re-counted
+    // while open (app.js liftCard's ResizeObserver), not only when the card opened.
+    const live = [], lsrv = await serve(ab.out);
+    const lpg = await open(lsrv.url, { width: 390, height: 844, reducedMotion: 'reduce', storage: { [FK + ':v3:settings']: JSON.stringify({ v: 3, migrated: { format: 'v2' }, skin: 'signature' }) } });
+    const settle = () => lpg.page.evaluate(() => new Promise(res => requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(res, 120)))));
+    const liveKey = await lpg.page.evaluate(async () => {
+      const raf = () => new Promise(res => requestAnimationFrame(() => requestAnimationFrame(res)));
+      let h, n = 0;
+      while ((h = document.querySelector('.band-head[aria-expanded="false"], .era-head[aria-expanded="false"]')) && n++ < 40) h.click();
+      await raf();
+      const lines = el => { const g = document.createRange(), tops = new Set(); g.selectNodeContents(el); for (const q of g.getClientRects()) if (q.width) tops.add(Math.round(q.top)); return tops.size; };
+      for (const card of document.querySelectorAll('.arc.card')) {
+        card.querySelector('.arc-toggle').click(); await raf();
+        if (lines(card.querySelector('.arc-name')) === 2) return card.dataset.k;
+        card.querySelector('.arc-toggle').click(); await raf();
+      }
+      return null;
+    });
+    const liveCheck = async step => {
+      await settle();
+      const r = await lpg.page.evaluate(k => {
+        const card = [...document.querySelectorAll('.arc.card')].find(c => c.dataset.k === k);
+        if (!card || !card.classList.contains('open')) return ['the card is not open'];
+        const bad = [], nm = card.querySelector('.arc-name'), kr = card.getBoundingClientRect();
+        if (nm.scrollWidth > nm.clientWidth + 0.5) bad.push((nm.scrollWidth - nm.clientWidth) + ' px of the name hidden');
+        const g = document.createRange(); g.selectNodeContents(nm);
+        for (const q of g.getClientRects()) if (q.width && (q.left < kr.left - 0.5 || q.right > kr.right + 0.5)) { bad.push('a line of the name leaves the card'); break; }
+        const twin = card.cloneNode(true);           // a shut card, beside it, the same width and the same skin
+        twin.classList.remove('open'); twin.style.removeProperty('--arc-lift'); twin.querySelector('.arc-body').hidden = true;
+        card.after(twin);
+        const at = c => { const hd = c.querySelector('.arc-head').getBoundingClientRect();
+          return ['.arc-frac', '.info-btn', '.arc-chev'].map(s => { const e = c.querySelector('.arc-head > ' + s); if (!e) return [s, null];
+            const q = e.getBoundingClientRect(); return [s, [q.left + q.width / 2 - hd.left, q.top + q.height / 2 - hd.top]]; }); };
+        const mine = at(card), shut = at(twin);
+        twin.remove();
+        mine.forEach(([s, p], j) => { const o = shut[j][1];
+          if (!p || !o) { bad.push(s + ' missing'); return; }
+          const d = Math.max(Math.abs(p[0] - o[0]), Math.abs(p[1] - o[1]));
+          if (d > 0.5) bad.push(s + ' ' + d.toFixed(1) + ' px from where a shut card has it'); });
+        return bad;
+      }, liveKey);
+      live.push(...r.map(x => step + ': ' + x));
+    };
+    if (!liveKey) live.push('no card with a two-line name at 390 px');
+    else {
+      await liveCheck('opened at 390 px');
+      const look = async (k, v) => { await openSettings(lpg.page); await lpg.page.click('[data-act="look"][data-k="' + k + '"][data-v="' + v + '"]'); await lpg.page.click('#tab-list'); };
+      await look('textSize', 'l');
+      await liveCheck('text size Large');
+      await lpg.page.setViewportSize({ width: 320, height: 844 });
+      await liveCheck('then 320 px');
+      await look('skin', 'paper');
+      await liveCheck('then the Paper skin');
+      const still = await lpg.page.evaluate(k => { const c = [...document.querySelectorAll('.arc.card')].find(x => x.dataset.k === k);
+        return [document.documentElement.getAttribute('data-text'), document.documentElement.getAttribute('data-skin'), c && c.classList.contains('open')]; }, liveKey);
+      if (still.join() !== 'l,paper,true') live.push('the steps didn\'t all take: text ' + still[0] + ', skin ' + still[1] + ', card open ' + still[2]);
+    }
+    live.push(...lpg.errors.map(e => 'error: ' + e));
+    await lpg.close(); await lsrv.close();
+    t.eq('…and while a card stays open (text size Large, then 320 px, then another skin): its count, ⓘ and chevron stay where a shut card has them, and its name is cut off nowhere', live, []);
+
     // the pinned header (the x frame; John, 24 Oct): it pins under the tabs, as the reference tracker's, whenever it
     // takes at most 35 % of the screen, and never more; with the largest text on a 320 × 568 phone the tabs pin alone
     const pins = [], psrv = await serve(basic().out);

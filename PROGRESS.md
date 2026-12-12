@@ -3,7 +3,7 @@
 Updated at the end of every step. The next session starts by reading this file,
 `CLAUDE.md`, and Master-Repo `starter/v3/V3-SPEC.md`.
 
-**Harness:** 2017 assertions, 0 failed, 42 suites (Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 707 checks, 0 failed, 15 suites (12 Dec: +108 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
+**Harness:** 2017 assertions, 0 failed, 42 suites (Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 708 checks, 0 failed, 15 suites (12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
 Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (+ 153 layout checks), session 5 at 1472 (+ 267 layout checks), session 6 at 1547 (+ 353), session 7 at 1645 (+ 409) and session 8's template work at 1720 (+ 468).
 
 ---
@@ -49,13 +49,20 @@ Found in Green Lantern v7, as live, while its v8 mock-ups were measured (11 Dec)
     - open, the whole name, never cut off or ended with "…", inside the card;
     - nothing else moves: the stripe, fraction, ⓘ and chevron where they are with the name forced onto one line;
     - shut again, back to one line with "…".
-    330 cards; 10-sweep 505 checks, 0 failed.
+    330 cards.
+  - **While a card stays open** (the Master Chat's check of #24, 12 Dec): a card with a two-line name opened at 390 px, then
+    the text size switched to Large, the screen narrowed to 320 px and the skin switched to Paper, each by its own control,
+    the card never shut. After each step its count, ⓘ and chevron are where a shut card has them (the card cloned and shut
+    beside it; centres, as the open chevron is turned), and its name is cut off nowhere. 10-sweep 506 checks, 0 failed.
   - BUILD-NOTES, "The x frame's arc cards", says so. The v9 frame's guard (47-frame-v9) and the X-Men comparison (45-pull) pass
     unchanged; neither needed a recorded difference.
 - **Each new check with its bug put back** (Research-Repo `sessions/2026-12-10-template-6/legend-fix/`): the legend's old grid,
   4 failed; an open card's name left on one line, 2; every card wrapping, closed ones too, 3; the controls not lifted, 1; the
   lift left on a shut card, 1. 5 of 5 caught; the files restored byte for byte.
-- Harness 2017, 0 failed; layout 707, 0 failed.
+  - The open-card test (the Master Chat): with no observer, the controls are 9.5 px off from the moment the card opens
+    (23 px at Large); measured once when the card opens and never again, they are right at 390 px, then 13.5 px off at Large
+    and 25 px at 320 px. Both caught.
+- Harness 2017, 0 failed; layout 708, 0 failed.
 
 ## 10 Dec 2026 — Template #6 (session "Template #6")
 
