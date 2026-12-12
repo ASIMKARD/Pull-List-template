@@ -176,6 +176,7 @@ const SCROLLERS = '.eranav-in, .pinbar-in';
             of an ancestor that clips sideways (overflow-x other than visible);
    split:   a Settings row with controls both on the label's line and under it;
    depth:   the depth chips not on one line, or their row hiding any of them;
+   textCut: a line of text cut off by a box that clips it without scrolling (below; ellipsis apart);
    rings:   a focus ring inside an x-frame card cut by a box that clips it (the card
             clips what reaches past its edge, for swipe): each control there is
             focused from the keyboard, and its ring (the control grown by its
@@ -245,7 +246,32 @@ async function fit(page) {
       }
     }
     if (document.activeElement) document.activeElement.blur();
-    return { clipped, split, depth, cutText, rings };
+    /* text (Green Lantern's legend, 11 Dec): controls weren't the only thing a box could cut. Every line of text on the tab
+       (not hidden, not inert) against every ancestor that clips it without scrolling (overflow hidden or clip), across and
+       down. Left out by design: the scrolling rows, visually hidden text (.vh), and text a box ends with "…" on purpose
+       (text-overflow: ellipsis), which is counted apart. */
+    const textCut = [], ellipsis = [];
+    const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+      const el = n.parentElement, s = n.textContent.trim();
+      if (!s || !el || el.closest('script, style, select, option, textarea, .vh') || !live(el)) continue;
+      const rg = document.createRange(); rg.selectNodeContents(n);
+      const rects = [...rg.getClientRects()].filter(r => r.width > 0 && r.height > 0);
+      if (!rects.length) continue;
+      for (let a = el, done = false; a && a !== document.body && !done; a = a.parentElement) {
+        const ac = getComputedStyle(a), clipX = /hidden|clip/.test(ac.overflowX), clipY = /hidden|clip/.test(ac.overflowY);
+        if ((!clipX && !clipY) || a.matches(sel)) continue;
+        const ar = a.getBoundingClientRect(), left = ar.left + a.clientLeft, top = ar.top + a.clientTop;
+        const over = Math.max(...rects.map(r => Math.max(clipX ? Math.max(left - r.left, r.right - (left + a.clientWidth)) : 0,
+                                                         clipY ? Math.max(top - r.top, r.bottom - (top + a.clientHeight)) : 0)));
+        if (over > 0.5) {
+          const what = '"' + s.slice(0, 32) + '" is cut off by ' + a.tagName.toLowerCase() + '.' + [...a.classList].join('.') + ' (' + Math.round(over) + ' px hidden)';
+          (ac.textOverflow === 'ellipsis' ? ellipsis : textCut).push(what);
+          done = true;
+        }
+      }
+    }
+    return { clipped, split, depth, cutText, rings, textCut, ellipsis };
   }, SCROLLERS);
 }
 /* Visit each tab with everything open, calling fn(tab) on each. */

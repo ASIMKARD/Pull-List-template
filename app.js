@@ -951,6 +951,37 @@
     body.hidden = !on;
     card.classList.toggle('open', on);
     card.querySelector('.arc-toggle').setAttribute('aria-expanded', on ? 'true' : 'false');
+    watchCard(card, on);
+  }
+  /* An open card shows its whole name (John, 12 Dec): it wraps (styles.css), and closed it goes back to one line with "…".
+     Nothing else on the card moves. The head centres its count, info button and chevron, so each line the name gains would
+     drop them by half its height: --arc-lift lifts them back by exactly that. The name's lines are counted from its text's
+     line boxes, all one height, and re-counted whenever its size changes (a new width, text size or font). */
+  function liftCard(card) {
+    var n = card && card.querySelector('.arc-name'), lift = 0;
+    if (!n) return;
+    if (card.classList.contains('open')) {
+      var r = document.createRange(), tops = {}, lines = 0;
+      r.selectNodeContents(n);
+      [].forEach.call(r.getClientRects(), function (q) { var t = Math.round(q.top); if (q.width && !tops[t]) { tops[t] = 1; lines++; } });
+      if (lines > 1) lift = n.getBoundingClientRect().height * (lines - 1) / lines / 2;
+    }
+    if (lift) card.style.setProperty('--arc-lift', lift.toFixed(2) + 'px');
+    else if (card.style.getPropertyValue('--arc-lift')) card.style.removeProperty('--arc-lift');
+  }
+  var liftObs = window.ResizeObserver ? new window.ResizeObserver(function (es) {
+    es.forEach(function (x) { liftCard(x.target.closest('.card')); });
+  }) : null;
+  function watchCard(card, on) {
+    var n = card.querySelector('.arc-name');
+    if (!liftObs || !n) return;
+    if (on) liftObs.observe(n);              // its first report sets the lift
+    else { liftObs.unobserve(n); liftCard(card); }
+  }
+  function watchOpenCards(root, fresh) {
+    if (!liftObs) return;
+    if (fresh) liftObs.disconnect();         // a whole new list: the cards drawn before are gone
+    [].forEach.call(root.querySelectorAll('.arc.card.open'), function (c) { watchCard(c, true); });
   }
   function cardsOn() { return frameOf(settings.skin) === 'x' && settings.layout !== 'rows'; }
 
@@ -1066,6 +1097,7 @@
     if (filt && !any) html += '<p class="empty">Nothing matches these filters.</p>';
     var app = $('#app');
     app.innerHTML = html;
+    watchOpenCards(app, true);
     app.setAttribute('aria-busy', 'false');
     D.eras.forEach(function (e, idx) { if (open.e[idx]) rendered[idx] = true; });
     renderHeader(S);
@@ -1503,7 +1535,7 @@
     var sec = $('.era[data-e="' + e + '"]');
     if (!sec) return;
     var body = sec.querySelector('.era-body');
-    if (on && !rendered[e]) { body.innerHTML = eraBodyHtml(e); rendered[e] = true; }
+    if (on && !rendered[e]) { body.innerHTML = eraBodyHtml(e); rendered[e] = true; watchOpenCards(body); }
     body.hidden = !on;
     sec.querySelector('.era-head').setAttribute('aria-expanded', on ? 'true' : 'false');
   }
