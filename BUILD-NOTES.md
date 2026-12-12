@@ -557,6 +557,12 @@ spectrum order. Each re-colours the accent; a signature skin can let its whole l
   badge (only when two or more types are in use) with the year and importance, the
   count of its own rows, ⓘ and the chevron. A tap anywhere on the head but ⓘ opens or
   shuts it.
+- **The name (John, 12 Dec):** a shut card keeps it on one line, ending a long one with
+  "…", as X-Men's does. An open card shows the whole name, wrapped, and goes back to one
+  line when it shuts. Nothing else on the card moves: the head centres its count, ⓘ and
+  chevron, so `app.js` (`liftCard`) counts the name's lines and lifts them back by half
+  of what the name gained (`--arc-lift`), re-counted whenever the name's size changes.
+  `10-sweep` checks it at 320 px with default and the largest text, and at 390 px.
 - **ⓘ** (only when the arc has a blurb or credits) shows them under the head without
   opening the card.
 - **An open card** draws its rows the first time: the event's note, Mark arc read and

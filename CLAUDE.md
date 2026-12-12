@@ -257,6 +257,10 @@ After session 4 (John's phone): a depth chip was cut off inside its own scrollin
 and Settings rows split their buttons. The page never got wider, so the sweep passed. "No
 page overflow" is not "it fits": `10-sweep` now checks every control against every box
 that clips it.
+Green Lantern's legend (11 Dec): a legend line holding an address that couldn't break pushed
+the legend past its Settings section, which cut its text off on small phones. Controls weren't
+the only thing a box could cut: `10-sweep` now checks every line of text too. Text a box ends
+with "…" on purpose (`text-overflow: ellipsis`, the x frame's arc names) is counted apart.
 
 ### CI draws text with full hinting — [applies]
 GitHub's Ubuntu runner hints text fully by default, which rounds every glyph to whole

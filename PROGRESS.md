@@ -3,10 +3,66 @@
 Updated at the end of every step. The next session starts by reading this file,
 `CLAUDE.md`, and Master-Repo `starter/v3/V3-SPEC.md`.
 
-**Harness:** 2017 assertions, 0 failed, 42 suites (Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 599 checks, 0 failed, 15 suites (Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
+**Harness:** 2017 assertions, 0 failed, 42 suites (Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 708 checks, 0 failed, 15 suites (12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
 Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (+ 153 layout checks), session 5 at 1472 (+ 267 layout checks), session 6 at 1547 (+ 353), session 7 at 1645 (+ 409) and session 8's template work at 1720 (+ 468).
 
 ---
+
+## 12 Dec 2026 — the cut-off legend, and open arc cards show their whole name (session "Template #6"; John, 12 Dec)
+Found in Green Lantern v7, as live, while its v8 mock-ups were measured (11 Dec).
+- **The fault:** in Settings → Data → About this list, the legend's text was cut off at the right on small phones.
+  - Green Lantern's line "in the Absolute tracker (asimkard.github.io/Absolute/), not here" holds an address that can't break.
+  - The legend's grid (`max-content 1fr`) never made its second column narrower than that word, so the legend ran past its
+    section, and the section (`.sec-in`, which clips) cut it: 69 px at 320 px; with the largest text, 133 px at 320 and still
+    23 px at 430.
+  - A control in that section, once focused, also slid the section sideways.
+  - 10-sweep checked controls, not text, so nothing caught it.
+- **The fix (`styles.css`):** the legend's second column may narrow (`minmax(0, 1fr)`), and a meaning's long word wraps
+  (`overflow-wrap: anywhere`).
+- **The check (`test/layout/lib.js` `fit()` → `textCut`, used by `10-sweep`):**
+  - Every line of text on each tab, not hidden and not inert, against every ancestor that clips it without scrolling
+    (overflow hidden or clip), across and down.
+  - Left out by design: the scrolling rows, visually hidden text (`.vh`), and text a box ends with "…" on purpose
+    (`text-overflow: ellipsis`), which is counted apart (`fit().ellipsis`).
+  - 10-sweep asserts it on every set at every width, and in its long-era-names block. A new set sweeps the basic fixture with a
+    legend line holding an address that can't break, at default and large text.
+- **The bug put back:** with the old legend CSS, the new check fails 4 views: that set at 320 px, and with large text at 320,
+  360 and 390 px.
+- **Found anywhere else** (John asked for the list before anything else is fixed): the check run on the template's fixtures in
+  every skin, on Green Lantern's data in every skin and on Absolute's (live `main`, read only) found no other cut-off text. The
+  only other text a reader couldn't read in full was the x frame's arc names, which it ends with "…" on purpose: on Green
+  Lantern's list, 197 cards at 320 px, 32 at 390 px, and 298 at 320 px with the largest text. John's ruling follows.
+- **Open arc cards show their whole name (John, 12 Dec):** "an open arc card shows its whole name. A closed card keeps the
+  one-line name with "…", as now." The x frame only; the v9 frame is unchanged.
+  - `styles.css`: an open card's name wraps (`white-space: normal`, `overflow-wrap: anywhere`).
+  - Nothing else on the card moves. The head centres its count, ⓘ and chevron, so each line the name gains would drop them
+    by half its height. `app.js` `liftCard` counts the name's lines from its text's line boxes and sets `--arc-lift` (half of
+    what it gained). The three are lifted back by exactly that (`position: relative; top`). A ResizeObserver re-counts
+    whenever the name's size changes (a new width, text size or font), from `setCardOpen` and wherever open cards are drawn.
+    Shut, the lift is removed.
+  - Measured on Green Lantern's data before the tests were written, in four skins at 320 px (default and the largest text)
+    and 390 px, 30 long-named cards each: every open name whole, and the count, ⓘ and chevron 0 px from where they are with
+    the name on one line.
+  - `10-sweep` gains a block on the basic fixture with long arc names, in every skin at 320 px with default and the largest
+    text and at 390 px. It opens each card by its head and checks:
+    - a closed card is unchanged: one line, ended with "…", nothing lifted;
+    - open, the whole name, never cut off or ended with "…", inside the card;
+    - nothing else moves: the stripe, fraction, ⓘ and chevron where they are with the name forced onto one line;
+    - shut again, back to one line with "…".
+    330 cards.
+  - **While a card stays open** (the Master Chat's check of #24, 12 Dec): a card with a two-line name opened at 390 px, then
+    the text size switched to Large, the screen narrowed to 320 px and the skin switched to Paper, each by its own control,
+    the card never shut. After each step its count, ⓘ and chevron are where a shut card has them (the card cloned and shut
+    beside it; centres, as the open chevron is turned), and its name is cut off nowhere. 10-sweep 506 checks, 0 failed.
+  - BUILD-NOTES, "The x frame's arc cards", says so. The v9 frame's guard (47-frame-v9) and the X-Men comparison (45-pull) pass
+    unchanged; neither needed a recorded difference.
+- **Each new check with its bug put back** (Research-Repo `sessions/2026-12-10-template-6/legend-fix/`): the legend's old grid,
+  4 failed; an open card's name left on one line, 2; every card wrapping, closed ones too, 3; the controls not lifted, 1; the
+  lift left on a shut card, 1. 5 of 5 caught; the files restored byte for byte.
+  - The open-card test (the Master Chat): with no observer, the controls are 9.5 px off from the moment the card opens
+    (23 px at Large); measured once when the card opens and never again, they are right at 390 px, then 13.5 px off at Large
+    and 25 px at 320 px. Both caught.
+- Harness 2017, 0 failed; layout 708, 0 failed.
 
 ## 10 Dec 2026 — Template #6 (session "Template #6")
 
