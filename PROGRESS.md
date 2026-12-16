@@ -8,6 +8,16 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
 
 ---
 
+## 16 Dec 2026 — T-X7: CI's time limit, 25 → 90 minutes (John, from X-Men Code #1)
+John's answer (16 Dec): "90 minutes". The third commit on PR #25.
+- **Why:** X-Men's branch (3,485 rows) passed every gate locally, and in CI the build check, the verify gate and the
+  harness passed. The job was then cancelled at 25 minutes, partway through the layout suite, with nothing failed.
+  - On X-Men's data the layout suite takes about 40 minutes, 19 of them in 45-root's reachability sweep: about
+    272,000 controls, in 4 skins at 3 sizes.
+  - The X-line expansion roughly doubles the rows.
+- **The change:** `.github/workflows/harness.yml`, `timeout-minutes: 90`, with the reason in its comment. Nothing else.
+  A smaller tracker still takes as long as before (Green Lantern about 13 minutes).
+
 ## 16 Dec 2026 — T-X6: the verify gate reads special numbers and flashbacks as the build does (John, from X-Men Code #1)
 John's answer (16 Dec): "Approve, add to PR #25" (Research-Repo `sessions/2026-12-16-x-men-1/t-x6-design.md`).
 - **Why:** X-Men's first v3 build passed `tools/build.py`, and the gate failed it on two things the build accepts.
