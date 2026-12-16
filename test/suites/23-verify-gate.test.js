@@ -102,6 +102,58 @@ module.exports = async function (t) {
   const blocked = run([path.join(FIX, 'gate', 'blocked-series', 'dataset.json')]);
   t.ok('…the blocked series passes the build and verify.check (which sorts by date first): only the order shown catches it',
        !/^FAIL (build|verify):/m.test(blocked.stdout) && /^FAIL shown:/m.test(blocked.stdout));
+  // ---------------------------------------------------------------- T-X6 (John, 16 Dec): special numbers and flashbacks
+  const LEDGER = 'fixture ledger (invented)';
+  // A one-era dataset built here: Alpha #1-20 monthly from January 1990, and whatever each case adds.
+  const caseSet = (name, extra, edit) => {
+    const ds = readJSON(path.join(FIX, 'gate', 'blocked-series', 'dataset.json'));
+    ds.eras = [ds.eras[0]];
+    ds.arcs = [Object.assign({}, ds.arcs[0], { era: ds.eras[0].id })];
+    const ym = k => (1990 + Math.floor(k / 12)) + '-' + String(k % 12 + 1).padStart(2, '0');
+    const row = (series, num, k, seq) => ({ issueId: series.toLowerCase() + '-1990-' + num, series, vol: '1990', num: String(num),
+      title: series + ' (1990) #' + num, era: ds.eras[0].id, arc: 'a', date: { cover: ym(k), source: LEDGER }, seq });
+    ds.rows = [];
+    for (let n = 1; n <= 20; n++) ds.rows.push(row('Alpha', n, n - 1, 10));
+    for (const e of extra(row)) ds.rows.push(e);
+    if (edit) edit(ds.rows);
+    const dir = tmpdir('gate-tx6-' + name);
+    writeJSON(path.join(dir, 'dataset.json'), ds);
+    return run([path.join(dir, 'dataset.json')]);
+  };
+  const fails = r => r.stdout.split('\n').filter(l => /^FAIL/.test(l));
+  // 1. A special number: Alpha #900, a one-shot cover-dated December 1990 and read after #12, before #13.
+  const special = flag => caseSet('special-' + flag, row => [Object.assign(row('Alpha', 900, 11, 20), flag ? { flags: ['SPECIAL_NUMBERING'] } : {})]);
+  const sp = special(true);
+  t.ok('T-X6: a #900 flagged SPECIAL_NUMBERING between #12 and #13 passes the gate (verify.py gets it without its number, so it never sets the bar)',
+       sp.status === 0 && /gate passed$/m.test(sp.stdout), fails(sp).join(' | '));
+  const sp0 = special(false);
+  t.ok('…the same #900 without the flag is stopped: "#13 after #900"', sp0.status === 1 && fails(sp0).some(l => /Alpha \(1990\) #13 after #900/.test(l)), fails(sp0).join(' | '));
+  // 2. A flashback series read at its story time: Gamma #1-8, published March to October 1990 beside Alpha, read before Alpha #1.
+  const flashback = (flag, edit) => caseSet('fb-' + flag + (edit ? '-edit' : ''), row => {
+    const g = [];
+    for (let n = 1; n <= 8; n++) {
+      const r = row('Gamma', n, n + 1, 20);
+      r.place = n === 1 ? { before: 'alpha-1990-1', source: LEDGER } : { after: 'gamma-1990-' + (n - 1), source: LEDGER };
+      if (flag) r.flags = ['FB'];
+      g.push(r);
+    }
+    return g;
+  }, edit);
+  const fb = flashback(true);
+  t.ok('T-X6: a flashback series (FB) read at its story time, beside a series published with it, passes (left out of the interleave check, as ALT is)',
+       fb.status === 0 && /gate passed$/m.test(fb.stdout), fails(fb).join(' | '));
+  const fb0 = flashback(false);
+  t.ok('…the same rows without FB are stopped: "shown as blocks: Alpha (1990) vs Gamma (1990)"', fb0.status === 1 &&
+       fails(fb0).some(l => /^FAIL shown: shown as blocks: Alpha \(1990\) vs Gamma \(1990\)/.test(l)), fails(fb0).join(' | '));
+  const fbx = flashback(true, rows => {                 // read Gamma #3 before #2: a flashback's number is still checked
+    const g2 = rows.find(r => r.issueId === 'gamma-1990-2'), g3 = rows.find(r => r.issueId === 'gamma-1990-3');
+    g3.place = { after: 'gamma-1990-1', source: LEDGER };
+    g2.place = { after: 'gamma-1990-3', source: LEDGER };
+    rows.find(r => r.issueId === 'gamma-1990-4').place = { after: 'gamma-1990-2', source: LEDGER };
+  });
+  t.ok('…and a flashback series read out of order is still stopped (its numbers are checked): "Gamma (1990) #2 … after … #3"', fbx.status === 1 &&
+       fails(fbx).some(l => /Gamma \(1990\) #2 .*after .*#?3/.test(l)), fails(fbx).join(' | '));
+
   const both = run([path.join(FIX, 'gate', 'duplicate-title', 'dataset.json'), path.join(FIX, 'minimal', 'dataset.json')]);
   t.ok('verify.py keeps its findings in module lists; the gate clears them, so one dataset\'s failures never carry into the next',
        both.status === 1 && /minimal\/dataset\.json: \d+ rows, 0 failures/.test(both.stdout), both.stdout.slice(-200));

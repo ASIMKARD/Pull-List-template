@@ -11,10 +11,12 @@ For each dataset (default: the root dataset.json):
   2. verify.check() on the stitched dataset, adapted to verify.py's model BY
      NAME: rows {series, vol, num, title, cover, onsale, arc, flags,
      date_source, mandatory, core, seq}. It runs even when the build fails, so
-     its own verdict is always shown ("verify:").
+     its own verdict is always shown ("verify:"). A SPECIAL_NUMBERING row goes
+     without its number (T-X6).
   3. check_shown(): v3's equivalent of verify.check_built, which reads v2's
      data.js. In the order the app shows, numbers within a series rise and
-     series that ran at the same time interleave ("shown:").
+     series that ran at the same time interleave ("shown:"); a flashback (FB),
+     read at its story time, is left out of the interleave check (T-X6).
 
 Exit code 1 = do not ship. stdlib only.
 """
@@ -49,8 +51,11 @@ def adapt(keep):
         d = r.get('date') if isinstance(r.get('date'), dict) else {}
         arc = arcs.get(r.get('arc'), {})
         num = r.get('num')
+        # T-X6 (John, 16 Dec): a special number (#0, #-1, a point issue, a #900 one-shot) goes to verify.py without its
+        # number, so it neither fails nor sets the bar for the next issue: the build and check_shown skip it the same way.
+        special = 'SPECIAL_NUMBERING' in flags
         row = {'series': r.get('series') if r.get('series') is not None else r.get('title', ''),
-               'vol': r.get('vol'), 'num': '' if inert or num in (None, '') else str(num),
+               'vol': r.get('vol'), 'num': '' if inert or special or num in (None, '') else str(num),
                'title': r.get('title', ''), 'arc': r.get('arc'),
                'flags': flags + (['GAP'] if inert else []),
                'date_source': d.get('source') or '',
@@ -74,7 +79,8 @@ def adapt(keep):
 def check_shown(payload, adapted):
     """verify.check_built for v3: walk the rows in the order the app shows them
     (data.js order = the derived sort key), reading series and number by name.
-    ALT rows are walled off by design; inert rows and special numbering are skipped."""
+    ALT rows are walled off by design; inert rows and special numbering are skipped. A flashback (FB) is read at its
+    story time by design, so it is left out of the interleave check, but its number is still checked (T-X6)."""
     by_id = {r['id']: r for r in adapted['rows']}
     out, last, spans = [], {}, collections.defaultdict(list)
     for i, rid in enumerate(payload['ids']):
@@ -88,7 +94,7 @@ def check_shown(payload, adapted):
             if k in last and nv[1] < last[k][0]:
                 out.append('shown backwards: %s after %s' % (r['title'], last[k][1]))
             last[k] = (nv[1], r['title'])
-        if r.get('cover'):
+        if r.get('cover') and 'FB' not in r['flags']:
             y, m = r['cover'].split('-')[:2]
             spans[s].append((i, int(y) * 12 + int(m)))
     keys = sorted(k for k, v in spans.items() if len(v) >= 6)

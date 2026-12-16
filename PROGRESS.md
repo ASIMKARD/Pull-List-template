@@ -3,10 +3,28 @@
 Updated at the end of every step. The next session starts by reading this file,
 `CLAUDE.md`, and Master-Repo `starter/v3/V3-SPEC.md`.
 
-**Harness:** 2096 assertions, 0 failed, 44 suites (T-X1 and T-X2, 16 Dec: +45 in the new 9r-legacy-keymap, +27 in the new 9s-publication-eras, +7 in 9f-visibility; Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 767 checks, 0 failed, 15 suites (T-X1 and T-X2, 16 Dec: +55 in 10-sweep, two Publication-order sets; +4 in 70-pwa, the old cache handed over; 12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
+**Harness:** 2101 assertions, 0 failed, 44 suites (T-X6, 16 Dec: +5 in 23-verify-gate; T-X1 and T-X2, 16 Dec: +45 in the new 9r-legacy-keymap, +27 in the new 9s-publication-eras, +7 in 9f-visibility; Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 767 checks, 0 failed, 15 suites (T-X1 and T-X2, 16 Dec: +55 in 10-sweep, two Publication-order sets; +4 in 70-pwa, the old cache handed over; 12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
 Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (+ 153 layout checks), session 5 at 1472 (+ 267 layout checks), session 6 at 1547 (+ 353), session 7 at 1645 (+ 409) and session 8's template work at 1720 (+ 468).
 
 ---
+
+## 16 Dec 2026 — T-X6: the verify gate reads special numbers and flashbacks as the build does (John, from X-Men Code #1)
+John's answer (16 Dec): "Approve, add to PR #25" (Research-Repo `sessions/2026-12-16-x-men-1/t-x6-design.md`).
+- **Why:** X-Men's first v3 build passed `tools/build.py`, and the gate failed it on two things the build accepts.
+  - `verify.py` spared a `SPECIAL_NUMBERING` row but let it set the bar, so Deadpool (2008) #17 failed after #900
+    (4 failures: the #900 and #1000 one-shots of two series).
+  - The order shown called a flashback series read at its story time "shown as blocks" against the series published
+    alongside it (6 failures, all X-Men: The Hidden Years).
+- **The change, `tools/verify_gate.py` only:**
+  - `adapt()` hands `verify.py` a `SPECIAL_NUMBERING` row without its number. `verify.py` is unchanged (still the pin).
+  - `check_shown()` leaves `FB` rows out of the interleave check, as it does ALT rows; their numbers are still checked.
+- **Tests: `23-verify-gate` (+5).**
+  - A #900 flagged between #12 and #13 passes; unflagged, it is stopped ("#13 after #900").
+  - An eight-issue `FB` series placed at its story time, beside a series published with it, passes; without `FB`, it
+    is stopped ("shown as blocks"); read out of order, it is still stopped.
+  - **The bug-back proof** (Research-Repo `scripts/tx6_bugback.py`, `proofs/tx6-bugback.json`): with either half
+    undone, its check fails (2 of 2 caught); the suite is clean after.
+- **Docs:** BUILD-NOTES, "The verify gate".
 
 ## 16 Dec 2026 — T-X2: Publication order in the eras rows were published in (John, from X-Men Code #1)
 John's words (16 Dec): "Release order and publication order are the same; the other one should be story order"; asked about the

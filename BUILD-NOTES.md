@@ -771,6 +771,12 @@ spectrum order. Each re-colours the accent; a signature skin can let its whole l
 - `python3 tools/verify_gate.py [dataset.json …]` runs the build's validation,
   `verify.check()` on the stitched rows (adapted by name), and the order the app
   shows (numbers rise within a series; series that ran together interleave).
+- **Special numbers and flashbacks (T-X6; John, 16 Dec).** The gate reads them as the build does:
+  - A row flagged `SPECIAL_NUMBERING` (#0, #-1, a point issue, a #900 one-shot) goes to `tools/verify.py` without its
+    number. It neither fails nor sets the bar for the next issue, as in the build's number check and the order shown.
+    Without that, a #900 read between #12 and #13 failed #13.
+  - A flashback (`FB`) reads at its story time by design, so the order shown leaves it out of the interleave check,
+    as it does ALT rows. Its number is still checked: a flashback series read out of order still fails.
 
 ## Testing
 
