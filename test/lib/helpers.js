@@ -168,6 +168,82 @@ function basic() {
   if (!basicCache) basicCache = build(path.join(FIX, 'basic', 'dataset.json'), { label: 'basic-shared' });
   return basicCache;
 }
+/* T-X1: the basic fixture as an old tracker with its own keys (format keymap-v1). Its old keys are era || title, as the
+   tracker before v3 kept them: two rows share one key (a bundle split into its issues), and two arcs' keys name
+   their first rows. legacy.cache names the old worker's cache. */
+const KEYMAP = {
+  prefix: 'fx_', cache: 'pull-list-v2',
+  rows: {
+    'fixture-hero-1980-0': { key: 'DAWN||Fixture Hero #0-1', arc: 'DAWN||Origins' },
+    'fixture-hero-1980-1': { key: 'DAWN||Fixture Hero #0-1', arc: 'DAWN||Origins' },
+    'fixture-hero-1980-2': { key: 'DAWN||Fixture Hero #2', arc: 'DAWN||Origins' },
+    'fixture-hero-1980-21': { key: 'STM||Fixture Hero #21', arc: 'STM||Storm' },
+    'orrin-1983-1': { key: 'RIS||Orrin #1' },
+    'kestrel-1986-7': { key: 'STM||Kestrel #7' },
+    'kestrel-1986-8': { key: 'STM||Kestrel #8', arc: 'STM||Quiet' },                      // listed first, read second
+    'fixture-hero-quiet-storm-1986': { key: 'STM||Quiet Storm', arc: 'STM||Quiet' }     // placed after #29: read first
+  }
+};
+function keymapFixture(label, edit) {
+  const dir = copyFixture('basic', label || 'keymap'), p = path.join(dir, 'dataset.json'), ds = readJSON(p);
+  ds.franchise.storage = { legacy: { prefix: KEYMAP.prefix, format: 'keymap-v1', cache: KEYMAP.cache,
+                                     skins: { field: 'theme', map: { light: 'pull', dark: 'night' } } } };
+  writeJSON(p, ds);
+  for (const f of fs.readdirSync(path.join(dir, 'data', 'eras'))) {
+    const fp = path.join(dir, 'data', 'eras', f), era = readJSON(fp);
+    era.rows.forEach(r => { const lg = KEYMAP.rows[r.issueId || r.id]; if (lg) r.legacy = Object.assign({}, lg); });
+    writeJSON(fp, era);
+  }
+  if (edit) edit(dir, readJSON(p));
+  return path.join(dir, 'dataset.json');
+}
+let keymapCache = null;
+function keymap() {
+  if (!keymapCache) keymapCache = build(keymapFixture('keymap-shared'), { label: 'keymap-shared-out' });
+  return keymapCache;
+}
+/* T-X2: the basic fixture with publicationEras, and a row of each kind that Publication order draws in another era:
+   a sortDate flashback, a T6 placement and a T8 event chapter published years later, the ALT rows (Elsewhere), and a
+   flashback published before any row read where it was published (it takes the first one's era). */
+const PUBERA = {
+  flashback: { issueId: 'fixture-hero-origins-told-1987-1', series: 'Fixture Hero: Origins Told', vol: '1987', num: '1',
+               title: 'Fixture Hero: Origins Told (1987) #1', arc: 'origins', sortDate: '1980-05', flags: ['FB'],
+               date: { cover: '1987-02', source: 'fixture ledger (invented)' } },
+  placed: { issueId: 'fixture-hero-side-story-1988-1', series: 'Fixture Hero: Side Story', vol: '1988', num: '1',
+            title: 'Fixture Hero: Side Story (1988) #1', arc: 'origins',
+            place: { after: 'fixture-hero-1980-5', source: 'fixture ledger (invented): "set between #5 and #6"' },
+            date: { cover: '1988-03', source: 'fixture ledger (invented)' } },
+  prelude: { issueId: 'fixture-hero-prelude-1979-1', series: 'Fixture Hero: Prelude', vol: '1979', num: '1',
+             title: 'Fixture Hero: Prelude (1979) #1', arc: 'storm-arc', sortDate: '1986-05', flags: ['FB'],
+             date: { cover: '1979-06', source: 'fixture ledger (invented)' } },
+  chapter: { issueId: 'sky-reprise-1995-1', series: 'Sky Reprise', vol: '1995', num: '1', title: 'Sky Reprise (1995) #1',
+             order: 7, role: 'tie-in', date: { cover: '1995-04', source: 'fixture ledger (invented)' } },
+  // where Publication order draws each, and where the story reads it
+  moves: { 'Fixture Hero: Origins Told (1987) #1': ['dawn', 'storm'], 'Fixture Hero: Side Story (1988) #1': ['dawn', 'storm'],
+           'Fixture Hero: Prelude (1979) #1': ['storm', 'dawn'], 'Sky Reprise (1995) #1': ['storm', 'echo'],
+           'Mirror Hero (1990) #1': ['elsewhere', 'echo'], 'Mirror Hero (1990) #2': ['elsewhere', 'echo'],
+           'Mirror Hero (1990) #3': ['elsewhere', 'echo'], 'Mirror Hero (1990) #4': ['elsewhere', 'echo'] }
+};
+function pubEraFixture(label, opts) {
+  opts = opts || {};
+  const dir = copyFixture('basic', label || 'pubera'), p = path.join(dir, 'dataset.json'), ds = readJSON(p);
+  if (opts.on !== false) ds.franchise.publicationEras = opts.value === undefined ? true : opts.value;
+  writeJSON(p, ds);
+  const add = (file, row) => { const fp = path.join(dir, 'data', 'eras', file), era = readJSON(fp); era.rows.push(row); writeJSON(fp, era); };
+  add('5000-dawn.json', PUBERA.flashback);
+  add('5000-dawn.json', PUBERA.placed);
+  add('5020-storm.json', PUBERA.prelude);
+  const ep = path.join(dir, 'events', 'shattered-sky.json'), ev = readJSON(ep);
+  ev.chapters.push(PUBERA.chapter);
+  writeJSON(ep, ev);
+  if (opts.edit) opts.edit(dir, readJSON(p));
+  return p;
+}
+let pubEraCache = null;
+function pubEra() {
+  if (!pubEraCache) pubEraCache = build(pubEraFixture('pubera-shared'), { label: 'pubera-shared-out' });
+  return pubEraCache;
+}
 let npCache = null;
 function noPeriods() {
   if (!npCache) npCache = build(path.join(FIX, 'no-periods', 'dataset.json'), { label: 'np-shared' });
@@ -198,4 +274,5 @@ const ROOT_DATASET = readJSON(path.join(ROOT, 'dataset.json'));
 const IS_TEMPLATE = ROOT_DATASET.franchise.key === 'starter';
 
 module.exports = { ROOT, FIX, BUILD, ROOT_DATASET, IS_TEMPLATE, tmpdir, build, loadData, readJSON, writeJSON, sha12, copyFixture,
-                   validateIssueIds, boot, wait, openSections, openSettings, openCards, typeInto, stress, basic, noPeriods, mixed, pullRef };
+                   validateIssueIds, boot, wait, openSections, openSettings, openCards, typeInto, stress, basic, noPeriods, mixed, pullRef,
+                   KEYMAP, keymapFixture, keymap, PUBERA, pubEraFixture, pubEra };

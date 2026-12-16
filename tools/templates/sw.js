@@ -3,6 +3,8 @@
 // change to the shell or the data produces a new cache automatically.
 const CACHE = '__CACHE__';
 const KEY = '__KEY__';
+// The old tracker's worker cache, from franchise.storage.legacy.cache (T-X1), or none.
+const OLD = __OLD__;
 const SHELL = __SHELL__;
 const STATIC = __STATIC__;
 
@@ -21,9 +23,11 @@ self.addEventListener('install', e => {
 
 // Every tracker on the same origin (e.g. one GitHub Pages user site) shares one
 // cache storage, so only this tracker's own earlier caches are removed:
-// <key>-v<N> (template v2) and <key>-<12 hex> (v3). Another tracker's caches,
-// and anything else, are left alone.
+// <key>-v<N> (template v2) and <key>-<12 hex> (v3), plus exactly the old
+// tracker's cache named in OLD. Another tracker's caches, and anything else,
+// are left alone.
 function ownOld(k) {
+  if (OLD.indexOf(k) !== -1) return true;
   return k !== CACHE && k.indexOf(KEY + '-') === 0 && /^(v\d+|[0-9a-f]{12})$/.test(k.slice(KEY.length + 1));
 }
 

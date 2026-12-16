@@ -27,6 +27,9 @@ SCHEMA_VERSION = 1
 
 FLAG_BITS = {'FB': 1, 'SKIP': 2, 'ALT': 4, 'GAPNOTE': 8, 'RENUM': 16, 'SPECIAL_NUMBERING': 32}
 INERT_FLAGS = {'GAPNOTE', 'RENUM'}
+# old storage formats (franchise.storage.legacy.format); only keymap-v1 maps old keys to rows (a row's "legacy", T-X1)
+LEGACY_FORMATS = ('v2', 'keymap-v1')
+KEYED_LEGACY = ('keymap-v1',)
 GRADES = ['major', 'minor', 'cameo']
 SKINS = ['paper', 'newsprint', 'pull', 'night']     # skins styles.css defines (session 4); the first is the base
 # icons (D-13): paths from franchise.icons, each checked as a PNG of the right size
@@ -903,6 +906,21 @@ def build(dataset_path, previous_datajs=None, keep=None):
                 if sk not in offered:
                     errs.append('franchise.storage.legacy.skins.map: %r maps to %r, which this tracker does not offer (%s)'
                                 % (old_v, sk, ', '.join(offered)))
+    # T-X1 (John, 16 Dec): the old tracker's storage format, and its old service worker's cache, deleted once by the new
+    # worker. The name can't be one this tracker's own caches use (<key>-v<N>, <key>-<12 hex>): those go anyway.
+    old_caches = []
+    if legacy:
+        if legacy.get('format') not in LEGACY_FORMATS:
+            errs.append('franchise.storage.legacy.format must be one of %s' % ', '.join(LEGACY_FORMATS))
+        if 'cache' in legacy:
+            lc, key = legacy['cache'], fr.get('key') or ''
+            if not isinstance(lc, str) or not ID_RX.match(lc):
+                errs.append('franchise.storage.legacy.cache must be the old cache name (letters, digits, ".", "_", "-")')
+            elif key and (lc == key or lc.startswith(key + '-')):
+                errs.append('franchise.storage.legacy.cache %r is a name this tracker\'s own caches use (%s-…): they are '
+                            'deleted anyway' % (lc, key))
+            else:
+                old_caches = [lc]
     # icons: from config (D-13), every one a real PNG of its size; placeholders warn
     icons = dict(DEFAULT_ICONS)
     cfg_icons = fr.get('icons', {})
@@ -1137,6 +1155,8 @@ def build(dataset_path, previous_datajs=None, keep=None):
             if not isinstance(order, int) or order in seen_orders:
                 errs.append('%s: chapter %s needs a unique integer "order"' % (w, cid))
             seen_orders.add(order)
+            if 'legacy' in ch:
+                errs.append('%s: chapter %s carries legacy keys: an old key goes on the tracker\'s own row (T-X1)' % (w, cid))
             role = ch.get('role')
             if role not in ROLES:
                 errs.append('%s: chapter %s role must be core or tie-in' % (w, cid))
@@ -1283,6 +1303,22 @@ def build(dataset_path, previous_datajs=None, keep=None):
             errs.append('%s: seq must be a non-negative integer' % w)
         if 'importance' in r and r['importance'] not in (1, 2, 3, 4, 5):
             errs.append('%s: importance must be 1-5' % w)
+        # a row's old keys (T-X1; John, 16 Dec): the old tracker's progress key, and its old arc's key for the arc's review.
+        # One old key may sit on several rows (a bundle the migration split into its issues).
+        if 'legacy' in r:
+            lg = r['legacy']
+            if legacy.get('format') not in KEYED_LEGACY:
+                errs.append('%s: a row\'s legacy keys need franchise.storage.legacy.format %s (the formats that map old keys '
+                            'to rows)' % (w, ' or '.join(KEYED_LEGACY)))
+            elif inert:
+                errs.append('%s: a gap note carries no old key (it has no mark)' % w)
+            elif not isinstance(lg, dict) or set(lg) - {'key', 'arc'} or 'key' not in lg:
+                errs.append('%s: legacy must be {"key": "<old progress key>", "arc": "<old arc key>"} ("arc" is optional; '
+                            'never "arc" alone)' % w)
+            else:
+                for f in sorted(lg):
+                    if not isinstance(lg[f], str) or not lg[f].strip():
+                        errs.append('%s: legacy.%s must be the old key, not empty' % (w, f))
         seen_who = set()
         for p in r.get('presence') or []:
             if p.get('who') not in CHAR:
@@ -1457,6 +1493,40 @@ def build(dataset_path, previous_datajs=None, keep=None):
         if k in last and nv[1] < last[k][0]:
             errs.append('numbering goes backwards: %s shown after %s' % (r['title'], last[k][1]))
         last[k] = (nv[1], r['title'])
+
+    # ---- each row's era in Publication order (T-X2; John, 16 Dec: "Keep eras", "Call it publication order and story
+    # order"): with franchise.publicationEras, Publication order draws every row in the era it was published in. A home
+    # row (no sortDate, no placement, not moved by an event's order, not ALT) is read where it was published: its own era.
+    # Every other row takes the era of the home row just before it in Publication order (altKey), or, with none before,
+    # the first one after it. Story order and Arc order keep the story eras.
+    pub_era, pub_moves = None, []
+    if fr.get('publicationEras') is not None and not isinstance(fr.get('publicationEras'), bool):
+        errs.append('franchise.publicationEras must be true or false')
+    elif fr.get('publicationEras'):
+        def home(r):
+            return not ('sortDate' in r or 'place' in r or '_target' in r or 'ALT' in (r.get('flags') or []))
+        by_alt = sorted(range(len(rows)), key=lambda k: rows[k]['_alt'])
+        pub_era, last, before = [None] * len(rows), None, []
+        for k in by_alt:
+            if home(rows[k]):
+                last = ERA[rows[k]['era']]
+                for b in before + [k]:
+                    pub_era[b] = last
+                before = []
+            elif last is None:
+                before.append(k)
+            else:
+                pub_era[k] = last
+        if before:
+            errs.append('franchise.publicationEras: no row is read where it was published (each one has a sortDate, a '
+                        'placement, an event\'s order or ALT), so there is no era to put the others in')
+        else:
+            pub_moves = [k for k in range(len(rows)) if pub_era[k] != ERA[rows[k]['era']]]
+            reorders = any(rows[k]['_alt'] < rows[j]['_alt'] for j, k in zip(range(len(rows)), range(1, len(rows)))
+                           if rows[j]['era'] == rows[k]['era'])
+            if not pub_moves and not reorders:
+                errs.append('franchise.publicationEras: Publication order is the same as the story order here, so there '
+                            'is no second order to draw in eras')
 
     # ---- credits ----
     spellings = {}
@@ -1658,9 +1728,25 @@ def build(dataset_path, previous_datajs=None, keep=None):
                   for i, r in enumerate(rows) if '_target' in r and 'place' in r]     # T8's event order draws no line
     if placements:
         payload['placed'] = placements
+    # each row's era in Publication order (T-X2), only when the option is on and some row's differs from its story era
+    if pub_moves:
+        payload['issuePubEra'] = pub_era
+    # the old keys (T-X1), only when some row has one, so every other tracker builds the same data.js: k maps an old
+    # progress key to its rows, a an old arc's key to its first row in the reading order (where its review goes)
+    old_k, old_a = {}, {}
+    for i, r in enumerate(rows):
+        lg = r.get('legacy')
+        if isinstance(lg, dict) and isinstance(lg.get('key'), str):
+            old_k.setdefault(lg['key'], []).append(i)
+            if isinstance(lg.get('arc'), str):
+                old_a.setdefault(lg['arc'], i)
+    if old_k:
+        payload['legacy'] = {'k': old_k, 'a': old_a}
     report = {'warnings': warns, 'rows': len(rows), 'checkable': len(checkable),
               'placed': [[r['title'], r['_side'], r['_target']['title']] for r in rows if '_target' in r and 'place' in r],
               'eventOrder': [[r['title'], r['_target']['title']] for r in rows if '_target' in r and 'place' not in r],
+              'publicationEras': [{'row': rows[k]['title'], 'from': rows[k]['era'], 'to': eras[pub_era[k]]['id']}
+                                  for k in pub_moves],
               'eras': len(eras), 'events': events_out, 'creditsCoverage': coverage,
               'durationsCoverage': dur_coverage, 'creators': len(creator_names),
               'versionStart': version_start, 'deliverables': deliverables,
@@ -1779,7 +1865,9 @@ def render_outputs(payload, shell_root, version_start=1, previous=None):
     datajs = 'window.TRACKER_DATA=' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n'
     with open(os.path.join(shell_root, SW_TEMPLATE), encoding='utf-8') as f:
         tpl = f.read()
+    old_cache = ((payload['franchise'].get('storage') or {}).get('legacy') or {}).get('cache')   # T-X1
     sw = (tpl.replace('__CACHE__', cache).replace('__KEY__', payload['franchise']['key'])
+             .replace('__OLD__', json.dumps([old_cache] if old_cache else []))
              .replace('__SHELL__', json.dumps(shell))
              .replace('__STATIC__', json.dumps(statics, indent=2)))
     files = {'data.js': datajs, 'sw.js': sw, 'manifest.json': manifest}

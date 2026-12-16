@@ -77,6 +77,37 @@ Green Lantern session folder (t6-design.md).
     320 px.
 - **The workbook:** Reading Order has Order date, Order date source and Placed ("after <target> — <source>").
 
+### Publication order in the eras rows were published in (T-X2; John, 16 Dec)
+
+John's words: "Keep eras", and "Call it publication order and story order". The design note is in Research-Repo's
+X-Men session folder (t-x2-design.md).
+- **Without the option, Publication order sorts inside each story era,** as above. A flashback or an ALT book stays in its
+  story era in both orders.
+- **`franchise.publicationEras: true`** draws Publication order in the era each row was published in.
+  - **A home row is read where it was published:** no `sortDate`, no `place`, not moved by an event's order (T8), not ALT.
+    It keeps its era.
+  - **Every other row takes the era of the home row just before it in Publication order** (`altKey`). With none before,
+    it takes the first home row after it. Nothing is hand-written.
+  - **The build refuses:**
+    - a value that isn't true or false;
+    - the option where Publication order would be the same as the story order (no second order);
+    - the option where no row is a home row.
+  - **The build report** lists every row that moves (`publicationEras: [{row, from, to}]`).
+- **`data.js`:** `issuePubEra` (each row's era in Publication order) only when the option is on and some row's differs.
+  Without it, a tracker builds the same `data.js`, and `"publicationEras": false` builds it byte for byte.
+- **The app** (`eraOf`, `eraRows`):
+  - **In Publication order, everything drawn per era follows the publication era:** the era boxes and their rows (by
+    `altKey`); each era's count, bar, time left and finish-by line; the era filter; the jump bar; Mark era and Mark range;
+    the bookmarks' order; and the era a jump opens.
+  - **An era with no rows in Publication order isn't drawn:** ALT, for X-Men.
+  - **What stays the same:**
+    - Story order and Arc order, exactly;
+    - the header's totals and finish-by date;
+    - the Reading tab, which steps as it did, its era pill the story era;
+    - the reviews' era tags.
+  - **The checks:** `9s-publication-eras`, `9f-visibility` (the option with no row to move offers nothing more) and
+    `10-sweep` (Publication order with moved rows at 320, 360 and 390 px).
+
 ## Event chapters in the event's order (T8)
 
 John decided this for Green Lantern on 30 Nov ("T8 template fix"); the plan is in Research-Repo's Green Lantern #2
@@ -510,6 +541,15 @@ spectrum order. Each re-colours the accent; a signature skin can let its whole l
   `../X-men` (or `X_MEN_DIR`), 45-pull re-captures and compares.
 - Side-by-side screenshots for John: `node test/layout/ref/side-by-side.js OUTDIR`
   (X-Men live | Pull, every view, 390 px by default).
+- **The reference stays the old X-Men (X-Men Code #1; John, 16 Dec: "a note is enough").**
+  - X-Men moves onto v3 in place. Once its first v3 version is live, the live site is no longer the page
+    this reference records.
+  - So `test/layout/ref/x-men.json` is re-captured only from the `v1` tag (`663fe46`, John's rollback),
+    never from the live site. Check the tag out in the read-only clone, serve that folder locally, and give
+    its address:
+    `node test/layout/ref/capture-x-men.js --dir ../X-men --url http://localhost:8000/`.
+  - Don't use `X_MEN_LIVE=1` from then on, and don't use the side-by-side screenshots against the live
+    site.
 
 ### The x frame's header (session 8, step 2)
 

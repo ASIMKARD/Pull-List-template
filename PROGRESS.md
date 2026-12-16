@@ -3,10 +3,98 @@
 Updated at the end of every step. The next session starts by reading this file,
 `CLAUDE.md`, and Master-Repo `starter/v3/V3-SPEC.md`.
 
-**Harness:** 2017 assertions, 0 failed, 42 suites (Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 708 checks, 0 failed, 15 suites (12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
+**Harness:** 2096 assertions, 0 failed, 44 suites (T-X1 and T-X2, 16 Dec: +45 in the new 9r-legacy-keymap, +27 in the new 9s-publication-eras, +7 in 9f-visibility; Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 767 checks, 0 failed, 15 suites (T-X1 and T-X2, 16 Dec: +55 in 10-sweep, two Publication-order sets; +4 in 70-pwa, the old cache handed over; 12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
 Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (+ 153 layout checks), session 5 at 1472 (+ 267 layout checks), session 6 at 1547 (+ 353), session 7 at 1645 (+ 409) and session 8's template work at 1720 (+ 468).
 
 ---
+
+## 16 Dec 2026 — T-X2: Publication order in the eras rows were published in (John, from X-Men Code #1)
+John's words (16 Dec): "Release order and publication order are the same; the other one should be story order"; asked about the
+era boxes, "Keep eras"; on the note, "Call it publication order and story order", then "Approve as revised" (Research-Repo
+`sessions/2026-12-16-x-men-1/t-x2-design.md`). One PR with T-X1.
+- **Why:** Publication order sorted inside each story era. So X-Men's flashbacks (Wolverine: The Origin, out in 2001) would
+  sit in their story era in both orders, and every ALT book in the ALT era at the end.
+- **The data:** `franchise.publicationEras: true` (schema; off by default).
+- **The build (`tools/build.py`):**
+  - **Each row's publication era:** a home row (no `sortDate`, no `place`, not moved by T8, not ALT) keeps its era. Every
+    other row takes the era of the home row just before it by `altKey`, or the first one after.
+  - **It refuses:**
+    - a value that isn't true or false;
+    - the option where Publication order would equal the story order;
+    - the option with no home row.
+  - **`data.js` `issuePubEra`** is written only when some row moves. The report lists the moves (`publicationEras`).
+- **The app (`app.js`):**
+  - `eraOf(i)` and `eraRows(e)` give the publication era in Publication order (with `issuePubEra`), and the story era
+    otherwise. `PUB_ERA_ROWS` is built once, beside `ERA_ROWS`.
+  - **They drive, in Publication order:** the era boxes and their rows; each era's count, bar, time left and finish-by
+    line; the era filter; the jump bar; Mark era and Mark range; the bookmarks' order; and a jump's era.
+  - An era with no rows in Publication order isn't drawn.
+  - `HAS.publication` is on when some row moves.
+- **The same as before:** Story order and Arc order; the header's totals; the Reading tab (`readerList` reads the story
+  eras, as it did); the reviews' and the Reading card's era.
+- **Tests:**
+  - **`9s-publication-eras` (new, 27):**
+    - the derivation: each kind of moved row, the row out before any home row, every home row kept;
+    - the three refusals;
+    - `data.js`: no `issuePubEra` without the option, and the same data.js byte for byte with `false`;
+    - Story and Arc order the same as without the option;
+    - in Publication order: the era counts, the empty era not drawn, the header's totals, Echo's rows by release, the era
+      filter, a jump, and Mark era marking the rows shown;
+    - switching back;
+    - the Reading tab step for step.
+  - **`9f-visibility` (+2):** the option with no row to move writes no `issuePubEra` and offers nothing more.
+  - **`10-sweep` (Chromium):** two new sets, Publication order with moved rows, default and large, at 320, 360 and 390 px.
+  - **The shared fixture:** `test/lib/helpers.js` `pubEra()`, the basic fixture with a flashback, a placed row, an event
+    chapter and a prelude added, each drawn in another era.
+- **Docs:** BUILD-NOTES, "Publication order in the eras rows were published in".
+
+## 16 Dec 2026 — T-X1: an old tracker with its own keys, and its old worker's cache (John, from X-Men Code #1)
+John approved the design note as written (16 Dec; Research-Repo `sessions/2026-12-16-x-men-1/t-x1-design.md`), and one
+template PR for T-X1 and T-X2.
+- **Why:** X-Men moves onto v3 in place. The tracker before v3 keeps everything under three keys of its own
+  (`xmen_progress_v1`, `xmen_reviews_v1`, `xmen_settings_v1`), keyed by era and title, with one review per arc.
+  v3's one legacy format (`v2`) can't read them. Its service worker's cache (`pull-list-v2`) would be left behind, because a
+  v3 worker deletes only its own caches.
+- **One name changed from the note: the format is `keymap-v1`, not `xmen-v1`.** The template's guard (80-guards) allows
+  no franchise name in template code, and the format's name sits in `app.js`. Nothing else changed.
+- **The data:**
+  - `franchise.storage.legacy.format` may be `keymap-v1`, which reads `<prefix>progress_v1`, `<prefix>reviews_v1` and
+    `<prefix>settings_v1`.
+  - `franchise.storage.legacy.cache` (any format) names the old worker's cache.
+  - A row's `legacy: {key, arc}` gives its old keys. One old key may sit on several rows (a split bundle).
+- **The build (`tools/build.py`) refuses:**
+  - a row's `legacy` for a format without a key map;
+  - `legacy` on a gap note, in an event file, empty, or `arc` alone;
+  - an unknown format;
+  - an old cache name this tracker's own caches use, or one that isn't a cache name.
+
+  It writes `data.js` `legacy: {k: {oldKey: [rows]}, a: {oldArcKey: firstRow}}` only when some row has one. `sw.js` gets
+  `const OLD = [...]`.
+- **The app (`app.js`):**
+  - `LEGACY_READERS['keymap-v1']`;
+  - `legacyRows()`: an old key reaches its rows through `D.legacy`, or is the row's id as before;
+  - `importLegacy()`:
+    - a mark reaches every row its key sits on;
+    - a bookmark goes on the first;
+    - an old arc review goes on its arc's first row in the reading order;
+    - nothing overwrites a v3 mark or review;
+    - an unmatched review is kept;
+  - `legacySettings()`: `firstSkin()` reads the old pick by the format (for `keymap-v1`, inside `settings`).
+- **The service worker (`tools/templates/sw.js`):** on activate it also deletes exactly the caches in `OLD`.
+- **Tests:**
+  - **`9r-legacy-keymap` (new, 44):** the data.js map; the build's ten refusals; the import (marks, the split bundle,
+    bookmarks, arc reviews, the kept review, the toast); a spy proving no write to any old key; once only; the re-run fills
+    gaps only; light opens Pull and dark opens Night; a missing or unknown pick opens the default.
+  - **`9f-visibility` (+5):** a `keymap-v1` source offers "Import from previous version", and the button imports by old
+    key.
+  - **`70-pwa` (Chromium, +4):** a page under an old worker with cache `pull-list-v2`, beside `pull-list-v3` and
+    `other-v5`. The new worker deletes `pull-list-v2` and leaves both of the others.
+  - **The shared fixture:** `test/lib/helpers.js` `keymap()`, the basic fixture with eight rows' old keys.
+- **Docs:** MIGRATING §3, "An old tracker with its own keys"; BUILD-NOTES, "Pull matches the X-Men tracker": the
+  reference stays the old X-Men, re-captured only from the `v1` tag (John: "a note is enough").
+- **Nothing else changes:** each of the template's root and fixtures, Green Lantern (`2b72499`) and Absolute (`a7eea3d`)
+  builds the same `data.js` with main and with this branch, apart from the build stamp. Their `sw.js` gains only
+  `const OLD = [];` and its check. (Research-Repo `sessions/2026-12-16-x-men-1/`, `same-data-tx1.json`.)
 
 ## 12 Dec 2026 — the cut-off legend, and open arc cards show their whole name (session "Template #6"; John, 12 Dec)
 Found in Green Lantern v7, as live, while its v8 mock-ups were measured (11 Dec).

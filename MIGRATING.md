@@ -56,6 +56,37 @@ Keep the old `franchise.key` (e.g. `absolute`): v3 stores progress under
 - Everything under the old prefix is read only. It is never written, moved or
   deleted.
 
+### An old tracker with its own keys: format `keymap-v1` (T-X1; John, 16 Dec)
+
+```json
+"storage": { "legacy": {
+  "prefix": "xmen_", "format": "keymap-v1", "cache": "pull-list-v2",
+  "skins": { "field": "theme", "map": { "light": "pull", "dark": "night" } }
+} }
+```
+
+- **Where the old tracker kept everything** (X-Men before v3 is the first):
+  - `<prefix>progress_v1`: `{progress: {oldKey: "read" | "skip"}, bookmarks: {oldKey: true}}`;
+  - `<prefix>reviews_v1`: one review per arc, `{oldArcKey: {stars, text}}`;
+  - `<prefix>settings_v1`: `{settings: {...}}`. `skins.field` names a field inside its `settings`.
+- **Its keys are its own** (X-Men's: era code, `||`, title), so each row says which old keys are its:
+  `"legacy": {"key": "FND||Wolverine #17", "arc": "FND||Wolverine: Patch and beyond"}`.
+  - `key` is the old progress and bookmark key. One old key may sit on several rows: a bundle split
+    into its issues keeps the bundle's key on each, so its mark reaches every issue. Its bookmark goes on
+    the first of them.
+  - `arc` is the old arc's key. Its review goes on the arc's first row in the reading order, as
+    the per-arc upgrade does, and never over a v3 review. A review whose arc has no row is kept, listed
+    under "Kept from the previous version".
+  - The build refuses a row's `legacy` for a format without a key map (`v2`), on a gap note, in an event
+    file, empty, or as `arc` alone. `data.js` carries the map only when some row has one.
+  - Every row with saved progress needs its key. Rows the old tracker didn't have need none.
+- `storage.legacy.cache` (any format): the old service worker's cache. The new worker deletes exactly
+  that cache when it takes over, and nothing else on the origin. The build refuses a name this tracker's
+  own caches use (`<key>-…`): those go anyway.
+- A cache-first old worker serves the old page until the new worker takes over, so the first reopen after
+  the deploy may still show the old version. The next one shows the new version. Prove it in the
+  upgrade proof (section 7).
+
 ## 4. Ids, numbers and versions
 
 - **Keep each row's old sort key as its `id`.** That is what saved progress is
