@@ -776,6 +776,10 @@
      "arc": {
       "$ref": "#/$defs/slug",
       "description": "Arc for placed chapters; defaults to a synthetic arc named after the event."
+     },
+     "alt": {
+      "type": "boolean",
+      "description": "T-X8: read the event in this tracker's ALT order. Every chapter this tracker lacks takes the ALT flag here (never in the shared event file) and may read after an ALT row; such a chapter after a row that isn't ALT fails the build."
      }
     }
    }

@@ -124,7 +124,7 @@ session folder (stage5-plan.md, §5).
 - **The event's first chapter,** when the tracker lacks it, goes in the stated era by its date, as before.
 - **Release order (`altKey`) is untouched:** a tie-in stays in its cover month, by release date.
 - **The build fails on:**
-  - a tie-in whose chapter before it is an ALT row;
+  - a tie-in whose chapter before it is an ALT row, unless the event is read in the ALT order (T-X8, below);
   - a cycle through the event's order and a cited `place`, named by T6's cycle check. A cycle always needs a cited
     placement, because each of these links points to an earlier chapter of the event that added the row.
 - **The checks:** `50-events`, with the fixture's event and five variants:
@@ -134,6 +134,34 @@ session folder (stage5-plan.md, §5).
   - a cycle;
   - an ALT chapter.
 
+### An event's own rows, and an event read in the ALT order (T-X8)
+
+John approved this for X-Men on 17 Dec ("Approve, add to PR #25"). The design note is Research-Repo's X-Men Code #1
+folder, t-x8-design.md.
+
+- **A tracker's own row follows the event's relevance.**
+  - A row the tracker has, merged into an event chapter, is Essential when that chapter is `core` or names this tracker
+    in `relevant`. Otherwise it is Complete only, as a chapter from the event file would be. Before T-X8 it was always
+    Essential.
+  - It keeps its `id`, its `legacy` keys and every mark. Only the view changes, and the event's `essential`, `complete`
+    and `adds` count it the same way.
+  - X-Men's case: Thor #373–374, its own rows, are other heroes' tie-ins to Mutant Massacre (brief Q34).
+- **An event read in the ALT order:** `dataset.json` `events[].alt: true`.
+  - Every chapter the tracker lacks takes the `ALT` flag in this tracker. The shared event file never carries it,
+    because ALT is one tracker's reading.
+  - Such a chapter may read right after an ALT row.
+  - The build fails when one would read after a row that isn't ALT: an ALT chapter never goes in the main order.
+  - X-Men's case: Age of Apocalypse and Secret Wars (2015), read in its ALT era.
+- **Nothing else changes:** Green Lantern's and Absolute's data and every fixture build byte for byte as before.
+- **The checks:**
+  - `50-events`:
+    - an own row Complete only, keeping its `id` and its old keys;
+    - a `core` own row stays Essential;
+    - the counts, and T9's `first`;
+    - an ALT event's lacking chapters ALT, in the event's order;
+    - the two failures, and a non-boolean `alt`.
+  - `9d-story-filters`: the Complete-only own row hidden in Essential view and listed in Complete view, in both frames.
+
 ## The event note on its first chapter's arc (T9)
 
 John decided this for Green Lantern on 3 Dec ("Fix it, T9").
@@ -142,8 +170,9 @@ John decided this for Green Lantern on 3 Dec ("Fix it, T9").
   Complete when tapped. When every chapter the tracker lacks is Complete-only, that arc has no row in Essential view, so
   nothing on the list says what Complete adds. Green Lantern's Blackest Night (47 such chapters) was the case.
 - **The build:** `data.js`'s `events[].first` is the reading-order index of the event's first chapter the tracker has: its
-  own row, never a chapter from the event file. It follows the reading order (T6 and T8 included), not the event's
-  `order`. An event the tracker holds no chapter of has no `first`.
+  own row, never a chapter from the event file, and one Essential view shows (T-X8: an own row can be Complete only). It
+  follows the reading order (T6 and T8 included), not the event's `order`. An event the tracker holds no such chapter
+  of has no `first`.
 - **The app:** the note also heads the arc holding that chapter, on the arc's first card (in the v9 frame, its first heading),
   as the event's own note does.
   - There it names the event: "Blackest Night: Complete view adds 47 issues", since the arc is one of the tracker's own

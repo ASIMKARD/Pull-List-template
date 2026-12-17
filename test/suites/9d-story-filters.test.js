@@ -265,5 +265,33 @@ module.exports = async function (t) {
   if (!none.err) t.eq('T9: with no "first", the note stays on the event\'s own card alone, and nothing breaks',
                       [none.V.events[0].first, none.notes, none.errors], [undefined, [['shattered-sky', 'Complete view adds 2 issues']], []]);
 
+  /* ---- T-X8 (John, 17 Dec): a tracker's own row whose event chapter is a tie-in not relevant here is Complete only. It is
+     not listed in Essential view and is listed in Complete view, under its own id, in both frames (50-events: its old keys). ---- */
+  const xdir = copyFixture('basic', 'tx8-own-row');
+  const xf = path.join(xdir, 'events', 'shattered-sky.json'), xe = readJSON(xf);
+  xe.chapters.forEach(c => { if (c.issueId === 'kestrel-1986-7') c.relevant = ['other-line']; });
+  writeJSON(xf, xe);
+  const xds = readJSON(path.join(xdir, 'dataset.json'));
+  xds.franchise.signature.frame = 'v9';
+  writeJSON(path.join(xdir, 'dataset.json'), xds);
+  const xb = build(path.join(xdir, 'dataset.json'), { label: 'tx8-own-row-out' });
+  t.ok('T-X8 variant (Kestrel #7, an own row, Complete only) builds', xb.status === 0, xb.stderr);
+  if (xb.status === 0) {
+    const X = loadData(xb.out), xns = X.franchise.key + ':v3:';
+    for (const skin of ['pull', 'signature']) {
+      const xa = boot(xb.out, { now: NOW, storage: { [xns + 'settings']: JSON.stringify({ v: 3, skin, migrated: { format: 'v2' } }) } });
+      await wait(20);
+      const xd = xa.document, frame = xd.documentElement.dataset.frame;
+      xd.querySelector('[data-act="expand-all"]').click();
+      t.ok(`T-X8 (${frame} frame): Essential view lists Kestrel #6 but not Kestrel #7, the Complete-only own row`,
+           !!xd.querySelector('.row[data-id="' + X.ids[X.issueIds.indexOf('kestrel-1986-6')] + '"]') && !xd.querySelector('.row[data-id="198706004"]'));
+      xd.querySelector('.evnote button').click();
+      xa.window.PullList.jumpToIssue('198706004');
+      t.ok(`T-X8 (${frame} frame): Complete view lists it, under its own id`, !!xd.querySelector('.row[data-id="198706004"]'));
+      t.ok(`T-X8 (${frame} frame): no runtime errors`, xa.errors.length === 0, xa.errors.join(' | '));
+      xa.window.close();
+    }
+  }
+
   function W_jump(id) { app.window.PullList.jumpToIssue(id); }
 };

@@ -1117,6 +1117,12 @@ def build(dataset_path, previous_datajs=None, keep=None):
     for ei, ref in enumerate(ds.get('events') or []):
         eid, eera = ref.get('id'), ref.get('era')
         w = 'event %s' % eid
+        # T-X8 (John, 17 Dec): "alt": true reads the event in this tracker's ALT order. Every chapter it lacks takes the
+        # ALT flag here (never in the shared event file) and may read after an ALT row.
+        ealt = ref.get('alt', False)
+        if not isinstance(ealt, bool):
+            errs.append('%s: alt must be true or false' % w)
+            ealt = False
         if eera not in ERA:
             errs.append('%s: unknown era %r (each event must state an era that exists)' % (w, eera))
             continue
@@ -1164,7 +1170,9 @@ def build(dataset_path, previous_datajs=None, keep=None):
             essential = role == 'core' or relevance in relevant
             row = by_issue.get(cid)
             if row is not None:                   # dedupe: the tracker's own row wins
-                row['_event'], row['_eorder'], row['_essential'] = ei, order, True
+                # T-X8 (John, 17 Dec): it follows the chapter's role and relevance, as a chapter from the file does. A
+                # tie-in not relevant here is Complete only; the row keeps its id, its legacy keys and every mark.
+                row['_event'], row['_eorder'], row['_essential'] = ei, order, essential
                 row.setdefault('credits', ch.get('credits'))
                 if row['credits'] is None:
                     del row['credits']
@@ -1175,12 +1183,14 @@ def build(dataset_path, previous_datajs=None, keep=None):
                                           'duration', 'type', 'note', 'flags') if k in ch}
                 new.update(id=cid, era=eera, arc=arc_id, _src='events/%s.json' % eid,
                            _order=len(rows), _event=ei, _eorder=order, _essential=essential)
+                if ealt:                          # T-X8: ALT in this tracker only
+                    new['flags'] = list(new.get('flags') or []) + ([] if 'ALT' in (new.get('flags') or []) else ['ALT'])
                 rows.append(new)
                 by_issue[cid] = new
                 chain.append((order, new, True))
             n_all += 1
-            n_ess += 1 if (row is not None or essential) else 0
-        event_chapters.append((eid, sorted((c for c in chain if isinstance(c[0], int)), key=lambda c: c[0])))
+            n_ess += 1 if essential else 0
+        event_chapters.append((eid, ealt, sorted((c for c in chain if isinstance(c[0], int)), key=lambda c: c[0])))
         event_out_at[ei] = len(events_out)
         events_out.append({'id': eid, 'name': ev.get('name', eid), 'era': ERA[eera], 'arc': ARC.get(arc_id, -1),
                            'essential': n_ess, 'complete': n_all, 'adds': n_all - n_ess,
@@ -1350,15 +1360,20 @@ def build(dataset_path, previous_datajs=None, keep=None):
     # Release order is untouched. Done before T6's checks, so a cited placement sees each row's final era.
     # A cycle needs a cited placement (each of these links points to an earlier chapter of the event that
     # added the row), so T6's cycle check below finds every one.
-    for eid, chain in event_chapters:
+    for eid, ealt, chain in event_chapters:
         for k in range(1, len(chain)):
             _, r, lacks = chain[k]
             prev = chain[k - 1][1]
             if not lacks or r is prev:
                 continue
-            if 'ALT' in (prev.get('flags') or []):
+            prev_alt = 'ALT' in (prev.get('flags') or [])
+            if prev_alt and not ealt:
                 errs.append('event %s: chapter %s would read after %s, an ALT row (ALT rows are walled off from the '
-                            'main order)' % (eid, r['title'], prev['title']))
+                            'main order; an event read in the ALT order says "alt": true)' % (eid, r['title'], prev['title']))
+                continue
+            if ealt and not prev_alt:             # T-X8: an ALT chapter never reads inside the main order
+                errs.append('event %s is read in the ALT order ("alt": true), but its chapter %s would read after %s, a '
+                            'row that isn\'t ALT' % (eid, r['title'], prev['title']))
                 continue
             r['era'], r['_target'], r['_side'] = prev['era'], prev, 'after'
 
@@ -1470,9 +1485,11 @@ def build(dataset_path, previous_datajs=None, keep=None):
     # T9 (John, 3 Dec): each event's first chapter the tracker has, in the reading order (data.js events[].first), so the app
     # can show the event's "Complete view adds N" note on that chapter's arc too: where every tie-in is Complete-only, the
     # event's own arc has no row in Essential view, and the note would never show there.
+    # T-X8 (John, 17 Dec): the first one Essential view shows, so the note never heads an arc whose only chapter is hidden.
     for k, r in enumerate(rows):
         ei = r.get('_event')
-        if ei in event_out_at and not str(r.get('_src', '')).startswith('events/') and 'first' not in events_out[event_out_at[ei]]:
+        if ei in event_out_at and not str(r.get('_src', '')).startswith('events/') and r.get('_essential', True) \
+                and 'first' not in events_out[event_out_at[ei]]:
             events_out[event_out_at[ei]]['first'] = k
     keys = [r['_key'] for r in rows]
     if len(set(keys)) != len(keys) or keys != sorted(keys):

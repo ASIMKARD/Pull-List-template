@@ -2,7 +2,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const { FIX, build, loadData, sha12, copyFixture, readJSON, writeJSON } = require('../lib/helpers');
+const { FIX, build, loadData, sha12, copyFixture, readJSON, writeJSON, keymapFixture } = require('../lib/helpers');
 
 module.exports = async function (t) {
   const b = build(path.join(FIX, 'basic', 'dataset.json'), { label: 'events' });
@@ -105,6 +105,79 @@ module.exports = async function (t) {
                     tie('alt-tie-1990-1', 'Alt Tie (1990) #1', '1990-03', 8));
     writeJSON(f, e); });
   t.ok('T8: a tie-in after an ALT chapter fails the build, named', v5.status !== 0 && /Alt Tie \(1990\) #1 would read after .*an ALT row/.test(v5.stderr), v5.stderr);
+
+  /* ---- T-X8 (John, 17 Dec: "Approve, add to PR #25"). (1) A tracker's own row merged into an event follows the chapter's
+     role and relevance: a tie-in not relevant here is Complete only, and keeps its id, its old keys and its marks. Until
+     T-X8 an own row was always Essential. (2) "alt": true reads an event in the tracker's ALT order: every chapter the
+     tracker lacks takes ALT here (never in the shared file) and may read after an ALT row. ---- */
+  t.ok('T-X8: an own row whose chapter names this tracker stays Essential (Kestrel #7 in the fixture)',
+       D.issueCompleteOnly[at(D, 'kestrel-1986-7')] === 0);
+  const v8 = variant('tx8-own', (dir, f) => { const e = readJSON(f);
+    e.chapters.forEach(c => {
+      if (c.issueId === 'kestrel-1986-7') c.relevant = ['other-line'];                     // a tie-in, not relevant here
+      if (c.issueId === 'fixture-hero-1980-30') { c.role = 'core'; c.relevant = []; } });  // core, relevant to no one
+    writeJSON(f, e); });
+  t.ok('T-X8 variant (Kestrel #7, an own row, a tie-in not relevant here) builds', v8.status === 0, v8.stderr);
+  if (v8.status === 0) {
+    const V = loadData(v8.out), VE = V.events[0], k = at(V, 'kestrel-1986-7');
+    t.ok('T-X8: an own row whose chapter is a tie-in not relevant here is Complete only', V.issueCompleteOnly[k] === 1);
+    t.eq('T-X8: …and keeps its own id, its progress key', V.ids[k], '198706004');
+    t.ok('T-X8: an own row whose chapter is core stays Essential, relevant or not (Fixture Hero #30)',
+         V.issueCompleteOnly[at(V, 'fixture-hero-1980-30')] === 0);
+    t.eq('T-X8: the event counts it in Complete view only (complete, essential, adds)', [VE.complete, VE.essential, VE.adds], [6, 3, 3]);
+    t.ok('T-X8: Essential totals leave it out, Complete totals keep it',
+         V.counts.total === D.counts.total - 1 && V.counts.completeTotal === D.counts.completeTotal, JSON.stringify([V.counts, D.counts]));
+    t.eq('T-X8: T9\'s "first" is the first chapter Essential view shows (Fixture Hero #30, not the hidden Kestrel #7)',
+         V.issueIds[VE.first], 'fixture-hero-1980-30');
+    t.eq('T-X8: the reading order is unchanged', V.issueIds, D.issueIds);
+  }
+  const k8 = build(keymapFixture('tx8-keymap', dir => { const f = path.join(dir, 'events', 'shattered-sky.json'), e = readJSON(f);
+    e.chapters.forEach(c => { if (c.issueId === 'kestrel-1986-7') c.relevant = ['other-line']; }); writeJSON(f, e); }),
+    { label: 'tx8-keymap-out' });
+  t.ok('T-X8 variant (old keys, Kestrel #7 Complete only) builds', k8.status === 0, k8.stderr);
+  if (k8.status === 0) {
+    const K = loadData(k8.out), kk = K.ids.indexOf('198706004');
+    t.ok('T-X8: a Complete-only own row keeps its old key, so old marks still reach it',
+         K.issueCompleteOnly[kk] === 1 && (K.legacy.k['STM||Kestrel #7'] || [])[0] === kk, JSON.stringify(K.legacy.k['STM||Kestrel #7']));
+  }
+
+  // (2) an event read in the ALT order: an event of the fixture's ALT world, Mirror Hero (1990) #1-#2, with chapters it lacks
+  const altEvent = (label, alt, extra) => {
+    const dir = copyFixture('basic', label), dsf = path.join(dir, 'dataset.json'), ds = readJSON(dsf);
+    ds.events.push(Object.assign({ id: 'mirror-crossing', era: 'elsewhere', arc: 'mirror' }, alt === false ? {} : { alt }));
+    writeJSON(dsf, ds);
+    const chs = [tie('mirror-prelude-1990-1', 'Mirror Prelude (1990) #1', '1990-01', 1),
+                 Object.assign(tie('mirror-hero-1990-1', 'Mirror Hero (1990) #1', '1990-02', 2), { relevant: ['fixture'] }),
+                 tie('mirror-tie-1990-1', 'Mirror Tie (1990) #1', '1990-03', 3),
+                 Object.assign(tie('mirror-hero-1990-2', 'Mirror Hero (1990) #2', '1990-03', 4), { relevant: ['fixture'] }),
+                 tie('mirror-tie-1990-2', 'Mirror Tie (1990) #2', '1990-04', 5)].concat(extra || []);
+    writeJSON(path.join(dir, 'events', 'mirror-crossing.json'), { id: 'mirror-crossing', name: 'Mirror Crossing', chapters: chs });
+    return Object.assign(build(dsf, { label: label + '-out' }), { dir });
+  };
+  const a1 = altEvent('tx8-alt', true);
+  t.ok('T-X8 variant (an event read in the ALT order, "alt": true) builds', a1.status === 0, a1.stderr);
+  if (a1.status === 0) {
+    const A = loadData(a1.out), FB = A.flagBits, FI = A.issueLayout.indexOf('flags');
+    const isAlt = id => !!(A.issues[at(A, id)][FI] & FB.ALT);
+    t.ok('T-X8: every chapter the tracker lacks is ALT here', ['mirror-prelude-1990-1', 'mirror-tie-1990-1', 'mirror-tie-1990-2'].every(isAlt));
+    t.eq('T-X8: a lacking chapter reads right after the ALT row before it, in its era (Mirror Tie #1 after Mirror Hero #1)',
+         [next(A, 'mirror-hero-1990-1'), A.eras[A.issueEra[at(A, 'mirror-tie-1990-1')]].id], ['mirror-tie-1990-1', 'elsewhere']);
+    t.eq('T-X8: …and the event\'s order holds through the chain (Mirror Tie #2 after Mirror Hero #2)', next(A, 'mirror-hero-1990-2'), 'mirror-tie-1990-2');
+    t.eq('T-X8: the lacked first chapter goes in the stated era by its date (Mirror Prelude #1, Elsewhere)',
+         A.eras[A.issueEra[at(A, 'mirror-prelude-1990-1')]].id, 'elsewhere');
+    const file = readJSON(path.join(a1.dir, 'events', 'mirror-crossing.json'));
+    t.ok('T-X8: the shared event file carries no ALT flag (ALT is this tracker\'s reading)', file.chapters.every(c => !c.flags));
+    t.ok('T-X8: the fixture\'s own event is untouched', A.issueIds.filter(id => !/^mirror-(prelude|tie)-/.test(id)).join() === D.issueIds.join());
+  }
+  const a2 = altEvent('tx8-alt-off', false);
+  t.ok('T-X8: without "alt", a lacking chapter after an ALT row still fails, named',
+       a2.status !== 0 && /Mirror Tie \(1990\) #1 would read after Mirror Hero \(1990\) #1, an ALT row/.test(a2.stderr), a2.stderr);
+  const a3 = altEvent('tx8-alt-main', true, [Object.assign(tie('fixture-hero-1980-30', 'Fixture Hero (1980) #30', '1987-06', 6), { relevant: ['fixture'] }),
+                                             tie('mirror-epilogue-1990-1', 'Mirror Epilogue (1990) #1', '1990-05', 7)]);
+  t.ok('T-X8: with "alt", a lacking chapter after a row that isn\'t ALT fails, named',
+       a3.status !== 0 && /read in the ALT order \("alt": true\), but its chapter Mirror Epilogue \(1990\) #1 would read after Fixture Hero \(1980\) #30, a row that isn't ALT/.test(a3.stderr), a3.stderr);
+  const a4 = altEvent('tx8-alt-bad', 'yes');
+  t.ok('T-X8: "alt" must be true or false', a4.status !== 0 && /alt must be true or false/.test(a4.stderr), a4.stderr);
 
   /* ---- T9 (John, 3 Dec): events[].first is the reading-order index of the event's first chapter the tracker has, so the
      app can put the "Complete view adds N" note on that chapter's arc as well. ---- */

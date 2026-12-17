@@ -3,10 +3,41 @@
 Updated at the end of every step. The next session starts by reading this file,
 `CLAUDE.md`, and Master-Repo `starter/v3/V3-SPEC.md`.
 
-**Harness:** 2101 assertions, 0 failed, 44 suites (T-X6, 16 Dec: +5 in 23-verify-gate; T-X1 and T-X2, 16 Dec: +45 in the new 9r-legacy-keymap, +27 in the new 9s-publication-eras, +7 in 9f-visibility; Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 767 checks, 0 failed, 15 suites (T-X1 and T-X2, 16 Dec: +55 in 10-sweep, two Publication-order sets; +4 in 70-pwa, the old cache handed over; 12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
+**Harness:** 2129 assertions, 0 failed, 44 suites (T-X8, 17 Dec: +21 in 50-events, +7 in 9d-story-filters; T-X6, 16 Dec: +5 in 23-verify-gate; T-X1 and T-X2, 16 Dec: +45 in the new 9r-legacy-keymap, +27 in the new 9s-publication-eras, +7 in 9f-visibility; Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 767 checks, 0 failed, 15 suites (T-X1 and T-X2, 16 Dec: +55 in 10-sweep, two Publication-order sets; +4 in 70-pwa, the old cache handed over; 12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
 Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (+ 153 layout checks), session 5 at 1472 (+ 267 layout checks), session 6 at 1547 (+ 353), session 7 at 1645 (+ 409) and session 8's template work at 1720 (+ 468).
 
 ---
+
+## 17 Dec 2026 — T-X8: an event's own rows follow its relevance, and an event read in the ALT order (John, from X-Men Code #1)
+John's answer (17 Dec): "Approve, add to PR #25" (Research-Repo `sessions/2026-12-16-x-men-1/t-x8-design.md`). The
+fourth commit on PR #25.
+- **Why:** X-Men's event files (its stage 1) need two things v3 couldn't do.
+  - A tracker's own row merged into an event was always Essential, so X-Men's Thor #373–374, other heroes' tie-ins to
+    Mutant Massacre, couldn't be Complete only as brief Q34 asks, short of dropping the rows and their saved marks.
+  - An event read in the ALT era couldn't list a chapter the tracker lacks: T8 fails any tie-in after an ALT row. X-Men
+    has two: Age of Apocalypse (8 chapters it lacks) and Secret Wars (2015) (218).
+- **The change:**
+  - `tools/build.py`:
+    - an own row follows the chapter's role and relevance (Complete only when a tie-in not relevant here), keeping its
+      id, old keys and marks;
+    - the event's counts follow, and T9's `first` is the first chapter Essential view shows;
+    - `events[].alt: true` makes each chapter the tracker lacks ALT, in this tracker only, and lets it read after an
+      ALT row. After a row that isn't ALT, it fails the build.
+  - `schema/dataset.schema.json` (`events[].alt`), and `BUILD-NOTES.md`, `events/README.md` and `CLAUDE.md`.
+- **Tests:**
+  - **`50-events` (+21):** an own row Complete only, keeping its id and its old key (a keymap-v1 variant); a `core` own
+    row stays Essential; the counts; `first`; an ALT event's chapters ALT and in order; both failures; a non-boolean
+    `alt`.
+  - **`9d-story-filters` (+7):** the Complete-only own row hidden in Essential view and listed in Complete view, in
+    both frames.
+  - **The bug-back proof** (Research-Repo `scripts/tx8_bugback.py`, `proofs/tx8-bugback.json`): each of the seven
+    parts undone in turn is caught (the first by 6 checks, the rest by 1 each); clean after, 137 of 137.
+- **Nothing else changes** (Research-Repo `scripts/tx8_same_data.py`, `proofs/tx8-same-data.json`).
+  - The six fixtures build byte for byte as before.
+  - Green Lantern (`2b72499`): its own `build.py` with the change builds the same `data.js`, `sw.js`, manifest and
+    `index.html` as without it. That is its committed build.
+  - Absolute (`a7eea3d`, no events): the template's build before and after gives the same bytes.
+- **Gates:** harness 2,129 assertions, 0 failed, 44 suites; layout suite 767, 0 failed, 15 suites; `--check` fresh.
 
 ## 16 Dec 2026 — T-X7: CI's time limit, 25 → 90 minutes (John, from X-Men Code #1)
 John's answer (16 Dec): "90 minutes". The third commit on PR #25.
