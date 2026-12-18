@@ -5,7 +5,8 @@ Each major crossover is defined **once** here as `events/<id>.json`
 A tracker lists it in `dataset.json` as `{"id": "<id>", "era": "<era id>"}`;
 the build merges chapters the tracker already has (same `issueId`), and each of those
 rows follows the chapter's role and relevance, so another hero's tie-in is Complete only
-there too (T-X8). `"alt": true` reads the event in the tracker's ALT order: every chapter
+there too (T-X8). A chapter here never says `"complete"`: that is for a tracker's own row
+no event lists (T-X9). `"alt": true` reads the event in the tracker's ALT order: every chapter
 it lacks is ALT in that tracker only, never in this file (T-X8). Each chapter
 the tracker lacks reads right after the event's chapter before it (by `order`),
 in that chapter's era (T8); the event's first chapter, when the tracker lacks it,

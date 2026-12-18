@@ -3,10 +3,40 @@
 Updated at the end of every step. The next session starts by reading this file,
 `CLAUDE.md`, and Master-Repo `starter/v3/V3-SPEC.md`.
 
-**Harness:** 2129 assertions, 0 failed, 44 suites (T-X8, 17 Dec: +21 in 50-events, +7 in 9d-story-filters; T-X6, 16 Dec: +5 in 23-verify-gate; T-X1 and T-X2, 16 Dec: +45 in the new 9r-legacy-keymap, +27 in the new 9s-publication-eras, +7 in 9f-visibility; Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 767 checks, 0 failed, 15 suites (T-X1 and T-X2, 16 Dec: +55 in 10-sweep, two Publication-order sets; +4 in 70-pwa, the old cache handed over; 12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
+**Harness:** 2163 assertions, 0 failed, 44 suites (T-X9, 18 Dec: +21 in 50-events, +10 in 9r-legacy-keymap, +3 in 10-schema; T-X8, 17 Dec: +21 in 50-events, +7 in 9d-story-filters; T-X6, 16 Dec: +5 in 23-verify-gate; T-X1 and T-X2, 16 Dec: +45 in the new 9r-legacy-keymap, +27 in the new 9s-publication-eras, +7 in 9f-visibility; Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 767 checks, 0 failed, 15 suites (T-X1 and T-X2, 16 Dec: +55 in 10-sweep, two Publication-order sets; +4 in 70-pwa, the old cache handed over; 12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
 Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (+ 153 layout checks), session 5 at 1472 (+ 267 layout checks), session 6 at 1547 (+ 353), session 7 at 1645 (+ 409) and session 8's template work at 1720 (+ 468).
 
 ---
+
+## 18 Dec 2026 — T-X9: a row's own Complete only, and a row with two old keys (John, from X-Men Code #1)
+John's answer (18 Dec): "Approve, add to PR #25". The fifth commit on PR #25.
+- **Why:** two of John's 18 Dec answers on X-Men's stage 1 need what v3 couldn't do.
+  - "All 39, Complete only": 17 of the 39 tie-ins from other lines are in no X-Men event (16 on Comic Book Reading
+    Orders' Krakoa-era list, Avengers Academy #22 on its Regenesis page). Until now a row could be Complete only only
+    as an event's tie-in.
+  - "Carry to New X-Men Annual": X-Men (1991) Annual 2001's old marks go to the New X-Men Annual 2001 row, which has
+    its own old key too. A row could take only one old key.
+- **The change:**
+  - `tools/build.py`:
+    - a tracker's own row may say `"complete": {"source": …}`: it reads only in the Complete view, keeping its id, its
+      place in both orders, its old keys and marks. Refused on a gap note, without a non-empty source or with more in
+      it, on an own row an event lists (T-X8 decides that one), and on a chapter in an event file;
+    - a row's `legacy.key` may be a list of distinct old keys; `data.js`'s `legacy.k` maps each to the row. Refused
+      empty, with an empty key, or with a key twice.
+  - `schema/dataset.schema.json` (`complete`, the list), and `BUILD-NOTES.md`, `MIGRATING.md`, `events/README.md` and
+    `CLAUDE.md`.
+  - No app code: the app already follows `issueCompleteOnly` (its Essential/Complete switch shows for any
+    Complete-only row) and never overwrites a mark, so of two old keys the first mark found is kept.
+- **Tests:**
+  - **`50-events` (+21):** the row's view, its id, both orders unchanged, the counts and the event's figures; the
+    minimal fixture (no events) with one Complete-only row offers the switch; its old key kept; seven refusals.
+  - **`9r-legacy-keymap` (+10):** two old keys mapped to one row, the first mark kept and one bookmark; four refusals.
+  - **`10-schema` (+3):** the schema takes and refuses the same shapes as the build.
+  - **The bug-back proof** (Research-Repo `scripts/tx9_bugback.py`, `proofs/tx9-bugback.json`): each of eleven bugs
+    put back is caught (nine in the build, two in the schema); clean after, 205 of 205.
+- **Nothing else changes** (Research-Repo `scripts/tx9_same_data.py`, `proofs/tx9-same-data.json`): the six fixtures,
+  Green Lantern (`2b72499`) and Absolute (`a7eea3d`) build byte for byte as before.
+- **Gates:** harness 2,163 assertions, 0 failed, 44 suites; layout suite 767, 0 failed, 15 suites; `--check` fresh.
 
 ## 17 Dec 2026 — T-X8: an event's own rows follow its relevance, and an event read in the ALT order (John, from X-Men Code #1)
 John's answer (17 Dec): "Approve, add to PR #25" (Research-Repo `sessions/2026-12-16-x-men-1/t-x8-design.md`). The

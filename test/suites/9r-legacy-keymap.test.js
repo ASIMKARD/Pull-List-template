@@ -89,6 +89,15 @@ module.exports = async function (t) {
     ev.chapters.find(c => c.issueId === 'bystander-1987-1').legacy = { key: 'STM||Bystander #1' };
     writeJSON(fp, ev);
   }), /chapter bystander-1987-1 carries legacy keys/);
+  // T-X9 (John, 18 Dec): a row's "key" may be a list, when two old rows' marks carry to one row
+  refuse('an empty list of old keys (T-X9)', keymapFixture('kr-list0', eraEdit('orrin-1983-2', r => { r.legacy = { key: [] }; })),
+         /legacy\.key as a list must name old keys, none of them empty/);
+  refuse('an empty old key in a list (T-X9)', keymapFixture('kr-list1', eraEdit('orrin-1983-2', r => { r.legacy = { key: ['RIS||Orrin #2', ' '] }; })),
+         /legacy\.key as a list must name old keys, none of them empty/);
+  refuse('a list naming an old key twice (T-X9)', keymapFixture('kr-list2', eraEdit('orrin-1983-2', r => { r.legacy = { key: ['RIS||Orrin #2', 'RIS||Orrin #2'] }; })),
+         /legacy\.key lists an old key twice/);
+  refuse('a list holding something other than old keys (T-X9)', keymapFixture('kr-list3', eraEdit('orrin-1983-2', r => { r.legacy = { key: ['RIS||Orrin #2', 2] }; })),
+         /legacy\.key as a list must name old keys/);
   refuse('an old cache name this tracker\'s own caches use', keymapFixture('kr-own', storageEdit(l => { l.cache = 'fixture-v2'; })),
          /legacy\.cache 'fixture-v2' is a name this tracker's own caches use/);
   refuse('an old cache name that isn\'t a cache name', keymapFixture('kr-name', storageEdit(l => { l.cache = 'old cache'; })),
@@ -162,6 +171,30 @@ module.exports = async function (t) {
        Object.keys((JSON.parse(app2.window.localStorage.getItem(ns + 'legacy-unmatched') || '{"reviews":{}}')).reviews).length === 1);
   t.eq('…and writes no old key either', w2.filter(x => x[1] === '*' || x[1].startsWith(P)), []);
   app2.window.close();
+
+  // ---------------------------------------------------------------- T-X9: one row, two old keys
+  /* John, 18 Dec: an old annual's marks carry to the row that took its place. Orrin #2 takes its own old key and Orrin
+     Annual #2's, which has no row of its own; Orrin #3 takes Orrin #3's and an old one-shot's, each with a mark. */
+  const lk = build(keymapFixture('kr-list', eraEdit('orrin-1983-2', r => { r.legacy = { key: ['RIS||Orrin #2', 'OLD||Orrin Annual #2'], arc: 'RIS||Orrin' }; })),
+                   { label: 'kr-list-out' });
+  t.ok('T-X9: a row whose legacy.key lists two old keys builds', lk.status === 0, (lk.stderr || '').slice(-400));
+  if (lk.status === 0) {
+    const L = loadData(lk.out), o2 = L.ids.indexOf('orrin-1983-2');
+    t.eq('T-X9: data.js maps each of the two old keys to the row', [L.legacy.k['RIS||Orrin #2'], L.legacy.k['OLD||Orrin Annual #2']], [[o2], [o2]]);
+    t.eq('T-X9: …the row\'s old arc key still goes on the arc\'s first row', L.legacy.a['RIS||Orrin'], o2);
+    t.eq('T-X9: …and every other row\'s old key is as it was', Object.keys(L.legacy.k).filter(x => x !== 'RIS||Orrin #2' && x !== 'OLD||Orrin Annual #2').sort(),
+         Object.keys(D.legacy.k).sort());
+    const old = { [P + 'progress_v1']: JSON.stringify({ progress: { 'OLD||Orrin Annual #2': 'read', 'RIS||Orrin #2': 'skip' },
+                                                         bookmarks: { 'OLD||Orrin Annual #2': true, 'RIS||Orrin #2': true } }) };
+    const la = boot(lk.out, { storage: old });
+    await wait(20);
+    la.window.dispatchEvent(new la.window.Event('pagehide'));
+    const lp = JSON.parse(la.window.localStorage.getItem(ns + 'progress') || '{"marks":{},"bookmarks":[]}');
+    t.ok('T-X9: an old mark under either key reaches the row; one mark is kept, the first found (never overwritten)',
+         la.errors.length === 0 && lp.marks['orrin-1983-2'] === 'read' && Object.keys(lp.marks).length === 1, JSON.stringify(lp.marks) + la.errors.join(' | '));
+    t.eq('T-X9: …and the row is bookmarked once', lp.bookmarks, ['orrin-1983-2']);
+    la.window.close();
+  }
 
   // ---------------------------------------------------------------- the skin pick, by the data's map
   const skinOf = async settings => {

@@ -1163,6 +1163,9 @@ def build(dataset_path, previous_datajs=None, keep=None):
             seen_orders.add(order)
             if 'legacy' in ch:
                 errs.append('%s: chapter %s carries legacy keys: an old key goes on the tracker\'s own row (T-X1)' % (w, cid))
+            if 'complete' in ch:
+                errs.append('%s: chapter %s says "complete": a chapter follows its role and relevance; "complete" goes on a '
+                            'tracker\'s own row that no event lists (T-X9)' % (w, cid))
             role = ch.get('role')
             if role not in ROLES:
                 errs.append('%s: chapter %s role must be core or tie-in' % (w, cid))
@@ -1172,6 +1175,10 @@ def build(dataset_path, previous_datajs=None, keep=None):
             if row is not None:                   # dedupe: the tracker's own row wins
                 # T-X8 (John, 17 Dec): it follows the chapter's role and relevance, as a chapter from the file does. A
                 # tie-in not relevant here is Complete only; the row keeps its id, its legacy keys and every mark.
+                if 'complete' in row:             # T-X9: the event decides, never the row's own note
+                    errs.append('%s: %s is the tracker\'s own row %r, which says "complete": a row an event lists follows '
+                                'the chapter\'s role and relevance (T-X8); "complete" is for a row no event lists (T-X9)'
+                                % (w, cid, row.get('id')))
                 row['_event'], row['_eorder'], row['_essential'] = ei, order, essential
                 row.setdefault('credits', ch.get('credits'))
                 if row['credits'] is None:
@@ -1326,9 +1333,29 @@ def build(dataset_path, previous_datajs=None, keep=None):
                 errs.append('%s: legacy must be {"key": "<old progress key>", "arc": "<old arc key>"} ("arc" is optional; '
                             'never "arc" alone)' % w)
             else:
-                for f in sorted(lg):
-                    if not isinstance(lg[f], str) or not lg[f].strip():
-                        errs.append('%s: legacy.%s must be the old key, not empty' % (w, f))
+                # T-X9 (John, 18 Dec): "key" may be a list, when two old rows' marks carry to one row
+                if isinstance(lg['key'], list):
+                    keys = lg['key']
+                    if not keys or not all(isinstance(x, str) and x.strip() for x in keys):
+                        errs.append('%s: legacy.key as a list must name old keys, none of them empty (T-X9)' % w)
+                    elif len(set(keys)) != len(keys):
+                        errs.append('%s: legacy.key lists an old key twice (T-X9)' % w)
+                elif not isinstance(lg['key'], str) or not lg['key'].strip():
+                    errs.append('%s: legacy.key must be the old key, not empty' % w)
+                if 'arc' in lg and (not isinstance(lg['arc'], str) or not lg['arc'].strip()):
+                    errs.append('%s: legacy.arc must be the old key, not empty' % w)
+        # Complete only by a cited note (T-X9; John, 18 Dec): a tracker's own row no event lists reads only in the Complete
+        # view. It keeps its id, its place in both orders, its old keys and every mark; only the Essential view leaves it out.
+        if 'complete' in r:
+            cp = r['complete']
+            if inert:
+                errs.append('%s: a gap note can\'t be Complete only (it has no mark and reads in both views)' % w)
+            elif not isinstance(cp, dict) or set(cp) != {'source'} or not isinstance(cp['source'], str) \
+                    or not cp['source'].strip():
+                errs.append('%s: complete must be {"source": "<citation>"} (why this row reads only in the Complete view; '
+                            'T-X9)' % w)
+            elif '_event' not in r:               # a row an event lists is refused above, in the event's own check
+                r['_essential'] = False
         seen_who = set()
         for p in r.get('presence') or []:
             if p.get('who') not in CHAR:
@@ -1753,8 +1780,11 @@ def build(dataset_path, previous_datajs=None, keep=None):
     old_k, old_a = {}, {}
     for i, r in enumerate(rows):
         lg = r.get('legacy')
-        if isinstance(lg, dict) and isinstance(lg.get('key'), str):
-            old_k.setdefault(lg['key'], []).append(i)
+        keys = lg.get('key') if isinstance(lg, dict) else None
+        keys = [keys] if isinstance(keys, str) else keys if isinstance(keys, list) else []
+        for key in keys:                          # T-X9: each of a row's old keys reaches it
+            old_k.setdefault(key, []).append(i)
+        if keys:
             if isinstance(lg.get('arc'), str):
                 old_a.setdefault(lg['arc'], i)
     if old_k:

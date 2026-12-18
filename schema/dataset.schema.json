@@ -1067,17 +1067,45 @@
     "credits": {
      "$ref": "#/$defs/credits"
     },
+    "complete": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "source"
+     ],
+     "description": "Complete only by a cited note (T-X9; John, 18 Dec): this row reads only in the Complete view. It keeps its id, its place in both orders, its old keys and every mark; the Essential view and its counts leave it out. Only on a tracker's own row that no event lists (an event's chapter follows its role and relevance, T-X8), and not on a gap note.",
+     "properties": {
+      "source": {
+       "type": "string",
+       "minLength": 1,
+       "description": "Why the row reads only in the Complete view, cited."
+      }
+     }
+    },
     "legacy": {
      "type": "object",
      "additionalProperties": false,
      "required": [
       "key"
      ],
-     "description": "The row's keys in the old tracker (T-X1), for a legacy format that maps old keys to rows ('keymap-v1'): key is its old progress and bookmark key, arc its old arc's key (that arc's review goes on the arc's first row). One old key may sit on several rows (a bundle split into its issues). Not on a gap note, and not in an event file.",
+     "description": "The row's keys in the old tracker (T-X1), for a legacy format that maps old keys to rows ('keymap-v1'): key is its old progress and bookmark key, arc its old arc's key (that arc's review goes on the arc's first row). One old key may sit on several rows (a bundle split into its issues), and one row may take several old keys as a list (T-X9: two old rows' marks carried to one row; the first mark found is kept). Not on a gap note, and not in an event file.",
      "properties": {
       "key": {
-       "type": "string",
-       "minLength": 1
+       "oneOf": [
+        {
+         "type": "string",
+         "minLength": 1
+        },
+        {
+         "type": "array",
+         "minItems": 1,
+         "uniqueItems": true,
+         "items": {
+          "type": "string",
+          "minLength": 1
+         }
+        }
+       ]
       },
       "arc": {
        "type": "string",

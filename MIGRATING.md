@@ -74,6 +74,10 @@ Keep the old `franchise.key` (e.g. `absolute`): v3 stores progress under
   - `key` is the old progress and bookmark key. One old key may sit on several rows: a bundle split
     into its issues keeps the bundle's key on each, so its mark reaches every issue. Its bookmark goes on
     the first of them.
+  - `key` may also be a list, when two old rows' marks carry to one row (T-X9; John, 18 Dec):
+    `"key": ["MOR||New X-Men Annual 2001", "MOR||X-Men (1991) Annual 2001"]`. Each old key reaches the row; a mark
+    already found is never overwritten, so the first found is kept, and the row is bookmarked once. The build refuses an
+    empty list, an empty key and a key listed twice.
   - `arc` is the old arc's key. Its review goes on the arc's first row in the reading order, as
     the per-arc upgrade does, and never over a v3 review. A review whose arc has no row is kept, listed
     under "Kept from the previous version".

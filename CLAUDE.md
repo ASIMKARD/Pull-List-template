@@ -146,6 +146,9 @@ a running log of what it did, and a word-for-word archive of the session.
   A tracker's own row in an event follows the chapter's role and relevance, so it can be Complete only, keeping its id
   and marks; `events[].alt: true` reads an event in the tracker's ALT order (T-X8; John, 17 Dec). `BUILD-NOTES.md`,
   "An event's own rows, and an event read in the ALT order".
+  A tracker's own row that no event lists may say `"complete": {"source": …}` and read only in the Complete view,
+  keeping its id, its place in both orders, its old keys and marks; a row's `legacy.key` may be a list of old keys
+  (T-X9; John, 18 Dec). `BUILD-NOTES.md`, "A row's own Complete only, and a row with two old keys".
 - **An era's own colour** (`eras[].colour`, `#RRGGBB`, optional) is drawn exactly
   as given in Pull (John, 12 Oct), and ignored by every other skin. The build warns,
   never fails, when white text on it is under 4.5:1.

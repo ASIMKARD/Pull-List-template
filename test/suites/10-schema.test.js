@@ -59,4 +59,15 @@ module.exports = async function (t) {
   const disagree = ids.filter(id => (byBuild[id] === null) !== (pat.test(id) && id.length <= 120));
   t.ok('schema issueId pattern agrees with build.py on ' + ids.length + ' cases', disagree.length === 0,
        'disagree: ' + disagree.join(', '));
+
+  // T-X9 (John, 18 Dec): a row's "complete" and a list of old keys, the shapes the build accepts and refuses
+  const row = readJSON(path.join(FIX, 'basic', 'data', 'eras', '5010-rising.json')).rows.find(r => r.issueId === 'orrin-1983-3');
+  const rowOk = extra => { const v = ajv.getSchema('dataset.schema.json#/$defs/row'); return v(Object.assign({}, row, extra)); };
+  t.ok('T-X9: the schema takes a row\'s base shape (Orrin #3)', rowOk({}));
+  t.eq('T-X9: the schema takes "complete" with a source, and refuses it without one, empty, or with more in it',
+       [rowOk({ complete: { source: 'cited' } }), rowOk({ complete: {} }), rowOk({ complete: { source: '' } }),
+        rowOk({ complete: { source: 'cited', view: 'x' } }), rowOk({ complete: true })], [true, false, false, false, false]);
+  t.eq('T-X9: the schema takes legacy.key as one key or a list of distinct keys, never an empty list, an empty key or a repeat',
+       [rowOk({ legacy: { key: 'A||1' } }), rowOk({ legacy: { key: ['A||1', 'B||2'], arc: 'A||Arc' } }), rowOk({ legacy: { key: [] } }),
+        rowOk({ legacy: { key: ['A||1', ''] } }), rowOk({ legacy: { key: ['A||1', 'A||1'] } })], [true, true, false, false, false]);
 };

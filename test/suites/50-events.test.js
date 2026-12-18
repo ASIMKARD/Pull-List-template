@@ -1,8 +1,8 @@
-/* Essential/Complete Event Standard at the data level, plus drift detection. */
+/* Essential/Complete Event Standard at the data level, plus drift detection, and a row's own Complete only (T-X9). */
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const { FIX, build, loadData, sha12, copyFixture, readJSON, writeJSON, keymapFixture } = require('../lib/helpers');
+const { FIX, build, loadData, sha12, copyFixture, readJSON, writeJSON, keymapFixture, boot, wait } = require('../lib/helpers');
 
 module.exports = async function (t) {
   const b = build(path.join(FIX, 'basic', 'dataset.json'), { label: 'events' });
@@ -197,4 +197,70 @@ module.exports = async function (t) {
     writeJSON(f, e); });
   t.ok('T9 variant (the tracker holds none of the event\'s chapters) builds', v7.status === 0, v7.stderr);
   if (v7.status === 0) t.ok('T9: …and the event has no "first"', !('first' in loadData(v7.out).events[0]), JSON.stringify(loadData(v7.out).events[0]));
+
+  /* ---- T-X9 (John, 18 Dec: "Approve, add to PR #25"). A tracker's own row that no event lists may say
+     "complete": {"source": …}: it reads only in the Complete view, and keeps its id, its place in both orders, its old keys
+     and every mark. An event's chapter still follows its role and relevance (T-X8), so "complete" is refused there. ---- */
+  const cx = variant('tx9-row', dir => setRow(dir, 'orrin-1983-3', r => { r.complete = { source: 'test: a tie-in from another line' }; }));
+  t.ok('T-X9 variant (Orrin #3, an own row no event lists, says "complete") builds', cx.status === 0, cx.stderr);
+  if (cx.status === 0) {
+    const C = loadData(cx.out), k = at(C, 'orrin-1983-3');
+    t.ok('T-X9: the row reads only in the Complete view', C.issueCompleteOnly[k] === 1);
+    t.eq('T-X9: …and nothing else changes view (the event\'s two tie-ins and this row)',
+         C.issueIds.filter((_, i) => C.issueCompleteOnly[i]).sort(), ['bystander-1987-1', 'orrin-1983-3', 'other-guy-1985-22']);
+    t.eq('T-X9: it keeps its id, and every row keeps its place in the reading order', [C.ids[k], C.issueIds], ['orrin-1983-3', D.issueIds]);
+    t.eq('T-X9: …and in Publication order (every row\'s key and altKey unchanged)',
+         C.issues.map(r => [r[KI], r[AI]]), D.issues.map(r => [r[KI], r[AI]]));
+    t.ok('T-X9: it belongs to no event', C.issueEvent[k] === -1 || C.issueEvent[k] === null, String(C.issueEvent[k]));
+    t.ok('T-X9: Essential totals leave it out, Complete totals keep it',
+         C.counts.total === D.counts.total - 1 && C.counts.completeTotal === D.counts.completeTotal, JSON.stringify([C.counts, D.counts]));
+    t.ok('T-X9: its era\'s Essential count leaves it out', C.eraCounts[C.issueEra[k]] === D.eraCounts[D.issueEra[k]] - 1);
+    t.eq('T-X9: the event\'s figures are untouched', [C.events[0].complete, C.events[0].essential, C.events[0].adds], [E.complete, E.essential, E.adds]);
+  }
+  // a tracker without events: one Complete-only row is enough for the Essential/Complete switch (the data gives it work)
+  const mdir = copyFixture('minimal', 'tx9-minimal'), mf = path.join(mdir, 'dataset.json'), mds = readJSON(mf);
+  mds.rows[2].complete = { source: 'test' };
+  writeJSON(mf, mds);
+  const mx = build(mf, { label: 'tx9-minimal-out' });
+  t.ok('T-X9 variant (the minimal fixture, no events, one Complete-only row) builds', mx.status === 0, mx.stderr);
+  if (mx.status === 0) {
+    const M = loadData(mx.out);
+    t.eq('T-X9: …the row is Complete only, and the tracker still has no event', [M.issueCompleteOnly, M.events.length], [[0, 0, 1, 0, 0, 0], 0]);
+    const app = boot(mx.out);
+    await wait(20);
+    t.ok('T-X9: …and the app offers the Essential/Complete switch (its capability follows the Complete-only rows)',
+         app.errors.length === 0 && app.window.PullList.has.events === true, app.errors.join(' | '));
+    app.window.close();
+  }
+  // a Complete-only row keeps its old key, so old marks still reach it
+  const kx = build(keymapFixture('tx9-keymap', dir => setRow(dir, 'orrin-1983-1', r => { r.complete = { source: 'test' }; })),
+                   { label: 'tx9-keymap-out' });
+  t.ok('T-X9 variant (old keys, Orrin #1 Complete only) builds', kx.status === 0, kx.stderr);
+  if (kx.status === 0) {
+    const K = loadData(kx.out), kk = K.ids.indexOf('orrin-1983-1');
+    t.ok('T-X9: a Complete-only row keeps its old key, so old marks still reach it',
+         K.issueCompleteOnly[kk] === 1 && (K.legacy.k['RIS||Orrin #1'] || [])[0] === kk, JSON.stringify(K.legacy.k['RIS||Orrin #1']));
+  }
+  // the build's refusals
+  const refuseX = (what, edit, rx) => {
+    const r = variant('tx9-refuse', edit);
+    t.ok('T-X9: the build refuses ' + what, r.status !== 0 && rx.test(r.stderr), r.stderr.slice(-400));
+  };
+  refuseX('"complete" on a gap note', dir => rowsOf(dir).forEach(f => {     // a gap note has an id and no issueId
+    const d = readJSON(f); d.rows.forEach(r => { if (r.id === 'gap-1983-hiatus') r.complete = { source: 'test' }; }); writeJSON(f, d); }),
+    /gap-1983-hiatus.*a gap note can't be Complete only/);
+  refuseX('"complete" without a source', dir => setRow(dir, 'orrin-1983-3', r => { r.complete = {}; }),
+          /orrin-1983-3.*complete must be \{"source": "<citation>"\}/);
+  refuseX('"complete" with an empty source', dir => setRow(dir, 'orrin-1983-3', r => { r.complete = { source: '  ' }; }),
+          /orrin-1983-3.*complete must be \{"source": "<citation>"\}/);
+  refuseX('"complete" as anything but {"source"}', dir => setRow(dir, 'orrin-1983-3', r => { r.complete = true; }),
+          /orrin-1983-3.*complete must be \{"source": "<citation>"\}/);
+  refuseX('"complete" with anything else in it', dir => setRow(dir, 'orrin-1983-3', r => { r.complete = { source: 'test', view: 'complete' }; }),
+          /orrin-1983-3.*complete must be \{"source": "<citation>"\}/);
+  refuseX('"complete" on an own row an event lists (Kestrel #7: the event decides)',
+          dir => setRow(dir, 'kestrel-1986-7', r => { r.complete = { source: 'test' }; }),
+          /event shattered-sky: kestrel-1986-7 is the tracker's own row '198706004', which says "complete".*\(T-X9\)/);
+  refuseX('"complete" on a chapter in an event file', (dir, f) => { const e = readJSON(f);
+    e.chapters.find(c => c.issueId === 'bystander-1987-1').complete = { source: 'test' }; writeJSON(f, e); },
+          /event shattered-sky: chapter bystander-1987-1 says "complete"/);
 };
