@@ -13,7 +13,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const { ROOT, FIX, build, boot, wait, mixed, copyFixture, readJSON, writeJSON } = require('../lib/helpers');
+const { ROOT, FIX, build, boot, wait, mixed, copyFixture, readJSON, writeJSON, keymap, KEYMAP, loadData } = require('../lib/helpers');
 
 const text = (d, sel) => [...d.querySelectorAll(sel)].map(e => e.textContent).join(' ');
 const any = (d, sel) => !!d.querySelector(sel);
@@ -220,6 +220,40 @@ module.exports = async function (t) {
   t.eq('mixed: the order switch offers Reading and Arc, not a publication chip that changes nothing',
        [...m.querySelectorAll('#fsecs .chip[data-k="order"]')].map(c => c.dataset.v), ['reading', 'arc']);
   t.ok('mixed: strands without presence data and only one strand — no Characters section', !m.querySelector('.fsec[data-k="chars"]'));
+
+  // ---------------------------------------------------------------- an old tracker with its own keys (T-X1)
+  /* already imported once (the v3 settings say so): nothing comes over at boot, the Settings button brings it */
+  app = boot(keymap().out, { storage: { [KEYMAP.prefix + 'progress_v1']: JSON.stringify({ progress: { 'RIS||Orrin #1': 'read' }, bookmarks: {} }),
+                                        'fixture:v3:settings': JSON.stringify(Object.assign({ migrated: { format: 'keymap-v1' } }, SEED)) } });
+  await wait(20);
+  const kprog = () => { app.window.dispatchEvent(new app.window.Event('pagehide'));
+                        return JSON.parse(app.window.localStorage.getItem('fixture:v3:progress') || '{"marks":{}}').marks; };
+  t.ok('a keymap-v1 source (T-X1) offers the import too: the capability is on', app.window.PullList.has.legacy === true);
+  t.ok('…already imported: nothing comes over at boot', !kprog()['orrin-1983-1']);
+  found = audit(app, ROWS.filter(r => r.cap === 'legacy'));
+  t.eq('…Settings shows "Import from previous version"', found, [true]);
+  app.document.querySelector('[data-act="import-legacy"]').click();
+  t.ok('…and the button brings the old mark over by its old key', kprog()['orrin-1983-1'] === 'read' &&
+       /Brought over 1 mark from the previous version/.test(app.document.querySelector('#toastMsg').textContent),
+       app.document.querySelector('#toastMsg').textContent);
+  t.eq('…with no page errors', app.errors, []);
+
+  // ---------------------------------------------------------------- publication eras with nothing to move (T-X2)
+  /* basic with its ALT rows read where they were published: the option is on, but no row moves, so data.js carries no
+     issuePubEra and the page offers exactly what it does without the option */
+  const noMove = on => {
+    const dir = copyFixture('basic', 'pe-none'), p = path.join(dir, 'dataset.json'), ds = readJSON(p);
+    if (on) ds.franchise.publicationEras = true;
+    writeJSON(p, ds);
+    const fp = path.join(dir, 'data', 'eras', '5040-elsewhere.json'), era = readJSON(fp);
+    era.rows.forEach(r => { r.flags = (r.flags || []).filter(f => f !== 'ALT'); delete r.sortDate; });
+    writeJSON(fp, era);
+    return build(p, { label: 'pe-none-out' });
+  };
+  const nmOn = noMove(true), nmOff = noMove(false);
+  t.ok('publicationEras with no row to move builds, and writes no issuePubEra', nmOn.status === 0 && !('issuePubEra' in loadData(nmOn.out)), nmOn.stderr.slice(-300));
+  const hasOf = async b => { const a = boot(b.out, { storage: seeded('fixture') }); await wait(10); const h = a.window.PullList.has; const f = audit(a, ROWS); a.window.close(); return [h, f]; };
+  t.eq('…and offers nothing more: the same capabilities and the same controls as without the option', await hasOf(nmOn), await hasOf(nmOff));
 
   // ---------------------------------------------------------------- self-test: forcing each capability on is caught
   const src = fs.readFileSync(path.join(ROOT, 'app.js'), 'utf8');

@@ -15,7 +15,7 @@
    clips it, and a legend with such a line is swept on purpose. */
 'use strict';
 const path = require('path');
-const { ROOT, FIX, ROOT_DATASET, IS_TEMPLATE, build, basic, mixed, copyFixture, readJSON, writeJSON } = require('../lib/helpers');
+const { ROOT, FIX, ROOT_DATASET, IS_TEMPLATE, build, basic, mixed, copyFixture, readJSON, writeJSON, pubEra } = require('../lib/helpers');
 const { serve, open, openAll, openSettings, fit, closeBrowser } = require('./lib');
 
 const WIDTHS = [320, 360, 390];
@@ -44,6 +44,9 @@ module.exports = async function (t) {
     .concat([['basic, large text and buttons', basic().out, { textSize: 'l', tap: 'large' }, FK]])
     .concat([['basic, the signature skin with Paper off (T10)', noPaper.out, { skin: 'signature', paper: 'rose' }, FK],
              ['basic, the signature skin with Paper off, large text and buttons', noPaper.out, { skin: 'signature', paper: 'rose', textSize: 'l', tap: 'large' }, FK]])
+    // T-X2: Publication order with rows drawn in their publication eras (a flashback, a placed row, an event's chapter, ALT rows)
+    .concat([['basic with publication eras, in Publication order', pubEra().out, { order: 'publication' }, FK],
+             ['basic with publication eras, in Publication order, large text and buttons', pubEra().out, { order: 'publication', textSize: 'l', tap: 'large' }, FK]])
     .concat([['basic, a legend line with an address that can\'t break', longLegend.out, null, FK],
              ['basic, a legend line with an address that can\'t break, large text and buttons', longLegend.out, { textSize: 'l', tap: 'large' }, FK]])
     .concat(rootSkins.map(skin => [rn + ' in ' + skin, ROOT, { skin }, RK]))
@@ -51,6 +54,8 @@ module.exports = async function (t) {
   let ellipsed = 0;
   try {
     t.ok('the legend fixture builds (a line with an address that can\'t break)', longLegend.status === 0, longLegend.stderr.slice(-200));
+    t.ok('the publication-eras fixture builds, with rows that Publication order draws in other eras (T-X2)', pubEra().status === 0 &&
+         (pubEra().report.publicationEras || []).length === 8);
     for (const [name, dir, look, key] of sets) {
       const srv = await serve(dir);
       for (const w of WIDTHS) {

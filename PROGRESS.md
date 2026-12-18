@@ -3,10 +3,187 @@
 Updated at the end of every step. The next session starts by reading this file,
 `CLAUDE.md`, and Master-Repo `starter/v3/V3-SPEC.md`.
 
-**Harness:** 2017 assertions, 0 failed, 42 suites (Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 708 checks, 0 failed, 15 suites (12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
+**Harness:** 2163 assertions, 0 failed, 44 suites (T-X9, 18 Dec: +21 in 50-events, +10 in 9r-legacy-keymap, +3 in 10-schema; T-X8, 17 Dec: +21 in 50-events, +7 in 9d-story-filters; T-X6, 16 Dec: +5 in 23-verify-gate; T-X1 and T-X2, 16 Dec: +45 in the new 9r-legacy-keymap, +27 in the new 9s-publication-eras, +7 in 9f-visibility; Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 767 checks, 0 failed, 15 suites (T-X1 and T-X2, 16 Dec: +55 in 10-sweep, two Publication-order sets; +4 in 70-pwa, the old cache handed over; 12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
 Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (+ 153 layout checks), session 5 at 1472 (+ 267 layout checks), session 6 at 1547 (+ 353), session 7 at 1645 (+ 409) and session 8's template work at 1720 (+ 468).
 
 ---
+
+## 18 Dec 2026 — T-X9: a row's own Complete only, and a row with two old keys (John, from X-Men Code #1)
+John's answer (18 Dec): "Approve, add to PR #25". The fifth commit on PR #25.
+- **Why:** two of John's 18 Dec answers on X-Men's stage 1 need what v3 couldn't do.
+  - "All 39, Complete only": 17 of the 39 tie-ins from other lines are in no X-Men event (16 on Comic Book Reading
+    Orders' Krakoa-era list, Avengers Academy #22 on its Regenesis page). Until now a row could be Complete only only
+    as an event's tie-in.
+  - "Carry to New X-Men Annual": X-Men (1991) Annual 2001's old marks go to the New X-Men Annual 2001 row, which has
+    its own old key too. A row could take only one old key.
+- **The change:**
+  - `tools/build.py`:
+    - a tracker's own row may say `"complete": {"source": …}`: it reads only in the Complete view, keeping its id, its
+      place in both orders, its old keys and marks. Refused on a gap note, without a non-empty source or with more in
+      it, on an own row an event lists (T-X8 decides that one), and on a chapter in an event file;
+    - a row's `legacy.key` may be a list of distinct old keys; `data.js`'s `legacy.k` maps each to the row. Refused
+      empty, with an empty key, or with a key twice.
+  - `schema/dataset.schema.json` (`complete`, the list), and `BUILD-NOTES.md`, `MIGRATING.md`, `events/README.md` and
+    `CLAUDE.md`.
+  - No app code: the app already follows `issueCompleteOnly` (its Essential/Complete switch shows for any
+    Complete-only row) and never overwrites a mark, so of two old keys the first mark found is kept.
+- **Tests:**
+  - **`50-events` (+21):** the row's view, its id, both orders unchanged, the counts and the event's figures; the
+    minimal fixture (no events) with one Complete-only row offers the switch; its old key kept; seven refusals.
+  - **`9r-legacy-keymap` (+10):** two old keys mapped to one row, the first mark kept and one bookmark; four refusals.
+  - **`10-schema` (+3):** the schema takes and refuses the same shapes as the build.
+  - **The bug-back proof** (Research-Repo `scripts/tx9_bugback.py`, `proofs/tx9-bugback.json`): each of eleven bugs
+    put back is caught (nine in the build, two in the schema); clean after, 205 of 205.
+- **Nothing else changes** (Research-Repo `scripts/tx9_same_data.py`, `proofs/tx9-same-data.json`): the six fixtures,
+  Green Lantern (`2b72499`) and Absolute (`a7eea3d`) build byte for byte as before.
+- **Gates:** harness 2,163 assertions, 0 failed, 44 suites; layout suite 767, 0 failed, 15 suites; `--check` fresh.
+
+## 17 Dec 2026 — T-X8: an event's own rows follow its relevance, and an event read in the ALT order (John, from X-Men Code #1)
+John's answer (17 Dec): "Approve, add to PR #25" (Research-Repo `sessions/2026-12-16-x-men-1/t-x8-design.md`). The
+fourth commit on PR #25.
+- **Why:** X-Men's event files (its stage 1) need two things v3 couldn't do.
+  - A tracker's own row merged into an event was always Essential, so X-Men's Thor #373–374, other heroes' tie-ins to
+    Mutant Massacre, couldn't be Complete only as brief Q34 asks, short of dropping the rows and their saved marks.
+  - An event read in the ALT era couldn't list a chapter the tracker lacks: T8 fails any tie-in after an ALT row. X-Men
+    has two: Age of Apocalypse (8 chapters it lacks) and Secret Wars (2015) (218).
+- **The change:**
+  - `tools/build.py`:
+    - an own row follows the chapter's role and relevance (Complete only when a tie-in not relevant here), keeping its
+      id, old keys and marks;
+    - the event's counts follow, and T9's `first` is the first chapter Essential view shows;
+    - `events[].alt: true` makes each chapter the tracker lacks ALT, in this tracker only, and lets it read after an
+      ALT row. After a row that isn't ALT, it fails the build.
+  - `schema/dataset.schema.json` (`events[].alt`), and `BUILD-NOTES.md`, `events/README.md` and `CLAUDE.md`.
+- **Tests:**
+  - **`50-events` (+21):** an own row Complete only, keeping its id and its old key (a keymap-v1 variant); a `core` own
+    row stays Essential; the counts; `first`; an ALT event's chapters ALT and in order; both failures; a non-boolean
+    `alt`.
+  - **`9d-story-filters` (+7):** the Complete-only own row hidden in Essential view and listed in Complete view, in
+    both frames.
+  - **The bug-back proof** (Research-Repo `scripts/tx8_bugback.py`, `proofs/tx8-bugback.json`): each of the seven
+    parts undone in turn is caught (the first by 6 checks, the rest by 1 each); clean after, 137 of 137.
+- **Nothing else changes** (Research-Repo `scripts/tx8_same_data.py`, `proofs/tx8-same-data.json`).
+  - The six fixtures build byte for byte as before.
+  - Green Lantern (`2b72499`): its own `build.py` with the change builds the same `data.js`, `sw.js`, manifest and
+    `index.html` as without it. That is its committed build.
+  - Absolute (`a7eea3d`, no events): the template's build before and after gives the same bytes.
+- **Gates:** harness 2,129 assertions, 0 failed, 44 suites; layout suite 767, 0 failed, 15 suites; `--check` fresh.
+
+## 16 Dec 2026 — T-X7: CI's time limit, 25 → 90 minutes (John, from X-Men Code #1)
+John's answer (16 Dec): "90 minutes". The third commit on PR #25.
+- **Why:** X-Men's branch (3,485 rows) passed every gate locally, and in CI the build check, the verify gate and the
+  harness passed. The job was then cancelled at 25 minutes, partway through the layout suite, with nothing failed.
+  - On X-Men's data the layout suite takes about 40 minutes, 19 of them in 45-root's reachability sweep: about
+    272,000 controls, in 4 skins at 3 sizes.
+  - The X-line expansion roughly doubles the rows.
+- **The change:** `.github/workflows/harness.yml`, `timeout-minutes: 90`, with the reason in its comment. Nothing else.
+  A smaller tracker still takes as long as before (Green Lantern about 13 minutes).
+
+## 16 Dec 2026 — T-X6: the verify gate reads special numbers and flashbacks as the build does (John, from X-Men Code #1)
+John's answer (16 Dec): "Approve, add to PR #25" (Research-Repo `sessions/2026-12-16-x-men-1/t-x6-design.md`).
+- **Why:** X-Men's first v3 build passed `tools/build.py`, and the gate failed it on two things the build accepts.
+  - `verify.py` spared a `SPECIAL_NUMBERING` row but let it set the bar, so Deadpool (2008) #17 failed after #900
+    (4 failures: the #900 and #1000 one-shots of two series).
+  - The order shown called a flashback series read at its story time "shown as blocks" against the series published
+    alongside it (6 failures, all X-Men: The Hidden Years).
+- **The change, `tools/verify_gate.py` only:**
+  - `adapt()` hands `verify.py` a `SPECIAL_NUMBERING` row without its number. `verify.py` is unchanged (still the pin).
+  - `check_shown()` leaves `FB` rows out of the interleave check, as it does ALT rows; their numbers are still checked.
+- **Tests: `23-verify-gate` (+5).**
+  - A #900 flagged between #12 and #13 passes; unflagged, it is stopped ("#13 after #900").
+  - An eight-issue `FB` series placed at its story time, beside a series published with it, passes; without `FB`, it
+    is stopped ("shown as blocks"); read out of order, it is still stopped.
+  - **The bug-back proof** (Research-Repo `scripts/tx6_bugback.py`, `proofs/tx6-bugback.json`): with either half
+    undone, its check fails (2 of 2 caught); the suite is clean after.
+- **Docs:** BUILD-NOTES, "The verify gate".
+
+## 16 Dec 2026 — T-X2: Publication order in the eras rows were published in (John, from X-Men Code #1)
+John's words (16 Dec): "Release order and publication order are the same; the other one should be story order"; asked about the
+era boxes, "Keep eras"; on the note, "Call it publication order and story order", then "Approve as revised" (Research-Repo
+`sessions/2026-12-16-x-men-1/t-x2-design.md`). One PR with T-X1.
+- **Why:** Publication order sorted inside each story era. So X-Men's flashbacks (Wolverine: The Origin, out in 2001) would
+  sit in their story era in both orders, and every ALT book in the ALT era at the end.
+- **The data:** `franchise.publicationEras: true` (schema; off by default).
+- **The build (`tools/build.py`):**
+  - **Each row's publication era:** a home row (no `sortDate`, no `place`, not moved by T8, not ALT) keeps its era. Every
+    other row takes the era of the home row just before it by `altKey`, or the first one after.
+  - **It refuses:**
+    - a value that isn't true or false;
+    - the option where Publication order would equal the story order;
+    - the option with no home row.
+  - **`data.js` `issuePubEra`** is written only when some row moves. The report lists the moves (`publicationEras`).
+- **The app (`app.js`):**
+  - `eraOf(i)` and `eraRows(e)` give the publication era in Publication order (with `issuePubEra`), and the story era
+    otherwise. `PUB_ERA_ROWS` is built once, beside `ERA_ROWS`.
+  - **They drive, in Publication order:** the era boxes and their rows; each era's count, bar, time left and finish-by
+    line; the era filter; the jump bar; Mark era and Mark range; the bookmarks' order; and a jump's era.
+  - An era with no rows in Publication order isn't drawn.
+  - `HAS.publication` is on when some row moves.
+- **The same as before:** Story order and Arc order; the header's totals; the Reading tab (`readerList` reads the story
+  eras, as it did); the reviews' and the Reading card's era.
+- **Tests:**
+  - **`9s-publication-eras` (new, 27):**
+    - the derivation: each kind of moved row, the row out before any home row, every home row kept;
+    - the three refusals;
+    - `data.js`: no `issuePubEra` without the option, and the same data.js byte for byte with `false`;
+    - Story and Arc order the same as without the option;
+    - in Publication order: the era counts, the empty era not drawn, the header's totals, Echo's rows by release, the era
+      filter, a jump, and Mark era marking the rows shown;
+    - switching back;
+    - the Reading tab step for step.
+  - **`9f-visibility` (+2):** the option with no row to move writes no `issuePubEra` and offers nothing more.
+  - **`10-sweep` (Chromium):** two new sets, Publication order with moved rows, default and large, at 320, 360 and 390 px.
+  - **The shared fixture:** `test/lib/helpers.js` `pubEra()`, the basic fixture with a flashback, a placed row, an event
+    chapter and a prelude added, each drawn in another era.
+- **Docs:** BUILD-NOTES, "Publication order in the eras rows were published in".
+
+## 16 Dec 2026 — T-X1: an old tracker with its own keys, and its old worker's cache (John, from X-Men Code #1)
+John approved the design note as written (16 Dec; Research-Repo `sessions/2026-12-16-x-men-1/t-x1-design.md`), and one
+template PR for T-X1 and T-X2.
+- **Why:** X-Men moves onto v3 in place. The tracker before v3 keeps everything under three keys of its own
+  (`xmen_progress_v1`, `xmen_reviews_v1`, `xmen_settings_v1`), keyed by era and title, with one review per arc.
+  v3's one legacy format (`v2`) can't read them. Its service worker's cache (`pull-list-v2`) would be left behind, because a
+  v3 worker deletes only its own caches.
+- **One name changed from the note: the format is `keymap-v1`, not `xmen-v1`.** The template's guard (80-guards) allows
+  no franchise name in template code, and the format's name sits in `app.js`. Nothing else changed.
+- **The data:**
+  - `franchise.storage.legacy.format` may be `keymap-v1`, which reads `<prefix>progress_v1`, `<prefix>reviews_v1` and
+    `<prefix>settings_v1`.
+  - `franchise.storage.legacy.cache` (any format) names the old worker's cache.
+  - A row's `legacy: {key, arc}` gives its old keys. One old key may sit on several rows (a split bundle).
+- **The build (`tools/build.py`) refuses:**
+  - a row's `legacy` for a format without a key map;
+  - `legacy` on a gap note, in an event file, empty, or `arc` alone;
+  - an unknown format;
+  - an old cache name this tracker's own caches use, or one that isn't a cache name.
+
+  It writes `data.js` `legacy: {k: {oldKey: [rows]}, a: {oldArcKey: firstRow}}` only when some row has one. `sw.js` gets
+  `const OLD = [...]`.
+- **The app (`app.js`):**
+  - `LEGACY_READERS['keymap-v1']`;
+  - `legacyRows()`: an old key reaches its rows through `D.legacy`, or is the row's id as before;
+  - `importLegacy()`:
+    - a mark reaches every row its key sits on;
+    - a bookmark goes on the first;
+    - an old arc review goes on its arc's first row in the reading order;
+    - nothing overwrites a v3 mark or review;
+    - an unmatched review is kept;
+  - `legacySettings()`: `firstSkin()` reads the old pick by the format (for `keymap-v1`, inside `settings`).
+- **The service worker (`tools/templates/sw.js`):** on activate it also deletes exactly the caches in `OLD`.
+- **Tests:**
+  - **`9r-legacy-keymap` (new, 44):** the data.js map; the build's ten refusals; the import (marks, the split bundle,
+    bookmarks, arc reviews, the kept review, the toast); a spy proving no write to any old key; once only; the re-run fills
+    gaps only; light opens Pull and dark opens Night; a missing or unknown pick opens the default.
+  - **`9f-visibility` (+5):** a `keymap-v1` source offers "Import from previous version", and the button imports by old
+    key.
+  - **`70-pwa` (Chromium, +4):** a page under an old worker with cache `pull-list-v2`, beside `pull-list-v3` and
+    `other-v5`. The new worker deletes `pull-list-v2` and leaves both of the others.
+  - **The shared fixture:** `test/lib/helpers.js` `keymap()`, the basic fixture with eight rows' old keys.
+- **Docs:** MIGRATING §3, "An old tracker with its own keys"; BUILD-NOTES, "Pull matches the X-Men tracker": the
+  reference stays the old X-Men, re-captured only from the `v1` tag (John: "a note is enough").
+- **Nothing else changes:** each of the template's root and fixtures, Green Lantern (`2b72499`) and Absolute (`a7eea3d`)
+  builds the same `data.js` with main and with this branch, apart from the build stamp. Their `sw.js` gains only
+  `const OLD = [];` and its check. (Research-Repo `sessions/2026-12-16-x-men-1/`, `same-data-tx1.json`.)
 
 ## 12 Dec 2026 — the cut-off legend, and open arc cards show their whole name (session "Template #6"; John, 12 Dec)
 Found in Green Lantern v7, as live, while its v8 mock-ups were measured (11 Dec).

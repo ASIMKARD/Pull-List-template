@@ -99,6 +99,10 @@
      },
      "additionalProperties": false
     },
+    "publicationEras": {
+     "type": "boolean",
+     "description": "T-X2 (John, 16 Dec): Publication order draws every row in the era it was published in. A home row (no sortDate, no place, not moved by an event's order, not ALT) keeps its era; every other row takes the era of the home row just before it in Publication order, else the first one after it. Story order and Arc order keep the story eras. The build refuses it when Publication order would be the same as the story order."
+    },
     "storage": {
      "type": "object",
      "additionalProperties": false,
@@ -119,13 +123,19 @@
         },
         "format": {
          "enum": [
-          "v2"
+          "v2",
+          "keymap-v1"
          ],
-         "description": "Old storage layout. 'v2' = template v2 ({p:{key:state}, b:[keys]} + reviews keyed by issue). Add formats per tracker at its migration, after inspecting its real stored data."
+         "description": "Old storage layout. 'v2' = template v2 ({p:{key:state}, b:[keys]} + reviews keyed by issue). 'keymap-v1' = an old tracker with its own keys (T-X1; first used by X-Men): prefix + 'progress_v1' {progress: {oldKey: state}, bookmarks: {oldKey: true}}, prefix + 'reviews_v1' one review per arc {oldArcKey: {stars, text}}, prefix + 'settings_v1' {settings: {...}}; its old keys reach rows through each row's legacy. Add formats per tracker at its migration, after inspecting its real stored data."
         },
         "qrPrefix": {
          "type": "string",
          "description": "Old QR / sync-code prefix (import arrives in session 3)."
+        },
+        "cache": {
+         "type": "string",
+         "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$",
+         "description": "The old tracker's service-worker cache (T-X1), deleted once when the new worker takes over; every other cache on the origin is left alone. Not a name this tracker's own caches use (<key>-...)."
         },
         "skins": {
          "type": "object",
@@ -134,7 +144,7 @@
           "map"
          ],
          "additionalProperties": false,
-         "description": "The old tracker's skin pick, read once on a first visit: a field of its saved settings (prefix + 'settings') and a map from its values to this tracker's skins. A value it doesn't list falls back to the signature skin, else franchise.skin.",
+         "description": "The old tracker's skin pick, read once on a first visit: a field of its saved settings (prefix + 'settings'; for 'keymap-v1', prefix + 'settings_v1' inside its \"settings\") and a map from its values to this tracker's skins. A value it doesn't list falls back to the signature skin, else franchise.skin.",
          "properties": {
           "field": {
            "type": "string",
@@ -766,6 +776,10 @@
      "arc": {
       "$ref": "#/$defs/slug",
       "description": "Arc for placed chapters; defaults to a synthetic arc named after the event."
+     },
+     "alt": {
+      "type": "boolean",
+      "description": "T-X8: read the event in this tracker's ALT order. Every chapter this tracker lacks takes the ALT flag here (never in the shared event file) and may read after an ALT row; such a chapter after a row that isn't ALT fails the build."
      }
     }
    }
@@ -1052,6 +1066,52 @@
     },
     "credits": {
      "$ref": "#/$defs/credits"
+    },
+    "complete": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "source"
+     ],
+     "description": "Complete only by a cited note (T-X9; John, 18 Dec): this row reads only in the Complete view. It keeps its id, its place in both orders, its old keys and every mark; the Essential view and its counts leave it out. Only on a tracker's own row that no event lists (an event's chapter follows its role and relevance, T-X8), and not on a gap note.",
+     "properties": {
+      "source": {
+       "type": "string",
+       "minLength": 1,
+       "description": "Why the row reads only in the Complete view, cited."
+      }
+     }
+    },
+    "legacy": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "key"
+     ],
+     "description": "The row's keys in the old tracker (T-X1), for a legacy format that maps old keys to rows ('keymap-v1'): key is its old progress and bookmark key, arc its old arc's key (that arc's review goes on the arc's first row). One old key may sit on several rows (a bundle split into its issues), and one row may take several old keys as a list (T-X9: two old rows' marks carried to one row; the first mark found is kept). Not on a gap note, and not in an event file.",
+     "properties": {
+      "key": {
+       "oneOf": [
+        {
+         "type": "string",
+         "minLength": 1
+        },
+        {
+         "type": "array",
+         "minItems": 1,
+         "uniqueItems": true,
+         "items": {
+          "type": "string",
+          "minLength": 1
+         }
+        }
+       ]
+      },
+      "arc": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
     }
    }
   }

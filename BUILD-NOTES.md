@@ -77,6 +77,37 @@ Green Lantern session folder (t6-design.md).
     320 px.
 - **The workbook:** Reading Order has Order date, Order date source and Placed ("after <target> — <source>").
 
+### Publication order in the eras rows were published in (T-X2; John, 16 Dec)
+
+John's words: "Keep eras", and "Call it publication order and story order". The design note is in Research-Repo's
+X-Men session folder (t-x2-design.md).
+- **Without the option, Publication order sorts inside each story era,** as above. A flashback or an ALT book stays in its
+  story era in both orders.
+- **`franchise.publicationEras: true`** draws Publication order in the era each row was published in.
+  - **A home row is read where it was published:** no `sortDate`, no `place`, not moved by an event's order (T8), not ALT.
+    It keeps its era.
+  - **Every other row takes the era of the home row just before it in Publication order** (`altKey`). With none before,
+    it takes the first home row after it. Nothing is hand-written.
+  - **The build refuses:**
+    - a value that isn't true or false;
+    - the option where Publication order would be the same as the story order (no second order);
+    - the option where no row is a home row.
+  - **The build report** lists every row that moves (`publicationEras: [{row, from, to}]`).
+- **`data.js`:** `issuePubEra` (each row's era in Publication order) only when the option is on and some row's differs.
+  Without it, a tracker builds the same `data.js`, and `"publicationEras": false` builds it byte for byte.
+- **The app** (`eraOf`, `eraRows`):
+  - **In Publication order, everything drawn per era follows the publication era:** the era boxes and their rows (by
+    `altKey`); each era's count, bar, time left and finish-by line; the era filter; the jump bar; Mark era and Mark range;
+    the bookmarks' order; and the era a jump opens.
+  - **An era with no rows in Publication order isn't drawn:** ALT, for X-Men.
+  - **What stays the same:**
+    - Story order and Arc order, exactly;
+    - the header's totals and finish-by date;
+    - the Reading tab, which steps as it did, its era pill the story era;
+    - the reviews' era tags.
+  - **The checks:** `9s-publication-eras`, `9f-visibility` (the option with no row to move offers nothing more) and
+    `10-sweep` (Publication order with moved rows at 320, 360 and 390 px).
+
 ## Event chapters in the event's order (T8)
 
 John decided this for Green Lantern on 30 Nov ("T8 template fix"); the plan is in Research-Repo's Green Lantern #2
@@ -93,7 +124,7 @@ session folder (stage5-plan.md, §5).
 - **The event's first chapter,** when the tracker lacks it, goes in the stated era by its date, as before.
 - **Release order (`altKey`) is untouched:** a tie-in stays in its cover month, by release date.
 - **The build fails on:**
-  - a tie-in whose chapter before it is an ALT row;
+  - a tie-in whose chapter before it is an ALT row, unless the event is read in the ALT order (T-X8, below);
   - a cycle through the event's order and a cited `place`, named by T6's cycle check. A cycle always needs a cited
     placement, because each of these links points to an earlier chapter of the event that added the row.
 - **The checks:** `50-events`, with the fixture's event and five variants:
@@ -103,6 +134,65 @@ session folder (stage5-plan.md, §5).
   - a cycle;
   - an ALT chapter.
 
+### An event's own rows, and an event read in the ALT order (T-X8)
+
+John approved this for X-Men on 17 Dec ("Approve, add to PR #25"). The design note is Research-Repo's X-Men Code #1
+folder, t-x8-design.md.
+
+- **A tracker's own row follows the event's relevance.**
+  - A row the tracker has, merged into an event chapter, is Essential when that chapter is `core` or names this tracker
+    in `relevant`. Otherwise it is Complete only, as a chapter from the event file would be. Before T-X8 it was always
+    Essential.
+  - It keeps its `id`, its `legacy` keys and every mark. Only the view changes, and the event's `essential`, `complete`
+    and `adds` count it the same way.
+  - X-Men's case: Thor #373–374, its own rows, are other heroes' tie-ins to Mutant Massacre (brief Q34).
+- **An event read in the ALT order:** `dataset.json` `events[].alt: true`.
+  - Every chapter the tracker lacks takes the `ALT` flag in this tracker. The shared event file never carries it,
+    because ALT is one tracker's reading.
+  - Such a chapter may read right after an ALT row.
+  - The build fails when one would read after a row that isn't ALT: an ALT chapter never goes in the main order.
+  - X-Men's case: Age of Apocalypse and Secret Wars (2015), read in its ALT era.
+- **Nothing else changes:** Green Lantern's and Absolute's data and every fixture build byte for byte as before.
+- **The checks:**
+  - `50-events`:
+    - an own row Complete only, keeping its `id` and its old keys;
+    - a `core` own row stays Essential;
+    - the counts, and T9's `first`;
+    - an ALT event's lacking chapters ALT, in the event's order;
+    - the two failures, and a non-boolean `alt`.
+  - `9d-story-filters`: the Complete-only own row hidden in Essential view and listed in Complete view, in both frames.
+
+## A row's own Complete only, and a row with two old keys (T-X9)
+
+John approved this for X-Men on 18 Dec ("Approve, add to PR #25"). Until T-X9 a row could be Complete only only as an
+event's tie-in. It changes the build, the row schema, these notes and the harness; the app already follows
+`issueCompleteOnly` and an old key's rows, so no app code changes.
+
+- **A row's own Complete only:** `"complete": {"source": "<citation>"}` on a tracker's own row.
+  - The row reads only in the Complete view. Essential view, its era's count and the Essential totals leave it out.
+  - It keeps its `id`, its place in both orders (its key and `altKey` are as before), its `legacy` keys and every mark.
+  - The source says why, cited like a date: for X-Men, a tie-in from another line that the reading-order source lists
+    but no X-Men event's file holds (John, 18 Dec: "All 39, Complete only").
+  - One Complete-only row is enough for the Essential/Complete switch: the data gives it something to do, so the
+    capability map offers it even in a tracker without events.
+  - The build refuses it on a gap note, without a non-empty `source` or with anything else in it, on an own row an event
+    lists (the chapter's role and relevance decide that row, T-X8), and on a chapter in an event file.
+- **A row with two old keys:** a row's `legacy.key` may be a list of distinct old keys (`MIGRATING.md`, section 3).
+  - Each old key reaches the row in `data.js`'s `legacy.k`. The app never overwrites a mark, so the first mark found is
+    kept, and the row is bookmarked once.
+  - X-Men's case: X-Men (1991) Annual 2001 was renamed New X-Men Annual 2001, and its marks carry to that row (John,
+    18 Dec: "Carry to New X-Men Annual").
+  - The build refuses an empty list, an empty key and a key listed twice.
+- **Nothing else changes:** Green Lantern's and Absolute's data and every fixture build byte for byte as before.
+- **The checks:**
+  - `50-events`:
+    - a Complete-only row: the view, its id, both orders unchanged, the counts, the event's figures untouched;
+    - the minimal fixture (no events) with one Complete-only row offers the switch;
+    - a Complete-only row keeps its old key;
+    - the seven refusals.
+  - `9r-legacy-keymap`: two old keys mapped to one row, the first mark kept and one bookmark, and the four refusals.
+  - `10-schema`: the schema takes and refuses the same shapes as the build.
+
 ## The event note on its first chapter's arc (T9)
 
 John decided this for Green Lantern on 3 Dec ("Fix it, T9").
@@ -111,8 +201,9 @@ John decided this for Green Lantern on 3 Dec ("Fix it, T9").
   Complete when tapped. When every chapter the tracker lacks is Complete-only, that arc has no row in Essential view, so
   nothing on the list says what Complete adds. Green Lantern's Blackest Night (47 such chapters) was the case.
 - **The build:** `data.js`'s `events[].first` is the reading-order index of the event's first chapter the tracker has: its
-  own row, never a chapter from the event file. It follows the reading order (T6 and T8 included), not the event's
-  `order`. An event the tracker holds no chapter of has no `first`.
+  own row, never a chapter from the event file, and one Essential view shows (T-X8: an own row can be Complete only). It
+  follows the reading order (T6 and T8 included), not the event's `order`. An event the tracker holds no such chapter
+  of has no `first`.
 - **The app:** the note also heads the arc holding that chapter, on the arc's first card (in the v9 frame, its first heading),
   as the event's own note does.
   - There it names the event: "Blackest Night: Complete view adds 47 issues", since the arc is one of the tracker's own
@@ -510,6 +601,15 @@ spectrum order. Each re-colours the accent; a signature skin can let its whole l
   `../X-men` (or `X_MEN_DIR`), 45-pull re-captures and compares.
 - Side-by-side screenshots for John: `node test/layout/ref/side-by-side.js OUTDIR`
   (X-Men live | Pull, every view, 390 px by default).
+- **The reference stays the old X-Men (X-Men Code #1; John, 16 Dec: "a note is enough").**
+  - X-Men moves onto v3 in place. Once its first v3 version is live, the live site is no longer the page
+    this reference records.
+  - So `test/layout/ref/x-men.json` is re-captured only from the `v1` tag (`663fe46`, John's rollback),
+    never from the live site. Check the tag out in the read-only clone, serve that folder locally, and give
+    its address:
+    `node test/layout/ref/capture-x-men.js --dir ../X-men --url http://localhost:8000/`.
+  - Don't use `X_MEN_LIVE=1` from then on, and don't use the side-by-side screenshots against the live
+    site.
 
 ### The x frame's header (session 8, step 2)
 
@@ -731,6 +831,12 @@ spectrum order. Each re-colours the accent; a signature skin can let its whole l
 - `python3 tools/verify_gate.py [dataset.json …]` runs the build's validation,
   `verify.check()` on the stitched rows (adapted by name), and the order the app
   shows (numbers rise within a series; series that ran together interleave).
+- **Special numbers and flashbacks (T-X6; John, 16 Dec).** The gate reads them as the build does:
+  - A row flagged `SPECIAL_NUMBERING` (#0, #-1, a point issue, a #900 one-shot) goes to `tools/verify.py` without its
+    number. It neither fails nor sets the bar for the next issue, as in the build's number check and the order shown.
+    Without that, a #900 read between #12 and #13 failed #13.
+  - A flashback (`FB`) reads at its story time by design, so the order shown leaves it out of the interleave check,
+    as it does ALT rows. Its number is still checked: a flashback series read out of order still fails.
 
 ## Testing
 

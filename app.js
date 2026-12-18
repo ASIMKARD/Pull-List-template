@@ -72,6 +72,10 @@
     if (a >= 0 && ARC_NOTES[a].indexOf(k) === -1) ARC_NOTES[a].push(k);
   });
   var ERA_ROWS = D.eras.map(function () { return []; });
+  /* T-X2 (John, 16 Dec): a tracker with publicationEras draws Publication order in the era each row was published in
+     (data.js issuePubEra, only when some row's differs from its story era). Story order and Arc order keep the story
+     eras. Its rows per era are built once, as the story's are. */
+  var PUB_ERA = D.issuePubEra || null, PUB_ERA_ROWS = D.eras.map(function () { return []; });
   var BAND_OF_ERA = D.eras.map(function () { return -1; });
   D.periods.forEach(function (p, b) { p.eras.forEach(function (e) { BAND_OF_ERA[e] = b; }); });
   var HAS_ALT = false;
@@ -82,6 +86,7 @@
     ID_I[D.ids[i0]] = i0;
     if (ARC_FIRST[r0[2]] === -1) ARC_FIRST[r0[2]] = i0;
     ERA_ROWS[D.issueEra[i0]].push(i0);
+    if (PUB_ERA) PUB_ERA_ROWS[PUB_ERA[i0]].push(i0);
     if (r0[6] & FL.ALT) HAS_ALT = true;
     var credited = D.issueWriters[i0].concat(D.issueArtists[i0]).map(function (c) { return D.creators[c].n; }).join(' ');
     W_HAY[i0] = D.issueWriters[i0].map(function (c) { return D.creators[c].n; }).join(' ').toLowerCase();
@@ -121,6 +126,7 @@
         if (D.issues[rows[k]][2] < D.issues[rows[k - 1]][2]) arcOrd = true;
       }
     });
+    if (PUB_ERA) pub = true;                 // T-X2: some row is drawn in another era in Publication order
     var some = function (pred) { return live.some(pred); };
     return {
       media: MEDIA_USED.length > 1,          // per-format lines, format filter, progress mode, duration copy, format pill
@@ -273,12 +279,19 @@
      settings, read only, through the data's own map), else the signature
      skin, else the configured default. After that, the last one used. */
   function firstSkin() {
-    var lg = D.franchise.storage && D.franchise.storage.legacy, map = lg && lg.skins, old = null;
-    if (map) { try { old = JSON.parse(readRaw(lg.prefix + 'settings') || 'null'); } catch (e) { old = null; } }
+    var lg = D.franchise.storage && D.franchise.storage.legacy, map = lg && lg.skins, old = map ? legacySettings(lg) : null;
     var picked = old && typeof old === 'object' && Object.prototype.hasOwnProperty.call(map.map, old[map.field]) ? map.map[old[map.field]] : null;
     if (SKINS.indexOf(picked) !== -1) return picked;
     if (D.signature) return 'signature';
     return SKINS.indexOf(D.franchise.skin) === -1 ? SKINS[0] : D.franchise.skin;      // default skin from config (T-104)
+  }
+  /* The old tracker's saved settings, read only, by its format: v2 kept them at prefix + 'settings'; keymap-v1 (T-X1)
+     at prefix + 'settings_v1', inside its "settings" object. */
+  function legacySettings(lg) {
+    var x = lg.format === 'keymap-v1', s = null;
+    try { s = JSON.parse(readRaw(lg.prefix + (x ? 'settings_v1' : 'settings')) || 'null'); } catch (e) { s = null; }
+    if (x) s = s && typeof s === 'object' ? s.settings : null;
+    return s && typeof s === 'object' && !Array.isArray(s) ? s : null;
   }
   var PAPERS = [['default', 'Skin default'], ['warm', 'Warm'], ['grey', 'Grey'], ['rose', 'Rose'], ['mint', 'Mint'], ['sky', 'Sky'],
                 ['lilac', 'Lilac']];
@@ -405,23 +418,51 @@
       }
       if (rv && typeof rv === 'object') out.reviews = rv;
       return out;
+    },
+    /* An old tracker with its own keys (T-X1; John, 16 Dec): <prefix>progress_v1 holds {progress: {oldKey: "read" |
+       "skip"}, bookmarks: {oldKey: true}}, and <prefix>reviews_v1 one review per arc, {oldArcKey: {stars, text}}. Its keys
+       are its own (era || title, say); the data's legacy map (D.legacy) takes them to rows. */
+    'keymap-v1': function (prefix) {
+      var out = { marks: {}, bookmarks: [], reviews: {}, arcReviews: {} };
+      var p = null, rv = null, obj = function (o) { return o && typeof o === 'object' && !Array.isArray(o); };
+      try { p = JSON.parse(readRaw(prefix + 'progress_v1') || 'null'); } catch (e) { p = null; }
+      try { rv = JSON.parse(readRaw(prefix + 'reviews_v1') || 'null'); } catch (e) { rv = null; }
+      if (obj(p)) {
+        if (obj(p.progress)) out.marks = p.progress;
+        if (obj(p.bookmarks)) out.bookmarks = Object.keys(p.bookmarks).filter(function (k) { return p.bookmarks[k] === true; });
+      }
+      if (obj(rv)) Object.keys(rv).forEach(function (k) {
+        var r = rv[k];
+        if (obj(r)) out.arcReviews[k] = { r: Math.max(0, Math.min(5, Math.round(+r.stars) || 0)), t: String(r.text || '') };
+      });
+      return out;
     }
   };
+  /* An old key's rows: through the data's legacy map when the format has one (one old key may sit on several rows,
+     a bundle split into its issues), else the old key is the row's id. */
+  function legacyRows(k) {
+    if (D.legacy && D.legacy.k) return D.legacy.k[k] || [];
+    var i = ID_I[String(k)];
+    return i === undefined ? [] : [i];
+  }
   function importLegacy() {
     var cfg = D.franchise.storage && D.franchise.storage.legacy;
     var res = { marks: 0, bookmarks: 0, reviews: 0, unmatchedMarks: 0, unmatchedReviews: 0 };
     if (!cfg || !LEGACY_READERS[cfg.format]) return res;
     var old = LEGACY_READERS[cfg.format](cfg.prefix);
     Object.keys(old.marks).forEach(function (k) {
-      var st = old.marks[k], id = String(k);
+      var st = old.marks[k], rows = legacyRows(k);
       if (CYCLE.indexOf(st) < 1) return;
-      if (ID_I[id] === undefined) { res.unmatchedMarks++; return; }
-      if (progress.marks[id]) return;                          // never overwrite a v3 mark
-      progress.marks[id] = st; res.marks++;
+      if (!rows.length) { res.unmatchedMarks++; return; }
+      rows.forEach(function (i) {                              // a split bundle's mark reaches every issue in it
+        var id = D.ids[i];
+        if (progress.marks[id]) return;                        // never overwrite a v3 mark
+        progress.marks[id] = st; res.marks++;
+      });
     });
     old.bookmarks.forEach(function (k) {
-      var id = String(k);
-      if (ID_I[id] !== undefined && progress.bookmarks.indexOf(id) === -1) { progress.bookmarks.push(id); res.bookmarks++; }
+      var rows = legacyRows(k), id = rows.length ? D.ids[rows[0]] : null;   // a bookmark is a place: its first row
+      if (id !== null && progress.bookmarks.indexOf(id) === -1) { progress.bookmarks.push(id); res.bookmarks++; }
     });
     var unmatched = load('legacy-unmatched', null) || { reviews: {} };
     Object.keys(old.reviews).forEach(function (k) {             // per issue, exactly as the old tracker kept them
@@ -433,6 +474,16 @@
       }
       if (reviews[id]) return;                                 // never overwrite a v3 review
       reviews[id] = { r: +r.r || 0, t: String(r.t || '') }; res.reviews++;
+    });
+    Object.keys(old.arcReviews || {}).forEach(function (k) {   // one per old arc (keymap-v1): onto the arc's first row
+      var r = old.arcReviews[k], i = D.legacy && D.legacy.a ? D.legacy.a[k] : undefined;
+      if (!r.r && !r.t) return;
+      if (i === undefined || isInert(i)) {                     // kept, never silently dropped
+        if (!unmatched.reviews[k]) { unmatched.reviews[k] = r; res.unmatchedReviews++; }
+        return;
+      }
+      if (reviews[D.ids[i]]) return;                           // never overwrite a v3 review
+      reviews[D.ids[i]] = { r: r.r, t: r.t }; res.reviews++;
     });
     if (res.unmatchedReviews) save('legacy-unmatched', unmatched);
     if (res.marks || res.bookmarks) saveProgress();
@@ -548,7 +599,7 @@
   }
   function browseOk(i) {
     var r = D.issues[i];
-    if (F.eras.length && F.eras.indexOf(D.issueEra[i]) === -1) return false;
+    if (F.eras.length && F.eras.indexOf(eraOf(i)) === -1) return false;
     if (F.strands.length && !D.arcs[r[2]].s.some(function (s) { return F.strands.indexOf(s) !== -1; })) return false;
     if (isInert(i)) return true;
     if (F.q && HAY[i].indexOf(F.q.toLowerCase()) === -1) return false;
@@ -612,7 +663,7 @@
     var s = { all: blank(), era: D.eras.map(blank), band: D.periods.map(blank), med: D.media.map(blank) }, br = browsing();
     for (var i = 0; i < N; i++) {
       if (isInert(i) || !planOk(i) || (br && !browseOk(i))) continue;
-      var st = stateOf(i), e = D.issueEra[i], b = BAND_OF_ERA[e], du = D.issueDuration[i];
+      var st = stateOf(i), e = eraOf(i), b = BAND_OF_ERA[e], du = D.issueDuration[i];
       [s.all, s.era[e], b >= 0 ? s.band[b] : null, s.med[D.issueMedium[i]]].forEach(function (t) {
         if (!t) return;
         t.total++;
@@ -772,8 +823,14 @@
      Offered only when the data really mixes formats. */
   function perFormat() { return settings.progressMode === 'medium' && HAS.media; }
 
-  function orderedEraRows(e) {
-    var rows = ERA_ROWS[e].slice();
+  /* The era a row is drawn in, and an era's rows, in the order shown: in Publication order with issuePubEra (T-X2),
+     the era it was published in; otherwise its story era. The list, its counts and filters, the bulk marks and the
+     jumps go by these. The Reading tab, the reviews and the Reading card's era keep the story era. */
+  function pubEras() { return !!PUB_ERA && settings.order === 'publication'; }
+  function eraOf(i) { return pubEras() ? PUB_ERA[i] : D.issueEra[i]; }
+  function eraRows(e) { return pubEras() ? PUB_ERA_ROWS[e] : ERA_ROWS[e]; }
+  function orderedEraRows(e, story) {
+    var rows = (story ? ERA_ROWS[e] : eraRows(e)).slice();
     if (settings.order === 'publication') rows.sort(function (a, b) { return D.issues[a][8] - D.issues[b][8]; });
     else if (settings.order === 'arc') rows.sort(function (a, b) { return (D.issues[a][2] - D.issues[b][2]) || (a - b); });
     return rows;
@@ -1068,9 +1125,10 @@
     $('#app').setAttribute('data-frame', frameOf(settings.skin));      // the frame this list was drawn for
     if (!filt && wasNarrowing) open = { b: {}, e: {}, a: {} };
     wasNarrowing = filt;
-    var visEra = D.eras.map(function () { return !filt; }), any = false;
+    /* an era with no rows in the order shown isn't drawn (T-X2: Publication order with issuePubEra) */
+    var visEra = D.eras.map(function (era, e) { return !filt && !(pubEras() && !PUB_ERA_ROWS[e].length); }), any = false;
     if (filt) {
-      for (var i = 0; i < N; i++) if (matches(i)) { visEra[D.issueEra[i]] = true; any = true; }
+      for (var i = 0; i < N; i++) if (matches(i)) { visEra[eraOf(i)] = true; any = true; }
       if (expandMatches) {
         open = { b: {}, e: {}, a: {} };
         visEra.forEach(function (v, e) { if (v) { open.e[e] = true; if (BAND_OF_ERA[e] >= 0) open.b[BAND_OF_ERA[e]] = true; } });
@@ -1512,11 +1570,11 @@
   }
   function bulkEra(lo, hi, st) {
     var a = Math.min(lo, hi), b = Math.max(lo, hi);
-    return bulkMark(rowsWhere(function (i) { return D.issueEra[i] >= a && D.issueEra[i] <= b; }), st,
+    return bulkMark(rowsWhere(function (i) { return eraOf(i) >= a && eraOf(i) <= b; }), st,
       a === b ? D.eras[a].name : D.eras[a].name + ' – ' + D.eras[b].name);
   }
   function bulkArc(a, st) { return bulkMark(rowsWhere(function (i) { return D.issues[i][2] === a; }), st, D.arcs[a].n); }
-  function bulkBand(b, st) { return bulkMark(rowsWhere(function (i) { return BAND_OF_ERA[D.issueEra[i]] === b; }), st, D.periods[b].name); }
+  function bulkBand(b, st) { return bulkMark(rowsWhere(function (i) { return BAND_OF_ERA[eraOf(i)] === b; }), st, D.periods[b].name); }
   function toggleBookmark(i, btn) {
     var id = D.ids[i], at = progress.bookmarks.indexOf(id);
     if (at === -1) progress.bookmarks.push(id); else progress.bookmarks.splice(at, 1);
@@ -1564,7 +1622,7 @@
       toast('That issue is hidden by your filters.', 'Clear filters', function () { clearFilters(); jumpToIssue(id); });
       return false;
     }
-    var e = D.issueEra[i];
+    var e = eraOf(i);                                         // the era it is drawn in, in the order shown
     if (BAND_OF_ERA[e] >= 0) setBandOpen(BAND_OF_ERA[e], true);
     setEraOpen(e, true);
     if (cardsOn()) (CARDS[e] || []).forEach(function (c) { if (c.rows.indexOf(i) !== -1) setCardOpen(c.k, true); });   // the card it sits in
@@ -1723,7 +1781,7 @@
   function readerList() {
     var filt = narrowing(), out = [];
     D.eras.forEach(function (era, e) {
-      orderedEraRows(e).forEach(function (i) {
+      orderedEraRows(e, true).forEach(function (i) {          // story eras (T-X2 leaves the Reading tab as it was)
         if (!isInert(i) && (filt ? matches(i) : inView(i))) out.push(i);
       });
     });
@@ -1815,7 +1873,7 @@
   /* ---- bookmarks: the pinned bar (XM-4) and the Settings list (F-28),
      both sorted as the checklist displays them ---- */
   function displayOrder(a, b) {
-    var ea = D.issueEra[a], eb = D.issueEra[b];
+    var ea = eraOf(a), eb = eraOf(b);
     if (ea !== eb) return settings.rev ? eb - ea : ea - eb;
     if (settings.order === 'publication') return D.issues[a][8] - D.issues[b][8];
     if (settings.order === 'arc') return (D.issues[a][2] - D.issues[b][2]) || (a - b);

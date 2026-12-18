@@ -5,7 +5,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const { ROOT, basic } = require('../lib/helpers');
+const { ROOT, basic, keymap } = require('../lib/helpers');
 const { serve, open, openSettings, closeBrowser, poll } = require('./lib');
 const SKIN_OK = (fs.readFileSync(path.join(ROOT, 'app.js'), 'utf8').match(/var SKIN_OK = '(\d+)'/) || [])[1];   // the beacon this app.js expects
 
@@ -165,5 +165,32 @@ module.exports = async function (t) {
          ok4 && e4.length === 0 && r4.version === 1 && !!SKIN_OK && r4.beacon === SKIN_OK, JSON.stringify(Object.assign({ ok4, e4, SKIN_OK }, r4)));
     await p3.close();
     await gs.close();
+
+    // ------------------------------------------------ an old tracker's worker hands over (T-X1; John, 16 Dec)
+    /* The page runs under the old tracker's worker, whose cache is pull-list-v2 (franchise.storage.legacy.cache).
+       The new worker arrives at the same address: it deletes exactly that cache, and leaves a look-alike
+       (pull-list-v3) and another tracker's (other-v5) alone. */
+    const km = keymap(), ks = await serve(km.out), newSw = ks.file('/sw.js');
+    ks.override('/sw.js', "const CACHE = 'pull-list-v2';\n" +
+      "self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.put('./old', new Response('old'))).then(() => self.skipWaiting())));\n" +
+      "self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));\n" +
+      "self.addEventListener('fetch', e => {});\n");
+    ks.override('/blank.html', '<!doctype html><title>blank</title>');
+    const p5 = await open(ks.url + 'blank.html', { width: 390, reducedMotion: 'reduce', storage: { 'fixture:v3:settings': JSON.stringify({ v: 3, migrated: { format: 'keymap-v1' } }) } });
+    await p5.page.evaluate(async names => { for (const n of names) await (await caches.open(n)).put('/seeded', new Response(n)); }, ['pull-list-v3', 'other-v5']);
+    await p5.page.goto(ks.url);
+    await p5.page.waitForFunction(() => navigator.serviceWorker && navigator.serviceWorker.controller, null, { timeout: 15000 });
+    const before = await poll(p5.page, () => caches.has('pull-list-v2'), null, 5000).then(() => p5.page.evaluate(async () => (await caches.keys()).sort()));
+    t.eq('setup: the old worker controls the page and holds its cache, beside a look-alike and another tracker\'s', before, ['other-v5', 'pull-list-v2', 'pull-list-v3']);
+    ks.override('/sw.js', newSw);
+    const newCache = newSw.match(/const CACHE = '([^']+)'/)[1];
+    await p5.page.evaluate(() => navigator.serviceWorker.getRegistration().then(r => r.update()));
+    const gone = await poll(p5.page, async n => (await caches.keys()).includes(n) && !(await caches.has('pull-list-v2')), newCache, 15000);
+    const keys = await p5.page.evaluate(async () => (await caches.keys()).sort());
+    t.ok('the new worker deletes the old tracker\'s cache (pull-list-v2) when it takes over', gone && !keys.includes('pull-list-v2'), JSON.stringify(keys));
+    t.eq('…and nothing else: the look-alike and the other tracker\'s cache stay, beside its own', keys, ['other-v5', 'pull-list-v3', newCache].sort());
+    t.eq('no page errors (the hand-over)', p5.errors.filter(e => !/Failed to load resource/.test(e)), []);
+    await p5.close();
+    await ks.close();
   } finally { await closeBrowser(); }
 };
