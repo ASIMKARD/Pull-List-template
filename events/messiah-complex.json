@@ -1,0 +1,334 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "messiah-complex",
+ "name": "Messiah Complex",
+ "chapters": [
+  {
+   "issueId": "x-men-messiah-complex-2007",
+   "series": "X-Men: Messiah Complex",
+   "vol": "2007",
+   "title": "X-Men: Messiah Complex #1 (one-shot)",
+   "date": {
+    "cover": "2007-12",
+    "onsale": "2007-10-31",
+    "source": "Marvel Database, \"X-Men: Messiah Complex Vol 1 1\" (rev 11339356, fetched 2026-12-16): cover December 2007; Marvel Database, \"X-Men: Messiah Complex Vol 1 1\" (rev 11339356, fetched 2026-12-16): release date October 31, 2007; on sale 2007-10-31: one source (Marvel Database)"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Ed Brubaker"
+    ],
+    "artists": [
+     "Marc Silvestri"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-492",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "492",
+   "title": "Uncanny X-Men #492",
+   "date": {
+    "cover": "2008-01",
+    "onsale": "2007-11-07",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 492\" (rev 11334529, fetched 2026-12-16): cover January 2008; Marvel Database, \"Uncanny X-Men Vol 1 492\" (rev 11334529, fetched 2026-12-16): release date November 7, 2007; on sale 2007-11-07: one source (Marvel Database)"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Ed Brubaker"
+    ],
+    "artists": [
+     "Billy Tan"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-2006-25",
+   "series": "X-Factor",
+   "vol": "2006",
+   "num": "25",
+   "title": "X-Factor (2005) #25",
+   "date": {
+    "cover": "2008-01",
+    "onsale": "2007-11-14",
+    "source": "Marvel Database, \"X-Factor Vol 3 25\" (rev 11337584, fetched 2026-12-16): cover January 2008; Marvel Database, \"X-Factor Vol 3 25\" (rev 11337584, fetched 2026-12-16): release date November 14, 2007; Grand Comics Database, \"X-Factor (2006 series) #25\" (https://www.comics.org/issue/386795/, fetched 2026-12-17): on sale 2007-11-14; on sale 2007-11-14: both sources agree"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
+   "issueId": "new-x-men-2004-44",
+   "series": "New X-Men",
+   "vol": "2004",
+   "num": "44",
+   "title": "New X-Men (2004) #44",
+   "date": {
+    "cover": "2008-01",
+    "onsale": "2007-11-21",
+    "source": "Marvel Database, \"New X-Men Vol 2 44\" (rev 11324368, fetched 2026-12-16): cover January 2008; Marvel Database, \"New X-Men Vol 2 44\" (rev 11324368, fetched 2026-12-16): release date November 21, 2007; Grand Comics Database, \"New X-Men (2004 series) #44\" (https://www.comics.org/issue/393053/, fetched 2026-12-16): on sale 2007-11-21; on sale 2007-11-21: both sources agree"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Craig Kyle",
+     "Chris Yost"
+    ],
+    "artists": [
+     "Humberto Ramos"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-205",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "205",
+   "title": "X-Men (2004) #205",
+   "date": {
+    "cover": "2008-01",
+    "onsale": "2007-11-29",
+    "source": "Marvel Database, \"X-Men Vol 2 205\" (rev 11338694, fetched 2026-12-16): cover January 2008; Marvel Database, \"X-Men Vol 2 205\" (rev 11338694, fetched 2026-12-16): release date November 29, 2007; on sale 2007-11-29: one source (Marvel Database)"
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Mike Carey"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-493",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "493",
+   "title": "Uncanny X-Men #493",
+   "date": {
+    "cover": "2008-02",
+    "onsale": "2007-12-05",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 493\" (rev 11334530, fetched 2026-12-16): cover February 2008; Marvel Database, \"Uncanny X-Men Vol 1 493\" (rev 11334530, fetched 2026-12-16): release date December 5, 2007; on sale 2007-12-05: one source (Marvel Database)"
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Ed Brubaker"
+    ],
+    "artists": [
+     "Billy Tan"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-2006-26",
+   "series": "X-Factor",
+   "vol": "2006",
+   "num": "26",
+   "title": "X-Factor (2005) #26",
+   "date": {
+    "cover": "2008-02",
+    "onsale": "2007-12-12",
+    "source": "Marvel Database, \"X-Factor Vol 3 26\" (rev 11337595, fetched 2026-12-16): cover February 2008; Marvel Database, \"X-Factor Vol 3 26\" (rev 11337595, fetched 2026-12-16): release date December 12, 2007; Grand Comics Database, \"X-Factor (2006 series) #26\" (https://www.comics.org/issue/386796/, fetched 2026-12-17): on sale 2007-12-12; on sale 2007-12-12: both sources agree"
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
+   "issueId": "new-x-men-2004-45",
+   "series": "New X-Men",
+   "vol": "2004",
+   "num": "45",
+   "title": "New X-Men (2004) #45",
+   "date": {
+    "cover": "2008-02",
+    "onsale": "2007-12-19",
+    "source": "Marvel Database, \"New X-Men Vol 2 45\" (rev 11324369, fetched 2026-12-16): cover February 2008; Marvel Database, \"New X-Men Vol 2 45\" (rev 11324369, fetched 2026-12-16): release date December 19, 2007; Grand Comics Database, \"New X-Men (2004 series) #45\" (https://www.comics.org/issue/393054/, fetched 2026-12-16): on sale 2007-12-19; on sale 2007-12-19: both sources agree"
+   },
+   "order": 8,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Yost",
+     "Craig Kyle"
+    ],
+    "artists": [
+     "Humberto Ramos"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-206",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "206",
+   "title": "X-Men (2004) #206",
+   "date": {
+    "cover": "2008-02",
+    "onsale": "2007-12-28",
+    "source": "Marvel Database, \"X-Men Vol 2 206\" (rev 11338695, fetched 2026-12-16): cover February 2008; Marvel Database, \"X-Men Vol 2 206\" (rev 11338695, fetched 2026-12-16): release date December 28, 2007; on sale 2007-12-28: one source (Marvel Database)"
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Mike Carey"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-494",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "494",
+   "title": "Uncanny X-Men #494",
+   "date": {
+    "cover": "2008-03",
+    "onsale": "2008-01-04",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 494\" (rev 11334531, fetched 2026-12-16): cover March 2008; Marvel Database, \"Uncanny X-Men Vol 1 494\" (rev 11334531, fetched 2026-12-16): release date January 4, 2008; on sale 2008-01-04: one source (Marvel Database)"
+   },
+   "order": 10,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Ed Brubaker"
+    ],
+    "artists": [
+     "Billy Tan"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-2006-27",
+   "series": "X-Factor",
+   "vol": "2006",
+   "num": "27",
+   "title": "X-Factor (2005) #27",
+   "date": {
+    "cover": "2008-03",
+    "onsale": "2008-01-09",
+    "source": "Marvel Database, \"X-Factor Vol 3 27\" (rev 11337599, fetched 2026-12-16): cover March 2008; Marvel Database, \"X-Factor Vol 3 27\" (rev 11337599, fetched 2026-12-16): release date January 9, 2008; Grand Comics Database, \"X-Factor (2006 series) #27\" (https://www.comics.org/issue/386797/, fetched 2026-12-17): on sale 2008-01-09; on sale 2008-01-09: both sources agree"
+   },
+   "order": 11,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
+   "issueId": "new-x-men-2004-46",
+   "series": "New X-Men",
+   "vol": "2004",
+   "num": "46",
+   "title": "New X-Men (2004) #46",
+   "date": {
+    "cover": "2008-03",
+    "onsale": "2008-01-16",
+    "source": "Marvel Database, \"New X-Men Vol 2 46\" (rev 11324370, fetched 2026-12-16): cover March 2008; Marvel Database, \"New X-Men Vol 2 46\" (rev 11324370, fetched 2026-12-16): release date January 16, 2008; Grand Comics Database, \"New X-Men (2004 series) #46\" (https://www.comics.org/issue/393055/, fetched 2026-12-16): on sale 2008-01-16; on sale 2008-01-16: both sources agree"
+   },
+   "order": 12,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Craig Kyle",
+     "Chris Yost"
+    ],
+    "artists": [
+     "Humberto Ramos"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-207",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "207",
+   "title": "X-Men (2004) #207",
+   "date": {
+    "cover": "2008-03",
+    "onsale": "2008-01-23",
+    "source": "Marvel Database, \"X-Men Vol 2 207\" (rev 11338696, fetched 2026-12-16): cover March 2008; Marvel Database, \"X-Men Vol 2 207\" (rev 11338696, fetched 2026-12-16): release date January 23, 2008; on sale 2008-01-23: one source (Marvel Database)"
+   },
+   "order": 13,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Mike Carey"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   }
+  }
+ ]
+}

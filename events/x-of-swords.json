@@ -1,0 +1,767 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "x-of-swords",
+ "name": "X of Swords",
+ "chapters": [
+  {
+   "issueId": "marauders-2019-11",
+   "series": "Marauders",
+   "vol": "2019",
+   "num": "11",
+   "title": "Marauders #11",
+   "date": {
+    "cover": "2020-10",
+    "onsale": "2020-08-12",
+    "source": "Marvel Database, \"Marauders Vol 1 11\" (rev 11320230, fetched 2026-12-16): cover October 2020; Marvel Database, \"Marauders Vol 1 11\" (rev 11320230, fetched 2026-12-16): release date August 12, 2020; Grand Comics Database, \"Marauders (2019 series) #11\" (https://www.comics.org/issue/2133730/, fetched 2026-12-16): on sale 2020-08-12; on sale 2020-08-12: both sources agree"
+   },
+   "order": 1,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Stefano Caselli"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2020-11",
+   "series": "X-Force",
+   "vol": "2020",
+   "num": "11",
+   "title": "X-Force (2019) #11",
+   "date": {
+    "cover": "2020-10",
+    "onsale": "2020-08-12",
+    "source": "Marvel Database, \"X-Force Vol 6 11\" (rev 11337857, fetched 2026-12-16): cover October 2020; Marvel Database, \"X-Force Vol 6 11\" (rev 11337857, fetched 2026-12-16): release date August 12, 2020; Grand Comics Database, \"X-Force (2020 series) #11\" (https://www.comics.org/issue/2133744/, fetched 2026-12-17): on sale 2020-08-12; on sale 2020-08-12: both sources agree"
+   },
+   "order": 2,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Oscar Bazaldua"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2019-11",
+   "series": "X-Men",
+   "vol": "2019",
+   "num": "11",
+   "title": "X-Men (2019) #11",
+   "date": {
+    "cover": "2020-10",
+    "onsale": "2020-08-26",
+    "source": "Marvel Database, \"X-Men Vol 5 11\" (rev 11338853, fetched 2026-12-16): cover October 2020; Marvel Database, \"X-Men Vol 5 11\" (rev 11338853, fetched 2026-12-16): release date August 26, 2020; Grand Comics Database, \"X-Men (2019 series) #11\" (https://www.comics.org/issue/2139865/, fetched 2026-12-17): on sale 2020-08-26; on sale 2020-08-26: both sources agree"
+   },
+   "order": 3,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Leinil Francis Yu"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-2020-4",
+   "series": "Cable",
+   "vol": "2020",
+   "num": "4",
+   "title": "Cable (2020) #4",
+   "date": {
+    "cover": "2020-11",
+    "onsale": "2020-09-02",
+    "source": "Marvel Database, \"Cable Vol 4 4\" (rev 11308185, fetched 2026-12-16): cover November 2020; Marvel Database, \"Cable Vol 4 4\" (rev 11308185, fetched 2026-12-16): release date September 2, 2020; Grand Comics Database, \"Cable (2020 series) #4\" (https://www.comics.org/issue/2145760/, fetched 2026-12-16): on sale 2020-09-02; on sale 2020-09-02: both sources agree"
+   },
+   "order": 4,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Phil Noto"
+    ]
+   }
+  },
+  {
+   "issueId": "marauders-2019-12",
+   "series": "Marauders",
+   "vol": "2019",
+   "num": "12",
+   "title": "Marauders #12",
+   "date": {
+    "cover": "2020-11",
+    "onsale": "2020-09-09",
+    "source": "Marvel Database, \"Marauders Vol 1 12\" (rev 11320231, fetched 2026-12-16): cover November 2020; Marvel Database, \"Marauders Vol 1 12\" (rev 11320231, fetched 2026-12-16): release date September 9, 2020; Grand Comics Database, \"Marauders (2019 series) #12\" (https://www.comics.org/issue/2146799/, fetched 2026-12-16): on sale 2020-09-09; on sale 2020-09-09: both sources agree"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Matteo Lolli"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2020-12",
+   "series": "X-Force",
+   "vol": "2020",
+   "num": "12",
+   "title": "X-Force (2019) #12",
+   "date": {
+    "cover": "2020-11",
+    "onsale": "2020-09-09",
+    "source": "Marvel Database, \"X-Force Vol 6 12\" (rev 11337858, fetched 2026-12-16): cover November 2020; Marvel Database, \"X-Force Vol 6 12\" (rev 11337858, fetched 2026-12-16): release date September 9, 2020; Grand Comics Database, \"X-Force (2020 series) #12\" (https://www.comics.org/issue/2146797/, fetched 2026-12-17): on sale 2020-09-09; on sale 2020-09-09: both sources agree"
+   },
+   "order": 6,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Oscar Bazaldua"
+    ]
+   }
+  },
+  {
+   "issueId": "excalibur-2019-12",
+   "series": "Excalibur",
+   "vol": "2019",
+   "num": "12",
+   "title": "Excalibur (2019) #12",
+   "date": {
+    "cover": "2020-11",
+    "onsale": "2020-09-16",
+    "source": "Marvel Database, \"Excalibur Vol 4 12\" (rev 11313499, fetched 2026-12-16): cover November 2020; Marvel Database, \"Excalibur Vol 4 12\" (rev 11313499, fetched 2026-12-16): release date September 16, 2020; Grand Comics Database, \"Excalibur (2019 series) #12\" (https://www.comics.org/issue/2147444/, fetched 2026-12-16): on sale 2020-09-16; on sale 2020-09-16: both sources agree"
+   },
+   "order": 7,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tini Howard"
+    ],
+    "artists": [
+     "Marcus To"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2019-12",
+   "series": "X-Men",
+   "vol": "2019",
+   "num": "12",
+   "title": "X-Men (2019) #12",
+   "date": {
+    "cover": "2020-11",
+    "onsale": "2020-09-16",
+    "source": "Marvel Database, \"X-Men Vol 5 12\" (rev 11338854, fetched 2026-12-16): cover November 2020; Marvel Database, \"X-Men Vol 5 12\" (rev 11338854, fetched 2026-12-16): release date September 16, 2020; Grand Comics Database, \"X-Men (2019 series) #12\" (https://www.comics.org/issue/2148226/, fetched 2026-12-17): on sale 2020-09-16; on sale 2020-09-16: both sources agree"
+   },
+   "order": 8,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Leinil Francis Yu"
+    ]
+   }
+  },
+  {
+   "issueId": "x-of-swords-creation-2020-1",
+   "series": "X of Swords: Creation",
+   "vol": "2020",
+   "num": "1",
+   "title": "X of Swords: Creation #1",
+   "date": {
+    "cover": "2020-11",
+    "onsale": "2020-09-23",
+    "source": "Marvel Database, \"X of Swords: Creation Vol 1 1\" (rev 11337282, fetched 2026-12-16): cover November 2020; Marvel Database, \"X of Swords: Creation Vol 1 1\" (rev 11337282, fetched 2026-12-16): release date September 23, 2020; Grand Comics Database, \"X of Swords: Creation (2020 series) #1\" (https://www.comics.org/issue/2149844/, fetched 2026-12-17): on sale 2020-09-23; on sale 2020-09-23: both sources agree"
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jonathan Hickman",
+     "Tini Howard"
+    ],
+    "artists": [
+     "Pepe Larraz"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-2020-4",
+   "series": "X-Factor",
+   "vol": "2020",
+   "num": "4",
+   "title": "X-Factor (2020) #4",
+   "date": {
+    "cover": "2020-11",
+    "onsale": "2020-09-30",
+    "source": "Marvel Database, \"X-Factor Vol 4 4\" (rev 11337635, fetched 2026-12-16): cover November 2020; Marvel Database, \"X-Factor Vol 4 4\" (rev 11337635, fetched 2026-12-16): release date September 30, 2020; Grand Comics Database, \"X-Factor (2020 series) #4\" (https://www.comics.org/issue/2151006/, fetched 2026-12-17): on sale 2020-09-30; on sale 2020-09-30: both sources agree"
+   },
+   "order": 10,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Leah Williams"
+    ],
+    "artists": [
+     "Carlos Gómez"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-6",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "6",
+   "title": "Wolverine (2020) #6",
+   "date": {
+    "cover": "2020-12",
+    "onsale": "2020-10-07",
+    "source": "Marvel Database, \"Wolverine Vol 7 6\" (rev 11336865, fetched 2026-12-16): cover December 2020; Marvel Database, \"Wolverine Vol 7 6\" (rev 11336865, fetched 2026-12-16): release date October 7, 2020; Grand Comics Database, \"Wolverine (2020 series) #6\" (https://www.comics.org/issue/2153086/, fetched 2026-12-17): on sale 2020-10-07; on sale 2020-10-07: both sources agree"
+   },
+   "order": 11,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Viktor Bogdanović"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2020-13",
+   "series": "X-Force",
+   "vol": "2020",
+   "num": "13",
+   "title": "X-Force (2019) #13",
+   "date": {
+    "cover": "2020-12",
+    "onsale": "2020-10-07",
+    "source": "Marvel Database, \"X-Force Vol 6 13\" (rev 11337859, fetched 2026-12-16): cover December 2020; Marvel Database, \"X-Force Vol 6 13\" (rev 11337859, fetched 2026-12-16): release date October 7, 2020; Grand Comics Database, \"X-Force (2020 series) #13\" (https://www.comics.org/issue/2153087/, fetched 2026-12-17): on sale 2020-10-07; on sale 2020-10-07: both sources agree"
+   },
+   "order": 12,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Viktor Bogdanović"
+    ]
+   }
+  },
+  {
+   "issueId": "marauders-2019-13",
+   "series": "Marauders",
+   "vol": "2019",
+   "num": "13",
+   "title": "Marauders #13",
+   "date": {
+    "cover": "2020-12",
+    "onsale": "2020-10-07",
+    "source": "Marvel Database, \"Marauders Vol 1 13\" (rev 11320232, fetched 2026-12-16): cover December 2020; Marvel Database, \"Marauders Vol 1 13\" (rev 11320232, fetched 2026-12-16): release date October 7, 2020; Grand Comics Database, \"Marauders (2019 series) #13\" (https://www.comics.org/issue/2152753/, fetched 2026-12-16): on sale 2020-10-07; on sale 2020-10-07: both sources agree"
+   },
+   "order": 13,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Vita Ayala"
+    ],
+    "artists": [
+     "Matteo Lolli"
+    ]
+   }
+  },
+  {
+   "issueId": "hellions-2020-5",
+   "series": "Hellions",
+   "vol": "2020",
+   "num": "5",
+   "title": "Hellions #5",
+   "date": {
+    "cover": "2020-12",
+    "onsale": "2020-10-14",
+    "source": "Marvel Database, \"Hellions Vol 1 5\" (rev 11316320, fetched 2026-12-16): cover December 2020; Marvel Database, \"Hellions Vol 1 5\" (rev 11316320, fetched 2026-12-16): release date October 14, 2020; Grand Comics Database, \"Hellions (2020 series) #5\" (https://www.comics.org/issue/2156295/, fetched 2026-12-16): on sale 2020-10-14; on sale 2020-10-14: both sources agree"
+   },
+   "order": 14,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Zeb Wells"
+    ],
+    "artists": [
+     "Carmen Carnero"
+    ]
+   }
+  },
+  {
+   "issueId": "new-mutants-2020-13",
+   "series": "New Mutants",
+   "vol": "2020",
+   "num": "13",
+   "title": "New Mutants (2019) #13",
+   "date": {
+    "cover": "2020-12",
+    "onsale": "2020-10-14",
+    "source": "Marvel Database, \"New Mutants Vol 4 13\" (rev 11324125, fetched 2026-12-16): cover December 2020; Marvel Database, \"New Mutants Vol 4 13\" (rev 11324125, fetched 2026-12-16): release date October 14, 2020; Grand Comics Database, \"New Mutants (2020 series) #13\" (https://www.comics.org/issue/2156435/, fetched 2026-12-16): on sale 2020-10-14; on sale 2020-10-14: both sources agree"
+   },
+   "order": 15,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Ed Brisson"
+    ],
+    "artists": [
+     "Rod Reis"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-2020-5",
+   "series": "Cable",
+   "vol": "2020",
+   "num": "5",
+   "title": "Cable (2020) #5",
+   "date": {
+    "cover": "2020-12",
+    "onsale": "2020-10-14",
+    "source": "Marvel Database, \"Cable Vol 4 5\" (rev 11308186, fetched 2026-12-16): cover December 2020; Marvel Database, \"Cable Vol 4 5\" (rev 11308186, fetched 2026-12-16): release date October 14, 2020; Grand Comics Database, \"Cable (2020 series) #5\" (https://www.comics.org/issue/2156290/, fetched 2026-12-16): on sale 2020-10-14; on sale 2020-10-14: both sources agree"
+   },
+   "order": 16,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Phil Noto"
+    ]
+   }
+  },
+  {
+   "issueId": "excalibur-2019-13",
+   "series": "Excalibur",
+   "vol": "2019",
+   "num": "13",
+   "title": "Excalibur (2019) #13",
+   "date": {
+    "cover": "2020-12",
+    "onsale": "2020-10-21",
+    "source": "Marvel Database, \"Excalibur Vol 4 13\" (rev 11313500, fetched 2026-12-16): cover December 2020; Marvel Database, \"Excalibur Vol 4 13\" (rev 11313500, fetched 2026-12-16): release date October 21, 2020; Grand Comics Database, \"Excalibur (2019 series) #13\" (https://www.comics.org/issue/2157736/, fetched 2026-12-16): on sale 2020-10-21; on sale 2020-10-21: both sources agree"
+   },
+   "order": 17,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tini Howard"
+    ],
+    "artists": [
+     "R.B. Silva"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2019-13",
+   "series": "X-Men",
+   "vol": "2019",
+   "num": "13",
+   "title": "X-Men (2019) #13",
+   "date": {
+    "cover": "2020-12",
+    "onsale": "2020-10-21",
+    "source": "Marvel Database, \"X-Men Vol 5 13\" (rev 11338855, fetched 2026-12-16): cover December 2020; Marvel Database, \"X-Men Vol 5 13\" (rev 11338855, fetched 2026-12-16): release date October 21, 2020; Grand Comics Database, \"X-Men (2019 series) #13\" (https://www.comics.org/issue/2158727/, fetched 2026-12-17): on sale 2020-10-21; on sale 2020-10-21: both sources agree"
+   },
+   "order": 18,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Mahmud Asrar"
+    ]
+   }
+  },
+  {
+   "issueId": "x-of-swords-stasis-2020-1",
+   "series": "X of Swords: Stasis",
+   "vol": "2020",
+   "num": "1",
+   "title": "X of Swords: Stasis #1",
+   "date": {
+    "cover": "2020-12",
+    "onsale": "2020-10-28",
+    "source": "Marvel Database, \"X of Swords: Stasis Vol 1 1\" (rev 11337284, fetched 2026-12-16): cover December 2020; Marvel Database, \"X of Swords: Stasis Vol 1 1\" (rev 11337284, fetched 2026-12-16): release date October 28, 2020; Grand Comics Database, \"X of Swords: Stasis (2020 series) #1\" (https://www.comics.org/issue/2158995/, fetched 2026-12-17): on sale 2020-10-28; on sale 2020-10-28: both sources agree"
+   },
+   "order": 19,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jonathan Hickman",
+     "Tini Howard"
+    ],
+    "artists": [
+     "Pepe Larraz",
+     "Mahmud Asrar"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2019-14",
+   "series": "X-Men",
+   "vol": "2019",
+   "num": "14",
+   "title": "X-Men (2019) #14",
+   "date": {
+    "cover": "2021-01",
+    "onsale": "2020-11-04",
+    "source": "Marvel Database, \"X-Men Vol 5 14\" (rev 11338856, fetched 2026-12-16): cover January 2021; Marvel Database, \"X-Men Vol 5 14\" (rev 11338856, fetched 2026-12-16): release date November 4, 2020; Grand Comics Database, \"X-Men (2019 series) #14\" (https://www.comics.org/issue/2161335/, fetched 2026-12-17): on sale 2020-11-04; on sale 2020-11-04: both sources agree"
+   },
+   "order": 20,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Mahmud Asrar",
+     "Leinil Francis Yu"
+    ]
+   }
+  },
+  {
+   "issueId": "marauders-2019-14",
+   "series": "Marauders",
+   "vol": "2019",
+   "num": "14",
+   "title": "Marauders #14",
+   "date": {
+    "cover": "2021-01",
+    "onsale": "2020-11-04",
+    "source": "Marvel Database, \"Marauders Vol 1 14\" (rev 11320233, fetched 2026-12-16): cover January 2021; Marvel Database, \"Marauders Vol 1 14\" (rev 11320233, fetched 2026-12-16): release date November 4, 2020; Grand Comics Database, \"Marauders (2019 series) #14\" (https://www.comics.org/issue/2161280/, fetched 2026-12-16): on sale 2020-11-04; on sale 2020-11-04: both sources agree"
+   },
+   "order": 21,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan",
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Stefano Caselli"
+    ]
+   }
+  },
+  {
+   "issueId": "marauders-2019-15",
+   "series": "Marauders",
+   "vol": "2019",
+   "num": "15",
+   "title": "Marauders #15",
+   "date": {
+    "cover": "2021-01",
+    "onsale": "2020-11-11",
+    "source": "Marvel Database, \"Marauders Vol 1 15\" (rev 11320234, fetched 2026-12-16): cover January 2021; Marvel Database, \"Marauders Vol 1 15\" (rev 11320234, fetched 2026-12-16): release date November 11, 2020; Grand Comics Database, \"Marauders (2019 series) #15\" (https://www.comics.org/issue/2162892/, fetched 2026-12-16): on sale 2020-11-11; on sale 2020-11-11: both sources agree"
+   },
+   "order": 22,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan",
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Stefano Caselli"
+    ]
+   }
+  },
+  {
+   "issueId": "excalibur-2019-14",
+   "series": "Excalibur",
+   "vol": "2019",
+   "num": "14",
+   "title": "Excalibur (2019) #14",
+   "date": {
+    "cover": "2021-01",
+    "onsale": "2020-11-11",
+    "source": "Marvel Database, \"Excalibur Vol 4 14\" (rev 11313501, fetched 2026-12-16): cover January 2021; Marvel Database, \"Excalibur Vol 4 14\" (rev 11313501, fetched 2026-12-16): release date November 11, 2020; Grand Comics Database, \"Excalibur (2019 series) #14\" (https://www.comics.org/issue/2162885/, fetched 2026-12-16): on sale 2020-11-11; on sale 2020-11-11: both sources agree"
+   },
+   "order": 23,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tini Howard"
+    ],
+    "artists": [
+     "Phil Noto"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-7",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "7",
+   "title": "Wolverine (2020) #7",
+   "date": {
+    "cover": "2021-01",
+    "onsale": "2020-11-11",
+    "source": "Marvel Database, \"Wolverine Vol 7 7\" (rev 11336866, fetched 2026-12-16): cover January 2021; Marvel Database, \"Wolverine Vol 7 7\" (rev 11336866, fetched 2026-12-16): release date November 11, 2020; Grand Comics Database, \"Wolverine (2020 series) #7\" (https://www.comics.org/issue/2163227/, fetched 2026-12-17): on sale 2020-11-11; on sale 2020-11-11: both sources agree"
+   },
+   "order": 24,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy",
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Joshua Cassara"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2020-14",
+   "series": "X-Force",
+   "vol": "2020",
+   "num": "14",
+   "title": "X-Force (2019) #14",
+   "date": {
+    "cover": "2021-01",
+    "onsale": "2020-11-18",
+    "source": "Marvel Database, \"X-Force Vol 6 14\" (rev 11337860, fetched 2026-12-16): cover January 2021; Marvel Database, \"X-Force Vol 6 14\" (rev 11337860, fetched 2026-12-16): release date November 18, 2020; Grand Comics Database, \"X-Force (2020 series) #14\" (https://www.comics.org/issue/2164543/, fetched 2026-12-17): on sale 2020-11-18; on sale 2020-11-18: both sources agree"
+   },
+   "order": 25,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy",
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Joshua Cassara"
+    ]
+   }
+  },
+  {
+   "issueId": "hellions-2020-6",
+   "series": "Hellions",
+   "vol": "2020",
+   "num": "6",
+   "title": "Hellions #6",
+   "date": {
+    "cover": "2021-01",
+    "onsale": "2020-11-18",
+    "source": "Marvel Database, \"Hellions Vol 1 6\" (rev 11316321, fetched 2026-12-16): cover January 2021; Marvel Database, \"Hellions Vol 1 6\" (rev 11316321, fetched 2026-12-16): release date November 18, 2020; Grand Comics Database, \"Hellions (2020 series) #6\" (https://www.comics.org/issue/2164540/, fetched 2026-12-16): on sale 2020-11-18; on sale 2020-11-18: both sources agree"
+   },
+   "order": 26,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Zeb Wells"
+    ],
+    "artists": [
+     "Carmen Carnero"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-2020-6",
+   "series": "Cable",
+   "vol": "2020",
+   "num": "6",
+   "title": "Cable (2020) #6",
+   "date": {
+    "cover": "2021-01",
+    "onsale": "2020-11-18",
+    "source": "Marvel Database, \"Cable Vol 4 6\" (rev 11308187, fetched 2026-12-16): cover January 2021; Marvel Database, \"Cable Vol 4 6\" (rev 11308187, fetched 2026-12-16): release date November 18, 2020; Grand Comics Database, \"Cable (2020 series) #6\" (https://www.comics.org/issue/2164528/, fetched 2026-12-16): on sale 2020-11-18; on sale 2020-11-18: both sources agree"
+   },
+   "order": 27,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Phil Noto"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2019-15",
+   "series": "X-Men",
+   "vol": "2019",
+   "num": "15",
+   "title": "X-Men (2019) #15",
+   "date": {
+    "cover": "2021-01",
+    "onsale": "2020-11-25",
+    "source": "Marvel Database, \"X-Men Vol 5 15\" (rev 11338857, fetched 2026-12-16): cover January 2021; Marvel Database, \"X-Men Vol 5 15\" (rev 11338857, fetched 2026-12-16): release date November 25, 2020; Grand Comics Database, \"X-Men (2019 series) #15\" (https://www.comics.org/issue/2169200/, fetched 2026-12-17): on sale 2020-11-25; on sale 2020-11-25: both sources agree"
+   },
+   "order": 28,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Mahmud Asrar"
+    ]
+   }
+  },
+  {
+   "issueId": "excalibur-2019-15",
+   "series": "Excalibur",
+   "vol": "2019",
+   "num": "15",
+   "title": "Excalibur (2019) #15",
+   "date": {
+    "cover": "2021-01",
+    "onsale": "2020-11-25",
+    "source": "Marvel Database, \"Excalibur Vol 4 15\" (rev 11313502, fetched 2026-12-16): cover January 2021; Marvel Database, \"Excalibur Vol 4 15\" (rev 11313502, fetched 2026-12-16): release date November 25, 2020; Grand Comics Database, \"Excalibur (2019 series) #15\" (https://www.comics.org/issue/2168985/, fetched 2026-12-16): on sale 2020-11-25; on sale 2020-11-25: both sources agree"
+   },
+   "order": 29,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tini Howard"
+    ],
+    "artists": [
+     "Mahmud Asrar",
+     "Stefano Caselli"
+    ]
+   }
+  },
+  {
+   "issueId": "x-of-swords-destruction-2021-1",
+   "series": "X of Swords: Destruction",
+   "vol": "2021",
+   "num": "1",
+   "title": "X of Swords: Destruction #1",
+   "date": {
+    "cover": "2021-01",
+    "onsale": "2020-11-25",
+    "source": "Marvel Database, \"X of Swords: Destruction Vol 1 1\" (rev 11337283, fetched 2026-12-16): cover January 2021; Marvel Database, \"X of Swords: Destruction Vol 1 1\" (rev 11337283, fetched 2026-12-16): release date November 25, 2020; Grand Comics Database, \"X of Swords: Destruction (2021 series) #1\" (https://www.comics.org/issue/2169019/, fetched 2026-12-17): on sale 2020-11-25; on sale 2020-11-25: both sources agree"
+   },
+   "order": 30,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jonathan Hickman",
+     "Tini Howard"
+    ],
+    "artists": [
+     "Pepe Larraz"
+    ]
+   }
+  }
+ ]
+}

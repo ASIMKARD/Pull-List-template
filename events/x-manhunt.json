@@ -1,0 +1,211 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "x-manhunt",
+ "name": "X-Manhunt",
+ "chapters": [
+  {
+   "issueId": "uncanny-x-men-2024-11",
+   "series": "Uncanny X-Men",
+   "vol": "2024",
+   "num": "11",
+   "title": "Uncanny X-Men (2024) #11",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-05",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 6 11\" (rev 11363451, fetched 2026-12-16): cover May 2025; Marvel Database, \"Uncanny X-Men Vol 6 11\" (rev 11363451, fetched 2026-12-16): release date March 5, 2025; Grand Comics Database, \"Uncanny X-Men (2024 series) #11 (711)\" (https://www.comics.org/issue/2716445/, fetched 2026-12-17): on sale 2025-03-05; on sale 2025-03-05: both sources agree"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Javier Garrón"
+    ]
+   }
+  },
+  {
+   "issueId": "nyx-2024-9",
+   "series": "NYX",
+   "vol": "2024",
+   "num": "9",
+   "title": "NYX #9",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-05",
+    "source": "Marvel Database, \"NYX Vol 2 9\" (rev 11363431, fetched 2026-12-16): cover May 2025; Marvel Database, \"NYX Vol 2 9\" (rev 11363431, fetched 2026-12-16): release date March 5, 2025; Grand Comics Database, \"NYX (2024 series) #9\" (https://www.comics.org/issue/2716224/, fetched 2026-12-16): on sale 2025-03-05; on sale 2025-03-05: both sources agree"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Collin Kelly",
+     "Jackson Lanzing"
+    ],
+    "artists": [
+     "Francesco Mortarino"
+    ]
+   }
+  },
+  {
+   "issueId": "storm-2024-6",
+   "series": "Storm",
+   "vol": "2024",
+   "num": "6",
+   "title": "Storm (2024) #6",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-05",
+    "source": "Marvel Database, \"Storm Vol 5 6\" (rev 11363443, fetched 2026-12-16): cover May 2025; Marvel Database, \"Storm Vol 5 6\" (rev 11363443, fetched 2026-12-16): release date March 5, 2025; Grand Comics Database, \"Storm (2024 series) #6 (17)\" (https://www.comics.org/issue/2716706/, fetched 2026-12-17): on sale 2025-03-05; on sale 2025-03-05: both sources agree"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Murewa Ayodele"
+    ],
+    "artists": [
+     "Luciano Vecchio"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2024-13",
+   "series": "X-Men",
+   "vol": "2024",
+   "num": "13",
+   "title": "X-Men (2024) #13",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-12",
+    "source": "Marvel Database, \"X-Men Vol 7 13\" (rev 11363475, fetched 2026-12-16): cover May 2025; Marvel Database, \"X-Men Vol 7 13\" (rev 11363475, fetched 2026-12-16): release date March 12, 2025; Grand Comics Database, \"X-Men (2024 series) #13 (313)\" (https://www.comics.org/issue/2717329/, fetched 2026-12-17): on sale 2025-03-12; on sale 2025-03-12: both sources agree"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Netho Diaz"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-2024-8",
+   "series": "X-Factor",
+   "vol": "2024",
+   "num": "8",
+   "title": "X-Factor (2024) #8",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-12",
+    "source": "Marvel Database, \"X-Factor Vol 5 8\" (rev 11363468, fetched 2026-12-16): cover May 2025; Marvel Database, \"X-Factor Vol 5 8\" (rev 11363468, fetched 2026-12-16): release date March 12, 2025; Grand Comics Database, \"X-Factor (2024 series) #8 (300)\" (https://www.comics.org/issue/2717308/, fetched 2026-12-17): on sale 2025-03-12; on sale 2025-03-12: both sources agree"
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Mark Russell"
+    ],
+    "artists": [
+     "Bob Quinn"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2024-9",
+   "series": "X-Force",
+   "vol": "2024",
+   "num": "9",
+   "title": "X-Force (2024) #9",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-19",
+    "source": "Marvel Database, \"X-Force Vol 7 9\" (rev 11363471, fetched 2026-12-16): cover May 2025; Marvel Database, \"X-Force Vol 7 9\" (rev 11363471, fetched 2026-12-16): release date March 19, 2025; Grand Comics Database, \"X-Force (2024 series) #9 (299)\" (https://www.comics.org/issue/2717799/, fetched 2026-12-17): on sale 2025-03-19; on sale 2025-03-19: both sources agree"
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Geoffrey Thorne"
+    ],
+    "artists": [
+     "Marcus To"
+    ]
+   }
+  },
+  {
+   "issueId": "exceptional-x-men-2024-7",
+   "series": "Exceptional X-Men",
+   "vol": "2024",
+   "num": "7",
+   "title": "Exceptional X-Men #7",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-19",
+    "source": "Marvel Database, \"Exceptional X-Men Vol 1 7\" (rev 11313535, fetched 2026-12-16): cover May 2025; Marvel Database, \"Exceptional X-Men Vol 1 7\" (rev 11313535, fetched 2026-12-16): release date March 19, 2025; Grand Comics Database, \"Exceptional X-Men (2024 series) #7\" (https://www.comics.org/issue/2718414/, fetched 2026-12-16): on sale 2025-03-19; on sale 2025-03-19: both sources agree"
+   },
+   "order": 7,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Eve Ewing"
+    ],
+    "artists": [
+     "Carmen Carnero"
+    ]
+   }
+  },
+  {
+   "issueId": "x-manhunt-omega-2025-1",
+   "series": "X-Manhunt Omega",
+   "vol": "2025",
+   "num": "1",
+   "title": "X-Manhunt Omega #1",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-26",
+    "source": "Marvel Database, \"X-Manhunt Omega Vol 1 1\" (rev 11363472, fetched 2026-12-16): cover May 2025; Marvel Database, \"X-Manhunt Omega Vol 1 1\" (rev 11363472, fetched 2026-12-16): release date March 26, 2025; Grand Comics Database, \"X-Manhunt Omega (2025 series) #1\" (https://www.comics.org/issue/2719417/, fetched 2026-12-17): on sale 2025-03-26; on sale 2025-03-26: both sources agree"
+   },
+   "order": 8,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gail Simone",
+     "Murewa Ayodele"
+    ],
+    "artists": [
+     "Gleb Melnikov",
+     "Federica Mancin",
+     "Enid Balam"
+    ]
+   }
+  }
+ ]
+}

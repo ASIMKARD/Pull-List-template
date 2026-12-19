@@ -1,0 +1,328 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "utopia",
+ "name": "Utopia",
+ "chapters": [
+  {
+   "issueId": "dark-avengers-uncanny-x-men-utopia-2009-1",
+   "series": "Dark Avengers / Uncanny X-Men: Utopia",
+   "vol": "2009",
+   "num": "1",
+   "title": "Dark Avengers/Uncanny X-Men: Utopia #1",
+   "date": {
+    "cover": "2009-08",
+    "onsale": "2009-06-24",
+    "source": "Marvel Database, \"Dark Avengers/Uncanny X-Men: Utopia Vol 1 1\" (rev 11311125, fetched 2026-12-16): cover August 2009; Marvel Database, \"Dark Avengers/Uncanny X-Men: Utopia Vol 1 1\" (rev 11311125, fetched 2026-12-16): release date June 24, 2009; Grand Comics Database, \"Dark Avengers / Uncanny X-Men: Utopia (2009 series) #1\" (https://www.comics.org/issue/647254/, fetched 2026-12-16): on sale 2009-06-24; on sale 2009-06-24: both sources agree"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Matt Fraction"
+    ],
+    "artists": [
+     "Marc Silvestri",
+     "Michael Broussard",
+     "Eric Basaldua",
+     "Tyler Kirkham",
+     "Sheldon Mitchell"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-513",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "513",
+   "title": "Uncanny X-Men #513",
+   "date": {
+    "cover": "2009-09",
+    "onsale": "2009-07-01",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 513\" (rev 11343552, fetched 2026-12-16): cover September 2009; Marvel Database, \"Uncanny X-Men Vol 1 513\" (rev 11343552, fetched 2026-12-16): release date July 1, 2009; Grand Comics Database, \"The Uncanny X-Men (1981 series) #513\" (https://www.comics.org/issue/647478/, fetched 2026-12-17): on sale 2009-07-01; on sale 2009-07-01: both sources agree"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Matt Fraction"
+    ],
+    "artists": [
+     "Terry Dodson"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-legacy-2008-226",
+   "series": "X-Men: Legacy",
+   "vol": "2008",
+   "num": "226",
+   "title": "X-Men Legacy #226",
+   "date": {
+    "cover": "2009-09",
+    "onsale": "2009-07-08",
+    "source": "Marvel Database, \"X-Men: Legacy Vol 1 226\" (rev 11339267, fetched 2026-12-16): cover September 2009; Marvel Database, \"X-Men: Legacy Vol 1 226\" (rev 11339267, fetched 2026-12-16): release date July 8, 2009; Grand Comics Database, \"X-Men: Legacy (2008 series) #226\" (https://www.comics.org/issue/666113/, fetched 2026-12-17): on sale 2009-07-08; on sale 2009-07-08: both sources agree"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Mike Carey"
+    ],
+    "artists": [
+     "Dustin Weaver"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-x-men-the-beginning-2009-1",
+   "series": "Dark X-Men: The Beginning",
+   "vol": "2009",
+   "num": "1",
+   "title": "Dark X-Men: The Beginning #1",
+   "date": {
+    "cover": "2009-09",
+    "onsale": "2009-07-08",
+    "source": "Marvel Database, \"Dark X-Men: The Beginning Vol 1 1\" (rev 11311222, fetched 2026-12-18): cover September 2009; Marvel Database, \"Dark X-Men: The Beginning Vol 1 1\" (rev 11311222, fetched 2026-12-18): release date July 8, 2009; on sale 2009-07-08: one source (Marvel Database)"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 301,
+   "credits": {
+    "writers": [
+     "Paul Cornell",
+     "James Asmus",
+     "Shane McCarthy"
+    ],
+    "artists": [
+     "Leonard Kirk",
+     "Jesse Delperdang",
+     "Ibraim Roberson"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-avengers-2009-7",
+   "series": "Dark Avengers",
+   "vol": "2009",
+   "num": "7",
+   "title": "Dark Avengers #7",
+   "date": {
+    "cover": "2009-09",
+    "onsale": "2009-07-15",
+    "source": "Marvel Database, \"Dark Avengers Vol 1 7\" (rev 11311121, fetched 2026-12-18): cover September 2009; Marvel Database, \"Dark Avengers Vol 1 7\" (rev 11311121, fetched 2026-12-18): release date July 15, 2009; Grand Comics Database, \"Dark Avengers (2009 series) #7\" (https://www.comics.org/issue/665959/, fetched 2026-12-17): on sale 2009-07-15; on sale 2009-07-15: both sources agree"
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [],
+   "seq": 302,
+   "credits": {
+    "writers": [
+     "Matt Fraction"
+    ],
+    "artists": [
+     "Luke Ross"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-x-men-the-beginning-2009-2",
+   "series": "Dark X-Men: The Beginning",
+   "vol": "2009",
+   "num": "2",
+   "title": "Dark X-Men: The Beginning #2",
+   "date": {
+    "cover": "2009-09",
+    "onsale": "2009-07-29",
+    "source": "Marvel Database, \"Dark X-Men: The Beginning Vol 1 2\" (rev 11311223, fetched 2026-12-18): cover September 2009; Marvel Database, \"Dark X-Men: The Beginning Vol 1 2\" (rev 11311223, fetched 2026-12-18): release date July 29, 2009; Grand Comics Database, \"Dark X-Men: The Beginning (2009 series) #2\" (https://www.comics.org/issue/666119/, fetched 2026-12-17): on sale 2009-07-29; on sale 2009-07-29: both sources agree"
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 303,
+   "credits": {
+    "writers": [
+     "Paul Cornell",
+     "Marc Bernardin",
+     "Adam Freeman",
+     "Rob Williams"
+    ],
+    "artists": [
+     "Leonard Kirk",
+     "Michael LaCombe",
+     "Paco Diaz"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-514",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "514",
+   "title": "Uncanny X-Men #514",
+   "date": {
+    "cover": "2009-10",
+    "onsale": "2009-08-12",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 514\" (rev 11334553, fetched 2026-12-16): cover October 2009; Marvel Database, \"Uncanny X-Men Vol 1 514\" (rev 11334553, fetched 2026-12-16): release date August 12, 2009; Grand Comics Database, \"The Uncanny X-Men (1981 series) #514\" (https://www.comics.org/issue/647479/, fetched 2026-12-17): on sale 2009-08-12; on sale 2009-08-12: both sources agree"
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Matt Fraction"
+    ],
+    "artists": [
+     "Terry Dodson"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-legacy-2008-227",
+   "series": "X-Men: Legacy",
+   "vol": "2008",
+   "num": "227",
+   "title": "X-Men Legacy #227",
+   "date": {
+    "cover": "2009-10",
+    "onsale": "2009-08-19",
+    "source": "Marvel Database, \"X-Men: Legacy Vol 1 227\" (rev 11339268, fetched 2026-12-16): cover October 2009; Marvel Database, \"X-Men: Legacy Vol 1 227\" (rev 11339268, fetched 2026-12-16): release date August 19, 2009; Grand Comics Database, \"X-Men: Legacy (2008 series) #227\" (https://www.comics.org/issue/675105/, fetched 2026-12-17): on sale 2009-08-19; on sale 2009-08-19: both sources agree"
+   },
+   "order": 8,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Mike Carey"
+    ],
+    "artists": [
+     "Dustin Weaver"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-avengers-2009-8",
+   "series": "Dark Avengers",
+   "vol": "2009",
+   "num": "8",
+   "title": "Dark Avengers #8",
+   "date": {
+    "cover": "2009-10",
+    "onsale": "2009-08-26",
+    "source": "Marvel Database, \"Dark Avengers Vol 1 8\" (rev 11311122, fetched 2026-12-18): cover October 2009; Marvel Database, \"Dark Avengers Vol 1 8\" (rev 11311122, fetched 2026-12-18): release date August 26, 2009; Grand Comics Database, \"Dark Avengers (2009 series) #8\" (https://www.comics.org/issue/675106/, fetched 2026-12-17): on sale 2009-08-26; on sale 2009-08-26: both sources agree"
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [],
+   "seq": 401,
+   "credits": {
+    "writers": [
+     "Matt Fraction"
+    ],
+    "artists": [
+     "Luke Ross"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-x-men-the-beginning-2009-3",
+   "series": "Dark X-Men: The Beginning",
+   "vol": "2009",
+   "num": "3",
+   "title": "Dark X-Men: The Beginning #3",
+   "date": {
+    "cover": "2009-10",
+    "onsale": "2009-08-26",
+    "source": "Marvel Database, \"Dark X-Men: The Beginning Vol 1 3\" (rev 11311225, fetched 2026-12-18): cover October 2009; Marvel Database, \"Dark X-Men: The Beginning Vol 1 3\" (rev 11311225, fetched 2026-12-18): release date August 26, 2009; Grand Comics Database, \"Dark X-Men: The Beginning (2009 series) #3\" (https://www.comics.org/issue/666120/, fetched 2026-12-17): on sale 2009-08-26; on sale 2009-08-26: both sources agree"
+   },
+   "order": 10,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 402,
+   "credits": {
+    "writers": [
+     "Paul Cornell",
+     "Jason Aaron",
+     "Simon Spurrier"
+    ],
+    "artists": [
+     "Leonard Kirk",
+     "Jock",
+     "Paul Davidson"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-avengers-uncanny-x-men-exodus-2009-1",
+   "series": "Dark Avengers / Uncanny X-Men: Exodus",
+   "vol": "2009",
+   "num": "1",
+   "title": "Dark Avengers/Uncanny X-Men: Exodus #1",
+   "date": {
+    "cover": "2009-11",
+    "onsale": "2009-09-09",
+    "source": "Marvel Database, \"Dark Avengers/Uncanny X-Men: Exodus Vol 1 1\" (rev 11311124, fetched 2026-12-16): cover November 2009; Marvel Database, \"Dark Avengers/Uncanny X-Men: Exodus Vol 1 1\" (rev 11311124, fetched 2026-12-16): release date September 10, 2009; Grand Comics Database, \"Dark Avengers / Uncanny X-Men: Exodus (2009 series) #1\" (https://www.comics.org/issue/676543/, fetched 2026-12-16): on sale 2009-09-09; on sale 2009-09-09: the sources disagree; a tie goes to GCD"
+   },
+   "order": 11,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Matt Fraction"
+    ],
+    "artists": [
+     "Mike Deodato Jr.",
+     "Terry Dodson"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-x-men-the-confession-2009-1",
+   "series": "Dark X-Men: The Confession",
+   "vol": "2009",
+   "num": "1",
+   "title": "Dark X-Men: The Confession #1",
+   "date": {
+    "cover": "2009-11",
+    "onsale": "2009-09-23",
+    "source": "Marvel Database, \"Dark X-Men: The Confession Vol 1 1\" (rev 11311226, fetched 2026-12-18): cover November 2009; Marvel Database, \"Dark X-Men: The Confession Vol 1 1\" (rev 11311226, fetched 2026-12-18): release date September 23, 2009; Grand Comics Database, \"Dark X-Men: The Confession (2009 series) #1\" (https://www.comics.org/issue/681072/, fetched 2026-12-17): on sale 2009-09-23; on sale 2009-09-23: both sources agree"
+   },
+   "order": 12,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 301,
+   "credits": {
+    "writers": [
+     "Craig Kyle",
+     "Chris Yost"
+    ],
+    "artists": [
+     "Bing Cansino"
+    ]
+   }
+  }
+ ]
+}

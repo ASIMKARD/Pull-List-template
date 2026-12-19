@@ -1,0 +1,302 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "mutant-massacre",
+ "name": "Mutant Massacre",
+ "chapters": [
+  {
+   "issueId": "uncanny-x-men-1981-210",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "210",
+   "title": "Uncanny X-Men #210",
+   "date": {
+    "cover": "1986-10",
+    "onsale": "1986-06-17",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 210\" (rev 11334231, fetched 2026-12-16): cover October 1986; Marvel Database, \"Uncanny X-Men Vol 1 210\" (rev 11334231, fetched 2026-12-16): release date July 8, 1986; Grand Comics Database, \"The Uncanny X-Men (1981 series) #210\" (https://www.comics.org/issue/41957/, fetched 2026-12-17): on sale 1986-06-17; on sale 1986-06-17: the sources disagree; a tie goes to GCD"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "John Romita Jr."
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-9",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "9",
+   "title": "X-Factor #9",
+   "date": {
+    "cover": "1986-10",
+    "onsale": "1986-07-15",
+    "source": "Marvel Database, \"X-Factor Vol 1 9\" (rev 11337501, fetched 2026-12-16): cover October 1986; Marvel Database, \"X-Factor Vol 1 9\" (rev 11337501, fetched 2026-12-16): release date July 15, 1986; Grand Comics Database, \"X-Factor (1986 series) #9\" (https://www.comics.org/issue/41960/, fetched 2026-12-17): on sale 1986-07-15; on sale 1986-07-15: both sources agree"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Terry Shoemaker"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-211",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "211",
+   "title": "Uncanny X-Men #211",
+   "date": {
+    "cover": "1986-11",
+    "onsale": "1986-07-15",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 211\" (rev 11334233, fetched 2026-12-16): cover November 1986; Marvel Database, \"Uncanny X-Men Vol 1 211\" (rev 11334233, fetched 2026-12-16): release date August 5, 1986; Grand Comics Database, \"The Uncanny X-Men (1981 series) #211\" (https://www.comics.org/issue/42076/, fetched 2026-12-17): on sale 1986-07-15; on sale 1986-07-15: the sources disagree; a tie goes to GCD"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "John Romita Jr.",
+     "Bret Blevins"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-10",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "10",
+   "title": "X-Factor #10",
+   "date": {
+    "cover": "1986-11",
+    "onsale": "1986-08-12",
+    "source": "Marvel Database, \"X-Factor Vol 1 10\" (rev 11337391, fetched 2026-12-16): cover November 1986; Marvel Database, \"X-Factor Vol 1 10\" (rev 11337391, fetched 2026-12-16): release date August 12, 1986; Grand Comics Database, \"X-Factor (1986 series) #10\" (https://www.comics.org/issue/42079/, fetched 2026-12-17): on sale 1986-08-12; on sale 1986-08-12: both sources agree"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Walter Simonson"
+    ]
+   }
+  },
+  {
+   "issueId": "thor-1966-373",
+   "series": "Thor",
+   "vol": "1966",
+   "num": "373",
+   "title": "Thor #373",
+   "date": {
+    "cover": "1986-11",
+    "onsale": "1986-07-22",
+    "source": "Marvel Database, \"Thor Vol 1 373\" (rev 11332033, fetched 2026-12-16): cover November 1986; Marvel Database, \"Thor Vol 1 373\" (rev 11332033, fetched 2026-12-16): release date August 12, 1986; Grand Comics Database, \"Thor (1966 series) #373\" (https://www.comics.org/issue/42075/, fetched 2026-12-16): on sale 1986-07-22; on sale 1986-07-22: the sources disagree; a tie goes to GCD"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [],
+   "credits": {
+    "writers": [
+     "Walter Simonson"
+    ],
+    "artists": [
+     "Sal Buscema"
+    ]
+   }
+  },
+  {
+   "issueId": "new-mutants-1983-46",
+   "series": "New Mutants",
+   "vol": "1983",
+   "num": "46",
+   "title": "New Mutants #46",
+   "date": {
+    "cover": "1986-12",
+    "onsale": "1986-08-26",
+    "source": "Marvel Database, \"New Mutants Vol 1 46\" (rev 11323995, fetched 2026-12-16): cover December 1986; Marvel Database, \"New Mutants Vol 1 46\" (rev 11323995, fetched 2026-12-16): release date August 26, 1986; on sale 1986-08-26: one source (Marvel Database)"
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Jackson Guice"
+    ]
+   }
+  },
+  {
+   "issueId": "daredevil-1964-238",
+   "series": "Daredevil",
+   "vol": "1964",
+   "num": "238",
+   "title": "Daredevil (1964) #238",
+   "date": {
+    "cover": "1987-01",
+    "onsale": "1986-09-02",
+    "source": "Marvel Database, \"Daredevil Vol 1 238\" (rev 11310396, fetched 2026-12-18): cover January 1987; Marvel Database, \"Daredevil Vol 1 238\" (rev 11310396, fetched 2026-12-18): release date September 23, 1986; Grand Comics Database, \"Daredevil (1964 series) #238\" (https://www.comics.org/issue/42385/, fetched 2026-12-18): on sale 1986-09-02; on sale 1986-09-02: the sources disagree; a tie goes to GCD"
+   },
+   "order": 7,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Ann Nocenti"
+    ],
+    "artists": [
+     "Sal Buscema"
+    ]
+   }
+  },
+  {
+   "issueId": "power-pack-1984-27",
+   "series": "Power Pack",
+   "vol": "1984",
+   "num": "27",
+   "title": "Power Pack (1984) #27",
+   "date": {
+    "cover": "1986-12",
+    "onsale": "1986-09-02",
+    "source": "Marvel Database, \"Power Pack Vol 1 27\" (rev 11325538, fetched 2026-12-18): cover December 1986; Marvel Database, \"Power Pack Vol 1 27\" (rev 11325538, fetched 2026-12-18): release date September 2, 1986; on sale 1986-09-02: one source (Marvel Database)"
+   },
+   "order": 8,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1000001,
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Jon Bogdanove"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-212",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "212",
+   "title": "Uncanny X-Men #212",
+   "date": {
+    "cover": "1986-12",
+    "onsale": "1986-09-09",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 212\" (rev 11334234, fetched 2026-12-16): cover December 1986; Marvel Database, \"Uncanny X-Men Vol 1 212\" (rev 11334234, fetched 2026-12-16): release date September 9, 1986; on sale 1986-09-09: one source (Marvel Database)"
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Rick Leonardi"
+    ]
+   }
+  },
+  {
+   "issueId": "thor-1966-374",
+   "series": "Thor",
+   "vol": "1966",
+   "num": "374",
+   "title": "Thor #374",
+   "date": {
+    "cover": "1986-12",
+    "onsale": "1986-09-16",
+    "source": "Marvel Database, \"Thor Vol 1 374\" (rev 11332034, fetched 2026-12-16): cover December 1986; Marvel Database, \"Thor Vol 1 374\" (rev 11332034, fetched 2026-12-16): release date September 16, 1986; on sale 1986-09-16: one source (Marvel Database)"
+   },
+   "order": 10,
+   "role": "tie-in",
+   "relevant": [],
+   "credits": {
+    "writers": [
+     "Walter Simonson"
+    ],
+    "artists": [
+     "Sal Buscema"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-11",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "11",
+   "title": "X-Factor #11",
+   "date": {
+    "cover": "1986-12",
+    "onsale": "1986-09-16",
+    "source": "Marvel Database, \"X-Factor Vol 1 11\" (rev 11337402, fetched 2026-12-16): cover December 1986; Marvel Database, \"X-Factor Vol 1 11\" (rev 11337402, fetched 2026-12-16): release date September 16, 1986; Grand Comics Database, \"X-Factor (1986 series) #11\" (https://www.comics.org/issue/42194/, fetched 2026-12-17): on sale 1986-09-16; on sale 1986-09-16: both sources agree"
+   },
+   "order": 11,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Walter Simonson"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-213",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "213",
+   "title": "Uncanny X-Men #213",
+   "date": {
+    "cover": "1987-01",
+    "onsale": "1986-09-16",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 213\" (rev 11334235, fetched 2026-12-16): cover January 1987; Marvel Database, \"Uncanny X-Men Vol 1 213\" (rev 11334235, fetched 2026-12-16): release date October 7, 1986; Grand Comics Database, \"The Uncanny X-Men (1981 series) #213\" (https://www.comics.org/issue/42401/, fetched 2026-12-17): on sale 1986-09-16; on sale 1986-09-16: the sources disagree; a tie goes to GCD"
+   },
+   "order": 12,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   }
+  }
+ ]
+}

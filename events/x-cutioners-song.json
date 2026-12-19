@@ -1,0 +1,333 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "x-cutioners-song",
+ "name": "X-Cutioner's Song",
+ "chapters": [
+  {
+   "issueId": "uncanny-x-men-1981-294",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "294",
+   "title": "Uncanny X-Men #294",
+   "date": {
+    "cover": "1992-11",
+    "onsale": "1992-09-01",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 294\" (rev 11340903, fetched 2026-12-16): cover November 1992; Marvel Database, \"Uncanny X-Men Vol 1 294\" (rev 11340903, fetched 2026-12-16): release date September 1, 1992; on sale 1992-09-01: one source (Marvel Database)"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Brandon Peterson"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-84",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "84",
+   "title": "X-Factor #84",
+   "date": {
+    "cover": "1992-11",
+    "onsale": "1992-09-15",
+    "source": "Marvel Database, \"X-Factor Vol 1 84\" (rev 11340906, fetched 2026-12-16): cover November 1992; Marvel Database, \"X-Factor Vol 1 84\" (rev 11340906, fetched 2026-12-16): release date September 15, 1992; Grand Comics Database, \"X-Factor (1986 series) #84\" (https://www.comics.org/issue/52063/, fetched 2026-12-17): on sale 1992-09-15; on sale 1992-09-15: both sources agree"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Jae Lee"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-14",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "14",
+   "title": "X-Men (1991) #14",
+   "date": {
+    "cover": "1992-11",
+    "onsale": "1992-09-15",
+    "source": "Marvel Database, \"X-Men Vol 2 14\" (rev 11340914, fetched 2026-12-16): cover November 1992; Marvel Database, \"X-Men Vol 2 14\" (rev 11340914, fetched 2026-12-16): release date September 15, 1992; on sale 1992-09-15: one source (Marvel Database)"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Andy Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-1991-16",
+   "series": "X-Force",
+   "vol": "1991",
+   "num": "16",
+   "title": "X-Force #16",
+   "date": {
+    "cover": "1992-11",
+    "onsale": "1992-09-22",
+    "source": "Marvel Database, \"X-Force Vol 1 16\" (rev 11337700, fetched 2026-12-16): cover November 1992; Marvel Database, \"X-Force Vol 1 16\" (rev 11337700, fetched 2026-12-16): release date September 22, 1992; on sale 1992-09-22: one source (Marvel Database)"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Greg Capullo"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-295",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "295",
+   "title": "Uncanny X-Men #295",
+   "date": {
+    "cover": "1992-12",
+    "onsale": "1992-10-06",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 295\" (rev 11334326, fetched 2026-12-16): cover December 1992; Marvel Database, \"Uncanny X-Men Vol 1 295\" (rev 11334326, fetched 2026-12-16): release date October 6, 1992; on sale 1992-10-06: one source (Marvel Database)"
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Brandon Peterson"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-85",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "85",
+   "title": "X-Factor #85",
+   "date": {
+    "cover": "1992-12",
+    "onsale": "1992-10-20",
+    "source": "Marvel Database, \"X-Factor Vol 1 85\" (rev 11337496, fetched 2026-12-16): cover December 1992; Marvel Database, \"X-Factor Vol 1 85\" (rev 11337496, fetched 2026-12-16): release date October 20, 1992; Grand Comics Database, \"X-Factor (1986 series) #85\" (https://www.comics.org/issue/52194/, fetched 2026-12-17): on sale 1992-10-20; on sale 1992-10-20: both sources agree"
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Jae Lee"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-15",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "15",
+   "title": "X-Men (1991) #15",
+   "date": {
+    "cover": "1992-12",
+    "onsale": "1992-10-20",
+    "source": "Marvel Database, \"X-Men Vol 2 15\" (rev 11338639, fetched 2026-12-16): cover December 1992; Marvel Database, \"X-Men Vol 2 15\" (rev 11338639, fetched 2026-12-16): release date October 20, 1992; on sale 1992-10-20: one source (Marvel Database)"
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Andy Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-1991-17",
+   "series": "X-Force",
+   "vol": "1991",
+   "num": "17",
+   "title": "X-Force #17",
+   "date": {
+    "cover": "1992-12",
+    "onsale": "1992-10-27",
+    "source": "Marvel Database, \"X-Force Vol 1 17\" (rev 11337701, fetched 2026-12-16): cover December 1992; Marvel Database, \"X-Force Vol 1 17\" (rev 11337701, fetched 2026-12-16): release date October 27, 1992; on sale 1992-10-27: one source (Marvel Database)"
+   },
+   "order": 8,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Greg Capullo"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-296",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "296",
+   "title": "Uncanny X-Men #296",
+   "date": {
+    "cover": "1993-01",
+    "onsale": "1992-11-03",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 296\" (rev 11334327, fetched 2026-12-16): cover January 1993; Marvel Database, \"Uncanny X-Men Vol 1 296\" (rev 11334327, fetched 2026-12-16): release date November 3, 1992; on sale 1992-11-03: one source (Marvel Database)"
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Brandon Peterson"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-86",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "86",
+   "title": "X-Factor #86",
+   "date": {
+    "cover": "1993-01",
+    "onsale": "1992-11-17",
+    "source": "Marvel Database, \"X-Factor Vol 1 86\" (rev 11337497, fetched 2026-12-16): cover January 1993; Marvel Database, \"X-Factor Vol 1 86\" (rev 11337497, fetched 2026-12-16): release date November 17, 1992; Grand Comics Database, \"X-Factor (1986 series) #86\" (https://www.comics.org/issue/52469/, fetched 2026-12-17): on sale 1992-11-17; on sale 1992-11-17: both sources agree"
+   },
+   "order": 10,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Jae Lee"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-16",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "16",
+   "title": "X-Men (1991) #16",
+   "date": {
+    "cover": "1993-01",
+    "onsale": "1992-11-17",
+    "source": "Marvel Database, \"X-Men Vol 2 16\" (rev 11338643, fetched 2026-12-16): cover January 1993; Marvel Database, \"X-Men Vol 2 16\" (rev 11338643, fetched 2026-12-16): release date November 17, 1992; on sale 1992-11-17: one source (Marvel Database)"
+   },
+   "order": 11,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Andy Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-1991-18",
+   "series": "X-Force",
+   "vol": "1991",
+   "num": "18",
+   "title": "X-Force #18",
+   "date": {
+    "cover": "1993-01",
+    "onsale": "1992-11-24",
+    "source": "Marvel Database, \"X-Force Vol 1 18\" (rev 11337702, fetched 2026-12-16): cover January 1993; Marvel Database, \"X-Force Vol 1 18\" (rev 11337702, fetched 2026-12-16): release date November 24, 1992; on sale 1992-11-24: one source (Marvel Database)"
+   },
+   "order": 12,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Greg Capullo"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-297",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "297",
+   "title": "Uncanny X-Men #297",
+   "date": {
+    "cover": "1993-02",
+    "onsale": "1992-12-01",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 297\" (rev 11334328, fetched 2026-12-18): cover February 1993; Marvel Database, \"Uncanny X-Men Vol 1 297\" (rev 11334328, fetched 2026-12-18): release date December 1, 1992; on sale 1992-12-01: one source (Marvel Database)"
+   },
+   "order": 13,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Brandon Peterson"
+    ]
+   }
+  }
+ ]
+}

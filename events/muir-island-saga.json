@@ -1,0 +1,135 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "muir-island-saga",
+ "name": "Muir Island Saga",
+ "chapters": [
+  {
+   "issueId": "uncanny-x-men-1981-278",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "278",
+   "title": "Uncanny X-Men #278",
+   "date": {
+    "cover": "1991-07",
+    "onsale": "1991-05-07",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 278\" (rev 11334306, fetched 2026-12-16): cover July 1991; Marvel Database, \"Uncanny X-Men Vol 1 278\" (rev 11334306, fetched 2026-12-16): release date May 7, 1991; on sale 1991-05-07: one source (Marvel Database)"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Paul Smith"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-279",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "279",
+   "title": "Uncanny X-Men #279",
+   "date": {
+    "cover": "1991-08",
+    "onsale": "1991-06-04",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 279\" (rev 11334307, fetched 2026-12-16): cover August 1991; Marvel Database, \"Uncanny X-Men Vol 1 279\" (rev 11334307, fetched 2026-12-16): release date June 4, 1991; on sale 1991-06-04: one source (Marvel Database)"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont",
+     "Jim Lee",
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Andy Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-69",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "69",
+   "title": "X-Factor #69",
+   "date": {
+    "cover": "1991-08",
+    "onsale": "1991-06-25",
+    "source": "Marvel Database, \"X-Factor Vol 1 69\" (rev 11337478, fetched 2026-12-16): cover August 1991; Marvel Database, \"X-Factor Vol 1 69\" (rev 11337478, fetched 2026-12-16): release date June 25, 1991; Grand Comics Database, \"X-Factor (1986 series) #69\" (https://www.comics.org/issue/49992/, fetched 2026-12-17): on sale 1991-06-25; on sale 1991-06-25: both sources agree"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Whilce Portacio"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-280",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "280",
+   "title": "Uncanny X-Men #280",
+   "date": {
+    "cover": "1991-09",
+    "onsale": "1991-07-02",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 280\" (rev 11334308, fetched 2026-12-16): cover September 1991; Marvel Database, \"Uncanny X-Men Vol 1 280\" (rev 11334308, fetched 2026-12-16): release date July 2, 1991; on sale 1991-07-02: one source (Marvel Database)"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Steven Butler",
+     "Andy Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-70",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "70",
+   "title": "X-Factor #70",
+   "date": {
+    "cover": "1991-09",
+    "onsale": "1991-07-23",
+    "source": "Marvel Database, \"X-Factor Vol 1 70\" (rev 11337480, fetched 2026-12-16): cover September 1991; Marvel Database, \"X-Factor Vol 1 70\" (rev 11337480, fetched 2026-12-16): release date July 23, 1991; Grand Comics Database, \"X-Factor (1986 series) #70\" (https://www.comics.org/issue/50124/, fetched 2026-12-17): on sale 1991-07-23; on sale 1991-07-23: both sources agree"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Kirk Jarvinen"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "fatal-attractions",
+ "name": "Fatal Attractions",
+ "chapters": [
+  {
+   "issueId": "x-factor-1986-92",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "92",
+   "title": "X-Factor #92",
+   "date": {
+    "cover": "1993-07",
+    "onsale": "1993-05-11",
+    "source": "Marvel Database, \"X-Factor Vol 1 92\" (rev 11363466, fetched 2026-12-16): cover July 1993; Marvel Database, \"X-Factor Vol 1 92\" (rev 11363466, fetched 2026-12-16): release date May 11, 1993; Grand Comics Database, \"X-Factor (1986 series) #92\" (https://www.comics.org/issue/53331/, fetched 2026-12-17): on sale 1993-05-11; on sale 1993-05-11: both sources agree"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell",
+     "Joe Quesada",
+     "J.M. DeMatteis"
+    ],
+    "artists": [
+     "Joe Quesada"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-1991-25",
+   "series": "X-Force",
+   "vol": "1991",
+   "num": "25",
+   "title": "X-Force #25",
+   "date": {
+    "cover": "1993-08",
+    "onsale": "1993-06-22",
+    "source": "Marvel Database, \"X-Force Vol 1 25\" (rev 11363469, fetched 2026-12-16): cover August 1993; Marvel Database, \"X-Force Vol 1 25\" (rev 11363469, fetched 2026-12-16): release date June 22, 1993; on sale 1993-06-22: one source (Marvel Database)"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Greg Capullo"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-304",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "304",
+   "title": "Uncanny X-Men #304",
+   "date": {
+    "cover": "1993-09",
+    "onsale": "1993-07-06",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 304\" (rev 11363450, fetched 2026-12-16): cover September 1993; Marvel Database, \"Uncanny X-Men Vol 1 304\" (rev 11363450, fetched 2026-12-16): release date July 6, 1993; on sale 1993-07-06: one source (Marvel Database)"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Jae Lee",
+     "Chris Sprouse",
+     "Brandon Peterson",
+     "Paul Smith",
+     "John Romita Jr."
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-25",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "25",
+   "title": "X-Men (1991) #25",
+   "date": {
+    "cover": "1993-10",
+    "onsale": "1993-08-17",
+    "source": "Marvel Database, \"X-Men Vol 2 25\" (rev 11363474, fetched 2026-12-16): cover October 1993; Marvel Database, \"X-Men Vol 2 25\" (rev 11363474, fetched 2026-12-16): release date August 17, 1993; on sale 1993-08-17: one source (Marvel Database)"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Andy Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-1988-75",
+   "series": "Wolverine",
+   "vol": "1988",
+   "num": "75",
+   "title": "Wolverine #75",
+   "date": {
+    "cover": "1993-11",
+    "onsale": "1993-09-14",
+    "source": "Marvel Database, \"Wolverine Vol 2 75\" (rev 11363463, fetched 2026-12-16): cover November 1993; Marvel Database, \"Wolverine Vol 2 75\" (rev 11363463, fetched 2026-12-16): release date September 14, 1993; Grand Comics Database, \"Wolverine (1988 series) #75\" (https://www.comics.org/issue/54011/, fetched 2026-12-17): on sale 1993-09-14; on sale 1993-09-14: both sources agree"
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Larry Hama"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "excalibur-1988-71",
+   "series": "Excalibur",
+   "vol": "1988",
+   "num": "71",
+   "title": "Excalibur #71",
+   "date": {
+    "cover": "1993-11",
+    "onsale": "1993-09-21",
+    "source": "Marvel Database, \"Excalibur Vol 1 71\" (rev 11363321, fetched 2026-12-16): cover November 1993; Marvel Database, \"Excalibur Vol 1 71\" (rev 11363321, fetched 2026-12-16): release date September 21, 1993; Grand Comics Database, \"Excalibur (1988 series) #71\" (https://www.comics.org/issue/85428/, fetched 2026-12-16): on sale 1993-09-21; on sale 1993-09-21: both sources agree"
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Ken Lashley",
+     "Darick Robertson",
+     "Matthew Ryan"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "phalanx-covenant",
+ "name": "Phalanx Covenant",
+ "chapters": [
+  {
+   "issueId": "uncanny-x-men-1981-316",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "316",
+   "title": "Uncanny X-Men #316",
+   "date": {
+    "cover": "1994-09",
+    "onsale": "1994-07-05",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 316\" (rev 11334347, fetched 2026-12-16): cover September 1994; Marvel Database, \"Uncanny X-Men Vol 1 316\" (rev 11334347, fetched 2026-12-16): release date July 5, 1994; on sale 1994-07-05: one source (Marvel Database)"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Joe Madureira"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-36",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "36",
+   "title": "X-Men (1991) #36",
+   "date": {
+    "cover": "1994-09",
+    "onsale": "1994-07-19",
+    "source": "Marvel Database, \"X-Men Vol 2 36\" (rev 11338709, fetched 2026-12-16): cover September 1994; Marvel Database, \"X-Men Vol 2 36\" (rev 11338709, fetched 2026-12-16): release date July 19, 1994; on sale 1994-07-19: one source (Marvel Database)"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Andy Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-1988-85",
+   "series": "Wolverine",
+   "vol": "1988",
+   "num": "85",
+   "title": "Wolverine #85",
+   "date": {
+    "cover": "1994-09",
+    "onsale": "1994-07-12",
+    "source": "Marvel Database, \"Wolverine Vol 2 85\" (rev 11336647, fetched 2026-12-16): cover September 1994; Marvel Database, \"Wolverine Vol 2 85\" (rev 11336647, fetched 2026-12-16): release date July 12, 1994; Grand Comics Database, \"Wolverine (1988 series) #85\" (https://www.comics.org/issue/55724/, fetched 2026-12-17): on sale 1994-07-12; on sale 1994-07-12: both sources agree"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Larry Hama"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-106",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "106",
+   "title": "X-Factor #106",
+   "date": {
+    "cover": "1994-09",
+    "onsale": "1994-07-12",
+    "source": "Marvel Database, \"X-Factor Vol 1 106\" (rev 11337398, fetched 2026-12-16): cover September 1994; Marvel Database, \"X-Factor Vol 1 106\" (rev 11337398, fetched 2026-12-16): release date July 12, 1994; Grand Comics Database, \"X-Factor (1986 series) #106\" (https://www.comics.org/issue/84724/, fetched 2026-12-17): on sale 1994-07-12; on sale 1994-07-12: both sources agree"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell",
+     "Todd DeZago"
+    ],
+    "artists": [
+     "Jan Duursema",
+     "Roger Cruz"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-1991-38",
+   "series": "X-Force",
+   "vol": "1991",
+   "num": "38",
+   "title": "X-Force #38",
+   "date": {
+    "cover": "1994-09",
+    "onsale": "1994-07-26",
+    "source": "Marvel Database, \"X-Force Vol 1 38\" (rev 11337727, fetched 2026-12-16): cover September 1994; Marvel Database, \"X-Force Vol 1 38\" (rev 11337727, fetched 2026-12-16): release date July 26, 1994; on sale 1994-07-26: one source (Marvel Database)"
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Tony Daniel"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-317",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "317",
+   "title": "Uncanny X-Men #317",
+   "date": {
+    "cover": "1994-10",
+    "onsale": "1994-08-02",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 317\" (rev 11334348, fetched 2026-12-16): cover October 1994; Marvel Database, \"Uncanny X-Men Vol 1 317\" (rev 11334348, fetched 2026-12-16): release date August 2, 1994; on sale 1994-08-02: one source (Marvel Database)"
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Joe Madureira"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-37",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "37",
+   "title": "X-Men (1991) #37",
+   "date": {
+    "cover": "1994-10",
+    "onsale": "1994-08-16",
+    "source": "Marvel Database, \"X-Men Vol 2 37\" (rev 11338710, fetched 2026-12-16): cover October 1994; Marvel Database, \"X-Men Vol 2 37\" (rev 11338710, fetched 2026-12-16): release date August 16, 1994; Grand Comics Database, \"X-Men (1991 series) #37\" (https://www.comics.org/issue/84780/, fetched 2026-12-17): on sale 1994-08-16; on sale 1994-08-16: both sources agree"
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Andy Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "excalibur-1988-82",
+   "series": "Excalibur",
+   "vol": "1988",
+   "num": "82",
+   "title": "Excalibur #82",
+   "date": {
+    "cover": "1994-10",
+    "onsale": "1994-08-16",
+    "source": "Marvel Database, \"Excalibur Vol 1 82\" (rev 11313457, fetched 2026-12-16): cover October 1994; Marvel Database, \"Excalibur Vol 1 82\" (rev 11313457, fetched 2026-12-16): release date August 16, 1994; Grand Comics Database, \"Excalibur (1988 series) #82\" (https://www.comics.org/issue/55844/, fetched 2026-12-16): on sale 1994-08-16; on sale 1994-08-16: both sources agree"
+   },
+   "order": 8,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell",
+     "Todd DeZago"
+    ],
+    "artists": [
+     "Ken Lashley",
+     "Steve Epting"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-1993-16",
+   "series": "Cable",
+   "vol": "1993",
+   "num": "16",
+   "title": "Cable #16",
+   "date": {
+    "cover": "1994-10",
+    "onsale": "1994-08-02",
+    "source": "Marvel Database, \"Cable Vol 1 16\" (rev 11308044, fetched 2026-12-16): cover October 1994; Marvel Database, \"Cable Vol 1 16\" (rev 11308044, fetched 2026-12-16): release date August 2, 1994; on sale 1994-08-02: one source (Marvel Database)"
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Larry Hama"
+    ],
+    "artists": [
+     "Steve Skroce"
+    ]
+   }
+  }
+ ]
+}

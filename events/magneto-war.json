@@ -1,0 +1,135 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "magneto-war",
+ "name": "Magneto War",
+ "chapters": [
+  {
+   "issueId": "x-men-1991-86",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "86",
+   "title": "X-Men (1991) #86",
+   "date": {
+    "cover": "1999-03",
+    "onsale": "1999-01-20",
+    "source": "Marvel Database, \"X-Men Vol 2 86\" (rev 11338766, fetched 2026-12-16): cover March 1999; Marvel Database, \"X-Men Vol 2 86\" (rev 11338766, fetched 2026-12-16): release date January 20, 1999; on sale 1999-01-20: one source (Marvel Database)"
+   },
+   "order": 1,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza",
+     "Alan Davis"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-366",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "366",
+   "title": "Uncanny X-Men #366",
+   "date": {
+    "cover": "1999-03",
+    "onsale": "1999-01-06",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 366\" (rev 11334397, fetched 2026-12-16): cover March 1999; Marvel Database, \"Uncanny X-Men Vol 1 366\" (rev 11334397, fetched 2026-12-16): release date January 6, 1999; Grand Comics Database, \"The Uncanny X-Men (1981 series) #366\" (https://www.comics.org/issue/62614/, fetched 2026-12-17): on sale 1999-01-06; on sale 1999-01-06: both sources agree"
+   },
+   "order": 2,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Leinil Francis Yu"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-magneto-war-1999-1",
+   "series": "X-Men: Magneto War",
+   "vol": "1999",
+   "num": "1",
+   "title": "X-Men: Magneto War #1",
+   "date": {
+    "cover": "1999-03",
+    "onsale": "1999-01-06",
+    "source": "Marvel Database, \"X-Men: Magneto War Vol 1 1\" (rev 11339348, fetched 2026-12-18): cover March 1999; Marvel Database, \"X-Men: Magneto War Vol 1 1\" (rev 11339348, fetched 2026-12-18): release date January 6, 1999; Grand Comics Database, \"X-Men: Magneto War (1999 series) #1\" (https://www.comics.org/issue/89873/, fetched 2026-12-18): on sale 1999-01-06; on sale 1999-01-06: both sources agree"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [],
+   "seq": 401,
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Lee Weeks"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-87",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "87",
+   "title": "X-Men (1991) #87",
+   "date": {
+    "cover": "1999-04",
+    "onsale": "1999-02-17",
+    "source": "Marvel Database, \"X-Men Vol 2 87\" (rev 11338767, fetched 2026-12-16): cover April 1999; Marvel Database, \"X-Men Vol 2 87\" (rev 11338767, fetched 2026-12-16): release date February 17, 1999; on sale 1999-02-17: one source (Marvel Database)"
+   },
+   "order": 4,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-367",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "367",
+   "title": "Uncanny X-Men #367",
+   "date": {
+    "cover": "1999-04",
+    "onsale": "1999-02-03",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 367\" (rev 11334398, fetched 2026-12-16): cover April 1999; Marvel Database, \"Uncanny X-Men Vol 1 367\" (rev 11334398, fetched 2026-12-16): release date February 3, 1999; on sale 1999-02-03: one source (Marvel Database)"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Leinil Francis Yu"
+    ]
+   }
+  }
+ ]
+}

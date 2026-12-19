@@ -1,0 +1,815 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "age-of-x-man",
+ "name": "Age of X-Man",
+ "chapters": [
+  {
+   "issueId": "age-of-x-man-alpha-2019-1",
+   "series": "Age of X-Man Alpha",
+   "vol": "2019",
+   "num": "1",
+   "title": "Age of X-Man Alpha #1",
+   "date": {
+    "cover": "2019-03",
+    "onsale": "2019-01-30",
+    "source": "Marvel Database, \"Age of X-Man Alpha Vol 1 1\" (rev 11302751, fetched 2026-12-18): cover March 2019; Marvel Database, \"Age of X-Man Alpha Vol 1 1\" (rev 11302751, fetched 2026-12-18): release date January 30, 2019; Grand Comics Database, \"Age of X-Man Alpha (2019 series) #1\" (https://www.comics.org/issue/1914647/, fetched 2026-12-17): on sale 2019-01-30; on sale 2019-01-30: both sources agree"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Zac Thompson",
+     "Lonnie Nadler"
+    ],
+    "artists": [
+     "Ramón Rosanas"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-the-marvelous-x-men-2019-1",
+   "series": "Age of X-Man: The Marvelous X-Men",
+   "vol": "2019",
+   "num": "1",
+   "title": "Age of X-Man: The Marvelous X-Men #1",
+   "date": {
+    "cover": "2019-04",
+    "onsale": "2019-02-06",
+    "source": "Marvel Database, \"Age of X-Man: The Marvelous X-Men Vol 1 1\" (rev 11302776, fetched 2026-12-18): cover April 2019; Marvel Database, \"Age of X-Man: The Marvelous X-Men Vol 1 1\" (rev 11302776, fetched 2026-12-18): release date February 6, 2019; Grand Comics Database, \"Age of X-Man: The Marvelous X-Men (2019 series) #1\" (https://www.comics.org/issue/1918103/, fetched 2026-12-17): on sale 2019-02-06; on sale 2019-02-06: both sources agree"
+   },
+   "order": 2,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Zac Thompson",
+     "Lonnie Nadler"
+    ],
+    "artists": [
+     "Marco Failla"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-nextgen-2019-1",
+   "series": "Age of X-Man: Nextgen",
+   "vol": "2019",
+   "num": "1",
+   "title": "Age of X-Man: Nextgen #1",
+   "date": {
+    "cover": "2019-04",
+    "onsale": "2019-02-13",
+    "source": "Marvel Database, \"Age of X-Man: Nextgen Vol 1 1\" (rev 11302760, fetched 2026-12-18): cover April 2019; Marvel Database, \"Age of X-Man: Nextgen Vol 1 1\" (rev 11302760, fetched 2026-12-18): release date February 13, 2019; Grand Comics Database, \"Age of X-Man: Nextgen (2019 series) #1\" (https://www.comics.org/issue/1923996/, fetched 2026-12-17): on sale 2019-02-13; on sale 2019-02-13: both sources agree"
+   },
+   "order": 3,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Ed Brisson"
+    ],
+    "artists": [
+     "Marcus To"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-the-amazing-nightcrawler-2019-1",
+   "series": "Age of X-Man: The Amazing Nightcrawler",
+   "vol": "2019",
+   "num": "1",
+   "title": "Age of X-Man: The Amazing Nightcrawler #1",
+   "date": {
+    "cover": "2019-04",
+    "onsale": "2019-02-20",
+    "source": "Marvel Database, \"Age of X-Man: The Amazing Nightcrawler Vol 1 1\" (rev 11302771, fetched 2026-12-18): cover April 2019; Marvel Database, \"Age of X-Man: The Amazing Nightcrawler Vol 1 1\" (rev 11302771, fetched 2026-12-18): release date February 20, 2019; Grand Comics Database, \"Age of X-Man: The Amazing Nightcrawler (2019 series) #1\" (https://www.comics.org/issue/1925567/, fetched 2026-12-17): on sale 2019-02-20; on sale 2019-02-20: both sources agree"
+   },
+   "order": 4,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Seanan McGuire"
+    ],
+    "artists": [
+     "Juan Frigeri"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-x-tremists-2019-1",
+   "series": "Age of X-Man: X-Tremists",
+   "vol": "2019",
+   "num": "1",
+   "title": "Age of X-Man: X-Tremists #1",
+   "date": {
+    "cover": "2019-04",
+    "onsale": "2019-02-27",
+    "source": "Marvel Database, \"Age of X-Man: X-Tremists Vol 1 1\" (rev 11302781, fetched 2026-12-18): cover April 2019; Marvel Database, \"Age of X-Man: X-Tremists Vol 1 1\" (rev 11302781, fetched 2026-12-18): release date February 27, 2019; Grand Comics Database, \"Age of X-Man: X-Tremists (2019 series) #1\" (https://www.comics.org/issue/1928456/, fetched 2026-12-17): on sale 2019-02-27; on sale 2019-02-27: both sources agree"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Leah Williams"
+    ],
+    "artists": [
+     "Georges Jeanty"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-prisoner-x-2019-1",
+   "series": "Age of X-Man: Prisoner X",
+   "vol": "2019",
+   "num": "1",
+   "title": "Age of X-Man: Prisoner X #1",
+   "date": {
+    "cover": "2019-05",
+    "onsale": "2019-03-06",
+    "source": "Marvel Database, \"Age of X-Man: Prisoner X Vol 1 1\" (rev 11302766, fetched 2026-12-18): cover May 2019; Marvel Database, \"Age of X-Man: Prisoner X Vol 1 1\" (rev 11302766, fetched 2026-12-18): release date March 6, 2019; Grand Comics Database, \"Age of X-Man: Prisoner X (2019 series) #1\" (https://www.comics.org/issue/1931658/, fetched 2026-12-17): on sale 2019-03-06; on sale 2019-03-06: both sources agree"
+   },
+   "order": 6,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Vita Ayala"
+    ],
+    "artists": [
+     "Germán Peralta"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-the-marvelous-x-men-2019-2",
+   "series": "Age of X-Man: The Marvelous X-Men",
+   "vol": "2019",
+   "num": "2",
+   "title": "Age of X-Man: The Marvelous X-Men #2",
+   "date": {
+    "cover": "2019-05",
+    "onsale": "2019-03-13",
+    "source": "Marvel Database, \"Age of X-Man: The Marvelous X-Men Vol 1 2\" (rev 11302777, fetched 2026-12-18): cover May 2019; Marvel Database, \"Age of X-Man: The Marvelous X-Men Vol 1 2\" (rev 11302777, fetched 2026-12-18): release date March 13, 2019; Grand Comics Database, \"Age of X-Man: The Marvelous X-Men (2019 series) #2\" (https://www.comics.org/issue/1935884/, fetched 2026-12-17): on sale 2019-03-13; on sale 2019-03-13: both sources agree"
+   },
+   "order": 7,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Zac Thompson",
+     "Lonnie Nadler"
+    ],
+    "artists": [
+     "Marco Failla"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-apocalypse-and-the-x-tracts-2019-1",
+   "series": "Age of X-Man: Apocalypse and the X-Tracts",
+   "vol": "2019",
+   "num": "1",
+   "title": "Age of X-Man: Apocalypse & the X-Tracts #1",
+   "date": {
+    "cover": "2019-05",
+    "onsale": "2019-03-13",
+    "source": "Marvel Database, \"Age of X-Man: Apocalypse & the X-Tracts Vol 1 1\" (rev 11302753, fetched 2026-12-18): cover May 2019; Marvel Database, \"Age of X-Man: Apocalypse & the X-Tracts Vol 1 1\" (rev 11302753, fetched 2026-12-18): release date March 13, 2019; Grand Comics Database, \"Age of X-Man: Apocalypse and the X-Tracts (2019 series) #1\" (https://www.comics.org/issue/1935875/, fetched 2026-12-17): on sale 2019-03-13; on sale 2019-03-13: both sources agree"
+   },
+   "order": 8,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Salvador Espin"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-nextgen-2019-2",
+   "series": "Age of X-Man: Nextgen",
+   "vol": "2019",
+   "num": "2",
+   "title": "Age of X-Man: Nextgen #2",
+   "date": {
+    "cover": "2019-05",
+    "onsale": "2019-03-20",
+    "source": "Marvel Database, \"Age of X-Man: Nextgen Vol 1 2\" (rev 11302761, fetched 2026-12-18): cover May 2019; Marvel Database, \"Age of X-Man: Nextgen Vol 1 2\" (rev 11302761, fetched 2026-12-18): release date March 20, 2019; Grand Comics Database, \"Age of X-Man: Nextgen (2019 series) #2\" (https://www.comics.org/issue/1938833/, fetched 2026-12-17): on sale 2019-03-20; on sale 2019-03-20: both sources agree"
+   },
+   "order": 9,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Ed Brisson"
+    ],
+    "artists": [
+     "Marcus To"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-the-amazing-nightcrawler-2019-2",
+   "series": "Age of X-Man: The Amazing Nightcrawler",
+   "vol": "2019",
+   "num": "2",
+   "title": "Age of X-Man: The Amazing Nightcrawler #2",
+   "date": {
+    "cover": "2019-05",
+    "onsale": "2019-03-20",
+    "source": "Marvel Database, \"Age of X-Man: The Amazing Nightcrawler Vol 1 2\" (rev 11302772, fetched 2026-12-18): cover May 2019; Marvel Database, \"Age of X-Man: The Amazing Nightcrawler Vol 1 2\" (rev 11302772, fetched 2026-12-18): release date March 20, 2019; Grand Comics Database, \"Age of X-Man: The Amazing Nightcrawler (2019 series) #2\" (https://www.comics.org/issue/1938832/, fetched 2026-12-17): on sale 2019-03-20; on sale 2019-03-20: both sources agree"
+   },
+   "order": 10,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Seanan McGuire"
+    ],
+    "artists": [
+     "Juan Frigeri"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-x-tremists-2019-2",
+   "series": "Age of X-Man: X-Tremists",
+   "vol": "2019",
+   "num": "2",
+   "title": "Age of X-Man: X-Tremists #2",
+   "date": {
+    "cover": "2019-05",
+    "onsale": "2019-03-27",
+    "source": "Marvel Database, \"Age of X-Man: X-Tremists Vol 1 2\" (rev 11302782, fetched 2026-12-18): cover May 2019; Marvel Database, \"Age of X-Man: X-Tremists Vol 1 2\" (rev 11302782, fetched 2026-12-18): release date March 27, 2019; Grand Comics Database, \"Age of X-Man: X-Tremists (2019 series) #2\" (https://www.comics.org/issue/1941711/, fetched 2026-12-17): on sale 2019-03-27; on sale 2019-03-27: both sources agree"
+   },
+   "order": 11,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Leah Williams"
+    ],
+    "artists": [
+     "Georges Jeanty"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-prisoner-x-2019-2",
+   "series": "Age of X-Man: Prisoner X",
+   "vol": "2019",
+   "num": "2",
+   "title": "Age of X-Man: Prisoner X #2",
+   "date": {
+    "cover": "2019-06",
+    "onsale": "2019-04-03",
+    "source": "Marvel Database, \"Age of X-Man: Prisoner X Vol 1 2\" (rev 11302767, fetched 2026-12-18): cover June 2019; Marvel Database, \"Age of X-Man: Prisoner X Vol 1 2\" (rev 11302767, fetched 2026-12-18): release date April 3, 2019; Grand Comics Database, \"Age of X-Man: Prisoner X (2019 series) #2\" (https://www.comics.org/issue/1944094/, fetched 2026-12-17): on sale 2019-04-03; on sale 2019-04-03: both sources agree"
+   },
+   "order": 12,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Vita Ayala"
+    ],
+    "artists": [
+     "Germán Peralta"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-the-marvelous-x-men-2019-3",
+   "series": "Age of X-Man: The Marvelous X-Men",
+   "vol": "2019",
+   "num": "3",
+   "title": "Age of X-Man: The Marvelous X-Men #3",
+   "date": {
+    "cover": "2019-06",
+    "onsale": "2019-04-10",
+    "source": "Marvel Database, \"Age of X-Man: The Marvelous X-Men Vol 1 3\" (rev 11302778, fetched 2026-12-18): cover June 2019; Marvel Database, \"Age of X-Man: The Marvelous X-Men Vol 1 3\" (rev 11302778, fetched 2026-12-18): release date April 10, 2019; Grand Comics Database, \"Age of X-Man: The Marvelous X-Men (2019 series) #3\" (https://www.comics.org/issue/1947763/, fetched 2026-12-17): on sale 2019-04-10; on sale 2019-04-10: both sources agree"
+   },
+   "order": 13,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Zac Thompson",
+     "Lonnie Nadler"
+    ],
+    "artists": [
+     "Marco Failla"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-apocalypse-and-the-x-tracts-2019-2",
+   "series": "Age of X-Man: Apocalypse and the X-Tracts",
+   "vol": "2019",
+   "num": "2",
+   "title": "Age of X-Man: Apocalypse & the X-Tracts #2",
+   "date": {
+    "cover": "2019-06",
+    "onsale": "2019-04-10",
+    "source": "Marvel Database, \"Age of X-Man: Apocalypse & the X-Tracts Vol 1 2\" (rev 11302754, fetched 2026-12-18): cover June 2019; Marvel Database, \"Age of X-Man: Apocalypse & the X-Tracts Vol 1 2\" (rev 11302754, fetched 2026-12-18): release date April 10, 2019; Grand Comics Database, \"Age of X-Man: Apocalypse and the X-Tracts (2019 series) #2\" (https://www.comics.org/issue/1947762/, fetched 2026-12-17): on sale 2019-04-10; on sale 2019-04-10: both sources agree"
+   },
+   "order": 14,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Salvador Espin"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-nextgen-2019-3",
+   "series": "Age of X-Man: Nextgen",
+   "vol": "2019",
+   "num": "3",
+   "title": "Age of X-Man: Nextgen #3",
+   "date": {
+    "cover": "2019-06",
+    "onsale": "2019-04-17",
+    "source": "Marvel Database, \"Age of X-Man: Nextgen Vol 1 3\" (rev 11302762, fetched 2026-12-18): cover June 2019; Marvel Database, \"Age of X-Man: Nextgen Vol 1 3\" (rev 11302762, fetched 2026-12-18): release date April 17, 2019; Grand Comics Database, \"Age of X-Man: Nextgen (2019 series) #3\" (https://www.comics.org/issue/1950675/, fetched 2026-12-17): on sale 2019-04-17; on sale 2019-04-17: both sources agree"
+   },
+   "order": 15,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Ed Brisson"
+    ],
+    "artists": [
+     "Marcus To"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-the-amazing-nightcrawler-2019-3",
+   "series": "Age of X-Man: The Amazing Nightcrawler",
+   "vol": "2019",
+   "num": "3",
+   "title": "Age of X-Man: The Amazing Nightcrawler #3",
+   "date": {
+    "cover": "2019-06",
+    "onsale": "2019-04-17",
+    "source": "Marvel Database, \"Age of X-Man: The Amazing Nightcrawler Vol 1 3\" (rev 11302773, fetched 2026-12-18): cover June 2019; Marvel Database, \"Age of X-Man: The Amazing Nightcrawler Vol 1 3\" (rev 11302773, fetched 2026-12-18): release date April 17, 2019; Grand Comics Database, \"Age of X-Man: The Amazing Nightcrawler (2019 series) #3\" (https://www.comics.org/issue/1950676/, fetched 2026-12-17): on sale 2019-04-17; on sale 2019-04-17: both sources agree"
+   },
+   "order": 16,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Seanan McGuire"
+    ],
+    "artists": [
+     "Juan Frigeri"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-x-tremists-2019-3",
+   "series": "Age of X-Man: X-Tremists",
+   "vol": "2019",
+   "num": "3",
+   "title": "Age of X-Man: X-Tremists #3",
+   "date": {
+    "cover": "2019-06",
+    "onsale": "2019-04-24",
+    "source": "Marvel Database, \"Age of X-Man: X-Tremists Vol 1 3\" (rev 11302783, fetched 2026-12-18): cover June 2019; Marvel Database, \"Age of X-Man: X-Tremists Vol 1 3\" (rev 11302783, fetched 2026-12-18): release date April 24, 2019; Grand Comics Database, \"Age of X-Man: X-Tremists (2019 series) #3\" (https://www.comics.org/issue/1952638/, fetched 2026-12-17): on sale 2019-04-24; on sale 2019-04-24: both sources agree"
+   },
+   "order": 17,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Leah Williams"
+    ],
+    "artists": [
+     "Georges Jeanty"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-prisoner-x-2019-3",
+   "series": "Age of X-Man: Prisoner X",
+   "vol": "2019",
+   "num": "3",
+   "title": "Age of X-Man: Prisoner X #3",
+   "date": {
+    "cover": "2019-07",
+    "onsale": "2019-05-01",
+    "source": "Marvel Database, \"Age of X-Man: Prisoner X Vol 1 3\" (rev 11302768, fetched 2026-12-18): cover July 2019; Marvel Database, \"Age of X-Man: Prisoner X Vol 1 3\" (rev 11302768, fetched 2026-12-18): release date May 1, 2019; Grand Comics Database, \"Age of X-Man: Prisoner X (2019 series) #3\" (https://www.comics.org/issue/1955537/, fetched 2026-12-17): on sale 2019-05-01; on sale 2019-05-01: both sources agree"
+   },
+   "order": 18,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Vita Ayala"
+    ],
+    "artists": [
+     "Germán Peralta"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-apocalypse-and-the-x-tracts-2019-3",
+   "series": "Age of X-Man: Apocalypse and the X-Tracts",
+   "vol": "2019",
+   "num": "3",
+   "title": "Age of X-Man: Apocalypse & the X-Tracts #3",
+   "date": {
+    "cover": "2019-07",
+    "onsale": "2019-05-08",
+    "source": "Marvel Database, \"Age of X-Man: Apocalypse & the X-Tracts Vol 1 3\" (rev 11302756, fetched 2026-12-18): cover July 2019; Marvel Database, \"Age of X-Man: Apocalypse & the X-Tracts Vol 1 3\" (rev 11302756, fetched 2026-12-18): release date May 8, 2019; Grand Comics Database, \"Age of X-Man: Apocalypse and the X-Tracts (2019 series) #3\" (https://www.comics.org/issue/1961138/, fetched 2026-12-17): on sale 2019-05-08; on sale 2019-05-08: both sources agree"
+   },
+   "order": 19,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Salvador Espin"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-the-marvelous-x-men-2019-4",
+   "series": "Age of X-Man: The Marvelous X-Men",
+   "vol": "2019",
+   "num": "4",
+   "title": "Age of X-Man: The Marvelous X-Men #4",
+   "date": {
+    "cover": "2019-07",
+    "onsale": "2019-05-15",
+    "source": "Marvel Database, \"Age of X-Man: The Marvelous X-Men Vol 1 4\" (rev 11302779, fetched 2026-12-18): cover July 2019; Marvel Database, \"Age of X-Man: The Marvelous X-Men Vol 1 4\" (rev 11302779, fetched 2026-12-18): release date May 15, 2019; Grand Comics Database, \"Age of X-Man: The Marvelous X-Men (2019 series) #4\" (https://www.comics.org/issue/1963170/, fetched 2026-12-17): on sale 2019-05-15; on sale 2019-05-15: both sources agree"
+   },
+   "order": 20,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Zac Thompson",
+     "Lonnie Nadler"
+    ],
+    "artists": [
+     "Marco Failla"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-nextgen-2019-4",
+   "series": "Age of X-Man: Nextgen",
+   "vol": "2019",
+   "num": "4",
+   "title": "Age of X-Man: Nextgen #4",
+   "date": {
+    "cover": "2019-07",
+    "onsale": "2019-05-15",
+    "source": "Marvel Database, \"Age of X-Man: Nextgen Vol 1 4\" (rev 11302763, fetched 2026-12-18): cover July 2019; Marvel Database, \"Age of X-Man: Nextgen Vol 1 4\" (rev 11302763, fetched 2026-12-18): release date May 15, 2019; Grand Comics Database, \"Age of X-Man: Nextgen (2019 series) #4\" (https://www.comics.org/issue/1963188/, fetched 2026-12-17): on sale 2019-05-15; on sale 2019-05-15: both sources agree"
+   },
+   "order": 21,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Ed Brisson"
+    ],
+    "artists": [
+     "Marcus To"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-the-amazing-nightcrawler-2019-4",
+   "series": "Age of X-Man: The Amazing Nightcrawler",
+   "vol": "2019",
+   "num": "4",
+   "title": "Age of X-Man: The Amazing Nightcrawler #4",
+   "date": {
+    "cover": "2019-07",
+    "onsale": "2019-05-22",
+    "source": "Marvel Database, \"Age of X-Man: The Amazing Nightcrawler Vol 1 4\" (rev 11302774, fetched 2026-12-18): cover July 2019; Marvel Database, \"Age of X-Man: The Amazing Nightcrawler Vol 1 4\" (rev 11302774, fetched 2026-12-18): release date May 22, 2019; Grand Comics Database, \"Age of X-Man: The Amazing Nightcrawler (2019 series) #4\" (https://www.comics.org/issue/1966436/, fetched 2026-12-17): on sale 2019-05-22; on sale 2019-05-22: both sources agree"
+   },
+   "order": 22,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Seanan McGuire"
+    ],
+    "artists": [
+     "Juan Frigeri"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-x-tremists-2019-4",
+   "series": "Age of X-Man: X-Tremists",
+   "vol": "2019",
+   "num": "4",
+   "title": "Age of X-Man: X-Tremists #4",
+   "date": {
+    "cover": "2019-07",
+    "onsale": "2019-05-29",
+    "source": "Marvel Database, \"Age of X-Man: X-Tremists Vol 1 4\" (rev 11302784, fetched 2026-12-18): cover July 2019; Marvel Database, \"Age of X-Man: X-Tremists Vol 1 4\" (rev 11302784, fetched 2026-12-18): release date May 29, 2019; Grand Comics Database, \"Age of X-Man: X-Tremists (2019 series) #4\" (https://www.comics.org/issue/1970828/, fetched 2026-12-17): on sale 2019-05-29; on sale 2019-05-29: both sources agree"
+   },
+   "order": 23,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Leah Williams"
+    ],
+    "artists": [
+     "Georges Jeanty"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-prisoner-x-2019-4",
+   "series": "Age of X-Man: Prisoner X",
+   "vol": "2019",
+   "num": "4",
+   "title": "Age of X-Man: Prisoner X #4",
+   "date": {
+    "cover": "2019-08",
+    "onsale": "2019-06-05",
+    "source": "Marvel Database, \"Age of X-Man: Prisoner X Vol 1 4\" (rev 11302769, fetched 2026-12-18): cover August 2019; Marvel Database, \"Age of X-Man: Prisoner X Vol 1 4\" (rev 11302769, fetched 2026-12-18): release date June 5, 2019; Grand Comics Database, \"Age of X-Man: Prisoner X (2019 series) #4\" (https://www.comics.org/issue/1974696/, fetched 2026-12-17): on sale 2019-06-05; on sale 2019-06-05: both sources agree"
+   },
+   "order": 24,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Vita Ayala"
+    ],
+    "artists": [
+     "Germán Peralta"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-the-marvelous-x-men-2019-5",
+   "series": "Age of X-Man: The Marvelous X-Men",
+   "vol": "2019",
+   "num": "5",
+   "title": "Age of X-Man: The Marvelous X-Men #5",
+   "date": {
+    "cover": "2019-08",
+    "onsale": "2019-06-12",
+    "source": "Marvel Database, \"Age of X-Man: The Marvelous X-Men Vol 1 5\" (rev 11302780, fetched 2026-12-18): cover August 2019; Marvel Database, \"Age of X-Man: The Marvelous X-Men Vol 1 5\" (rev 11302780, fetched 2026-12-18): release date June 12, 2019; Grand Comics Database, \"Age of X-Man: The Marvelous X-Men (2019 series) #5\" (https://www.comics.org/issue/1975449/, fetched 2026-12-17): on sale 2019-06-12; on sale 2019-06-12: both sources agree"
+   },
+   "order": 25,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Lonnie Nadler",
+     "Zac Thompson"
+    ],
+    "artists": [
+     "Marco Failla"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-apocalypse-and-the-x-tracts-2019-4",
+   "series": "Age of X-Man: Apocalypse and the X-Tracts",
+   "vol": "2019",
+   "num": "4",
+   "title": "Age of X-Man: Apocalypse & the X-Tracts #4",
+   "date": {
+    "cover": "2019-08",
+    "onsale": "2019-06-12",
+    "source": "Marvel Database, \"Age of X-Man: Apocalypse & the X-Tracts Vol 1 4\" (rev 11302758, fetched 2026-12-18): cover August 2019; Marvel Database, \"Age of X-Man: Apocalypse & the X-Tracts Vol 1 4\" (rev 11302758, fetched 2026-12-18): release date June 12, 2019; Grand Comics Database, \"Age of X-Man: Apocalypse and the X-Tracts (2019 series) #4\" (https://www.comics.org/issue/1975455/, fetched 2026-12-17): on sale 2019-06-12; on sale 2019-06-12: both sources agree"
+   },
+   "order": 26,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Salvador Espin"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-nextgen-2019-5",
+   "series": "Age of X-Man: Nextgen",
+   "vol": "2019",
+   "num": "5",
+   "title": "Age of X-Man: Nextgen #5",
+   "date": {
+    "cover": "2019-08",
+    "onsale": "2019-06-19",
+    "source": "Marvel Database, \"Age of X-Man: Nextgen Vol 1 5\" (rev 11302765, fetched 2026-12-18): cover August 2019; Marvel Database, \"Age of X-Man: Nextgen Vol 1 5\" (rev 11302765, fetched 2026-12-18): release date June 19, 2019; Grand Comics Database, \"Age of X-Man: Nextgen (2019 series) #5\" (https://www.comics.org/issue/1978147/, fetched 2026-12-17): on sale 2019-06-19; on sale 2019-06-19: both sources agree"
+   },
+   "order": 27,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Ed Brisson"
+    ],
+    "artists": [
+     "Lucas Werneck"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-the-amazing-nightcrawler-2019-5",
+   "series": "Age of X-Man: The Amazing Nightcrawler",
+   "vol": "2019",
+   "num": "5",
+   "title": "Age of X-Man: The Amazing Nightcrawler #5",
+   "date": {
+    "cover": "2019-08",
+    "onsale": "2019-06-19",
+    "source": "Marvel Database, \"Age of X-Man: The Amazing Nightcrawler Vol 1 5\" (rev 11302775, fetched 2026-12-18): cover August 2019; Marvel Database, \"Age of X-Man: The Amazing Nightcrawler Vol 1 5\" (rev 11302775, fetched 2026-12-18): release date June 19, 2019; Grand Comics Database, \"Age of X-Man: The Amazing Nightcrawler (2019 series) #5\" (https://www.comics.org/issue/1978146/, fetched 2026-12-17): on sale 2019-06-19; on sale 2019-06-19: both sources agree"
+   },
+   "order": 28,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Seanan McGuire"
+    ],
+    "artists": [
+     "Juan Frigeri"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-x-tremists-2019-5",
+   "series": "Age of X-Man: X-Tremists",
+   "vol": "2019",
+   "num": "5",
+   "title": "Age of X-Man: X-Tremists #5",
+   "date": {
+    "cover": "2019-08",
+    "onsale": "2019-06-26",
+    "source": "Marvel Database, \"Age of X-Man: X-Tremists Vol 1 5\" (rev 11302785, fetched 2026-12-18): cover August 2019; Marvel Database, \"Age of X-Man: X-Tremists Vol 1 5\" (rev 11302785, fetched 2026-12-18): release date June 26, 2019; Grand Comics Database, \"Age of X-Man: X-Tremists (2019 series) #5\" (https://www.comics.org/issue/1980710/, fetched 2026-12-17): on sale 2019-06-26; on sale 2019-06-26: both sources agree"
+   },
+   "order": 29,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Leah Williams"
+    ],
+    "artists": [
+     "Georges Jeanty"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-prisoner-x-2019-5",
+   "series": "Age of X-Man: Prisoner X",
+   "vol": "2019",
+   "num": "5",
+   "title": "Age of X-Man: Prisoner X #5",
+   "date": {
+    "cover": "2019-09",
+    "onsale": "2019-07-03",
+    "source": "Marvel Database, \"Age of X-Man: Prisoner X Vol 1 5\" (rev 11302770, fetched 2026-12-18): cover September 2019; Marvel Database, \"Age of X-Man: Prisoner X Vol 1 5\" (rev 11302770, fetched 2026-12-18): release date July 3, 2019; Grand Comics Database, \"Age of X-Man: Prisoner X (2019 series) #5\" (https://www.comics.org/issue/1987286/, fetched 2026-12-17): on sale 2019-07-03; on sale 2019-07-03: both sources agree"
+   },
+   "order": 30,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Vita Ayala"
+    ],
+    "artists": [
+     "Germán Peralta",
+     "Matt Horak"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-apocalypse-and-the-x-tracts-2019-5",
+   "series": "Age of X-Man: Apocalypse and the X-Tracts",
+   "vol": "2019",
+   "num": "5",
+   "title": "Age of X-Man: Apocalypse & the X-Tracts #5",
+   "date": {
+    "cover": "2019-09",
+    "onsale": "2019-07-10",
+    "source": "Marvel Database, \"Age of X-Man: Apocalypse & the X-Tracts Vol 1 5\" (rev 11302759, fetched 2026-12-18): cover September 2019; Marvel Database, \"Age of X-Man: Apocalypse & the X-Tracts Vol 1 5\" (rev 11302759, fetched 2026-12-18): release date July 10, 2019; Grand Comics Database, \"Age of X-Man: Apocalypse and the X-Tracts (2019 series) #5\" (https://www.comics.org/issue/1987809/, fetched 2026-12-17): on sale 2019-07-10; on sale 2019-07-10: both sources agree"
+   },
+   "order": 31,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Salvador Espin"
+    ]
+   }
+  },
+  {
+   "issueId": "age-of-x-man-omega-2019-1",
+   "series": "Age of X-Man Omega",
+   "vol": "2019",
+   "num": "1",
+   "title": "Age of X-Man Omega #1",
+   "date": {
+    "cover": "2019-09",
+    "onsale": "2019-07-17",
+    "source": "Marvel Database, \"Age of X-Man Omega Vol 1 1\" (rev 11302752, fetched 2026-12-18): cover September 2019; Marvel Database, \"Age of X-Man Omega Vol 1 1\" (rev 11302752, fetched 2026-12-18): release date July 17, 2019; Grand Comics Database, \"Age of X-Man Omega (2019 series) #1\" (https://www.comics.org/issue/1997299/, fetched 2026-12-17): on sale 2019-07-17; on sale 2019-07-17: both sources agree"
+   },
+   "order": 32,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Zac Thompson",
+     "Lonnie Nadler"
+    ],
+    "artists": [
+     "Simone Buonfantino"
+    ]
+   }
+  }
+ ]
+}

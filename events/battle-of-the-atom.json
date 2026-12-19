@@ -1,0 +1,259 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "battle-of-the-atom",
+ "name": "Battle of the Atom",
+ "chapters": [
+  {
+   "issueId": "x-men-battle-of-the-atom-2013-1",
+   "series": "X-Men: Battle of the Atom",
+   "vol": "2013",
+   "num": "1",
+   "title": "X-Men: Battle of the Atom #1",
+   "date": {
+    "cover": "2013-11",
+    "onsale": "2013-09-04",
+    "source": "Marvel Database, \"X-Men: Battle of the Atom Vol 1 1\" (rev 11339015, fetched 2026-12-16): cover November 2013; Marvel Database, \"X-Men: Battle of the Atom Vol 1 1\" (rev 11339015, fetched 2026-12-16): release date September 4, 2013; Grand Comics Database, \"X-Men: Battle of the Atom (2013 series) #1\" (https://www.comics.org/issue/1142820/, fetched 2026-12-17): on sale 2013-09-04; on sale 2013-09-04: both sources agree"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Frank Cho",
+     "Stuart Immonen"
+    ]
+   }
+  },
+  {
+   "issueId": "all-new-x-men-2013-16",
+   "series": "All-New X-Men",
+   "vol": "2013",
+   "num": "16",
+   "title": "All-New X-Men #16",
+   "date": {
+    "cover": "2013-11",
+    "onsale": "2013-09-04",
+    "source": "Marvel Database, \"All-New X-Men Vol 1 16\" (rev 11303115, fetched 2026-12-16): cover November 2013; Marvel Database, \"All-New X-Men Vol 1 16\" (rev 11303115, fetched 2026-12-16): release date September 4, 2013; Grand Comics Database, \"All-New X-Men (2013 series) #16\" (https://www.comics.org/issue/1140374/, fetched 2026-12-16): on sale 2013-09-04; on sale 2013-09-04: both sources agree"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Stuart Immonen"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2013-5",
+   "series": "X-Men",
+   "vol": "2013",
+   "num": "5",
+   "title": "X-Men (2013) #5",
+   "date": {
+    "cover": "2013-11",
+    "onsale": "2013-09-11",
+    "source": "Marvel Database, \"X-Men Vol 4 5\" (rev 11338846, fetched 2026-12-16): cover November 2013; Marvel Database, \"X-Men Vol 4 5\" (rev 11338846, fetched 2026-12-16): release date September 11, 2013; Grand Comics Database, \"X-Men (2013 series) #5\" (https://www.comics.org/issue/1140931/, fetched 2026-12-17): on sale 2013-09-11; on sale 2013-09-11: both sources agree"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Wood"
+    ],
+    "artists": [
+     "David López"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-2013-12",
+   "series": "Uncanny X-Men",
+   "vol": "2013",
+   "num": "12",
+   "title": "Uncanny X-Men (2013) #12",
+   "date": {
+    "cover": "2013-11",
+    "onsale": "2013-09-18",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 3 12\" (rev 11334609, fetched 2026-12-16): cover November 2013; Marvel Database, \"Uncanny X-Men Vol 3 12\" (rev 11334609, fetched 2026-12-16): release date September 18, 2013; Grand Comics Database, \"Uncanny X-Men (2013 series) #12\" (https://www.comics.org/issue/1141786/, fetched 2026-12-16): on sale 2013-09-18; on sale 2013-09-18: both sources agree"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-and-the-x-men-2011-36",
+   "series": "Wolverine & the X-Men",
+   "vol": "2011",
+   "num": "36",
+   "title": "Wolverine and the X-Men #36",
+   "date": {
+    "cover": "2013-11",
+    "onsale": "2013-09-25",
+    "source": "Marvel Database, \"Wolverine & the X-Men Vol 1 36\" (rev 11336401, fetched 2026-12-16): cover November 2013; Marvel Database, \"Wolverine & the X-Men Vol 1 36\" (rev 11336401, fetched 2026-12-16): release date September 25, 2013; Grand Comics Database, \"Wolverine & the X-Men (2011 series) #36\" (https://www.comics.org/issue/1142571/, fetched 2026-12-17): on sale 2013-09-25; on sale 2013-09-25: both sources agree"
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Giuseppe Camuncoli"
+    ]
+   }
+  },
+  {
+   "issueId": "all-new-x-men-2013-17",
+   "series": "All-New X-Men",
+   "vol": "2013",
+   "num": "17",
+   "title": "All-New X-Men #17",
+   "date": {
+    "cover": "2013-12",
+    "onsale": "2013-10-02",
+    "source": "Marvel Database, \"All-New X-Men Vol 1 17\" (rev 11303116, fetched 2026-12-16): cover December 2013; Marvel Database, \"All-New X-Men Vol 1 17\" (rev 11303116, fetched 2026-12-16): release date October 2, 2013; Grand Comics Database, \"All-New X-Men (2013 series) #17\" (https://www.comics.org/issue/1143336/, fetched 2026-12-16): on sale 2013-10-02; on sale 2013-10-02: both sources agree"
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Stuart Immonen"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2013-6",
+   "series": "X-Men",
+   "vol": "2013",
+   "num": "6",
+   "title": "X-Men (2013) #6",
+   "date": {
+    "cover": "2013-12",
+    "onsale": "2013-10-09",
+    "source": "Marvel Database, \"X-Men Vol 4 6\" (rev 11338847, fetched 2026-12-16): cover December 2013; Marvel Database, \"X-Men Vol 4 6\" (rev 11338847, fetched 2026-12-16): release date October 9, 2013; Grand Comics Database, \"X-Men (2013 series) #6\" (https://www.comics.org/issue/1145556/, fetched 2026-12-17): on sale 2013-10-09; on sale 2013-10-09: both sources agree"
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Wood"
+    ],
+    "artists": [
+     "David López"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-2013-13",
+   "series": "Uncanny X-Men",
+   "vol": "2013",
+   "num": "13",
+   "title": "Uncanny X-Men (2013) #13",
+   "date": {
+    "cover": "2013-12",
+    "onsale": "2013-10-16",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 3 13\" (rev 11334610, fetched 2026-12-16): cover December 2013; Marvel Database, \"Uncanny X-Men Vol 3 13\" (rev 11334610, fetched 2026-12-16): release date October 16, 2013; Grand Comics Database, \"Uncanny X-Men (2013 series) #13\" (https://www.comics.org/issue/1148207/, fetched 2026-12-16): on sale 2013-10-16; on sale 2013-10-16: both sources agree"
+   },
+   "order": 8,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-and-the-x-men-2011-37",
+   "series": "Wolverine & the X-Men",
+   "vol": "2011",
+   "num": "37",
+   "title": "Wolverine and the X-Men #37",
+   "date": {
+    "cover": "2013-12",
+    "onsale": "2013-10-23",
+    "source": "Marvel Database, \"Wolverine & the X-Men Vol 1 37\" (rev 11336402, fetched 2026-12-16): cover December 2013; Marvel Database, \"Wolverine & the X-Men Vol 1 37\" (rev 11336402, fetched 2026-12-16): release date October 23, 2013; Grand Comics Database, \"Wolverine & the X-Men (2011 series) #37\" (https://www.comics.org/issue/1149603/, fetched 2026-12-17): on sale 2013-10-23; on sale 2013-10-23: both sources agree"
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Giuseppe Camuncoli"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-battle-of-the-atom-2013-2",
+   "series": "X-Men: Battle of the Atom",
+   "vol": "2013",
+   "num": "2",
+   "title": "X-Men: Battle of the Atom #2",
+   "date": {
+    "cover": "2013-12",
+    "onsale": "2013-10-30",
+    "source": "Marvel Database, \"X-Men: Battle of the Atom Vol 1 2\" (rev 11339016, fetched 2026-12-16): cover December 2013; Marvel Database, \"X-Men: Battle of the Atom Vol 1 2\" (rev 11339016, fetched 2026-12-16): release date October 30, 2013; Grand Comics Database, \"X-Men: Battle of the Atom (2013 series) #2\" (https://www.comics.org/issue/1155442/, fetched 2026-12-17): on sale 2013-10-30; on sale 2013-10-30: both sources agree"
+   },
+   "order": 10,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Esad Ribić",
+     "Giuseppe Camuncoli"
+    ]
+   }
+  }
+ ]
+}

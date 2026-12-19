@@ -1,0 +1,466 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "endangered-species",
+ "name": "Endangered Species",
+ "chapters": [
+  {
+   "issueId": "x-men-endangered-species-2007-1",
+   "series": "X-Men: Endangered Species",
+   "vol": "2007",
+   "num": "1",
+   "title": "X-Men: Endangered Species #1",
+   "date": {
+    "cover": "2007-08",
+    "onsale": "2007-06-20",
+    "source": "Marvel Database, \"X-Men: Endangered Species Vol 1 1\" (rev 11339126, fetched 2026-12-18): cover August 2007; Marvel Database, \"X-Men: Endangered Species Vol 1 1\" (rev 11339126, fetched 2026-12-18): release date June 20, 2007; on sale 2007-06-20: one source (Marvel Database)"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Mike Carey"
+    ],
+    "artists": [
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-200",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "200",
+   "title": "X-Men (1991) #200",
+   "date": {
+    "cover": "2007-08",
+    "onsale": "2007-06-27",
+    "source": "Marvel Database, \"X-Men Vol 2 200\" (rev 11338689, fetched 2026-12-18): cover August 2007; Marvel Database, \"X-Men Vol 2 200\" (rev 11338689, fetched 2026-12-18): release date June 27, 2007; on sale 2007-06-27: one source (Marvel Database)"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Mike Carey"
+    ],
+    "artists": [
+     "Chris Bachalo",
+     "Humberto Ramos",
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-488",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "488",
+   "title": "Uncanny X-Men #488",
+   "date": {
+    "cover": "2007-09",
+    "onsale": "2007-07-05",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 488\" (rev 11334525, fetched 2026-12-18): cover September 2007; Marvel Database, \"Uncanny X-Men Vol 1 488\" (rev 11334525, fetched 2026-12-18): release date July 5, 2007; on sale 2007-07-05: one source (Marvel Database)"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Ed Brubaker",
+     "Mike Carey"
+    ],
+    "artists": [
+     "Salvador Larroca",
+     "Mark Bagley"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-2006-21",
+   "series": "X-Factor",
+   "vol": "2006",
+   "num": "21",
+   "title": "X-Factor (2005) #21",
+   "date": {
+    "cover": "2007-09",
+    "onsale": "2007-07-11",
+    "source": "Marvel Database, \"X-Factor Vol 3 21\" (rev 11362739, fetched 2026-12-16): cover September 2007; Marvel Database, \"X-Factor Vol 3 21\" (rev 11362739, fetched 2026-12-16): release date July 11, 2007; Grand Comics Database, \"X-Factor (2006 series) #21\" (https://www.comics.org/issue/364333/, fetched 2026-12-17): on sale 2007-07-11; on sale 2007-07-11: both sources agree"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Peter David",
+     "Mike Carey"
+    ],
+    "artists": [
+     "Pablo Raimondi",
+     "Mark Bagley"
+    ]
+   }
+  },
+  {
+   "issueId": "new-x-men-2004-40",
+   "series": "New X-Men",
+   "vol": "2004",
+   "num": "40",
+   "title": "New X-Men (2004) #40",
+   "date": {
+    "cover": "2007-09",
+    "onsale": "2007-07-18",
+    "source": "Marvel Database, \"New X-Men Vol 2 40\" (rev 11324364, fetched 2026-12-16): cover September 2007; Marvel Database, \"New X-Men Vol 2 40\" (rev 11324364, fetched 2026-12-16): release date July 18, 2007; Grand Comics Database, \"New X-Men (2004 series) #40\" (https://www.comics.org/issue/360085/, fetched 2026-12-16): on sale 2007-07-18; on sale 2007-07-18: both sources agree"
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Christopher Yost",
+     "Craig Kyle",
+     "Chris Yost"
+    ],
+    "artists": [
+     "Skottie Young",
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-201",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "201",
+   "title": "X-Men (1991) #201",
+   "date": {
+    "cover": "2007-09",
+    "onsale": "2007-07-25",
+    "source": "Marvel Database, \"X-Men Vol 2 201\" (rev 11363504, fetched 2026-12-18): cover September 2007; Marvel Database, \"X-Men Vol 2 201\" (rev 11363504, fetched 2026-12-18): release date July 25, 2007; on sale 2007-07-25: one source (Marvel Database)"
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Mike Carey",
+     "Chris Yost"
+    ],
+    "artists": [
+     "Humberto Ramos",
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-489",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "489",
+   "title": "Uncanny X-Men #489",
+   "date": {
+    "cover": "2007-10",
+    "onsale": "2007-08-01",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 489\" (rev 11334526, fetched 2026-12-18): cover October 2007; Marvel Database, \"Uncanny X-Men Vol 1 489\" (rev 11334526, fetched 2026-12-18): release date August 1, 2007; on sale 2007-08-01: one source (Marvel Database)"
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Ed Brubaker",
+     "Mike Carey"
+    ],
+    "artists": [
+     "Salvador Larroca",
+     "Mike Perkins"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-2006-22",
+   "series": "X-Factor",
+   "vol": "2006",
+   "num": "22",
+   "title": "X-Factor (2005) #22",
+   "date": {
+    "cover": "2007-10",
+    "onsale": "2007-08-08",
+    "source": "Marvel Database, \"X-Factor Vol 3 22\" (rev 11362746, fetched 2026-12-16): cover October 2007; Marvel Database, \"X-Factor Vol 3 22\" (rev 11362746, fetched 2026-12-16): release date August 8, 2007; Grand Comics Database, \"X-Factor (2006 series) #22\" (https://www.comics.org/issue/364516/, fetched 2026-12-17): on sale 2007-08-08; on sale 2007-08-08: both sources agree"
+   },
+   "order": 8,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Peter David",
+     "Mike Carey"
+    ],
+    "artists": [
+     "Pablo Raimondi",
+     "Mike Perkins"
+    ]
+   }
+  },
+  {
+   "issueId": "new-x-men-2004-41",
+   "series": "New X-Men",
+   "vol": "2004",
+   "num": "41",
+   "title": "New X-Men (2004) #41",
+   "date": {
+    "cover": "2007-10",
+    "onsale": "2007-08-15",
+    "source": "Marvel Database, \"New X-Men Vol 2 41\" (rev 11324365, fetched 2026-12-16): cover October 2007; Marvel Database, \"New X-Men Vol 2 41\" (rev 11324365, fetched 2026-12-16): release date August 15, 2007; Grand Comics Database, \"New X-Men (2004 series) #41\" (https://www.comics.org/issue/369975/, fetched 2026-12-16): on sale 2007-08-15; on sale 2007-08-15: both sources agree"
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Christopher Yost",
+     "Craig Kyle",
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Skottie Young",
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-202",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "202",
+   "title": "X-Men (1991) #202",
+   "date": {
+    "cover": "2007-10",
+    "onsale": "2007-08-22",
+    "source": "Marvel Database, \"X-Men Vol 2 202\" (rev 11338691, fetched 2026-12-18): cover October 2007; Marvel Database, \"X-Men Vol 2 202\" (rev 11338691, fetched 2026-12-18): release date August 22, 2007; on sale 2007-08-22: one source (Marvel Database)"
+   },
+   "order": 10,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Mike Carey",
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Humberto Ramos",
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-490",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "490",
+   "title": "Uncanny X-Men #490",
+   "date": {
+    "cover": "2007-11",
+    "onsale": "2007-09-06",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 490\" (rev 11334527, fetched 2026-12-18): cover November 2007; Marvel Database, \"Uncanny X-Men Vol 1 490\" (rev 11334527, fetched 2026-12-18): release date September 6, 2007; on sale 2007-09-06: one source (Marvel Database)"
+   },
+   "order": 11,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Ed Brubaker",
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Salvador Larroca",
+     "Tom Grummett"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-2006-23",
+   "series": "X-Factor",
+   "vol": "2006",
+   "num": "23",
+   "title": "X-Factor (2005) #23",
+   "date": {
+    "cover": "2007-11",
+    "onsale": "2007-09-12",
+    "source": "Marvel Database, \"X-Factor Vol 3 23\" (rev 11362747, fetched 2026-12-16): cover November 2007; Marvel Database, \"X-Factor Vol 3 23\" (rev 11362747, fetched 2026-12-16): release date September 12, 2007; Grand Comics Database, \"X-Factor (2006 series) #23\" (https://www.comics.org/issue/364517/, fetched 2026-12-17): on sale 2007-09-12; on sale 2007-09-12: both sources agree"
+   },
+   "order": 12,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Peter David",
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Pablo Raimondi",
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
+   "issueId": "new-x-men-2004-42",
+   "series": "New X-Men",
+   "vol": "2004",
+   "num": "42",
+   "title": "New X-Men (2004) #42",
+   "date": {
+    "cover": "2007-11",
+    "onsale": "2007-09-19",
+    "source": "Marvel Database, \"New X-Men Vol 2 42\" (rev 11324366, fetched 2026-12-16): cover November 2007; Marvel Database, \"New X-Men Vol 2 42\" (rev 11324366, fetched 2026-12-16): release date September 19, 2007; Grand Comics Database, \"New X-Men (2004 series) #42\" (https://www.comics.org/issue/374659/, fetched 2026-12-16): on sale 2007-09-19; on sale 2007-09-19: both sources agree"
+   },
+   "order": 13,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Christopher Yost",
+     "Craig Kyle",
+     "Mike Carey"
+    ],
+    "artists": [
+     "Skottie Young",
+     "Mike Perkins"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-203",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "203",
+   "title": "X-Men (1991) #203",
+   "date": {
+    "cover": "2007-11",
+    "onsale": "2007-09-26",
+    "source": "Marvel Database, \"X-Men Vol 2 203\" (rev 11338692, fetched 2026-12-18): cover November 2007; Marvel Database, \"X-Men Vol 2 203\" (rev 11338692, fetched 2026-12-18): release date September 26, 2007; on sale 2007-09-26: one source (Marvel Database)"
+   },
+   "order": 14,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Mike Carey"
+    ],
+    "artists": [
+     "Humberto Ramos",
+     "Mike Perkins"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-491",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "491",
+   "title": "Uncanny X-Men #491",
+   "date": {
+    "cover": "2007-12",
+    "onsale": "2007-10-03",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 491\" (rev 11334528, fetched 2026-12-18): cover December 2007; Marvel Database, \"Uncanny X-Men Vol 1 491\" (rev 11334528, fetched 2026-12-18): release date October 3, 2007; on sale 2007-10-03: one source (Marvel Database)"
+   },
+   "order": 15,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Ed Brubaker",
+     "Christopher Yost"
+    ],
+    "artists": [
+     "Salvador Larroca",
+     "Andrea Di Vito"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-2006-24",
+   "series": "X-Factor",
+   "vol": "2006",
+   "num": "24",
+   "title": "X-Factor (2005) #24",
+   "date": {
+    "cover": "2007-12",
+    "onsale": "2007-10-10",
+    "source": "Marvel Database, \"X-Factor Vol 3 24\" (rev 11362749, fetched 2026-12-16): cover December 2007; Marvel Database, \"X-Factor Vol 3 24\" (rev 11362749, fetched 2026-12-16): release date October 10, 2007; Grand Comics Database, \"X-Factor (2006 series) #24\" (https://www.comics.org/issue/364518/, fetched 2026-12-17): on sale 2007-10-10; on sale 2007-10-10: both sources agree"
+   },
+   "order": 16,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Peter David",
+     "Chris Yost"
+    ],
+    "artists": [
+     "Pablo Raimondi",
+     "Valentine De Landro",
+     "Andrea Di Vito"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-204",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "204",
+   "title": "X-Men (1991) #204",
+   "date": {
+    "cover": "2007-12",
+    "onsale": "2007-10-24",
+    "source": "Marvel Database, \"X-Men Vol 2 204\" (rev 11355776, fetched 2026-12-18): cover December 2007; Marvel Database, \"X-Men Vol 2 204\" (rev 11355776, fetched 2026-12-18): release date October 24, 2007; on sale 2007-10-24: one source (Marvel Database)"
+   },
+   "order": 17,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Mike Carey"
+    ],
+    "artists": [
+     "Mike Choi",
+     "Scot Eaton"
+    ]
+   }
+  }
+ ]
+}

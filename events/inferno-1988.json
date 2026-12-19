@@ -1,0 +1,1049 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "inferno-1988",
+ "name": "Inferno (1988)",
+ "chapters": [
+  {
+   "issueId": "x-terminators-1988-1",
+   "series": "X-Terminators",
+   "vol": "1988",
+   "num": "1",
+   "title": "X-Terminators (1988) #1",
+   "date": {
+    "cover": "1988-10",
+    "onsale": "1988-06-23",
+    "source": "Marvel Database, \"X-Terminators Vol 1 1\" (rev 11339565, fetched 2026-12-18): cover October 1988; Marvel Database, \"X-Terminators Vol 1 1\" (rev 11339565, fetched 2026-12-18): release date June 21, 1988; Grand Comics Database, \"X-Terminators (1988 series) #1\" (https://www.comics.org/issue/45137/, fetched 2026-12-18): on sale 1988-06-23; on sale 1988-06-23: the sources disagree; a tie goes to GCD"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 401,
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Jon Bogdanove"
+    ]
+   }
+  },
+  {
+   "issueId": "x-terminators-1988-2",
+   "series": "X-Terminators",
+   "vol": "1988",
+   "num": "2",
+   "title": "X-Terminators (1988) #2",
+   "date": {
+    "cover": "1988-11",
+    "onsale": "1988-07-21",
+    "source": "Marvel Database, \"X-Terminators Vol 1 2\" (rev 11339566, fetched 2026-12-18): cover November 1988; Marvel Database, \"X-Terminators Vol 1 2\" (rev 11339566, fetched 2026-12-18): release date July 19, 1988; Grand Comics Database, \"X-Terminators (1988 series) #2\" (https://www.comics.org/issue/45278/, fetched 2026-12-18): on sale 1988-07-21; on sale 1988-07-21: the sources disagree; a tie goes to GCD"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Jon Bogdanove"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-239",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "239",
+   "title": "Uncanny X-Men #239",
+   "date": {
+    "cover": "1988-12",
+    "onsale": "1988-08-18",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 239\" (rev 11334263, fetched 2026-12-16): cover December 1988; Marvel Database, \"Uncanny X-Men Vol 1 239\" (rev 11334263, fetched 2026-12-16): release date August 16, 1988; Grand Comics Database, \"The Uncanny X-Men (1981 series) #239\" (https://www.comics.org/issue/45394/, fetched 2026-12-17): on sale 1988-08-18; on sale 1988-08-18: the sources disagree; a tie goes to GCD"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Marc Silvestri"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-1963-298",
+   "series": "Avengers",
+   "vol": "1963",
+   "num": "298",
+   "title": "Avengers (1963) #298",
+   "date": {
+    "cover": "1988-12",
+    "onsale": "1988-08-18",
+    "source": "Marvel Database, \"Avengers Vol 1 298\" (rev 11355478, fetched 2026-12-18): cover December 1988; Marvel Database, \"Avengers Vol 1 298\" (rev 11355478, fetched 2026-12-18): release date August 16, 1988; Grand Comics Database, \"The Avengers (1963 series) #298\" (https://www.comics.org/issue/45369/, fetched 2026-12-17): on sale 1988-08-18; on sale 1988-08-18: the sources disagree; a tie goes to GCD"
+   },
+   "order": 4,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 301,
+   "credits": {
+    "writers": [
+     "Walter Simonson"
+    ],
+    "artists": [
+     "John Buscema"
+    ]
+   }
+  },
+  {
+   "issueId": "power-pack-1984-42",
+   "series": "Power Pack",
+   "vol": "1984",
+   "num": "42",
+   "title": "Power Pack (1984) #42",
+   "date": {
+    "cover": "1988-12",
+    "onsale": "1988-08-18",
+    "source": "Marvel Database, \"Power Pack Vol 1 42\" (rev 11325547, fetched 2026-12-18): cover December 1988; Marvel Database, \"Power Pack Vol 1 42\" (rev 11325547, fetched 2026-12-18): release date August 16, 1988; Grand Comics Database, \"Power Pack (1984 series) #42\" (https://www.comics.org/issue/45381/, fetched 2026-12-18): on sale 1988-08-18; on sale 1988-08-18: the sources disagree; a tie goes to GCD"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 302,
+   "credits": {
+    "writers": [
+     "Jon Bogdanove"
+    ],
+    "artists": [
+     "Jon Bogdanove"
+    ]
+   }
+  },
+  {
+   "issueId": "x-terminators-1988-3",
+   "series": "X-Terminators",
+   "vol": "1988",
+   "num": "3",
+   "title": "X-Terminators (1988) #3",
+   "date": {
+    "cover": "1988-12",
+    "onsale": "1988-08-25",
+    "source": "Marvel Database, \"X-Terminators Vol 1 3\" (rev 11339568, fetched 2026-12-18): cover December 1988; Marvel Database, \"X-Terminators Vol 1 3\" (rev 11339568, fetched 2026-12-18): release date August 16, 1988; Grand Comics Database, \"X-Terminators (1988 series) #3\" (https://www.comics.org/issue/45408/, fetched 2026-12-18): on sale 1988-08-25; on sale 1988-08-25: the sources disagree; a tie goes to GCD"
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 303,
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Jon Bogdanove"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-35",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "35",
+   "title": "X-Factor #35",
+   "date": {
+    "cover": "1988-12",
+    "onsale": "1988-08-30",
+    "source": "Marvel Database, \"X-Factor Vol 1 35\" (rev 11337447, fetched 2026-12-18): cover December 1988; Marvel Database, \"X-Factor Vol 1 35\" (rev 11337447, fetched 2026-12-18): release date August 30, 1988; Grand Comics Database, \"X-Factor (1986 series) #35\" (https://www.comics.org/issue/45397/, fetched 2026-12-18): on sale 1988-08-30; on sale 1988-08-30: both sources agree"
+   },
+   "order": 7,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 304,
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Terry Shoemaker"
+    ]
+   }
+  },
+  {
+   "issueId": "daredevil-1964-262",
+   "series": "Daredevil",
+   "vol": "1964",
+   "num": "262",
+   "title": "Daredevil (1964) #262",
+   "date": {
+    "cover": "1989-01",
+    "onsale": "1988-09-08",
+    "source": "Marvel Database, \"Daredevil Vol 1 262\" (rev 11310424, fetched 2026-12-18): cover January 1989; Marvel Database, \"Daredevil Vol 1 262\" (rev 11310424, fetched 2026-12-18): release date September 6, 1988; Grand Comics Database, \"Daredevil (1964 series) #262\" (https://www.comics.org/issue/45745/, fetched 2026-12-17): on sale 1988-09-08; on sale 1988-09-08: the sources disagree; a tie goes to GCD"
+   },
+   "order": 8,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Ann Nocenti"
+    ],
+    "artists": [
+     "John Romita Jr."
+    ]
+   }
+  },
+  {
+   "issueId": "amazing-spider-man-1963-311",
+   "series": "Amazing Spider-Man",
+   "vol": "1963",
+   "num": "311",
+   "title": "Amazing Spider-Man (1963) #311",
+   "date": {
+    "cover": "1989-01",
+    "onsale": "1988-09-13",
+    "source": "Marvel Database, \"Amazing Spider-Man Vol 1 311\" (rev 11303850, fetched 2026-12-18): cover January 1989; Marvel Database, \"Amazing Spider-Man Vol 1 311\" (rev 11303850, fetched 2026-12-18): release date September 13, 1988; Grand Comics Database, \"The Amazing Spider-Man (1963 series) #311\" (https://www.comics.org/issue/45740/, fetched 2026-12-17): on sale 1988-09-13; on sale 1988-09-13: both sources agree"
+   },
+   "order": 9,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "David Michelinie"
+    ],
+    "artists": [
+     "Todd McFarlane"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-36",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "36",
+   "title": "X-Factor #36",
+   "date": {
+    "cover": "1989-01",
+    "onsale": "1988-09-27",
+    "source": "Marvel Database, \"X-Factor Vol 1 36\" (rev 11337448, fetched 2026-12-16): cover January 1989; Marvel Database, \"X-Factor Vol 1 36\" (rev 11337448, fetched 2026-12-16): release date September 27, 1988; Grand Comics Database, \"X-Factor (1986 series) #36\" (https://www.comics.org/issue/45768/, fetched 2026-12-17): on sale 1988-09-27; on sale 1988-09-27: both sources agree"
+   },
+   "order": 10,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Walter Simonson"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-240",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "240",
+   "title": "Uncanny X-Men #240",
+   "date": {
+    "cover": "1989-01",
+    "onsale": "1988-09-22",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 240\" (rev 11334264, fetched 2026-12-16): cover January 1989; Marvel Database, \"Uncanny X-Men Vol 1 240\" (rev 11334264, fetched 2026-12-16): release date September 20, 1988; Grand Comics Database, \"The Uncanny X-Men (1981 series) #240\" (https://www.comics.org/issue/45765/, fetched 2026-12-17): on sale 1988-09-22; on sale 1988-09-22: the sources disagree; a tie goes to GCD"
+   },
+   "order": 11,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Marc Silvestri"
+    ]
+   }
+  },
+  {
+   "issueId": "new-mutants-1983-71",
+   "series": "New Mutants",
+   "vol": "1983",
+   "num": "71",
+   "title": "New Mutants #71",
+   "date": {
+    "cover": "1989-01",
+    "onsale": "1988-09-15",
+    "source": "Marvel Database, \"New Mutants Vol 1 71\" (rev 11324025, fetched 2026-12-16): cover January 1989; Marvel Database, \"New Mutants Vol 1 71\" (rev 11324025, fetched 2026-12-16): release date September 13, 1988; Grand Comics Database, \"The New Mutants (1983 series) #71\" (https://www.comics.org/issue/45794/, fetched 2026-12-16): on sale 1988-09-15; on sale 1988-09-15: the sources disagree; a tie goes to GCD"
+   },
+   "order": 12,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Bret Blevins"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-1963-299",
+   "series": "Avengers",
+   "vol": "1963",
+   "num": "299",
+   "title": "Avengers (1963) #299",
+   "date": {
+    "cover": "1989-01",
+    "onsale": "1988-09-22",
+    "source": "Marvel Database, \"Avengers Vol 1 299\" (rev 11355610, fetched 2026-12-18): cover January 1989; Marvel Database, \"Avengers Vol 1 299\" (rev 11355610, fetched 2026-12-18): release date September 20, 1988; Grand Comics Database, \"The Avengers (1963 series) #299\" (https://www.comics.org/issue/45741/, fetched 2026-12-17): on sale 1988-09-22; on sale 1988-09-22: the sources disagree; a tie goes to GCD"
+   },
+   "order": 13,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 501,
+   "credits": {
+    "writers": [
+     "Walter Simonson"
+    ],
+    "artists": [
+     "John Buscema"
+    ]
+   }
+  },
+  {
+   "issueId": "fantastic-four-1961-322",
+   "series": "Fantastic Four",
+   "vol": "1961",
+   "num": "322",
+   "title": "Fantastic Four (1961) #322",
+   "date": {
+    "cover": "1989-01",
+    "onsale": "1988-09-29",
+    "source": "Marvel Database, \"Fantastic Four Vol 1 322\" (rev 11314162, fetched 2026-12-18): cover January 1989; Marvel Database, \"Fantastic Four Vol 1 322\" (rev 11314162, fetched 2026-12-18): release date September 27, 1988; Grand Comics Database, \"Fantastic Four (1961 series) #322\" (https://www.comics.org/issue/45748/, fetched 2026-12-17): on sale 1988-09-29; on sale 1988-09-29: the sources disagree; a tie goes to GCD"
+   },
+   "order": 14,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 502,
+   "credits": {
+    "writers": [
+     "Steve Englehart"
+    ],
+    "artists": [
+     "Keith Pollard"
+    ]
+   }
+  },
+  {
+   "issueId": "power-pack-1984-43",
+   "series": "Power Pack",
+   "vol": "1984",
+   "num": "43",
+   "title": "Power Pack (1984) #43",
+   "date": {
+    "cover": "1989-01",
+    "onsale": "1988-09-29",
+    "source": "Marvel Database, \"Power Pack Vol 1 43\" (rev 11325548, fetched 2026-12-18): cover January 1989; Marvel Database, \"Power Pack Vol 1 43\" (rev 11325548, fetched 2026-12-18): release date September 27, 1988; Grand Comics Database, \"Power Pack (1984 series) #43\" (https://www.comics.org/issue/45753/, fetched 2026-12-18): on sale 1988-09-29; on sale 1988-09-29: the sources disagree; a tie goes to GCD"
+   },
+   "order": 15,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 503,
+   "credits": {
+    "writers": [
+     "Jon Bogdanove"
+    ],
+    "artists": [
+     "Jon Bogdanove",
+     "Sal Velluto"
+    ]
+   }
+  },
+  {
+   "issueId": "spectacular-spider-man-1976-146",
+   "series": "Spectacular Spider-Man",
+   "vol": "1976",
+   "num": "146",
+   "title": "Spectacular Spider-Man (1976) #146",
+   "date": {
+    "cover": "1989-01",
+    "onsale": "1988-09-29",
+    "source": "Marvel Database, \"Spectacular Spider-Man Vol 1 146\" (rev 11328112, fetched 2026-12-18): cover January 1989; Marvel Database, \"Spectacular Spider-Man Vol 1 146\" (rev 11328112, fetched 2026-12-18): release date September 27, 1988; Grand Comics Database, \"The Spectacular Spider-Man (1976 series) #146\" (https://www.comics.org/issue/45760/, fetched 2026-12-18): on sale 1988-09-29; on sale 1988-09-29: the sources disagree; a tie goes to GCD"
+   },
+   "order": 16,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 504,
+   "credits": {
+    "writers": [
+     "Gerry Conway"
+    ],
+    "artists": [
+     "Sal Buscema"
+    ]
+   }
+  },
+  {
+   "issueId": "x-terminators-1988-4",
+   "series": "X-Terminators",
+   "vol": "1988",
+   "num": "4",
+   "title": "X-Terminators (1988) #4",
+   "date": {
+    "cover": "1989-01",
+    "onsale": "1988-09-29",
+    "source": "Marvel Database, \"X-Terminators Vol 1 4\" (rev 11339569, fetched 2026-12-18): cover January 1989; Marvel Database, \"X-Terminators Vol 1 4\" (rev 11339569, fetched 2026-12-18): release date September 27, 1988; Grand Comics Database, \"X-Terminators (1988 series) #4\" (https://www.comics.org/issue/45780/, fetched 2026-12-18): on sale 1988-09-29; on sale 1988-09-29: the sources disagree; a tie goes to GCD"
+   },
+   "order": 17,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 505,
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Jon Bogdanove"
+    ]
+   }
+  },
+  {
+   "issueId": "web-of-spider-man-1985-47",
+   "series": "Web of Spider-Man",
+   "vol": "1985",
+   "num": "47",
+   "title": "Web of Spider-Man (1985) #47",
+   "date": {
+    "cover": "1989-02",
+    "onsale": "1988-10-04",
+    "source": "Marvel Database, \"Web of Spider-Man Vol 1 47\" (rev 11335761, fetched 2026-12-18): cover February 1989; Marvel Database, \"Web of Spider-Man Vol 1 47\" (rev 11335761, fetched 2026-12-18): release date October 4, 1988; Grand Comics Database, \"Web of Spider-Man (1985 series) #47\" (https://www.comics.org/issue/45887/, fetched 2026-12-18): on sale 1988-10-04; on sale 1988-10-04: both sources agree"
+   },
+   "order": 18,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Gerry Conway"
+    ],
+    "artists": [
+     "Alex Saviuk"
+    ]
+   }
+  },
+  {
+   "issueId": "daredevil-1964-263",
+   "series": "Daredevil",
+   "vol": "1964",
+   "num": "263",
+   "title": "Daredevil (1964) #263",
+   "date": {
+    "cover": "1989-02",
+    "onsale": "1988-10-06",
+    "source": "Marvel Database, \"Daredevil Vol 1 263\" (rev 11310425, fetched 2026-12-18): cover February 1989; Marvel Database, \"Daredevil Vol 1 263\" (rev 11310425, fetched 2026-12-18): release date October 4, 1988; Grand Comics Database, \"Daredevil (1964 series) #263\" (https://www.comics.org/issue/45867/, fetched 2026-12-17): on sale 1988-10-06; on sale 1988-10-06: the sources disagree; a tie goes to GCD"
+   },
+   "order": 19,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Ann Nocenti"
+    ],
+    "artists": [
+     "John Romita Jr."
+    ]
+   }
+  },
+  {
+   "issueId": "amazing-spider-man-1963-312",
+   "series": "Amazing Spider-Man",
+   "vol": "1963",
+   "num": "312",
+   "title": "Amazing Spider-Man (1963) #312",
+   "date": {
+    "cover": "1989-02",
+    "onsale": "1988-10-11",
+    "source": "Marvel Database, \"Amazing Spider-Man Vol 1 312\" (rev 11303851, fetched 2026-12-18): cover February 1989; Marvel Database, \"Amazing Spider-Man Vol 1 312\" (rev 11303851, fetched 2026-12-18): release date October 11, 1988; Grand Comics Database, \"The Amazing Spider-Man (1963 series) #312\" (https://www.comics.org/issue/45863/, fetched 2026-12-17): on sale 1988-10-11; on sale 1988-10-11: both sources agree"
+   },
+   "order": 20,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "David Michelinie"
+    ],
+    "artists": [
+     "Todd McFarlane"
+    ]
+   }
+  },
+  {
+   "issueId": "new-mutants-1983-72",
+   "series": "New Mutants",
+   "vol": "1983",
+   "num": "72",
+   "title": "New Mutants #72",
+   "date": {
+    "cover": "1989-02",
+    "onsale": "1988-10-13",
+    "source": "Marvel Database, \"New Mutants Vol 1 72\" (rev 11324026, fetched 2026-12-16): cover February 1989; Marvel Database, \"New Mutants Vol 1 72\" (rev 11324026, fetched 2026-12-16): release date October 11, 1988; Grand Comics Database, \"The New Mutants (1983 series) #72\" (https://www.comics.org/issue/45913/, fetched 2026-12-16): on sale 1988-10-13; on sale 1988-10-13: the sources disagree; a tie goes to GCD"
+   },
+   "order": 21,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Bret Blevins"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-241",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "241",
+   "title": "Uncanny X-Men #241",
+   "date": {
+    "cover": "1989-02",
+    "onsale": "1988-10-20",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 241\" (rev 11334265, fetched 2026-12-16): cover February 1989; Marvel Database, \"Uncanny X-Men Vol 1 241\" (rev 11334265, fetched 2026-12-16): release date October 18, 1988; Grand Comics Database, \"The Uncanny X-Men (1981 series) #241\" (https://www.comics.org/issue/45886/, fetched 2026-12-17): on sale 1988-10-20; on sale 1988-10-20: the sources disagree; a tie goes to GCD"
+   },
+   "order": 22,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Marc Silvestri"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-37",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "37",
+   "title": "X-Factor #37",
+   "date": {
+    "cover": "1989-02",
+    "onsale": "1988-10-25",
+    "source": "Marvel Database, \"X-Factor Vol 1 37\" (rev 11337449, fetched 2026-12-16): cover February 1989; Marvel Database, \"X-Factor Vol 1 37\" (rev 11337449, fetched 2026-12-16): release date October 25, 1988; Grand Comics Database, \"X-Factor (1986 series) #37\" (https://www.comics.org/issue/45889/, fetched 2026-12-17): on sale 1988-10-25; on sale 1988-10-25: both sources agree"
+   },
+   "order": 23,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Walter Simonson"
+    ]
+   }
+  },
+  {
+   "issueId": "spectacular-spider-man-1976-147",
+   "series": "Spectacular Spider-Man",
+   "vol": "1976",
+   "num": "147",
+   "title": "Spectacular Spider-Man (1976) #147",
+   "date": {
+    "cover": "1989-02",
+    "onsale": "1988-10-25",
+    "source": "Marvel Database, \"Spectacular Spider-Man Vol 1 147\" (rev 11328113, fetched 2026-12-18): cover February 1989; Marvel Database, \"Spectacular Spider-Man Vol 1 147\" (rev 11328113, fetched 2026-12-18): release date October 25, 1988; Grand Comics Database, \"The Spectacular Spider-Man (1976 series) #147\" (https://www.comics.org/issue/45882/, fetched 2026-12-18): on sale 1988-10-25; on sale 1988-10-25: both sources agree"
+   },
+   "order": 24,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 501,
+   "credits": {
+    "writers": [
+     "Gerry Conway"
+    ],
+    "artists": [
+     "Sal Buscema"
+    ]
+   }
+  },
+  {
+   "issueId": "fantastic-four-1961-323",
+   "series": "Fantastic Four",
+   "vol": "1961",
+   "num": "323",
+   "title": "Fantastic Four (1961) #323",
+   "date": {
+    "cover": "1989-02",
+    "onsale": "1988-10-27",
+    "source": "Marvel Database, \"Fantastic Four Vol 1 323\" (rev 11353819, fetched 2026-12-18): cover February 1989; Marvel Database, \"Fantastic Four Vol 1 323\" (rev 11353819, fetched 2026-12-18): release date October 25, 1988; Grand Comics Database, \"Fantastic Four (1961 series) #323\" (https://www.comics.org/issue/45870/, fetched 2026-12-17): on sale 1988-10-27; on sale 1988-10-27: the sources disagree; a tie goes to GCD"
+   },
+   "order": 25,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 502,
+   "credits": {
+    "writers": [
+     "Steve Englehart"
+    ],
+    "artists": [
+     "Keith Pollard"
+    ]
+   }
+  },
+  {
+   "issueId": "excalibur-1988-6",
+   "series": "Excalibur",
+   "vol": "1988",
+   "num": "6",
+   "title": "Excalibur #6",
+   "date": {
+    "cover": "1989-03",
+    "onsale": "1988-11-01",
+    "source": "Marvel Database, \"Excalibur Vol 1 6\" (rev 11313428, fetched 2026-12-16): cover March 1989; Marvel Database, \"Excalibur Vol 1 6\" (rev 11313428, fetched 2026-12-16): release date November 1, 1988; Grand Comics Database, \"Excalibur (1988 series) #6\" (https://www.comics.org/issue/45993/, fetched 2026-12-16): on sale 1988-11-01; on sale 1988-11-01: both sources agree"
+   },
+   "order": 26,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   }
+  },
+  {
+   "issueId": "web-of-spider-man-1985-48",
+   "series": "Web of Spider-Man",
+   "vol": "1985",
+   "num": "48",
+   "title": "Web of Spider-Man (1985) #48",
+   "date": {
+    "cover": "1989-03",
+    "onsale": "1988-11-01",
+    "source": "Marvel Database, \"Web of Spider-Man Vol 1 48\" (rev 11335762, fetched 2026-12-18): cover March 1989; Marvel Database, \"Web of Spider-Man Vol 1 48\" (rev 11335762, fetched 2026-12-18): release date November 1, 1988; Grand Comics Database, \"Web of Spider-Man (1985 series) #48\" (https://www.comics.org/issue/46011/, fetched 2026-12-18): on sale 1988-11-01; on sale 1988-11-01: both sources agree"
+   },
+   "order": 27,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 101,
+   "credits": {
+    "writers": [
+     "Gerry Conway"
+    ],
+    "artists": [
+     "Alex Saviuk"
+    ]
+   }
+  },
+  {
+   "issueId": "amazing-spider-man-1963-313",
+   "series": "Amazing Spider-Man",
+   "vol": "1963",
+   "num": "313",
+   "title": "Amazing Spider-Man (1963) #313",
+   "date": {
+    "cover": "1989-03",
+    "onsale": "1988-11-08",
+    "source": "Marvel Database, \"Amazing Spider-Man Vol 1 313\" (rev 11303852, fetched 2026-12-18): cover March 1989; Marvel Database, \"Amazing Spider-Man Vol 1 313\" (rev 11303852, fetched 2026-12-18): release date November 8, 1988; Grand Comics Database, \"The Amazing Spider-Man (1963 series) #313\" (https://www.comics.org/issue/45986/, fetched 2026-12-17): on sale 1988-11-08; on sale 1988-11-08: both sources agree"
+   },
+   "order": 28,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 102,
+   "credits": {
+    "writers": [
+     "David Michelinie"
+    ],
+    "artists": [
+     "Todd McFarlane"
+    ]
+   }
+  },
+  {
+   "issueId": "new-mutants-1983-73",
+   "series": "New Mutants",
+   "vol": "1983",
+   "num": "73",
+   "title": "New Mutants #73",
+   "date": {
+    "cover": "1989-03",
+    "onsale": "1988-11-10",
+    "source": "Marvel Database, \"New Mutants Vol 1 73\" (rev 11324027, fetched 2026-12-16): cover March 1989; Marvel Database, \"New Mutants Vol 1 73\" (rev 11324027, fetched 2026-12-16): release date November 8, 1988; Grand Comics Database, \"The New Mutants (1983 series) #73\" (https://www.comics.org/issue/46035/, fetched 2026-12-16): on sale 1988-11-10; on sale 1988-11-10: the sources disagree; a tie goes to GCD"
+   },
+   "order": 29,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Bret Blevins"
+    ]
+   }
+  },
+  {
+   "issueId": "power-pack-1984-44",
+   "series": "Power Pack",
+   "vol": "1984",
+   "num": "44",
+   "title": "Power Pack (1984) #44",
+   "date": {
+    "cover": "1989-03",
+    "onsale": "1988-11-10",
+    "source": "Marvel Database, \"Power Pack Vol 1 44\" (rev 11341577, fetched 2026-12-18): cover March 1989; Marvel Database, \"Power Pack Vol 1 44\" (rev 11341577, fetched 2026-12-18): release date November 8, 1988; Grand Comics Database, \"Power Pack (1984 series) #44\" (https://www.comics.org/issue/45998/, fetched 2026-12-18): on sale 1988-11-10; on sale 1988-11-10: the sources disagree; a tie goes to GCD"
+   },
+   "order": 30,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 301,
+   "credits": {
+    "writers": [
+     "Julianna Jones"
+    ],
+    "artists": [
+     "Jon Bogdanove",
+     "June Brigman"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-1963-300",
+   "series": "Avengers",
+   "vol": "1963",
+   "num": "300",
+   "title": "Avengers (1963) #300",
+   "date": {
+    "cover": "1989-02",
+    "onsale": "1988-11-18",
+    "source": "Marvel Database, \"Avengers Vol 1 300\" (rev 11355611, fetched 2026-12-18): cover February 1989; Marvel Database, \"Avengers Vol 1 300\" (rev 11355611, fetched 2026-12-18): release date October 18, 1988; Grand Comics Database, \"The Avengers (1963 series) #300\" (https://www.comics.org/issue/45864/, fetched 2026-12-17): on sale 1988-11-18; on sale 1988-11-18: the sources disagree; a tie goes to GCD"
+   },
+   "order": 31,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1000001,
+   "credits": {
+    "writers": [
+     "Walter Simonson",
+     "Ralph Macchio"
+    ],
+    "artists": [
+     "John Buscema",
+     "Walter Simonson"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-242",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "242",
+   "title": "Uncanny X-Men #242",
+   "date": {
+    "cover": "1989-03",
+    "onsale": "1988-12-06",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 242\" (rev 11334266, fetched 2026-12-16): cover March 1989; Marvel Database, \"Uncanny X-Men Vol 1 242\" (rev 11334266, fetched 2026-12-16): release date November 15, 1988; Grand Comics Database, \"The Uncanny X-Men (1981 series) #242\" (https://www.comics.org/issue/46010/, fetched 2026-12-17): on sale 1988-12-06; on sale 1988-12-06: the sources disagree; a tie goes to GCD"
+   },
+   "order": 32,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Marc Silvestri"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-38",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "38",
+   "title": "X-Factor #38",
+   "date": {
+    "cover": "1989-03",
+    "onsale": "1988-11-22",
+    "source": "Marvel Database, \"X-Factor Vol 1 38\" (rev 11337450, fetched 2026-12-16): cover March 1989; Marvel Database, \"X-Factor Vol 1 38\" (rev 11337450, fetched 2026-12-16): release date November 22, 1988; Grand Comics Database, \"X-Factor (1986 series) #38\" (https://www.comics.org/issue/46013/, fetched 2026-12-17): on sale 1988-11-22; on sale 1988-11-22: both sources agree"
+   },
+   "order": 33,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Walter Simonson"
+    ]
+   }
+  },
+  {
+   "issueId": "fantastic-four-1961-324",
+   "series": "Fantastic Four",
+   "vol": "1961",
+   "num": "324",
+   "title": "Fantastic Four (1961) #324",
+   "date": {
+    "cover": "1989-03",
+    "onsale": "1988-11-24",
+    "source": "Marvel Database, \"Fantastic Four Vol 1 324\" (rev 11353823, fetched 2026-12-18): cover March 1989; Marvel Database, \"Fantastic Four Vol 1 324\" (rev 11353823, fetched 2026-12-18): release date November 22, 1988; Grand Comics Database, \"Fantastic Four (1961 series) #324\" (https://www.comics.org/issue/45994/, fetched 2026-12-17): on sale 1988-11-24; on sale 1988-11-24: the sources disagree; a tie goes to GCD"
+   },
+   "order": 34,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 501,
+   "credits": {
+    "writers": [
+     "Steve Englehart"
+    ],
+    "artists": [
+     "Keith Pollard"
+    ]
+   }
+  },
+  {
+   "issueId": "spectacular-spider-man-1976-148",
+   "series": "Spectacular Spider-Man",
+   "vol": "1976",
+   "num": "148",
+   "title": "Spectacular Spider-Man (1976) #148",
+   "date": {
+    "cover": "1989-03",
+    "onsale": "1988-11-29",
+    "source": "Marvel Database, \"Spectacular Spider-Man Vol 1 148\" (rev 11328114, fetched 2026-12-18): cover March 1989; Marvel Database, \"Spectacular Spider-Man Vol 1 148\" (rev 11328114, fetched 2026-12-18): release date November 29, 1988; Grand Comics Database, \"The Spectacular Spider-Man (1976 series) #148\" (https://www.comics.org/issue/46005/, fetched 2026-12-18): on sale 1988-11-29; on sale 1988-11-29: both sources agree"
+   },
+   "order": 35,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 502,
+   "credits": {
+    "writers": [
+     "Gerry Conway"
+    ],
+    "artists": [
+     "Sal Buscema"
+    ]
+   }
+  },
+  {
+   "issueId": "excalibur-1988-7",
+   "series": "Excalibur",
+   "vol": "1988",
+   "num": "7",
+   "title": "Excalibur #7",
+   "date": {
+    "cover": "1989-04",
+    "onsale": "1988-12-06",
+    "source": "Marvel Database, \"Excalibur Vol 1 7\" (rev 11313442, fetched 2026-12-16): cover April 1989; Marvel Database, \"Excalibur Vol 1 7\" (rev 11313442, fetched 2026-12-16): release date December 6, 1988; Grand Comics Database, \"Excalibur (1988 series) #7\" (https://www.comics.org/issue/46114/, fetched 2026-12-16): on sale 1988-12-06; on sale 1988-12-06: both sources agree"
+   },
+   "order": 36,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   }
+  },
+  {
+   "issueId": "daredevil-1964-265",
+   "series": "Daredevil",
+   "vol": "1964",
+   "num": "265",
+   "title": "Daredevil (1964) #265",
+   "date": {
+    "cover": "1989-04",
+    "onsale": "1988-12-08",
+    "source": "Marvel Database, \"Daredevil Vol 1 265\" (rev 11310427, fetched 2026-12-18): cover April 1989; Marvel Database, \"Daredevil Vol 1 265\" (rev 11310427, fetched 2026-12-18): release date December 6, 1988; Grand Comics Database, \"Daredevil (1964 series) #265\" (https://www.comics.org/issue/46112/, fetched 2026-12-17): on sale 1988-12-08; on sale 1988-12-08: the sources disagree; a tie goes to GCD"
+   },
+   "order": 37,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 101,
+   "credits": {
+    "writers": [
+     "Ann Nocenti"
+    ],
+    "artists": [
+     "John Romita Jr."
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-243",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "243",
+   "title": "Uncanny X-Men #243",
+   "date": {
+    "cover": "1989-04",
+    "onsale": "1988-12-22",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 243\" (rev 11334268, fetched 2026-12-16): cover April 1989; Marvel Database, \"Uncanny X-Men Vol 1 243\" (rev 11334268, fetched 2026-12-16): release date December 20, 1988; Grand Comics Database, \"The Uncanny X-Men (1981 series) #243\" (https://www.comics.org/issue/46131/, fetched 2026-12-17): on sale 1988-12-22; on sale 1988-12-22: the sources disagree; a tie goes to GCD"
+   },
+   "order": 38,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Marc Silvestri"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-39",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "39",
+   "title": "X-Factor #39",
+   "date": {
+    "cover": "1989-04",
+    "onsale": "1988-12-27",
+    "source": "Marvel Database, \"X-Factor Vol 1 39\" (rev 11337451, fetched 2026-12-16): cover April 1989; Marvel Database, \"X-Factor Vol 1 39\" (rev 11337451, fetched 2026-12-16): release date December 27, 1988; Grand Comics Database, \"X-Factor (1986 series) #39\" (https://www.comics.org/issue/46134/, fetched 2026-12-17): on sale 1988-12-27; on sale 1988-12-27: both sources agree"
+   },
+   "order": 39,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Walter Simonson"
+    ]
+   }
+  },
+  {
+   "issueId": "mutant-misadventures-of-cloak-and-dagger-1988-4",
+   "series": "Mutant Misadventures of Cloak and Dagger",
+   "vol": "1988",
+   "num": "4",
+   "title": "Mutant Misadventures of Cloak and Dagger #4",
+   "date": {
+    "cover": "1989-04",
+    "onsale": "1988-12-29",
+    "source": "Marvel Database, \"Mutant Misadventures of Cloak and Dagger Vol 1 4\" (rev 11323397, fetched 2026-12-18): cover April 1989; Marvel Database, \"Mutant Misadventures of Cloak and Dagger Vol 1 4\" (rev 11323397, fetched 2026-12-18): release date December 27, 1988; Grand Comics Database, \"The Mutant Misadventures of Cloak and Dagger (1988 series) #4\" (https://www.comics.org/issue/211671/, fetched 2026-12-18): on sale 1988-12-29; on sale 1988-12-29: the sources disagree; a tie goes to GCD"
+   },
+   "order": 40,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 401,
+   "credits": {
+    "writers": [
+     "Terry Austin"
+    ],
+    "artists": [
+     "Mike Vosburg"
+    ]
+   }
+  },
+  {
+   "issueId": "damage-control-1989-4",
+   "series": "Damage Control",
+   "vol": "1989",
+   "num": "4",
+   "title": "Damage Control (1989) #4",
+   "date": {
+    "cover": "1989-08",
+    "onsale": "1989-04-18",
+    "source": "Marvel Database, \"Damage Control Vol 1 4\" (rev 11310180, fetched 2026-12-18): cover August 1989; Marvel Database, \"Damage Control Vol 1 4\" (rev 11310180, fetched 2026-12-18): release date April 18, 1989; on sale 1989-04-18: one source (Marvel Database)"
+   },
+   "order": 41,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Dwayne McDuffie"
+    ],
+    "artists": [
+     "Ernie Colon"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-annual-4",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "Annual 4",
+   "title": "X-Factor Annual #4",
+   "date": {
+    "cover": "1989-10",
+    "onsale": "1989-06-20",
+    "source": "Marvel Database, \"X-Factor Annual Vol 1 4\" (rev 11337377, fetched 2026-12-16): cover October 1989; Marvel Database, \"X-Factor Annual Vol 1 4\" (rev 11337377, fetched 2026-12-16): release date June 20, 1989; Grand Comics Database, \"X-Factor Annual (1986 series) #4\" (https://www.comics.org/issue/45564/, fetched 2026-12-17): on sale 1989-06-20; on sale 1989-06-20: both sources agree"
+   },
+   "order": 42,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "John Byrne",
+     "Ralph Macchio",
+     "Mark Gruenwald",
+     "Peter Sanderson"
+    ],
+    "artists": [
+     "John Byrne",
+     "Jim Fern",
+     "Mark Bagley"
+    ]
+   }
+  }
+ ]
+}

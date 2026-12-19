@@ -1,0 +1,233 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "x-tinction-agenda",
+ "name": "X-Tinction Agenda",
+ "chapters": [
+  {
+   "issueId": "uncanny-x-men-1981-270",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "270",
+   "title": "Uncanny X-Men #270",
+   "date": {
+    "cover": "1990-11",
+    "onsale": "1990-09-04",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 270\" (rev 11334298, fetched 2026-12-16): cover November 1990; Marvel Database, \"Uncanny X-Men Vol 1 270\" (rev 11334298, fetched 2026-12-16): release date September 4, 1990; on sale 1990-09-04: one source (Marvel Database)"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Jim Lee"
+    ]
+   }
+  },
+  {
+   "issueId": "new-mutants-1983-95",
+   "series": "New Mutants",
+   "vol": "1983",
+   "num": "95",
+   "title": "New Mutants #95",
+   "date": {
+    "cover": "1990-11",
+    "onsale": "1990-09-11",
+    "source": "Marvel Database, \"New Mutants Vol 1 95\" (rev 11324051, fetched 2026-12-16): cover November 1990; Marvel Database, \"New Mutants Vol 1 95\" (rev 11324051, fetched 2026-12-16): release date September 11, 1990; on sale 1990-09-11: one source (Marvel Database)"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Rob Liefeld"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-60",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "60",
+   "title": "X-Factor #60",
+   "date": {
+    "cover": "1990-11",
+    "onsale": "1990-09-25",
+    "source": "Marvel Database, \"X-Factor Vol 1 60\" (rev 11337467, fetched 2026-12-16): cover November 1990; Marvel Database, \"X-Factor Vol 1 60\" (rev 11337467, fetched 2026-12-16): release date September 25, 1990; Grand Comics Database, \"X-Factor (1986 series) #60\" (https://www.comics.org/issue/48746/, fetched 2026-12-17): on sale 1990-09-25; on sale 1990-09-25: both sources agree"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Jon Bogdanove"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-271",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "271",
+   "title": "Uncanny X-Men #271",
+   "date": {
+    "cover": "1990-12",
+    "onsale": "1990-10-02",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 271\" (rev 11334299, fetched 2026-12-16): cover December 1990; Marvel Database, \"Uncanny X-Men Vol 1 271\" (rev 11334299, fetched 2026-12-16): release date October 2, 1990; on sale 1990-10-02: one source (Marvel Database)"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Jim Lee"
+    ]
+   }
+  },
+  {
+   "issueId": "new-mutants-1983-96",
+   "series": "New Mutants",
+   "vol": "1983",
+   "num": "96",
+   "title": "New Mutants #96",
+   "date": {
+    "cover": "1990-12",
+    "onsale": "1990-10-09",
+    "source": "Marvel Database, \"New Mutants Vol 1 96\" (rev 11324052, fetched 2026-12-16): cover December 1990; Marvel Database, \"New Mutants Vol 1 96\" (rev 11324052, fetched 2026-12-16): release date October 9, 1990; on sale 1990-10-09: one source (Marvel Database)"
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Rob Liefeld"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-61",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "61",
+   "title": "X-Factor #61",
+   "date": {
+    "cover": "1990-12",
+    "onsale": "1990-10-23",
+    "source": "Marvel Database, \"X-Factor Vol 1 61\" (rev 11337468, fetched 2026-12-16): cover December 1990; Marvel Database, \"X-Factor Vol 1 61\" (rev 11337468, fetched 2026-12-16): release date October 23, 1990; Grand Comics Database, \"X-Factor (1986 series) #61\" (https://www.comics.org/issue/48869/, fetched 2026-12-17): on sale 1990-10-23; on sale 1990-10-23: both sources agree"
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Jon Bogdanove",
+     "John Caponigro"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-272",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "272",
+   "title": "Uncanny X-Men #272",
+   "date": {
+    "cover": "1991-01",
+    "onsale": "1990-11-06",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 272\" (rev 11334300, fetched 2026-12-16): cover January 1991; Marvel Database, \"Uncanny X-Men Vol 1 272\" (rev 11334300, fetched 2026-12-16): release date November 6, 1990; on sale 1990-11-06: one source (Marvel Database)"
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Jim Lee"
+    ]
+   }
+  },
+  {
+   "issueId": "new-mutants-1983-97",
+   "series": "New Mutants",
+   "vol": "1983",
+   "num": "97",
+   "title": "New Mutants #97",
+   "date": {
+    "cover": "1991-01",
+    "onsale": "1990-11-13",
+    "source": "Marvel Database, \"New Mutants Vol 1 97\" (rev 11324053, fetched 2026-12-16): cover January 1991; Marvel Database, \"New Mutants Vol 1 97\" (rev 11324053, fetched 2026-12-16): release date November 13, 1990; on sale 1990-11-13: one source (Marvel Database)"
+   },
+   "order": 8,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Guang Yap"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-62",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "62",
+   "title": "X-Factor #62",
+   "date": {
+    "cover": "1991-01",
+    "onsale": "1990-11-27",
+    "source": "Marvel Database, \"X-Factor Vol 1 62\" (rev 11337471, fetched 2026-12-16): cover January 1991; Marvel Database, \"X-Factor Vol 1 62\" (rev 11337471, fetched 2026-12-16): release date November 27, 1990; Grand Comics Database, \"X-Factor (1986 series) #62\" (https://www.comics.org/issue/49158/, fetched 2026-12-17): on sale 1990-11-27; on sale 1990-11-27: both sources agree"
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Jon Bogdanove"
+    ]
+   }
+  }
+ ]
+}

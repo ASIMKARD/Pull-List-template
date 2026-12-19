@@ -1,0 +1,429 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "necrosha",
+ "name": "Necrosha",
+ "chapters": [
+  {
+   "issueId": "x-necrosha-2009-1",
+   "series": "X Necrosha",
+   "vol": "2009",
+   "num": "1",
+   "title": "X-Necrosha #1",
+   "date": {
+    "cover": "2009-12",
+    "onsale": "2009-10-28",
+    "source": "Marvel Database, \"X Necrosha Vol 1 1\" (rev 11337279, fetched 2026-12-16): cover December 2009; Marvel Database, \"X Necrosha Vol 1 1\" (rev 11337279, fetched 2026-12-16): release date October 28, 2009; Grand Comics Database, \"X Necrosha (2009 series) #1\" (https://www.comics.org/issue/682377/, fetched 2026-12-17): on sale 2009-10-28; on sale 2009-10-28: both sources agree"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Craig Kyle",
+     "Chris Yost",
+     "Zeb Wells",
+     "Mike Carey"
+    ],
+    "artists": [
+     "Clayton Crain",
+     "Ibraim Roberson",
+     "Laurence Campbell"
+    ]
+   }
+  },
+  {
+   "issueId": "new-mutants-2009-6",
+   "series": "New Mutants",
+   "vol": "2009",
+   "num": "6",
+   "title": "New Mutants (2009) #6",
+   "date": {
+    "cover": "2009-12",
+    "onsale": "2009-10-28",
+    "source": "Marvel Database, \"New Mutants Vol 3 6\" (rev 11324117, fetched 2026-12-16): cover December 2009; Marvel Database, \"New Mutants Vol 3 6\" (rev 11324117, fetched 2026-12-16): release date October 28, 2009; Grand Comics Database, \"New Mutants (2009 series) #6\" (https://www.comics.org/issue/681212/, fetched 2026-12-16): on sale 2009-10-28; on sale 2009-10-28: both sources agree"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Zeb Wells"
+    ],
+    "artists": [
+     "Diógenes Neves"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2008-21",
+   "series": "X-Force",
+   "vol": "2008",
+   "num": "21",
+   "title": "X-Force (2008) #21",
+   "date": {
+    "cover": "2010-01",
+    "onsale": "2009-11-11",
+    "source": "Marvel Database, \"X-Force Vol 3 21\" (rev 11337814, fetched 2026-12-16): cover January 2010; Marvel Database, \"X-Force Vol 3 21\" (rev 11337814, fetched 2026-12-16): release date November 11, 2009; Grand Comics Database, \"X-Force (2008 series) #21\" (https://www.comics.org/issue/681215/, fetched 2026-12-17): on sale 2009-11-11; on sale 2009-11-11: both sources agree"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Craig Kyle",
+     "Chris Yost"
+    ],
+    "artists": [
+     "Clayton Crain"
+    ]
+   }
+  },
+  {
+   "issueId": "new-mutants-2009-7",
+   "series": "New Mutants",
+   "vol": "2009",
+   "num": "7",
+   "title": "New Mutants (2009) #7",
+   "date": {
+    "cover": "2010-01",
+    "onsale": "2009-11-25",
+    "source": "Marvel Database, \"New Mutants Vol 3 7\" (rev 11324118, fetched 2026-12-16): cover January 2010; Marvel Database, \"New Mutants Vol 3 7\" (rev 11324118, fetched 2026-12-16): release date November 25, 2009; Grand Comics Database, \"New Mutants (2009 series) #7\" (https://www.comics.org/issue/682355/, fetched 2026-12-16): on sale 2009-11-25; on sale 2009-11-25: both sources agree"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Zeb Wells"
+    ],
+    "artists": [
+     "Diógenes Neves"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2008-annual-1",
+   "series": "X-Force",
+   "vol": "2008",
+   "num": "Annual 1",
+   "title": "X-Force (2008) Annual #1",
+   "date": {
+    "cover": "2010-02",
+    "onsale": "2009-12-03",
+    "source": "Marvel Database, \"X-Force Annual Vol 2 1\" (rev 11337656, fetched 2026-12-16): cover February 2010; Marvel Database, \"X-Force Annual Vol 2 1\" (rev 11337656, fetched 2026-12-16): release date December 3, 2009; Grand Comics Database, \"X-Force Annual (2010 series) #1\" (https://www.comics.org/issue/682372/, fetched 2026-12-17): on sale 2009-12-03; on sale 2009-12-03: both sources agree"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Robert Kirkman",
+     "Craig Kyle",
+     "Christopher Yost"
+    ],
+    "artists": [
+     "Jason Pearson",
+     "Carlo Barberi"
+    ]
+   }
+  },
+  {
+   "issueId": "x-necrosha-the-gathering-2010-1",
+   "series": "X Necrosha: The Gathering",
+   "vol": "2010",
+   "num": "1",
+   "title": "X Necrosha: The Gathering #1",
+   "date": {
+    "cover": "2010-02",
+    "onsale": "2009-12-09",
+    "source": "Marvel Database, \"X Necrosha: The Gathering Vol 1 1\" (rev 11337280, fetched 2026-12-18): cover February 2010; Marvel Database, \"X Necrosha: The Gathering Vol 1 1\" (rev 11337280, fetched 2026-12-18): release date December 9, 2009; Grand Comics Database, \"X Necrosha: The Gathering (2010 series) #1\" (https://www.comics.org/issue/687537/, fetched 2026-12-18): on sale 2009-12-09; on sale 2009-12-09: both sources agree"
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [],
+   "seq": 101,
+   "credits": {
+    "writers": [
+     "Craig Kyle",
+     "Christopher Yost"
+    ],
+    "artists": [
+     "Ibraim Roberson",
+     "Gabriel Hernandez Walta",
+     "Leonardo Manco",
+     "Kalman Andrasofszky",
+     "Mateus Santolouco"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-legacy-2008-231",
+   "series": "X-Men: Legacy",
+   "vol": "2008",
+   "num": "231",
+   "title": "X-Men Legacy #231",
+   "date": {
+    "cover": "2010-02",
+    "onsale": "2009-12-23",
+    "source": "Marvel Database, \"X-Men: Legacy Vol 1 231\" (rev 11339272, fetched 2026-12-16): cover February 2010; Marvel Database, \"X-Men: Legacy Vol 1 231\" (rev 11339272, fetched 2026-12-16): release date December 23, 2009; Grand Comics Database, \"X-Men: Legacy (2008 series) #231\" (https://www.comics.org/issue/691847/, fetched 2026-12-17): on sale 2009-12-23; on sale 2009-12-23: both sources agree"
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Mike Carey"
+    ],
+    "artists": [
+     "Clay Mann"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2008-22",
+   "series": "X-Force",
+   "vol": "2008",
+   "num": "22",
+   "title": "X-Force (2008) #22",
+   "date": {
+    "cover": "2010-02",
+    "onsale": "2009-12-16",
+    "source": "Marvel Database, \"X-Force Vol 3 22\" (rev 11337815, fetched 2026-12-16): cover February 2010; Marvel Database, \"X-Force Vol 3 22\" (rev 11337815, fetched 2026-12-16): release date December 16, 2009; Grand Comics Database, \"X-Force (2008 series) #22\" (https://www.comics.org/issue/690433/, fetched 2026-12-17): on sale 2009-12-16; on sale 2009-12-16: both sources agree"
+   },
+   "order": 8,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Craig Kyle",
+     "Chris Yost",
+     "Duane Swierczynski"
+    ],
+    "artists": [
+     "Clayton Crain",
+     "Steve Dillon"
+    ]
+   }
+  },
+  {
+   "issueId": "new-mutants-2009-8",
+   "series": "New Mutants",
+   "vol": "2009",
+   "num": "8",
+   "title": "New Mutants (2009) #8",
+   "date": {
+    "cover": "2010-02",
+    "onsale": "2009-12-23",
+    "source": "Marvel Database, \"New Mutants Vol 3 8\" (rev 11324119, fetched 2026-12-16): cover February 2010; Marvel Database, \"New Mutants Vol 3 8\" (rev 11324119, fetched 2026-12-16): release date December 23, 2009; Grand Comics Database, \"New Mutants (2009 series) #8\" (https://www.comics.org/issue/691852/, fetched 2026-12-16): on sale 2009-12-23; on sale 2009-12-23: both sources agree"
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Zeb Wells"
+    ],
+    "artists": [
+     "Diógenes Neves"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-legacy-2008-232",
+   "series": "X-Men: Legacy",
+   "vol": "2008",
+   "num": "232",
+   "title": "X-Men Legacy #232",
+   "date": {
+    "cover": "2010-03",
+    "onsale": "2010-01-27",
+    "source": "Marvel Database, \"X-Men: Legacy Vol 1 232\" (rev 11339273, fetched 2026-12-16): cover March 2010; Marvel Database, \"X-Men: Legacy Vol 1 232\" (rev 11339273, fetched 2026-12-16): release date January 27, 2010; Grand Comics Database, \"X-Men: Legacy (2008 series) #232\" (https://www.comics.org/issue/705431/, fetched 2026-12-17): on sale 2010-01-27; on sale 2010-01-27: both sources agree"
+   },
+   "order": 10,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Mike Carey"
+    ],
+    "artists": [
+     "Clay Mann"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2008-23",
+   "series": "X-Force",
+   "vol": "2008",
+   "num": "23",
+   "title": "X-Force (2008) #23",
+   "date": {
+    "cover": "2010-03",
+    "onsale": "2010-01-27",
+    "source": "Marvel Database, \"X-Force Vol 3 23\" (rev 11337816, fetched 2026-12-16): cover March 2010; Marvel Database, \"X-Force Vol 3 23\" (rev 11337816, fetched 2026-12-16): release date January 27, 2010; Grand Comics Database, \"X-Force (2008 series) #23\" (https://www.comics.org/issue/705432/, fetched 2026-12-17): on sale 2010-01-27; on sale 2010-01-27: both sources agree"
+   },
+   "order": 11,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Craig Kyle",
+     "Christopher Yost"
+    ],
+    "artists": [
+     "Clayton Crain"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-legacy-2008-233",
+   "series": "X-Men: Legacy",
+   "vol": "2008",
+   "num": "233",
+   "title": "X-Men Legacy #233",
+   "date": {
+    "cover": "2010-04",
+    "onsale": "2010-02-24",
+    "source": "Marvel Database, \"X-Men: Legacy Vol 1 233\" (rev 11339274, fetched 2026-12-16): cover April 2010; Marvel Database, \"X-Men: Legacy Vol 1 233\" (rev 11339274, fetched 2026-12-16): release date February 24, 2010; Grand Comics Database, \"X-Men: Legacy (2008 series) #233\" (https://www.comics.org/issue/728316/, fetched 2026-12-17): on sale 2010-02-24; on sale 2010-02-24: both sources agree"
+   },
+   "order": 12,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Mike Carey"
+    ],
+    "artists": [
+     "Clay Mann"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2008-24",
+   "series": "X-Force",
+   "vol": "2008",
+   "num": "24",
+   "title": "X-Force (2008) #24",
+   "date": {
+    "cover": "2010-04",
+    "onsale": "2010-02-24",
+    "source": "Marvel Database, \"X-Force Vol 3 24\" (rev 11337817, fetched 2026-12-16): cover April 2010; Marvel Database, \"X-Force Vol 3 24\" (rev 11337817, fetched 2026-12-16): release date February 24, 2010; Grand Comics Database, \"X-Force (2008 series) #24\" (https://www.comics.org/issue/728304/, fetched 2026-12-17): on sale 2010-02-24; on sale 2010-02-24: both sources agree"
+   },
+   "order": 13,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Craig Kyle",
+     "Chris Yost"
+    ],
+    "artists": [
+     "Clayton Crain"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-legacy-2008-234",
+   "series": "X-Men: Legacy",
+   "vol": "2008",
+   "num": "234",
+   "title": "X-Men Legacy #234",
+   "date": {
+    "cover": "2010-05",
+    "onsale": "2010-03-17",
+    "source": "Marvel Database, \"X-Men: Legacy Vol 1 234\" (rev 11339275, fetched 2026-12-16): cover May 2010; Marvel Database, \"X-Men: Legacy Vol 1 234\" (rev 11339275, fetched 2026-12-16): release date March 17, 2010; Grand Comics Database, \"X-Men: Legacy (2008 series) #234\" (https://www.comics.org/issue/735046/, fetched 2026-12-17): on sale 2010-03-17; on sale 2010-03-17: both sources agree"
+   },
+   "order": 14,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Mike Carey"
+    ],
+    "artists": [
+     "Yanick Paquette"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2008-25",
+   "series": "X-Force",
+   "vol": "2008",
+   "num": "25",
+   "title": "X-Force (2008) #25",
+   "date": {
+    "cover": "2010-05",
+    "onsale": "2010-03-31",
+    "source": "Marvel Database, \"X-Force Vol 3 25\" (rev 11337818, fetched 2026-12-16): cover May 2010; Marvel Database, \"X-Force Vol 3 25\" (rev 11337818, fetched 2026-12-16): release date March 31, 2010; Grand Comics Database, \"X-Force (2008 series) #25\" (https://www.comics.org/issue/740700/, fetched 2026-12-17): on sale 2010-03-31; on sale 2010-03-31: both sources agree"
+   },
+   "order": 15,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Craig Kyle",
+     "Chris Yost"
+    ],
+    "artists": [
+     "Clayton Crain"
+    ]
+   }
+  },
+  {
+   "issueId": "dazzler-2010-1",
+   "series": "Dazzler",
+   "vol": "2010",
+   "num": "1",
+   "title": "Dazzler (2010) #1",
+   "date": {
+    "cover": "2010-07",
+    "onsale": "2010-05-26",
+    "source": "Marvel Database, \"Dazzler Vol 2 1\" (rev 11311405, fetched 2026-12-18): cover July 2010; Marvel Database, \"Dazzler Vol 2 1\" (rev 11311405, fetched 2026-12-18): release date May 26, 2010; Grand Comics Database, \"Dazzler (2010 series) #1\" (https://www.comics.org/issue/759186/, fetched 2026-12-17): on sale 2010-05-26; on sale 2010-05-26: both sources agree"
+   },
+   "order": 16,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Jim McCann"
+    ],
+    "artists": [
+     "Kalman Andrasofszky",
+     "Ramon Perez",
+     "Francesca Ciregia"
+    ]
+   }
+  }
+ ]
+}

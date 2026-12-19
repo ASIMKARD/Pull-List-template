@@ -1,0 +1,266 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "messiah-war",
+ "name": "Messiah War",
+ "chapters": [
+  {
+   "issueId": "x-men-the-times-and-life-of-lucas-bishop-2009-1",
+   "series": "X-Men: The Times and Life of Lucas Bishop",
+   "vol": "2009",
+   "num": "1",
+   "title": "X-Men: The Times and Life of Lucas Bishop #1",
+   "date": {
+    "cover": "2009-04",
+    "onsale": "2009-02-04",
+    "source": "Marvel Database, \"X-Men: The Times and Life of Lucas Bishop Vol 1 1\" (rev 11342447, fetched 2026-12-18): cover April 2009; Marvel Database, \"X-Men: The Times and Life of Lucas Bishop Vol 1 1\" (rev 11342447, fetched 2026-12-18): release date February 4, 2009; Grand Comics Database, \"X-Men: The Times and Life of Lucas Bishop (2009 series) #1\" (https://www.comics.org/issue/575331/, fetched 2026-12-18): on sale 2009-02-04; on sale 2009-02-04: both sources agree"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 201,
+   "credits": {
+    "writers": [
+     "Duane Swierczynski"
+    ],
+    "artists": [
+     "Larry Stroman"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-cable-messiah-war-2009",
+   "series": "X-Force / Cable: Messiah War",
+   "vol": "2009",
+   "title": "X-Force/Cable: Messiah War #1 (one-shot)",
+   "date": {
+    "cover": "2009-05",
+    "onsale": "2009-03-25",
+    "source": "Marvel Database, \"X-Force/Cable: Messiah War Vol 1 1\" (rev 11337920, fetched 2026-12-16): cover May 2009; Marvel Database, \"X-Force/Cable: Messiah War Vol 1 1\" (rev 11337920, fetched 2026-12-16): release date March 25, 2009; Grand Comics Database, \"X-Force / Cable: Messiah War (2009 series) #1\" (https://www.comics.org/issue/590392/, fetched 2026-12-17): on sale 2009-03-25; on sale 2009-03-25: both sources agree"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Craig Kyle",
+     "Christopher Yost"
+    ],
+    "artists": [
+     "Mike Choi",
+     "Dave Wilkins"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-the-times-and-life-of-lucas-bishop-2009-2",
+   "series": "X-Men: The Times and Life of Lucas Bishop",
+   "vol": "2009",
+   "num": "2",
+   "title": "X-Men: The Times and Life of Lucas Bishop #2",
+   "date": {
+    "cover": "2009-05",
+    "onsale": "2009-03-25",
+    "source": "Marvel Database, \"X-Men: The Times and Life of Lucas Bishop Vol 1 2\" (rev 11339492, fetched 2026-12-18): cover May 2009; Marvel Database, \"X-Men: The Times and Life of Lucas Bishop Vol 1 2\" (rev 11339492, fetched 2026-12-18): release date March 25, 2009; Grand Comics Database, \"X-Men: The Times and Life of Lucas Bishop (2009 series) #2\" (https://www.comics.org/issue/575332/, fetched 2026-12-18): on sale 2009-03-25; on sale 2009-03-25: both sources agree"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 701,
+   "credits": {
+    "writers": [
+     "Duane Swierczynski"
+    ],
+    "artists": [
+     "Larry Stroman"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-2008-13",
+   "series": "Cable",
+   "vol": "2008",
+   "num": "13",
+   "title": "Cable (2008) #13",
+   "date": {
+    "cover": "2009-06",
+    "onsale": "2009-04-01",
+    "source": "Marvel Database, \"Cable Vol 2 13\" (rev 11308139, fetched 2026-12-16): cover June 2009; Marvel Database, \"Cable Vol 2 13\" (rev 11308139, fetched 2026-12-16): release date April 1, 2009; Grand Comics Database, \"Cable (2008 series) #13\" (https://www.comics.org/issue/593031/, fetched 2026-12-16): on sale 2009-04-01; on sale 2009-04-01: both sources agree"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Duane Swierczynski"
+    ],
+    "artists": [
+     "Ariel Olivetti"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2008-14",
+   "series": "X-Force",
+   "vol": "2008",
+   "num": "14",
+   "title": "X-Force (2008) #14",
+   "date": {
+    "cover": "2009-06",
+    "onsale": "2009-04-22",
+    "source": "Marvel Database, \"X-Force Vol 3 14\" (rev 11337806, fetched 2026-12-16): cover June 2009; Marvel Database, \"X-Force Vol 3 14\" (rev 11337806, fetched 2026-12-16): release date April 22, 2009; Grand Comics Database, \"X-Force (2008 series) #14\" (https://www.comics.org/issue/580036/, fetched 2026-12-17): on sale 2009-04-22; on sale 2009-04-22: both sources agree"
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Craig Kyle",
+     "Chris Yost"
+    ],
+    "artists": [
+     "Clayton Crain"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-the-times-and-life-of-lucas-bishop-2009-3",
+   "series": "X-Men: The Times and Life of Lucas Bishop",
+   "vol": "2009",
+   "num": "3",
+   "title": "X-Men: The Times and Life of Lucas Bishop #3",
+   "date": {
+    "cover": "2009-06",
+    "onsale": "2009-04-22",
+    "source": "Marvel Database, \"X-Men: The Times and Life of Lucas Bishop Vol 1 3\" (rev 11339493, fetched 2026-12-18): cover June 2009; Marvel Database, \"X-Men: The Times and Life of Lucas Bishop Vol 1 3\" (rev 11339493, fetched 2026-12-18): release date April 22, 2009; Grand Comics Database, \"X-Men: The Times and Life of Lucas Bishop (2009 series) #3\" (https://www.comics.org/issue/575333/, fetched 2026-12-18): on sale 2009-04-22; on sale 2009-04-22: both sources agree"
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 601,
+   "credits": {
+    "writers": [
+     "Duane Swierczynski"
+    ],
+    "artists": [
+     "Larry Stroman"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-2008-14",
+   "series": "Cable",
+   "vol": "2008",
+   "num": "14",
+   "title": "Cable (2008) #14",
+   "date": {
+    "cover": "2009-07",
+    "onsale": "2009-05-06",
+    "source": "Marvel Database, \"Cable Vol 2 14\" (rev 11308140, fetched 2026-12-16): cover July 2009; Marvel Database, \"Cable Vol 2 14\" (rev 11308140, fetched 2026-12-16): release date May 6, 2009; Grand Comics Database, \"Cable (2008 series) #14\" (https://www.comics.org/issue/627079/, fetched 2026-12-16): on sale 2009-05-06; on sale 2009-05-06: both sources agree"
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Duane Swierczynski"
+    ],
+    "artists": [
+     "Ariel Olivetti"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2008-15",
+   "series": "X-Force",
+   "vol": "2008",
+   "num": "15",
+   "title": "X-Force (2008) #15",
+   "date": {
+    "cover": "2009-07",
+    "onsale": "2009-05-27",
+    "source": "Marvel Database, \"X-Force Vol 3 15\" (rev 11337807, fetched 2026-12-16): cover July 2009; Marvel Database, \"X-Force Vol 3 15\" (rev 11337807, fetched 2026-12-16): release date May 28, 2009; Grand Comics Database, \"X-Force (2008 series) #15\" (https://www.comics.org/issue/580037/, fetched 2026-12-17): on sale 2009-05-27; on sale 2009-05-27: the sources disagree; a tie goes to GCD"
+   },
+   "order": 8,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Craig Kyle",
+     "Chris Yost"
+    ],
+    "artists": [
+     "Clayton Crain"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-2008-15",
+   "series": "Cable",
+   "vol": "2008",
+   "num": "15",
+   "title": "Cable (2008) #15",
+   "date": {
+    "cover": "2009-08",
+    "onsale": "2009-06-17",
+    "source": "Marvel Database, \"Cable Vol 2 15\" (rev 11308141, fetched 2026-12-16): cover August 2009; Marvel Database, \"Cable Vol 2 15\" (rev 11308141, fetched 2026-12-16): release date June 17, 2009; Grand Comics Database, \"Cable (2008 series) #15\" (https://www.comics.org/issue/627080/, fetched 2026-12-16): on sale 2009-06-17; on sale 2009-06-17: both sources agree"
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Duane Swierczynski"
+    ],
+    "artists": [
+     "Ariel Olivetti"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2008-16",
+   "series": "X-Force",
+   "vol": "2008",
+   "num": "16",
+   "title": "X-Force (2008) #16",
+   "date": {
+    "cover": "2009-08",
+    "onsale": "2009-06-24",
+    "source": "Marvel Database, \"X-Force Vol 3 16\" (rev 11337808, fetched 2026-12-16): cover August 2009; Marvel Database, \"X-Force Vol 3 16\" (rev 11337808, fetched 2026-12-16): release date June 24, 2009; Grand Comics Database, \"X-Force (2008 series) #16\" (https://www.comics.org/issue/646157/, fetched 2026-12-17): on sale 2009-06-24; on sale 2009-06-24: both sources agree"
+   },
+   "order": 10,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Craig Kyle",
+     "Chris Yost",
+     "Duane Swierczynski"
+    ],
+    "artists": [
+     "Clayton Crain",
+     "Ariel Olivetti"
+    ]
+   }
+  }
+ ]
+}

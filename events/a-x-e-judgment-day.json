@@ -1,0 +1,985 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "a-x-e-judgment-day",
+ "name": "A.X.E.: Judgment Day",
+ "chapters": [
+  {
+   "issueId": "avengers-2018-8",
+   "series": "Avengers",
+   "vol": "2018",
+   "num": "8",
+   "title": "Avengers (2018) #8",
+   "date": {
+    "cover": "2018-11",
+    "onsale": "2018-09-19",
+    "source": "Marvel Database, \"Avengers Vol 8 8\" (rev 11306779, fetched 2026-12-18): cover November 2018; Marvel Database, \"Avengers Vol 8 8\" (rev 11306779, fetched 2026-12-18): release date September 19, 2018; Grand Comics Database, \"Avengers (2018 series) #8 (698)\" (https://www.comics.org/issue/1849198/, fetched 2026-12-17): on sale 2018-09-19; on sale 2018-09-19: both sources agree"
+   },
+   "order": 1,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1001,
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "David Marquez"
+    ]
+   }
+  },
+  {
+   "issueId": "free-comic-book-day-2022-avengers-x-men-2022-1",
+   "series": "Free Comic Book Day 2022: Avengers / X-Men",
+   "vol": "2022",
+   "num": "1",
+   "title": "Free Comic Book Day 2022: Avengers/X-Men #1",
+   "date": {
+    "cover": "2022-06",
+    "onsale": "2022-05-07",
+    "source": "Marvel Database, \"Free Comic Book Day 2022: Avengers/X-Men Vol 1 1\" (rev 11315012, fetched 2026-12-18): cover June 2022; Marvel Database, \"Free Comic Book Day 2022: Avengers/X-Men Vol 1 1\" (rev 11315012, fetched 2026-12-18): release date May 7, 2022; Grand Comics Database, \"Free Comic Book Day 2022: Avengers / X-Men (2022 series) #1\" (https://www.comics.org/issue/2398530/, fetched 2026-12-17): on sale 2022-05-07; on sale 2022-05-07: both sources agree"
+   },
+   "order": 2,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Kieron Gillen",
+     "Danny Lore",
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Dustin Weaver",
+     "Karen S. Darboe",
+     "Matteo Lolli"
+    ]
+   }
+  },
+  {
+   "issueId": "a-x-e-eve-of-judgment-2022-1",
+   "series": "A.X.E.: Eve of Judgment",
+   "vol": "2022",
+   "num": "1",
+   "title": "A.X.E.: Eve of Judgment #1",
+   "date": {
+    "cover": "2022-09",
+    "onsale": "2022-07-13",
+    "source": "Marvel Database, \"A.X.E.: Eve of Judgment Vol 1 1\" (rev 11302588, fetched 2026-12-18): cover September 2022; Marvel Database, \"A.X.E.: Eve of Judgment Vol 1 1\" (rev 11302588, fetched 2026-12-18): release date July 13, 2022; Grand Comics Database, \"A.X.E.: Eve of Judgment (2022 series) #1\" (https://www.comics.org/issue/2419938/, fetched 2026-12-17): on sale 2022-07-13; on sale 2022-07-13: both sources agree"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Pasqual Ferry"
+    ]
+   }
+  },
+  {
+   "issueId": "a-x-e-judgment-day-2022-1",
+   "series": "A.X.E.: Judgment Day",
+   "vol": "2022",
+   "num": "1",
+   "title": "A.X.E.: Judgment Day #1",
+   "date": {
+    "cover": "2022-09",
+    "onsale": "2022-07-20",
+    "source": "Marvel Database, \"A.X.E.: Judgment Day Vol 1 1\" (rev 11302591, fetched 2026-12-16): cover September 2022; Marvel Database, \"A.X.E.: Judgment Day Vol 1 1\" (rev 11302591, fetched 2026-12-16): release date July 20, 2022; Grand Comics Database, \"A.X.E.: Judgment Day (2022 series) #1\" (https://www.comics.org/issue/2419945/, fetched 2026-12-16): on sale 2022-07-20; on sale 2022-07-20: both sources agree"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Valerio Schiti"
+    ]
+   }
+  },
+  {
+   "issueId": "immortal-x-men-2022-5",
+   "series": "Immortal X-Men",
+   "vol": "2022",
+   "num": "5",
+   "title": "Immortal X-Men #5",
+   "date": {
+    "cover": "2022-10",
+    "onsale": "2022-08-03",
+    "source": "Marvel Database, \"Immortal X-Men Vol 1 5\" (rev 11317128, fetched 2026-12-16): cover October 2022; Marvel Database, \"Immortal X-Men Vol 1 5\" (rev 11317128, fetched 2026-12-16): release date August 3, 2022; Grand Comics Database, \"Immortal X-Men (2022 series) #5\" (https://www.comics.org/issue/2422414/, fetched 2026-12-16): on sale 2022-08-03; on sale 2022-08-03: both sources agree"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Michele Bandini"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-red-2022-5",
+   "series": "X-Men Red",
+   "vol": "2022",
+   "num": "5",
+   "title": "X-Men Red (2022) #5",
+   "date": {
+    "cover": "2022-10",
+    "onsale": "2022-08-03",
+    "source": "Marvel Database, \"X-Men: Red Vol 2 5\" (rev 11339410, fetched 2026-12-16): cover October 2022; Marvel Database, \"X-Men: Red Vol 2 5\" (rev 11339410, fetched 2026-12-16): release date August 3, 2022; Grand Comics Database, \"X-Men Red (2022 series) #5\" (https://www.comics.org/issue/2423097/, fetched 2026-12-17): on sale 2022-08-03; on sale 2022-08-03: both sources agree"
+   },
+   "order": 6,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Al Ewing"
+    ],
+    "artists": [
+     "Stefano Caselli"
+    ]
+   }
+  },
+  {
+   "issueId": "a-x-e-judgment-day-2022-2",
+   "series": "A.X.E.: Judgment Day",
+   "vol": "2022",
+   "num": "2",
+   "title": "A.X.E.: Judgment Day #2",
+   "date": {
+    "cover": "2022-10",
+    "onsale": "2022-08-10",
+    "source": "Marvel Database, \"A.X.E.: Judgment Day Vol 1 2\" (rev 11342306, fetched 2026-12-16): cover October 2022; Marvel Database, \"A.X.E.: Judgment Day Vol 1 2\" (rev 11342306, fetched 2026-12-16): release date August 10, 2022; Grand Comics Database, \"A.X.E.: Judgment Day (2022 series) #2\" (https://www.comics.org/issue/2424762/, fetched 2026-12-16): on sale 2022-08-10; on sale 2022-08-10: both sources agree"
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Valerio Schiti"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2020-30",
+   "series": "X-Force",
+   "vol": "2020",
+   "num": "30",
+   "title": "X-Force (2019) #30",
+   "date": {
+    "cover": "2022-10",
+    "onsale": "2022-08-17",
+    "source": "Marvel Database, \"X-Force Vol 6 30\" (rev 11337880, fetched 2026-12-16): cover October 2022; Marvel Database, \"X-Force Vol 6 30\" (rev 11337880, fetched 2026-12-16): release date August 17, 2022; Grand Comics Database, \"X-Force (2020 series) #30\" (https://www.comics.org/issue/2426284/, fetched 2026-12-17): on sale 2022-08-17; on sale 2022-08-17: both sources agree"
+   },
+   "order": 8,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Robert Gill"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2021-13",
+   "series": "X-Men",
+   "vol": "2021",
+   "num": "13",
+   "title": "X-Men (2021) #13",
+   "date": {
+    "cover": "2022-10",
+    "onsale": "2022-08-17",
+    "source": "Marvel Database, \"X-Men Vol 6 13\" (rev 11338877, fetched 2026-12-16): cover October 2022; Marvel Database, \"X-Men Vol 6 13\" (rev 11338877, fetched 2026-12-16): release date August 17, 2022; Grand Comics Database, \"X-Men (2021 series) #13\" (https://www.comics.org/issue/2425489/, fetched 2026-12-17): on sale 2022-08-17; on sale 2022-08-17: both sources agree"
+   },
+   "order": 9,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "C.F. Villa"
+    ]
+   }
+  },
+  {
+   "issueId": "a-x-e-death-to-the-mutants-2022-1",
+   "series": "A.X.E.: Death to the Mutants",
+   "vol": "2022",
+   "num": "1",
+   "title": "A.X.E.: Death to the Mutants #1",
+   "date": {
+    "cover": "2022-10",
+    "onsale": "2022-08-17",
+    "source": "Marvel Database, \"A.X.E.: Death to the Mutants Vol 1 1\" (rev 11302583, fetched 2026-12-18): cover October 2022; Marvel Database, \"A.X.E.: Death to the Mutants Vol 1 1\" (rev 11302583, fetched 2026-12-18): release date August 17, 2022; Grand Comics Database, \"A.X.E.: Death to the Mutants (2022 series) #1\" (https://www.comics.org/issue/2425977/, fetched 2026-12-17): on sale 2022-08-17; on sale 2022-08-17: both sources agree"
+   },
+   "order": 10,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Guiu Vilanova"
+    ]
+   }
+  },
+  {
+   "issueId": "a-x-e-judgment-day-2022-3",
+   "series": "A.X.E.: Judgment Day",
+   "vol": "2022",
+   "num": "3",
+   "title": "A.X.E.: Judgment Day #3",
+   "date": {
+    "cover": "2022-10",
+    "onsale": "2022-08-24",
+    "source": "Marvel Database, \"A.X.E.: Judgment Day Vol 1 3\" (rev 11342308, fetched 2026-12-16): cover October 2022; Marvel Database, \"A.X.E.: Judgment Day Vol 1 3\" (rev 11342308, fetched 2026-12-16): release date August 24, 2022; Grand Comics Database, \"A.X.E.: Judgment Day (2022 series) #3\" (https://www.comics.org/issue/2427373/, fetched 2026-12-16): on sale 2022-08-24; on sale 2022-08-24: both sources agree"
+   },
+   "order": 11,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Valerio Schiti"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2020-31",
+   "series": "X-Force",
+   "vol": "2020",
+   "num": "31",
+   "title": "X-Force (2019) #31",
+   "date": {
+    "cover": "2022-10",
+    "onsale": "2022-08-31",
+    "source": "Marvel Database, \"X-Force Vol 6 31\" (rev 11337881, fetched 2026-12-16): cover October 2022; Marvel Database, \"X-Force Vol 6 31\" (rev 11337881, fetched 2026-12-16): release date August 31, 2022; Grand Comics Database, \"X-Force (2020 series) #31\" (https://www.comics.org/issue/2428678/, fetched 2026-12-17): on sale 2022-08-31; on sale 2022-08-31: both sources agree"
+   },
+   "order": 12,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Robert Gill"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2021-14",
+   "series": "X-Men",
+   "vol": "2021",
+   "num": "14",
+   "title": "X-Men (2021) #14",
+   "date": {
+    "cover": "2022-10",
+    "onsale": "2022-08-31",
+    "source": "Marvel Database, \"X-Men Vol 6 14\" (rev 11338879, fetched 2026-12-16): cover October 2022; Marvel Database, \"X-Men Vol 6 14\" (rev 11338879, fetched 2026-12-16): release date August 31, 2022; Grand Comics Database, \"X-Men (2021 series) #14\" (https://www.comics.org/issue/2428184/, fetched 2026-12-17): on sale 2022-08-31; on sale 2022-08-31: both sources agree"
+   },
+   "order": 13,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "C.F. Villa"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-24",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "24",
+   "title": "Wolverine (2020) #24",
+   "date": {
+    "cover": "2022-10",
+    "onsale": "2022-09-07",
+    "source": "Marvel Database, \"Wolverine Vol 7 24\" (rev 11336834, fetched 2026-12-16): cover October 2022; Marvel Database, \"Wolverine Vol 7 24\" (rev 11336834, fetched 2026-12-16): release date September 7, 2022; Grand Comics Database, \"Wolverine (2020 series) #24\" (https://www.comics.org/issue/2429170/, fetched 2026-12-17): on sale 2022-09-07; on sale 2022-09-07: both sources agree"
+   },
+   "order": 14,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Federico Vicentini"
+    ]
+   }
+  },
+  {
+   "issueId": "a-x-e-death-to-the-mutants-2022-2",
+   "series": "A.X.E.: Death to the Mutants",
+   "vol": "2022",
+   "num": "2",
+   "title": "A.X.E.: Death to the Mutants #2",
+   "date": {
+    "cover": "2022-11",
+    "onsale": "2022-09-07",
+    "source": "Marvel Database, \"A.X.E.: Death to the Mutants Vol 1 2\" (rev 11302584, fetched 2026-12-18): cover November 2022; Marvel Database, \"A.X.E.: Death to the Mutants Vol 1 2\" (rev 11302584, fetched 2026-12-18): release date September 7, 2022; Grand Comics Database, \"A.X.E.: Death to the Mutants (2022 series) #2\" (https://www.comics.org/issue/2432554/, fetched 2026-12-17): on sale 2022-09-07; on sale 2022-09-07: both sources agree"
+   },
+   "order": 15,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Guiu Vilanova"
+    ]
+   }
+  },
+  {
+   "issueId": "immortal-x-men-2022-6",
+   "series": "Immortal X-Men",
+   "vol": "2022",
+   "num": "6",
+   "title": "Immortal X-Men #6",
+   "date": {
+    "cover": "2022-11",
+    "onsale": "2022-09-07",
+    "source": "Marvel Database, \"Immortal X-Men Vol 1 6\" (rev 11317129, fetched 2026-12-16): cover November 2022; Marvel Database, \"Immortal X-Men Vol 1 6\" (rev 11317129, fetched 2026-12-16): release date September 7, 2022; Grand Comics Database, \"Immortal X-Men (2022 series) #6\" (https://www.comics.org/issue/2429168/, fetched 2026-12-16): on sale 2022-09-07; on sale 2022-09-07: both sources agree"
+   },
+   "order": 16,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Lucas Werneck"
+    ]
+   }
+  },
+  {
+   "issueId": "marauders-2022-6",
+   "series": "Marauders",
+   "vol": "2022",
+   "num": "6",
+   "title": "Marauders (2022) #6",
+   "date": {
+    "cover": "2022-11",
+    "onsale": "2022-09-07",
+    "source": "Marvel Database, \"Marauders Vol 2 6\" (rev 11320263, fetched 2026-12-16): cover November 2022; Marvel Database, \"Marauders Vol 2 6\" (rev 11320263, fetched 2026-12-16): release date September 7, 2022; Grand Comics Database, \"Marauders (2022 series) #6\" (https://www.comics.org/issue/2429169/, fetched 2026-12-16): on sale 2022-09-07; on sale 2022-09-07: both sources agree"
+   },
+   "order": 17,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Andrea Broccardo"
+    ]
+   }
+  },
+  {
+   "issueId": "a-x-e-judgment-day-2022-4",
+   "series": "A.X.E.: Judgment Day",
+   "vol": "2022",
+   "num": "4",
+   "title": "A.X.E.: Judgment Day #4",
+   "date": {
+    "cover": "2022-11",
+    "onsale": "2022-09-14",
+    "source": "Marvel Database, \"A.X.E.: Judgment Day Vol 1 4\" (rev 11342309, fetched 2026-12-16): cover November 2022; Marvel Database, \"A.X.E.: Judgment Day Vol 1 4\" (rev 11342309, fetched 2026-12-16): release date September 14, 2022; Grand Comics Database, \"A.X.E.: Judgment Day (2022 series) #4\" (https://www.comics.org/issue/2432557/, fetched 2026-12-16): on sale 2022-09-14; on sale 2022-09-14: both sources agree"
+   },
+   "order": 18,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Valerio Schiti"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-red-2022-6",
+   "series": "X-Men Red",
+   "vol": "2022",
+   "num": "6",
+   "title": "X-Men Red (2022) #6",
+   "date": {
+    "cover": "2022-11",
+    "onsale": "2022-09-14",
+    "source": "Marvel Database, \"X-Men: Red Vol 2 6\" (rev 11339411, fetched 2026-12-16): cover November 2022; Marvel Database, \"X-Men: Red Vol 2 6\" (rev 11339411, fetched 2026-12-16): release date September 14, 2022; Grand Comics Database, \"X-Men Red (2022 series) #6\" (https://www.comics.org/issue/2433332/, fetched 2026-12-17): on sale 2022-09-14; on sale 2022-09-14: both sources agree"
+   },
+   "order": 19,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Al Ewing"
+    ],
+    "artists": [
+     "Stefano Caselli"
+    ]
+   }
+  },
+  {
+   "issueId": "a-x-e-judgment-day-2022-5",
+   "series": "A.X.E.: Judgment Day",
+   "vol": "2022",
+   "num": "5",
+   "title": "A.X.E.: Judgment Day #5",
+   "date": {
+    "cover": "2022-11",
+    "onsale": "2022-09-21",
+    "source": "Marvel Database, \"A.X.E.: Judgment Day Vol 1 5\" (rev 11342310, fetched 2026-12-16): cover November 2022; Marvel Database, \"A.X.E.: Judgment Day Vol 1 5\" (rev 11342310, fetched 2026-12-16): release date September 21, 2022; Grand Comics Database, \"A.X.E.: Judgment Day (2022 series) #5\" (https://www.comics.org/issue/2434796/, fetched 2026-12-16): on sale 2022-09-21; on sale 2022-09-21: both sources agree"
+   },
+   "order": 20,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Valerio Schiti"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-2018-60",
+   "series": "Avengers",
+   "vol": "2018",
+   "num": "60",
+   "title": "Avengers (2018) #60",
+   "date": {
+    "cover": "2022-12",
+    "onsale": "2022-09-21",
+    "source": "Marvel Database, \"Avengers Vol 8 60\" (rev 11306771, fetched 2026-12-18): cover December 2022; Marvel Database, \"Avengers Vol 8 60\" (rev 11306771, fetched 2026-12-18): release date September 21, 2022; Grand Comics Database, \"Avengers (2018 series) #60 (760)\" (https://www.comics.org/issue/2434726/, fetched 2026-12-17): on sale 2022-09-21; on sale 2022-09-21: both sources agree"
+   },
+   "order": 21,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Mark Russell"
+    ],
+    "artists": [
+     "Greg Land"
+    ]
+   }
+  },
+  {
+   "issueId": "fantastic-four-2018-47",
+   "series": "Fantastic Four",
+   "vol": "2018",
+   "num": "47",
+   "title": "Fantastic Four (2018) #47",
+   "date": {
+    "cover": "2022-11",
+    "onsale": "2022-09-21",
+    "source": "Marvel Database, \"Fantastic Four Vol 6 47\" (rev 11314608, fetched 2026-12-18): cover November 2022; Marvel Database, \"Fantastic Four Vol 6 47\" (rev 11314608, fetched 2026-12-18): release date September 21, 2022; Grand Comics Database, \"Fantastic Four (2018 series) #47 (692)\" (https://www.comics.org/issue/2434797/, fetched 2026-12-17): on sale 2022-09-21; on sale 2022-09-21: both sources agree"
+   },
+   "order": 22,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1000001,
+   "credits": {
+    "writers": [
+     "David Pepose"
+    ],
+    "artists": [
+     "Juan Cabal"
+    ]
+   }
+  },
+  {
+   "issueId": "a-x-e-avengers-2022-1",
+   "series": "A.X.E.: Avengers",
+   "vol": "2022",
+   "num": "1",
+   "title": "A.X.E.: Avengers #1",
+   "date": {
+    "cover": "2022-11",
+    "onsale": "2022-09-28",
+    "source": "Marvel Database, \"A.X.E.: Avengers Vol 1 1\" (rev 11302582, fetched 2026-12-18): cover November 2022; Marvel Database, \"A.X.E.: Avengers Vol 1 1\" (rev 11302582, fetched 2026-12-18): release date September 28, 2022; on sale 2022-09-28: one source (Marvel Database)"
+   },
+   "order": 23,
+   "role": "core",
+   "relevant": [],
+   "seq": 1000002,
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Federico Vicentini"
+    ]
+   }
+  },
+  {
+   "issueId": "amazing-spider-man-2022-10",
+   "series": "Amazing Spider-Man",
+   "vol": "2022",
+   "num": "10",
+   "title": "Amazing Spider-Man (2022) #10",
+   "date": {
+    "cover": "2022-11",
+    "onsale": "2022-09-28",
+    "source": "Marvel Database, \"Amazing Spider-Man Vol 6 10\" (rev 11304558, fetched 2026-12-18): cover November 2022; Marvel Database, \"Amazing Spider-Man Vol 6 10\" (rev 11304558, fetched 2026-12-18): release date September 28, 2022; Grand Comics Database, \"The Amazing Spider-Man (2022 series) #10 (904)\" (https://www.comics.org/issue/2436788/, fetched 2026-12-17): on sale 2022-09-28; on sale 2022-09-28: both sources agree"
+   },
+   "order": 24,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1000003,
+   "credits": {
+    "writers": [
+     "Zeb Wells"
+    ],
+    "artists": [
+     "Nick Dragotta"
+    ]
+   }
+  },
+  {
+   "issueId": "a-x-e-x-men-2022-1",
+   "series": "A.X.E.: X-Men",
+   "vol": "2022",
+   "num": "1",
+   "title": "A.X.E.: X-Men #1",
+   "date": {
+    "cover": "2022-12",
+    "onsale": "2022-10-05",
+    "source": "Marvel Database, \"A.X.E.: X-Men Vol 1 1\" (rev 11302598, fetched 2026-12-18): cover December 2022; Marvel Database, \"A.X.E.: X-Men Vol 1 1\" (rev 11302598, fetched 2026-12-18): release date October 5, 2022; Grand Comics Database, \"A.X.E.: X-Men (2022 series) #1\" (https://www.comics.org/issue/2438440/, fetched 2026-12-17): on sale 2022-10-05; on sale 2022-10-05: both sources agree"
+   },
+   "order": 25,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Francesco Mobili"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-red-2022-7",
+   "series": "X-Men Red",
+   "vol": "2022",
+   "num": "7",
+   "title": "X-Men Red (2022) #7",
+   "date": {
+    "cover": "2022-12",
+    "onsale": "2022-10-05",
+    "source": "Marvel Database, \"X-Men: Red Vol 2 7\" (rev 11339412, fetched 2026-12-16): cover December 2022; Marvel Database, \"X-Men: Red Vol 2 7\" (rev 11339412, fetched 2026-12-16): release date October 5, 2022; Grand Comics Database, \"X-Men Red (2022 series) #7\" (https://www.comics.org/issue/2439695/, fetched 2026-12-17): on sale 2022-10-05; on sale 2022-10-05: both sources agree"
+   },
+   "order": 26,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Al Ewing"
+    ],
+    "artists": [
+     "Stefano Caselli",
+     "Madibek Musabekov"
+    ]
+   }
+  },
+  {
+   "issueId": "a-x-e-starfox-2022-1",
+   "series": "A.X.E.: Starfox",
+   "vol": "2022",
+   "num": "1",
+   "title": "A.X.E.: Starfox #1",
+   "date": {
+    "cover": "2022-12",
+    "onsale": "2022-10-05",
+    "source": "Marvel Database, \"A.X.E.: Starfox Vol 1 1\" (rev 11345125, fetched 2026-12-18): cover December 2022; Marvel Database, \"A.X.E.: Starfox Vol 1 1\" (rev 11345125, fetched 2026-12-18): release date October 5, 2022; on sale 2022-10-05: one source (Marvel Database)"
+   },
+   "order": 27,
+   "role": "core",
+   "relevant": [],
+   "seq": 301,
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Daniele Di Nicuolo"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-25",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "25",
+   "title": "Wolverine (2020) #25",
+   "date": {
+    "cover": "2022-12",
+    "onsale": "2022-10-12",
+    "source": "Marvel Database, \"Wolverine Vol 7 25\" (rev 11336835, fetched 2026-12-16): cover December 2022; Marvel Database, \"Wolverine Vol 7 25\" (rev 11336835, fetched 2026-12-16): release date October 12, 2022; Grand Comics Database, \"Wolverine (2020 series) #25\" (https://www.comics.org/issue/2439717/, fetched 2026-12-17): on sale 2022-10-12; on sale 2022-10-12: both sources agree"
+   },
+   "order": 28,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Federico Vicentini",
+     "Greg Land",
+     "Juan Ferreyra",
+     "Kyle Charles",
+     "Andrea Di Vito",
+     "Klaus Janson",
+     "Emma Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2020-32",
+   "series": "X-Force",
+   "vol": "2020",
+   "num": "32",
+   "title": "X-Force (2019) #32",
+   "date": {
+    "cover": "2022-12",
+    "onsale": "2022-10-12",
+    "source": "Marvel Database, \"X-Force Vol 6 32\" (rev 11337882, fetched 2026-12-16): cover December 2022; Marvel Database, \"X-Force Vol 6 32\" (rev 11337882, fetched 2026-12-16): release date October 12, 2022; Grand Comics Database, \"X-Force (2020 series) #32\" (https://www.comics.org/issue/2440300/, fetched 2026-12-17): on sale 2022-10-12; on sale 2022-10-12: both sources agree"
+   },
+   "order": 29,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Robert Gill"
+    ]
+   }
+  },
+  {
+   "issueId": "a-x-e-death-to-the-mutants-2022-3",
+   "series": "A.X.E.: Death to the Mutants",
+   "vol": "2022",
+   "num": "3",
+   "title": "A.X.E.: Death to the Mutants #3",
+   "date": {
+    "cover": "2022-12",
+    "onsale": "2022-10-12",
+    "source": "Marvel Database, \"A.X.E.: Death to the Mutants Vol 1 3\" (rev 11302586, fetched 2026-12-18): cover December 2022; Marvel Database, \"A.X.E.: Death to the Mutants Vol 1 3\" (rev 11302586, fetched 2026-12-18): release date October 12, 2022; Grand Comics Database, \"A.X.E.: Death to the Mutants (2022 series) #3\" (https://www.comics.org/issue/2440301/, fetched 2026-12-17): on sale 2022-10-12; on sale 2022-10-12: both sources agree"
+   },
+   "order": 30,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Guiu Vilanova"
+    ]
+   }
+  },
+  {
+   "issueId": "legion-of-x-2022-6",
+   "series": "Legion of X",
+   "vol": "2022",
+   "num": "6",
+   "title": "Legion of X #6",
+   "date": {
+    "cover": "2022-12",
+    "onsale": "2022-10-12",
+    "source": "Marvel Database, \"Legion of X Vol 1 6\" (rev 11319793, fetched 2026-12-16): cover December 2022; Marvel Database, \"Legion of X Vol 1 6\" (rev 11319793, fetched 2026-12-16): release date October 12, 2022; Grand Comics Database, \"Legion of X (2022 series) #6\" (https://www.comics.org/issue/2439715/, fetched 2026-12-16): on sale 2022-10-12; on sale 2022-10-12: both sources agree"
+   },
+   "order": 31,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Simon Spurrier"
+    ],
+    "artists": [
+     "Rafael Pimentel"
+    ]
+   }
+  },
+  {
+   "issueId": "immortal-x-men-2022-7",
+   "series": "Immortal X-Men",
+   "vol": "2022",
+   "num": "7",
+   "title": "Immortal X-Men #7",
+   "date": {
+    "cover": "2022-12",
+    "onsale": "2022-10-12",
+    "source": "Marvel Database, \"Immortal X-Men Vol 1 7\" (rev 11317130, fetched 2026-12-16): cover December 2022; Marvel Database, \"Immortal X-Men Vol 1 7\" (rev 11317130, fetched 2026-12-16): release date October 12, 2022; Grand Comics Database, \"Immortal X-Men (2022 series) #7\" (https://www.comics.org/issue/2439712/, fetched 2026-12-16): on sale 2022-10-12; on sale 2022-10-12: both sources agree"
+   },
+   "order": 32,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Lucas Werneck"
+    ]
+   }
+  },
+  {
+   "issueId": "a-x-e-eternals-2022-1",
+   "series": "A.X.E.: Eternals",
+   "vol": "2022",
+   "num": "1",
+   "title": "A.X.E.: Eternals #1",
+   "date": {
+    "cover": "2022-12",
+    "onsale": "2022-10-12",
+    "source": "Marvel Database, \"A.X.E.: Eternals Vol 1 1\" (rev 11302587, fetched 2026-12-18): cover December 2022; Marvel Database, \"A.X.E.: Eternals Vol 1 1\" (rev 11302587, fetched 2026-12-18): release date October 12, 2022; on sale 2022-10-12: one source (Marvel Database)"
+   },
+   "order": 33,
+   "role": "core",
+   "relevant": [],
+   "seq": 801,
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Pasqual Ferry"
+    ]
+   }
+  },
+  {
+   "issueId": "a-x-e-iron-fist-2022-1",
+   "series": "A.X.E.: Iron Fist",
+   "vol": "2022",
+   "num": "1",
+   "title": "A.X.E.: Iron Fist #1",
+   "date": {
+    "cover": "2022-12",
+    "onsale": "2022-10-12",
+    "source": "Marvel Database, \"A.X.E.: Iron Fist Vol 1 1\" (rev 11302589, fetched 2026-12-18): cover December 2022; Marvel Database, \"A.X.E.: Iron Fist Vol 1 1\" (rev 11302589, fetched 2026-12-18): release date October 12, 2022; on sale 2022-10-12: one source (Marvel Database)"
+   },
+   "order": 34,
+   "role": "core",
+   "relevant": [],
+   "seq": 802,
+   "credits": {
+    "writers": [
+     "Alyssa Wong"
+    ],
+    "artists": [
+     "Michael YG",
+     "Marika Cresta"
+    ]
+   }
+  },
+  {
+   "issueId": "captain-marvel-2019-42",
+   "series": "Captain Marvel",
+   "vol": "2019",
+   "num": "42",
+   "title": "Captain Marvel (2019) #42",
+   "date": {
+    "cover": "2022-12",
+    "onsale": "2022-10-12",
+    "source": "Marvel Database, \"Captain Marvel Vol 11 42\" (rev 11309428, fetched 2026-12-18): cover December 2022; Marvel Database, \"Captain Marvel Vol 11 42\" (rev 11309428, fetched 2026-12-18): release date October 12, 2022; Grand Comics Database, \"Captain Marvel (2019 series) #42 (176)\" (https://www.comics.org/issue/2439714/, fetched 2026-12-17): on sale 2022-10-12; on sale 2022-10-12: both sources agree"
+   },
+   "order": 35,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 803,
+   "credits": {
+    "writers": [
+     "Kelly Thompson"
+    ],
+    "artists": [
+     "Andrea Di Vito"
+    ]
+   }
+  },
+  {
+   "issueId": "fantastic-four-2018-48",
+   "series": "Fantastic Four",
+   "vol": "2018",
+   "num": "48",
+   "title": "Fantastic Four (2018) #48",
+   "date": {
+    "cover": "2022-12",
+    "onsale": "2022-10-12",
+    "source": "Marvel Database, \"Fantastic Four Vol 6 48\" (rev 11356264, fetched 2026-12-18): cover December 2022; Marvel Database, \"Fantastic Four Vol 6 48\" (rev 11356264, fetched 2026-12-18): release date October 12, 2022; Grand Comics Database, \"Fantastic Four (2018 series) #48 (693)\" (https://www.comics.org/issue/2440579/, fetched 2026-12-17): on sale 2022-10-12; on sale 2022-10-12: both sources agree"
+   },
+   "order": 36,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 804,
+   "credits": {
+    "writers": [
+     "David Pepose"
+    ],
+    "artists": [
+     "Juan Cabal"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2020-33",
+   "series": "X-Force",
+   "vol": "2020",
+   "num": "33",
+   "title": "X-Force (2019) #33",
+   "date": {
+    "cover": "2022-12",
+    "onsale": "2022-10-19",
+    "source": "Marvel Database, \"X-Force Vol 6 33\" (rev 11337883, fetched 2026-12-16): cover December 2022; Marvel Database, \"X-Force Vol 6 33\" (rev 11337883, fetched 2026-12-16): release date October 19, 2022; Grand Comics Database, \"X-Force (2020 series) #33\" (https://www.comics.org/issue/2444579/, fetched 2026-12-17): on sale 2022-10-19; on sale 2022-10-19: both sources agree"
+   },
+   "order": 37,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Robert Gill"
+    ]
+   }
+  },
+  {
+   "issueId": "a-x-e-judgment-day-2022-6",
+   "series": "A.X.E.: Judgment Day",
+   "vol": "2022",
+   "num": "6",
+   "title": "A.X.E.: Judgment Day #6",
+   "date": {
+    "cover": "2022-12",
+    "onsale": "2022-10-26",
+    "source": "Marvel Database, \"A.X.E.: Judgment Day Vol 1 6\" (rev 11342311, fetched 2026-12-16): cover December 2022; Marvel Database, \"A.X.E.: Judgment Day Vol 1 6\" (rev 11342311, fetched 2026-12-16): release date October 26, 2022; Grand Comics Database, \"A.X.E.: Judgment Day (2022 series) #6\" (https://www.comics.org/issue/2445566/, fetched 2026-12-16): on sale 2022-10-26; on sale 2022-10-26: both sources agree"
+   },
+   "order": 38,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Valerio Schiti",
+     "Ivan Fiorelli"
+    ]
+   }
+  },
+  {
+   "issueId": "a-x-e-judgment-day-omega-2023-1",
+   "series": "A.X.E.: Judgment Day Omega",
+   "vol": "2023",
+   "num": "1",
+   "title": "A.X.E.: Judgment Day Omega #1",
+   "date": {
+    "cover": "2023-01",
+    "onsale": "2022-11-09",
+    "source": "Marvel Database, \"A.X.E.: Judgment Day Omega Vol 1 1\" (rev 11302590, fetched 2026-12-18): cover January 2023; Marvel Database, \"A.X.E.: Judgment Day Omega Vol 1 1\" (rev 11302590, fetched 2026-12-18): release date November 9, 2022; Grand Comics Database, \"A.X.E.: Judgment Day Omega (2023 series) #1\" (https://www.comics.org/issue/2449890/, fetched 2026-12-17): on sale 2022-11-09; on sale 2022-11-09: both sources agree"
+   },
+   "order": 39,
+   "role": "core",
+   "relevant": [],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Guiu Vilanova"
+    ]
+   }
+  }
+ ]
+}

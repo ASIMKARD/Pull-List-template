@@ -1,0 +1,232 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "schism",
+ "name": "Schism",
+ "chapters": [
+  {
+   "issueId": "x-men-schism-2011-1",
+   "series": "X-Men: Schism",
+   "vol": "2011",
+   "num": "1",
+   "title": "X-Men: Schism #1",
+   "date": {
+    "cover": "2011-09",
+    "onsale": "2011-07-13",
+    "source": "Marvel Database, \"X-Men: Schism Vol 1 1\" (rev 11339421, fetched 2026-12-16): cover September 2011; Marvel Database, \"X-Men: Schism Vol 1 1\" (rev 11339421, fetched 2026-12-16): release date July 13, 2011; Grand Comics Database, \"X-Men: Schism (2011 series) #1\" (https://www.comics.org/issue/863674/, fetched 2026-12-17): on sale 2011-07-13; on sale 2011-07-13: both sources agree"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Carlos Pacheco"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-schism-2011-2",
+   "series": "X-Men: Schism",
+   "vol": "2011",
+   "num": "2",
+   "title": "X-Men: Schism #2",
+   "date": {
+    "cover": "2011-09",
+    "onsale": "2011-07-27",
+    "source": "Marvel Database, \"X-Men: Schism Vol 1 2\" (rev 11339422, fetched 2026-12-16): cover September 2011; Marvel Database, \"X-Men: Schism Vol 1 2\" (rev 11339422, fetched 2026-12-16): release date July 27, 2011; Grand Comics Database, \"X-Men: Schism (2011 series) #2\" (https://www.comics.org/issue/863721/, fetched 2026-12-17): on sale 2011-07-27; on sale 2011-07-27: both sources agree"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Frank Cho"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-schism-2011-3",
+   "series": "X-Men: Schism",
+   "vol": "2011",
+   "num": "3",
+   "title": "X-Men: Schism #3",
+   "date": {
+    "cover": "2011-10",
+    "onsale": "2011-08-17",
+    "source": "Marvel Database, \"X-Men: Schism Vol 1 3\" (rev 11339424, fetched 2026-12-16): cover October 2011; Marvel Database, \"X-Men: Schism Vol 1 3\" (rev 11339424, fetched 2026-12-16): release date August 17, 2011; Grand Comics Database, \"X-Men: Schism (2011 series) #3\" (https://www.comics.org/issue/869504/, fetched 2026-12-17): on sale 2011-08-17; on sale 2011-08-17: both sources agree"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Daniel Acuña"
+    ]
+   }
+  },
+  {
+   "issueId": "generation-hope-2011-10",
+   "series": "Generation Hope",
+   "vol": "2011",
+   "num": "10",
+   "title": "Generation Hope #10",
+   "date": {
+    "cover": "2011-10",
+    "onsale": "2011-08-17",
+    "source": "Marvel Database, \"Generation Hope Vol 1 10\" (rev 11315232, fetched 2026-12-16): cover October 2011; Marvel Database, \"Generation Hope Vol 1 10\" (rev 11315232, fetched 2026-12-16): release date August 17, 2011; Grand Comics Database, \"Generation Hope (2011 series) #10\" (https://www.comics.org/issue/869492/, fetched 2026-12-16): on sale 2011-08-17; on sale 2011-08-17: both sources agree"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Tim Seeley"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-schism-2011-4",
+   "series": "X-Men: Schism",
+   "vol": "2011",
+   "num": "4",
+   "title": "X-Men: Schism #4",
+   "date": {
+    "cover": "2011-11",
+    "onsale": "2011-09-21",
+    "source": "Marvel Database, \"X-Men: Schism Vol 1 4\" (rev 11339425, fetched 2026-12-16): cover November 2011; Marvel Database, \"X-Men: Schism Vol 1 4\" (rev 11339425, fetched 2026-12-16): release date September 21, 2011; Grand Comics Database, \"X-Men: Schism (2011 series) #4\" (https://www.comics.org/issue/878143/, fetched 2026-12-17): on sale 2011-09-21; on sale 2011-09-21: both sources agree"
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   }
+  },
+  {
+   "issueId": "generation-hope-2011-11",
+   "series": "Generation Hope",
+   "vol": "2011",
+   "num": "11",
+   "title": "Generation Hope #11",
+   "date": {
+    "cover": "2011-11",
+    "onsale": "2011-09-21",
+    "source": "Marvel Database, \"Generation Hope Vol 1 11\" (rev 11315233, fetched 2026-12-16): cover November 2011; Marvel Database, \"Generation Hope Vol 1 11\" (rev 11315233, fetched 2026-12-16): release date September 21, 2011; Grand Comics Database, \"Generation Hope (2011 series) #11\" (https://www.comics.org/issue/878129/, fetched 2026-12-16): on sale 2011-09-21; on sale 2011-09-21: both sources agree"
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Tim Seeley"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-schism-2011-5",
+   "series": "X-Men: Schism",
+   "vol": "2011",
+   "num": "5",
+   "title": "X-Men: Schism #5",
+   "date": {
+    "cover": "2011-12",
+    "onsale": "2011-10-05",
+    "source": "Marvel Database, \"X-Men: Schism Vol 1 5\" (rev 11339426, fetched 2026-12-16): cover December 2011; Marvel Database, \"X-Men: Schism Vol 1 5\" (rev 11339426, fetched 2026-12-16): release date October 5, 2011; Grand Comics Database, \"X-Men: Schism (2011 series) #5\" (https://www.comics.org/issue/883790/, fetched 2026-12-17): on sale 2011-10-05; on sale 2011-10-05: both sources agree"
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "generation-hope-2011-12",
+   "series": "Generation Hope",
+   "vol": "2011",
+   "num": "12",
+   "title": "Generation Hope #12",
+   "date": {
+    "cover": "2011-12",
+    "onsale": "2011-10-12",
+    "source": "Marvel Database, \"Generation Hope Vol 1 12\" (rev 11315234, fetched 2026-12-16): cover December 2011; Marvel Database, \"Generation Hope Vol 1 12\" (rev 11315234, fetched 2026-12-16): release date October 12, 2011; Grand Comics Database, \"Generation Hope (2011 series) #12\" (https://www.comics.org/issue/885862/, fetched 2026-12-16): on sale 2011-10-12; on sale 2011-10-12: both sources agree"
+   },
+   "order": 8,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Steven Sanders"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-regenesis-2011-1",
+   "series": "X-Men: Regenesis",
+   "vol": "2011",
+   "num": "1",
+   "title": "X-Men: Regenesis #1",
+   "date": {
+    "cover": "2011-12",
+    "onsale": "2011-10-12",
+    "source": "Marvel Database, \"X-Men: Regenesis Vol 1 1\" (rev 11339415, fetched 2026-12-16): cover December 2011; Marvel Database, \"X-Men: Regenesis Vol 1 1\" (rev 11339415, fetched 2026-12-16): release date October 12, 2011; Grand Comics Database, \"X-Men: Regenesis (2011 series) #1\" (https://www.comics.org/issue/887671/, fetched 2026-12-17): on sale 2011-10-12; on sale 2011-10-12: both sources agree"
+   },
+   "order": 9,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Billy Tan"
+    ]
+   }
+  }
+ ]
+}
