@@ -837,6 +837,14 @@ spectrum order. Each re-colours the accent; a signature skin can let its whole l
     Without that, a #900 read between #12 and #13 failed #13.
   - A flashback (`FB`) reads at its story time by design, so the order shown leaves it out of the interleave check,
     as it does ALT rows. Its number is still checked: a flashback series read out of order still fails.
+- **One or two issues can't interleave (T-X10; John, 18 Dec).** `tools/verify.py` calls two series "blocked, not
+  interleaved" when, inside the window they share, every issue of one reads after every issue of the other. A series
+  with only one or two issues in that window (an event chapter from another line, read at its on-sale date) is called
+  blocked whenever it lands after the other's last issue there, and never when it lands before it. The gate lists that
+  finding as a warning, naming the side and its count (`not a failure (T-X10: …)`), and fails every other "blocked"
+  finding. It works the pairs out by `tools/verify.py`'s own steps, on the same rows in its order, so two pairs that give the
+  same text are told apart. The order shown already skips such a pair by the same rule (fewer than 3 on a side).
+  `tools/verify.py` itself is unchanged.
 
 ## Testing
 

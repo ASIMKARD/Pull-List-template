@@ -12,7 +12,10 @@ For each dataset (default: the root dataset.json):
      NAME: rows {series, vol, num, title, cover, onsale, arc, flags,
      date_source, mandatory, core, seq}. It runs even when the build fails, so
      its own verdict is always shown ("verify:"). A SPECIAL_NUMBERING row goes
-     without its number (T-X6).
+     without its number (T-X6). A "blocked, not interleaved" finding for a
+     pair where one series has fewer than 3 issues in the window they share is
+     listed as a warning, not a failure (T-X10): one or two issues can't
+     interleave, and check_shown skips such a pair too.
   3. check_shown(): v3's equivalent of verify.check_built, which reads v2's
      data.js. In the order the app shows, numbers within a series rise and
      series that ran at the same time interleave ("shown:"); a flashback (FB),
@@ -76,6 +79,39 @@ def adapt(keep):
             'rows': rows}
 
 
+def lone_blocks(adapted):
+    """T-X10 (John, 18 Dec): the pairs verify.py's step 5 calls "blocked, not interleaved" where one series has fewer
+    than 3 issues in the window the two share. One issue or two can't interleave: verify.py calls them blocked whenever
+    they land after the other series' last issue in the window (a lone event chapter at its on-sale date), and never
+    when they land before it. check_shown skips such a pair by the same rule. Worked out here from the same rows in
+    verify.py's own order and by its own steps (verify.py itself stays pinned and unchanged). Returns each finding's
+    text with how many such pairs give it, and why, in the order verify.py lists them."""
+    basis = adapted.get('order_basis', 'cover')
+    order = sorted(adapted['rows'], key=lambda r: (r.get(basis) or '9999', r.get('seq', 0)))
+    spans = collections.defaultdict(list)
+    for i, r in enumerate(order):
+        if r.get(basis):
+            spans[(r['series'], r.get('vol'))].append((i, V.ym(r[basis][:7])))
+    keys = [k for k, v in spans.items() if len(v) >= 6]
+    why = collections.defaultdict(list)
+    for a in keys:
+        for b in keys:
+            if a >= b:
+                continue
+            A, Bs = spans[a], spans[b]
+            lo, hi = max(A[0][1], Bs[0][1]), min(A[-1][1], Bs[-1][1])
+            if hi - lo < 6:
+                continue
+            ia = [i for i, m in A if lo <= m <= hi]
+            ib = [i for i, m in Bs if lo <= m <= hi]
+            if not (ia and ib and (max(ia) < min(ib) or max(ib) < min(ia))) or min(len(ia), len(ib)) >= 3:
+                continue
+            k, n = (a, len(ia)) if len(ia) < 3 else (b, len(ib))
+            why[f"blocked, not interleaved: {a[0]} vs {b[0]} ({lo//12}-{hi//12})"].append(
+                '%s (%s) has %d issue%s in the window, too few to interleave' % (k[0], k[1], n, '' if n == 1 else 's'))
+    return why
+
+
 def check_shown(payload, adapted):
     """verify.check_built for v3: walk the rows in the order the app shows them
     (data.js order = the derived sort key), reading series and number by name.
@@ -133,7 +169,12 @@ def gate(dataset_path):
     if adapted['rows']:
         del V.FAIL[:], V.WARN[:]               # verify.py keeps its findings in module lists
         f, w = V.check(adapted)
-        fails += ['verify: ' + x for x in f]
+        lone = lone_blocks(adapted)
+        for x in f:
+            if lone.get(x):                    # T-X10: a side of one or two issues is listed, never a failure
+                warns.append('verify: %s, not a failure (T-X10: %s)' % (x, lone[x].pop(0)))
+            else:
+                fails.append('verify: ' + x)
         warns += ['verify: ' + x for x in w]
     else:
         fails.append('verify: nothing to check (the dataset did not stitch)')

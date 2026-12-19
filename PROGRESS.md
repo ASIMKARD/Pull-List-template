@@ -8,6 +8,26 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
 
 ---
 
+## 18 Dec 2026 — T-X10: one or two issues can't interleave (John, from X-Men Code #1)
+John's answer (18 Dec): "Approve, add to PR #25". PR #25 was merged (`e226290`, T-X1 to T-X9) before this commit reached it, so it is its own PR, #26, on the same branch started again from `main`.
+- **Why:** X-Men's stage 1, rebuilt with John's 18 Dec answers, passed everything but five `verify.py` findings, all
+  "blocked, not interleaved", all with one issue on a side: Amazing Spider-Man (1963) #415 (Onslaught), Excalibur
+  (1988) #100 and X-Factor (2005) #204, event chapters from other lines read at their on-sale dates. `verify.py` calls
+  a lone issue blocked whenever it lands after the other series' last issue in the window they share. Before, these
+  were hidden only because a chapter a tracker lacks had no `seq` and sorted first in its month; X-Men's chapters now
+  carry the `seq` of the place they read, which also fixed a real finding (Invincible Iron Man (2023) #10 after #11).
+- **The change, `tools/verify_gate.py` only:** `lone_blocks()` works out, by `verify.py`'s own steps on the same rows
+  in its order, the "blocked" pairs where a side has fewer than 3 issues in the shared window (the rule `check_shown`
+  already uses). The gate lists each such finding as a warning, naming the side and its count, and fails every other.
+  `verify.py` is unchanged (still the pin).
+- **Tests: `23-verify-gate` (+5).** One and two issues read after the other series' last one pass, each with one
+  warning naming the side and its count; three fail; a lone issue read before it gives no finding and no warning; two
+  pairs with the same text are told apart (the lone one warns, the real block fails).
+  - **The bug-back proof** (Research-Repo `scripts/tx10_bugback.py`, `proofs/tx10-bugback.json`).
+- **Nothing else changes** (Research-Repo `scripts/tx10_same_data.py`, `proofs/tx10-same-data.json`): the gate's
+  output on the template, its fixtures, Green Lantern and Absolute is the same as before.
+- **Docs:** BUILD-NOTES, "The verify gate".
+
 ## 18 Dec 2026 — T-X9: a row's own Complete only, and a row with two old keys (John, from X-Men Code #1)
 John's answer (18 Dec): "Approve, add to PR #25". The fifth commit on PR #25.
 - **Why:** two of John's 18 Dec answers on X-Men's stage 1 need what v3 couldn't do.

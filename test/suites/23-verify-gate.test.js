@@ -154,6 +154,56 @@ module.exports = async function (t) {
   t.ok('…and a flashback series read out of order is still stopped (its numbers are checked): "Gamma (1990) #2 … after … #3"', fbx.status === 1 &&
        fails(fbx).some(l => /Gamma \(1990\) #2 .*after .*#?3/.test(l)), fails(fbx).join(' | '));
 
+  // ---------------------------------------------------------------- T-X10 (John, 18 Dec): one or two issues can't interleave
+  // Delta: #1 on, monthly from January 1988 (before Alpha), and its last `late` issues cover-dated August 1991, the month
+  // of Alpha #20, read after it (seq 20). Inside the window the two share (1990-1991), Delta has only those late issues.
+  const early = (row, n, vol) => Object.assign(row('Delta', n, 0, 10), { date: { cover: '1988-' + String(n).padStart(2, '0'), source: LEDGER } },
+    vol ? { vol, issueId: 'delta-' + vol + '-' + n, title: 'Delta (' + vol + ') #' + n } : {});
+  const lone = late => caseSet('lone-' + late, row => {
+    const d = [];
+    for (let n = 1; n <= 6 - late; n++) d.push(early(row, n));
+    for (let n = 7 - late; n <= 6; n++) d.push(row('Delta', n, 19, 20));
+    return d;
+  });
+  const warns = r => r.stdout.split('\n').filter(l => /^WARN/.test(l));
+  const TX10 = /^WARN verify: blocked, not interleaved: Alpha vs Delta \(1990-1991\), not a failure \(T-X10: Delta \(1990\) has (\d) issues? in the window, too few to interleave\)$/;
+  for (const late of [1, 2]) {
+    const r = lone(late);
+    const w = warns(r).map(l => TX10.exec(l)).filter(Boolean);
+    t.ok('T-X10: Delta with ' + late + ' issue' + (late > 1 ? 's' : '') + ' in the window, read after Alpha\'s last, passes the gate; verify.py\'s "blocked" is listed as a warning naming the side and its count',
+         r.status === 0 && /gate passed$/m.test(r.stdout) && w.length === 1 && w[0][1] === String(late), fails(r).concat(warns(r).filter(l => /T-X10|blocked/.test(l))).join(' | '));
+  }
+  const three = lone(3);
+  t.ok('…with 3 issues in the window it is a real block: verify.py\'s finding still fails the gate, with no T-X10 warning',
+       three.status === 1 && fails(three).some(l => l === 'FAIL verify: blocked, not interleaved: Alpha vs Delta (1990-1991)') &&
+       !warns(three).some(l => /T-X10/.test(l)), fails(three).concat(warns(three)).join(' | '));
+  {
+    // the same pair before Alpha's last issue (seq 5): verify.py doesn't call it blocked, so there is nothing to list
+    const r = caseSet('lone-before', row => {
+      const d = [];
+      for (let n = 1; n <= 5; n++) d.push(early(row, n));
+      d.push(row('Delta', 6, 19, 5));
+      return d;
+    });
+    t.ok('…and a lone issue read before the other series\' last issue gives no finding and no warning (verify.py never calls it blocked)',
+         r.status === 0 && !warns(r).some(l => /blocked|T-X10/.test(l)), fails(r).concat(warns(r)).join(' | '));
+  }
+  {
+    // two pairs with the same text: Delta (1990) with 1 late issue and Delta (1992) with 3 give one finding each; only the
+    // lone one is listed as a warning, the real block still fails
+    const r = caseSet('lone-twice', row => {
+      const d = [];
+      for (let n = 1; n <= 5; n++) d.push(early(row, n));
+      d.push(row('Delta', 6, 19, 20));
+      for (let n = 1; n <= 3; n++) d.push(early(row, n, '1992'));
+      for (let n = 4; n <= 6; n++) d.push(Object.assign(row('Delta', n, 19, 20), { vol: '1992', issueId: 'delta-1992-' + n, title: 'Delta (1992) #' + n }));
+      return d;
+    });
+    t.ok('…two pairs that give verify.py the same text are told apart: the lone one is a warning, the real block still fails',
+         r.status === 1 && fails(r).filter(l => l === 'FAIL verify: blocked, not interleaved: Alpha vs Delta (1990-1991)').length === 1 &&
+         warns(r).filter(l => TX10.test(l)).length === 1, fails(r).concat(warns(r).filter(l => /T-X10|blocked/.test(l))).join(' | '));
+  }
+
   const both = run([path.join(FIX, 'gate', 'duplicate-title', 'dataset.json'), path.join(FIX, 'minimal', 'dataset.json')]);
   t.ok('verify.py keeps its findings in module lists; the gate clears them, so one dataset\'s failures never carry into the next',
        both.status === 1 && /minimal\/dataset\.json: \d+ rows, 0 failures/.test(both.stdout), both.stdout.slice(-200));
