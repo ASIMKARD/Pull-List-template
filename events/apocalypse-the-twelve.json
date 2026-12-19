@@ -1,0 +1,1013 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "apocalypse-the-twelve",
+ "name": "Apocalypse: The Twelve",
+ "chapters": [
+  {
+   "issueId": "uncanny-x-men-1981-368",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "368",
+   "title": "Uncanny X-Men #368",
+   "date": {
+    "cover": "1999-05",
+    "onsale": "1999-03-03",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 368\" (rev 11334399, fetched 2026-12-18): cover May 1999; Marvel Database, \"Uncanny X-Men Vol 1 368\" (rev 11334399, fetched 2026-12-18): release date March 3, 1999; on sale 1999-03-03: one source (Marvel Database)"
+   },
+   "order": 1,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Joe Casey"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-88",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "88",
+   "title": "X-Men (1991) #88",
+   "date": {
+    "cover": "1999-05",
+    "onsale": "1999-03-17",
+    "source": "Marvel Database, \"X-Men Vol 2 88\" (rev 11338768, fetched 2026-12-18): cover May 1999; Marvel Database, \"X-Men Vol 2 88\" (rev 11338768, fetched 2026-12-18): release date March 17, 1999; on sale 1999-03-17: one source (Marvel Database)"
+   },
+   "order": 2,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Joe Casey"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-369",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "369",
+   "title": "Uncanny X-Men #369",
+   "date": {
+    "cover": "1999-06",
+    "onsale": "1999-04-07",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 369\" (rev 11334401, fetched 2026-12-18): cover June 1999; Marvel Database, \"Uncanny X-Men Vol 1 369\" (rev 11334401, fetched 2026-12-18): release date April 7, 1999; on sale 1999-04-07: one source (Marvel Database)"
+   },
+   "order": 3,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-89",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "89",
+   "title": "X-Men (1991) #89",
+   "date": {
+    "cover": "1999-06",
+    "onsale": "1999-04-21",
+    "source": "Marvel Database, \"X-Men Vol 2 89\" (rev 11338769, fetched 2026-12-18): cover June 1999; Marvel Database, \"X-Men Vol 2 89\" (rev 11338769, fetched 2026-12-18): release date April 21, 1999; on sale 1999-04-21: one source (Marvel Database)"
+   },
+   "order": 4,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-370",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "370",
+   "title": "Uncanny X-Men #370",
+   "date": {
+    "cover": "1999-07",
+    "onsale": "1999-05-05",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 370\" (rev 11334402, fetched 2026-12-18): cover July 1999; Marvel Database, \"Uncanny X-Men Vol 1 370\" (rev 11334402, fetched 2026-12-18): release date May 5, 1999; on sale 1999-05-05: one source (Marvel Database)"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-90",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "90",
+   "title": "X-Men (1991) #90",
+   "date": {
+    "cover": "1999-07",
+    "onsale": "1999-05-19",
+    "source": "Marvel Database, \"X-Men Vol 2 90\" (rev 11338771, fetched 2026-12-18): cover July 1999; Marvel Database, \"X-Men Vol 2 90\" (rev 11338771, fetched 2026-12-18): release date May 19, 1999; on sale 1999-05-19: one source (Marvel Database)"
+   },
+   "order": 6,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-371",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "371",
+   "title": "Uncanny X-Men #371",
+   "date": {
+    "cover": "1999-08",
+    "onsale": "1999-06-02",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 371\" (rev 11334403, fetched 2026-12-18): cover August 1999; Marvel Database, \"Uncanny X-Men Vol 1 371\" (rev 11334403, fetched 2026-12-18): release date June 2, 1999; on sale 1999-06-02: one source (Marvel Database)"
+   },
+   "order": 7,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Jim Cheung"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-91",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "91",
+   "title": "X-Men (1991) #91",
+   "date": {
+    "cover": "1999-08",
+    "onsale": "1999-06-16",
+    "source": "Marvel Database, \"X-Men Vol 2 91\" (rev 11338772, fetched 2026-12-18): cover August 1999; Marvel Database, \"X-Men Vol 2 91\" (rev 11338772, fetched 2026-12-18): release date June 16, 1999; on sale 1999-06-16: one source (Marvel Database)"
+   },
+   "order": 8,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Andrew Robinson"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-372",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "372",
+   "title": "Uncanny X-Men #372",
+   "date": {
+    "cover": "1999-09",
+    "onsale": "1999-07-07",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 372\" (rev 11334404, fetched 2026-12-18): cover September 1999; Marvel Database, \"Uncanny X-Men Vol 1 372\" (rev 11334404, fetched 2026-12-18): release date July 7, 1999; on sale 1999-07-07: one source (Marvel Database)"
+   },
+   "order": 9,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-92",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "92",
+   "title": "X-Men (1991) #92",
+   "date": {
+    "cover": "1999-09",
+    "onsale": "1999-07-21",
+    "source": "Marvel Database, \"X-Men Vol 2 92\" (rev 11338773, fetched 2026-12-18): cover September 1999; Marvel Database, \"X-Men Vol 2 92\" (rev 11338773, fetched 2026-12-18): release date July 21, 1999; on sale 1999-07-21: one source (Marvel Database)"
+   },
+   "order": 10,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Jeff Johnson"
+    ]
+   }
+  },
+  {
+   "issueId": "astonishing-x-men-1999-1",
+   "series": "Astonishing X-Men",
+   "vol": "1999",
+   "num": "1",
+   "title": "Astonishing X-Men (1999) #1",
+   "date": {
+    "cover": "1999-09",
+    "onsale": "1999-07-28",
+    "source": "Marvel Database, \"Astonishing X-Men Vol 2 1\" (rev 11305254, fetched 2026-12-18): cover September 1999; Marvel Database, \"Astonishing X-Men Vol 2 1\" (rev 11305254, fetched 2026-12-18): release date July 28, 1999; Grand Comics Database, \"Astonishing X-Men (1999 series) #1\" (https://www.comics.org/issue/125705/, fetched 2026-12-18): on sale 1999-07-28; on sale 1999-07-28: both sources agree"
+   },
+   "order": 11,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Howard Mackie"
+    ],
+    "artists": [
+     "Brandon Peterson"
+    ]
+   }
+  },
+  {
+   "issueId": "gambit-1999-8",
+   "series": "Gambit",
+   "vol": "1999",
+   "num": "8",
+   "title": "Gambit (1999) #8",
+   "date": {
+    "cover": "1999-09",
+    "onsale": "1999-07-28",
+    "source": "Marvel Database, \"Gambit Vol 3 8\" (rev 11315164, fetched 2026-12-18): cover September 1999; Marvel Database, \"Gambit Vol 3 8\" (rev 11315164, fetched 2026-12-18): release date July 28, 1999; on sale 1999-07-28: one source (Marvel Database)"
+   },
+   "order": 12,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Mat Broome"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-373",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "373",
+   "title": "Uncanny X-Men #373",
+   "date": {
+    "cover": "1999-10",
+    "onsale": "1999-08-04",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 373\" (rev 11334405, fetched 2026-12-18): cover October 1999; Marvel Database, \"Uncanny X-Men Vol 1 373\" (rev 11334405, fetched 2026-12-18): release date August 4, 1999; on sale 1999-08-04: one source (Marvel Database)"
+   },
+   "order": 13,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Adam Kubert",
+     "Rob Jensen"
+    ]
+   }
+  },
+  {
+   "issueId": "bishop-the-last-x-man-1999-1",
+   "series": "Bishop: The Last X-Man",
+   "vol": "1999",
+   "num": "1",
+   "title": "Bishop the Last X-Man #1",
+   "date": {
+    "cover": "1999-10",
+    "onsale": "1999-08-11",
+    "source": "Marvel Database, \"Bishop the Last X-Man Vol 1 1\" (rev 10801025, fetched 2026-12-18): cover October 1999; Marvel Database, \"Bishop the Last X-Man Vol 1 1\" (rev 10801025, fetched 2026-12-18): release date August 11, 1999; Grand Comics Database, \"Bishop: The Last X-Man (1999 series) #1\" (https://www.comics.org/issue/84869/, fetched 2026-12-18): on sale 1999-08-11; on sale 1999-08-11: both sources agree"
+   },
+   "order": 14,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Joseph Harris"
+    ],
+    "artists": [
+     "Georges Jeanty"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-93",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "93",
+   "title": "X-Men (1991) #93",
+   "date": {
+    "cover": "1999-10",
+    "onsale": "1999-08-18",
+    "source": "Marvel Database, \"X-Men Vol 2 93\" (rev 11338774, fetched 2026-12-18): cover October 1999; Marvel Database, \"X-Men Vol 2 93\" (rev 11338774, fetched 2026-12-18): release date August 18, 1999; on sale 1999-08-18: one source (Marvel Database)"
+   },
+   "order": 15,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   }
+  },
+  {
+   "issueId": "astonishing-x-men-1999-2",
+   "series": "Astonishing X-Men",
+   "vol": "1999",
+   "num": "2",
+   "title": "Astonishing X-Men (1999) #2",
+   "date": {
+    "cover": "1999-10",
+    "onsale": "1999-08-25",
+    "source": "Marvel Database, \"Astonishing X-Men Vol 2 2\" (rev 11305255, fetched 2026-12-18): cover October 1999; Marvel Database, \"Astonishing X-Men Vol 2 2\" (rev 11305255, fetched 2026-12-18): release date August 25, 1999; Grand Comics Database, \"Astonishing X-Men (1999 series) #2\" (https://www.comics.org/issue/125708/, fetched 2026-12-18): on sale 1999-08-25; on sale 1999-08-25: both sources agree"
+   },
+   "order": 16,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Howard Mackie"
+    ],
+    "artists": [
+     "Brandon Peterson",
+     "Brett Booth"
+    ]
+   }
+  },
+  {
+   "issueId": "gambit-1999-9",
+   "series": "Gambit",
+   "vol": "1999",
+   "num": "9",
+   "title": "Gambit (1999) #9",
+   "date": {
+    "cover": "1999-10",
+    "onsale": "1999-08-25",
+    "source": "Marvel Database, \"Gambit Vol 3 9\" (rev 11315165, fetched 2026-12-18): cover October 1999; Marvel Database, \"Gambit Vol 3 9\" (rev 11315165, fetched 2026-12-18): release date August 25, 1999; on sale 1999-08-25: one source (Marvel Database)"
+   },
+   "order": 17,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Anthony Williams"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-374",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "374",
+   "title": "Uncanny X-Men #374",
+   "date": {
+    "cover": "1999-11",
+    "onsale": "1999-09-01",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 374\" (rev 11334406, fetched 2026-12-18): cover November 1999; Marvel Database, \"Uncanny X-Men Vol 1 374\" (rev 11334406, fetched 2026-12-18): release date September 1, 1999; on sale 1999-09-01: one source (Marvel Database)"
+   },
+   "order": 18,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Jay Faerber",
+     "Glenn Herdling"
+    ],
+    "artists": [
+     "Tom Raney",
+     "Gregg Schigiel"
+    ]
+   }
+  },
+  {
+   "issueId": "hulk-1999-8",
+   "series": "Hulk",
+   "vol": "1999",
+   "num": "8",
+   "title": "Hulk (1999) #8",
+   "date": {
+    "cover": "1999-11",
+    "onsale": "1999-09-15",
+    "source": "Marvel Database, \"Hulk Vol 1 8\" (rev 11345154, fetched 2026-12-18): cover November 1999; Marvel Database, \"Hulk Vol 1 8\" (rev 11345154, fetched 2026-12-18): release date September 15, 1999; Grand Comics Database, \"Hulk (1999 series) #8\" (https://www.comics.org/issue/65542/, fetched 2026-12-18): on sale 1999-09-15; on sale 1999-09-15: both sources agree"
+   },
+   "order": 19,
+   "role": "tie-in",
+   "relevant": [],
+   "credits": {
+    "writers": [
+     "Erik Larsen"
+    ],
+    "artists": [
+     "Ron Garney"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-94",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "94",
+   "title": "X-Men (1991) #94",
+   "date": {
+    "cover": "1999-11",
+    "onsale": "1999-09-22",
+    "source": "Marvel Database, \"X-Men Vol 2 94\" (rev 11338775, fetched 2026-12-18): cover November 1999; Marvel Database, \"X-Men Vol 2 94\" (rev 11338775, fetched 2026-12-18): release date September 22, 1999; on sale 1999-09-22: one source (Marvel Database)"
+   },
+   "order": 20,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh",
+     "John Byrne"
+    ],
+    "artists": [
+     "Alan Davis",
+     "John Byrne"
+    ]
+   }
+  },
+  {
+   "issueId": "astonishing-x-men-1999-3",
+   "series": "Astonishing X-Men",
+   "vol": "1999",
+   "num": "3",
+   "title": "Astonishing X-Men (1999) #3",
+   "date": {
+    "cover": "1999-11",
+    "onsale": "1999-09-29",
+    "source": "Marvel Database, \"Astonishing X-Men Vol 2 3\" (rev 11305256, fetched 2026-12-18): cover November 1999; Marvel Database, \"Astonishing X-Men Vol 2 3\" (rev 11305256, fetched 2026-12-18): release date September 22, 1999; Grand Comics Database, \"Astonishing X-Men (1999 series) #3\" (https://www.comics.org/issue/125710/, fetched 2026-12-18): on sale 1999-09-29; on sale 1999-09-29: the sources disagree; a tie goes to GCD"
+   },
+   "order": 21,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Howard Mackie"
+    ],
+    "artists": [
+     "Brandon Peterson"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-375",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "375",
+   "title": "Uncanny X-Men #375",
+   "date": {
+    "cover": "1999-12",
+    "onsale": "1999-10-06",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 375\" (rev 11334407, fetched 2026-12-18): cover December 1999; Marvel Database, \"Uncanny X-Men Vol 1 375\" (rev 11334407, fetched 2026-12-18): release date October 6, 1999; on sale 1999-10-06: one source (Marvel Database)"
+   },
+   "order": 22,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-95",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "95",
+   "title": "X-Men (1991) #95",
+   "date": {
+    "cover": "1999-12",
+    "onsale": "1999-10-20",
+    "source": "Marvel Database, \"X-Men Vol 2 95\" (rev 11338776, fetched 2026-12-18): cover December 1999; Marvel Database, \"X-Men Vol 2 95\" (rev 11338776, fetched 2026-12-18): release date October 20, 1999; on sale 1999-10-20: one source (Marvel Database)"
+   },
+   "order": 23,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis"
+    ],
+    "artists": [
+     "Tom Raney"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-unlimited-1993-25",
+   "series": "X-Men Unlimited",
+   "vol": "1993",
+   "num": "25",
+   "title": "X-Men Unlimited (1993) #25",
+   "date": {
+    "cover": "1999-12",
+    "onsale": "1999-10-27",
+    "source": "Marvel Database, \"X-Men Unlimited Vol 1 25\" (rev 10379142, fetched 2026-12-18): cover December 1999; Marvel Database, \"X-Men Unlimited Vol 1 25\" (rev 10379142, fetched 2026-12-18): release date October 27, 1999; Grand Comics Database, \"X-Men Unlimited (1993 series) #25\" (https://www.comics.org/issue/89884/, fetched 2026-12-18): on sale 1999-10-27; on sale 1999-10-27: both sources agree"
+   },
+   "order": 24,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Joe Pruett",
+     "Doug Moench"
+    ],
+    "artists": [
+     "Brett Booth",
+     "Mark Texeira"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-376",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "376",
+   "title": "Uncanny X-Men #376",
+   "date": {
+    "cover": "2000-01",
+    "onsale": "1999-11-03",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 376\" (rev 11334408, fetched 2026-12-16): cover January 2000; Marvel Database, \"Uncanny X-Men Vol 1 376\" (rev 11334408, fetched 2026-12-16): release date November 3, 1999; on sale 1999-11-03: one source (Marvel Database)"
+   },
+   "order": 25,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh",
+     "Glenn Herdling"
+    ],
+    "artists": [
+     "Roger Cruz",
+     "Gregg Schigiel"
+    ]
+   }
+  },
+  {
+   "issueId": "x-man-1995-59",
+   "series": "X-Man",
+   "vol": "1995",
+   "num": "59",
+   "title": "X-Man #59",
+   "date": {
+    "cover": "2000-01",
+    "onsale": "1999-11-17",
+    "source": "Marvel Database, \"X-Man Vol 1 59\" (rev 11337971, fetched 2026-12-16): cover January 2000; Marvel Database, \"X-Man Vol 1 59\" (rev 11337971, fetched 2026-12-16): release date December 1, 1999; Grand Comics Database, \"X-Man (1995 series) #59\" (https://www.comics.org/issue/94198/, fetched 2026-12-17): on sale 1999-11-17; on sale 1999-11-17: the sources disagree; a tie goes to GCD"
+   },
+   "order": 26,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Mike Miller"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-96",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "96",
+   "title": "X-Men (1991) #96",
+   "date": {
+    "cover": "2000-01",
+    "onsale": "1999-11-17",
+    "source": "Marvel Database, \"X-Men Vol 2 96\" (rev 11338777, fetched 2026-12-16): cover January 2000; Marvel Database, \"X-Men Vol 2 96\" (rev 11338777, fetched 2026-12-16): release date November 17, 1999; on sale 1999-11-17: one source (Marvel Database)"
+   },
+   "order": 27,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-1988-146",
+   "series": "Wolverine",
+   "vol": "1988",
+   "num": "146",
+   "title": "Wolverine #146",
+   "date": {
+    "cover": "2000-01",
+    "onsale": "1999-11-24",
+    "source": "Marvel Database, \"Wolverine Vol 2 146\" (rev 11336517, fetched 2026-12-16): cover January 2000; Marvel Database, \"Wolverine Vol 2 146\" (rev 11336517, fetched 2026-12-16): release date November 24, 1999; Grand Comics Database, \"Wolverine (1988 series) #146\" (https://www.comics.org/issue/68781/, fetched 2026-12-17): on sale 1999-11-24; on sale 1999-11-24: both sources agree"
+   },
+   "order": 28,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza",
+     "Erik Larsen"
+    ],
+    "artists": [
+     "Mike Miller"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-1993-75",
+   "series": "Cable",
+   "vol": "1993",
+   "num": "75",
+   "title": "Cable #75",
+   "date": {
+    "cover": "2000-01",
+    "onsale": "1999-11-24",
+    "source": "Marvel Database, \"Cable Vol 1 75\" (rev 11308105, fetched 2026-12-16): cover January 2000; Marvel Database, \"Cable Vol 1 75\" (rev 11308105, fetched 2026-12-16): release date November 24, 1999; on sale 1999-11-24: one source (Marvel Database)"
+   },
+   "order": 29,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Joe Pruett"
+    ],
+    "artists": [
+     "Rob Liefeld"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-377",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "377",
+   "title": "Uncanny X-Men #377",
+   "date": {
+    "cover": "2000-02",
+    "onsale": "1999-12-01",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 377\" (rev 11334409, fetched 2026-12-16): cover February 2000; Marvel Database, \"Uncanny X-Men Vol 1 377\" (rev 11334409, fetched 2026-12-16): release date December 1, 1999; Grand Comics Database, \"The Uncanny X-Men (1981 series) #377\" (https://www.comics.org/issue/84121/, fetched 2026-12-17): on sale 1999-12-01; on sale 1999-12-01: both sources agree"
+   },
+   "order": 30,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Tom Raney"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-1993-76",
+   "series": "Cable",
+   "vol": "1993",
+   "num": "76",
+   "title": "Cable #76",
+   "date": {
+    "cover": "2000-02",
+    "onsale": "1999-12-01",
+    "source": "Marvel Database, \"Cable Vol 1 76\" (rev 11308106, fetched 2026-12-16): cover February 2000; Marvel Database, \"Cable Vol 1 76\" (rev 11308106, fetched 2026-12-16): release date December 8, 1999; Grand Comics Database, \"Cable (1993 series) #76\" (https://www.comics.org/issue/84691/, fetched 2026-12-16): on sale 1999-12-01; on sale 1999-12-01: the sources disagree; a tie goes to GCD"
+   },
+   "order": 31,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Joe Pruett"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   }
+  },
+  {
+   "issueId": "x-man-1995-60",
+   "series": "X-Man",
+   "vol": "1995",
+   "num": "60",
+   "title": "X-Man #60",
+   "date": {
+    "cover": "2000-02",
+    "onsale": "1999-12-15",
+    "source": "Marvel Database, \"X-Man Vol 1 60\" (rev 11337973, fetched 2026-12-16): cover February 2000; Marvel Database, \"X-Man Vol 1 60\" (rev 11337973, fetched 2026-12-16): release date December 15, 1999; on sale 1999-12-15: one source (Marvel Database)"
+   },
+   "order": 32,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Ben Herrera"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-97",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "97",
+   "title": "X-Men (1991) #97",
+   "date": {
+    "cover": "2000-02",
+    "onsale": "1999-12-15",
+    "source": "Marvel Database, \"X-Men Vol 2 97\" (rev 11338778, fetched 2026-12-16): cover February 2000; Marvel Database, \"X-Men Vol 2 97\" (rev 11338778, fetched 2026-12-16): release date December 15, 1999; Grand Comics Database, \"X-Men (1991 series) #97\" (https://www.comics.org/issue/84840/, fetched 2026-12-17): on sale 1999-12-15; on sale 1999-12-15: both sources agree"
+   },
+   "order": 33,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-annual-1999",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "Annual 1999",
+   "title": "Uncanny X-Men '99 Annual",
+   "date": {
+    "cover": "2000-02",
+    "onsale": "1999-12-29",
+    "source": "Marvel Database, \"Uncanny X-Men Annual Vol 1 1999\" (rev 11334142, fetched 2026-12-16): cover February 2000; Marvel Database, \"Uncanny X-Men Annual Vol 1 1999\" (rev 11334142, fetched 2026-12-16): release date January 5, 2000; Grand Comics Database, \"Uncanny X-Men 1999 (1999 series) #[nn]\" (https://www.comics.org/issue/128289/, fetched 2026-12-17): on sale 1999-12-29; on sale 1999-12-29: the sources disagree; a tie goes to GCD"
+   },
+   "order": 34,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Ben Raab"
+    ],
+    "artists": [
+     "Anthony Williams"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-1988-147",
+   "series": "Wolverine",
+   "vol": "1988",
+   "num": "147",
+   "title": "Wolverine #147",
+   "date": {
+    "cover": "2000-02",
+    "onsale": "2000-01-05",
+    "source": "Marvel Database, \"Wolverine Vol 2 147\" (rev 11336518, fetched 2026-12-16): cover February 2000; Marvel Database, \"Wolverine Vol 2 147\" (rev 11336518, fetched 2026-12-16): release date January 5, 2000; Grand Comics Database, \"Wolverine (1988 series) #147\" (https://www.comics.org/issue/68782/, fetched 2026-12-17): on sale 2000-01-05; on sale 2000-01-05: both sources agree"
+   },
+   "order": 35,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Erik Larsen",
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Roger Cruz"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-378",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "378",
+   "title": "Uncanny X-Men #378",
+   "date": {
+    "cover": "2000-03",
+    "onsale": "2000-01-05",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 378\" (rev 11334410, fetched 2026-12-18): cover March 2000; Marvel Database, \"Uncanny X-Men Vol 1 378\" (rev 11334410, fetched 2026-12-18): release date January 5, 2000; Grand Comics Database, \"The Uncanny X-Men (1981 series) #378\" (https://www.comics.org/issue/84123/, fetched 2026-12-18): on sale 2000-01-05; on sale 2000-01-05: both sources agree"
+   },
+   "order": 36,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Adam Kubert",
+     "Graham Nolan"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-98",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "98",
+   "title": "X-Men (1991) #98",
+   "date": {
+    "cover": "2000-03",
+    "onsale": "2000-01-19",
+    "source": "Marvel Database, \"X-Men Vol 2 98\" (rev 11338779, fetched 2026-12-18): cover March 2000; Marvel Database, \"X-Men Vol 2 98\" (rev 11338779, fetched 2026-12-18): release date January 26, 2000; Grand Comics Database, \"X-Men (1991 series) #98\" (https://www.comics.org/issue/84841/, fetched 2026-12-18): on sale 2000-01-19; on sale 2000-01-19: the sources disagree; a tie goes to GCD"
+   },
+   "order": 37,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   }
+  },
+  {
+   "issueId": "x-51-1999-8",
+   "series": "X-51",
+   "vol": "1999",
+   "num": "8",
+   "title": "X-51 #8",
+   "date": {
+    "cover": "2000-03",
+    "onsale": "2000-01-19",
+    "source": "Marvel Database, \"X-51 Vol 1 8\" (rev 11337338, fetched 2026-12-18): cover March 2000; Marvel Database, \"X-51 Vol 1 8\" (rev 11337338, fetched 2026-12-18): release date January 19, 2000; on sale 2000-01-19: one source (Marvel Database)"
+   },
+   "order": 38,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 401,
+   "credits": {
+    "writers": [
+     "Karl Bollers"
+    ],
+    "artists": [
+     "Joe Bennett"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-unlimited-1993-26",
+   "series": "X-Men Unlimited",
+   "vol": "1993",
+   "num": "26",
+   "title": "X-Men Unlimited (1993) #26",
+   "date": {
+    "cover": "2000-03",
+    "onsale": "2000-02-16",
+    "source": "Marvel Database, \"X-Men Unlimited Vol 1 26\" (rev 11338456, fetched 2026-12-18): cover March 2000; Marvel Database, \"X-Men Unlimited Vol 1 26\" (rev 11338456, fetched 2026-12-18): release date February 16, 2000; on sale 2000-02-16: one source (Marvel Database)"
+   },
+   "order": 39,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Joe Pruett",
+     "Matt Nixon"
+    ],
+    "artists": [
+     "Brett Booth",
+     "Toby Cypress"
+    ]
+   }
+  }
+ ]
+}

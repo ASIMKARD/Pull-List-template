@@ -1,0 +1,960 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "onslaught",
+ "name": "Onslaught",
+ "chapters": [
+  {
+   "issueId": "uncanny-x-men-1981-333",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "333",
+   "title": "Uncanny X-Men #333",
+   "date": {
+    "cover": "1996-06",
+    "onsale": "1996-04-03",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 333\" (rev 11334364, fetched 2026-12-16): cover June 1996; Marvel Database, \"Uncanny X-Men Vol 1 333\" (rev 11334364, fetched 2026-12-16): release date April 3, 1996; on sale 1996-04-03: one source (Marvel Database)"
+   },
+   "order": 1,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Pasqual Ferry"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-53",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "53",
+   "title": "X-Men (1991) #53",
+   "date": {
+    "cover": "1996-06",
+    "onsale": "1996-04-17",
+    "source": "Marvel Database, \"X-Men Vol 2 53\" (rev 11341585, fetched 2026-12-16): cover June 1996; Marvel Database, \"X-Men Vol 2 53\" (rev 11341585, fetched 2026-12-16): release date April 17, 1996; on sale 1996-04-17: one source (Marvel Database)"
+   },
+   "order": 2,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Mark Waid"
+    ],
+    "artists": [
+     "Andy Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-334",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "334",
+   "title": "Uncanny X-Men #334",
+   "date": {
+    "cover": "1996-07",
+    "onsale": "1996-05-08",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 334\" (rev 11334365, fetched 2026-12-16): cover July 1996; Marvel Database, \"Uncanny X-Men Vol 1 334\" (rev 11334365, fetched 2026-12-16): release date May 8, 1996; on sale 1996-05-08: one source (Marvel Database)"
+   },
+   "order": 3,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Joe Madureira"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-54",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "54",
+   "title": "X-Men (1991) #54",
+   "date": {
+    "cover": "1996-07",
+    "onsale": "1996-05-22",
+    "source": "Marvel Database, \"X-Men Vol 2 54\" (rev 11338730, fetched 2026-12-16): cover July 1996; Marvel Database, \"X-Men Vol 2 54\" (rev 11338730, fetched 2026-12-16): release date May 22, 1996; on sale 1996-05-22: one source (Marvel Database)"
+   },
+   "order": 4,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Mark Waid"
+    ],
+    "artists": [
+     "Andy Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "onslaught-x-men-1996-1",
+   "series": "Onslaught: X-Men",
+   "vol": "1996",
+   "num": "1",
+   "title": "Onslaught: X-Men #1",
+   "date": {
+    "cover": "1996-08",
+    "onsale": "1996-06-05",
+    "source": "Marvel Database, \"Onslaught: X-Men Vol 1 1\" (rev 11324921, fetched 2026-12-16): cover August 1996; Marvel Database, \"Onslaught: X-Men Vol 1 1\" (rev 11324921, fetched 2026-12-16): release date June 5, 1996; on sale 1996-06-05: one source (Marvel Database)"
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell",
+     "Mark Waid"
+    ],
+    "artists": [
+     "Adam Kubert",
+     "Pasqual Ferry"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-335",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "335",
+   "title": "Uncanny X-Men #335",
+   "date": {
+    "cover": "1996-08",
+    "onsale": "1996-06-05",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 335\" (rev 11334366, fetched 2026-12-16): cover August 1996; Marvel Database, \"Uncanny X-Men Vol 1 335\" (rev 11334366, fetched 2026-12-16): release date June 5, 1996; Grand Comics Database, \"The Uncanny X-Men (1981 series) #335\" (https://www.comics.org/issue/59186/, fetched 2026-12-17): on sale 1996-06-05; on sale 1996-06-05: both sources agree"
+   },
+   "order": 6,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Joe Madureira"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-1993-34",
+   "series": "Cable",
+   "vol": "1993",
+   "num": "34",
+   "title": "Cable #34",
+   "date": {
+    "cover": "1996-08",
+    "onsale": "1996-06-05",
+    "source": "Marvel Database, \"Cable Vol 1 34\" (rev 11308065, fetched 2026-12-16): cover August 1996; Marvel Database, \"Cable Vol 1 34\" (rev 11308065, fetched 2026-12-16): release date June 5, 1996; Grand Comics Database, \"Cable (1993 series) #34\" (https://www.comics.org/issue/59188/, fetched 2026-12-16): on sale 1996-06-05; on sale 1996-06-05: both sources agree"
+   },
+   "order": 7,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jeph Loeb"
+    ],
+    "artists": [
+     "Ian Churchill"
+    ]
+   }
+  },
+  {
+   "issueId": "generation-x-1994-18",
+   "series": "Generation X",
+   "vol": "1994",
+   "num": "18",
+   "title": "Generation X #18",
+   "date": {
+    "cover": "1996-08",
+    "onsale": "1996-06-12",
+    "source": "Marvel Database, \"Generation X Vol 1 18\" (rev 11315272, fetched 2026-12-16): cover August 1996; Marvel Database, \"Generation X Vol 1 18\" (rev 11315272, fetched 2026-12-16): release date June 12, 1996; Grand Comics Database, \"Generation X (1994 series) #18\" (https://www.comics.org/issue/59162/, fetched 2026-12-16): on sale 1996-06-12; on sale 1996-06-12: both sources agree"
+   },
+   "order": 8,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-125",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "125",
+   "title": "X-Factor #125",
+   "date": {
+    "cover": "1996-08",
+    "onsale": "1996-06-12",
+    "source": "Marvel Database, \"X-Factor Vol 1 125\" (rev 11337420, fetched 2026-12-18): cover August 1996; Marvel Database, \"X-Factor Vol 1 125\" (rev 11337420, fetched 2026-12-18): release date June 12, 1996; Grand Comics Database, \"X-Factor (1986 series) #125\" (https://www.comics.org/issue/84743/, fetched 2026-12-18): on sale 1996-06-12; on sale 1996-06-12: both sources agree"
+   },
+   "order": 9,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 401,
+   "credits": {
+    "writers": [
+     "Howard Mackie"
+    ],
+    "artists": [
+     "Jeff Matsuda",
+     "Stefano Raffaele"
+    ]
+   }
+  },
+  {
+   "issueId": "x-man-1995-18",
+   "series": "X-Man",
+   "vol": "1995",
+   "num": "18",
+   "title": "X-Man #18",
+   "date": {
+    "cover": "1996-08",
+    "onsale": "1996-06-19",
+    "source": "Marvel Database, \"X-Man Vol 1 18\" (rev 11337947, fetched 2026-12-16): cover August 1996; Marvel Database, \"X-Man Vol 1 18\" (rev 11337947, fetched 2026-12-16): release date June 19, 1996; on sale 1996-06-19: one source (Marvel Database)"
+   },
+   "order": 10,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Steve Skroce"
+    ]
+   }
+  },
+  {
+   "issueId": "excalibur-1988-100",
+   "series": "Excalibur",
+   "vol": "1988",
+   "num": "100",
+   "title": "Excalibur #100",
+   "date": {
+    "cover": "1996-08",
+    "onsale": "1996-06-19",
+    "source": "Marvel Database, \"Excalibur Vol 1 100\" (rev 11313339, fetched 2026-12-18): cover August 1996; Marvel Database, \"Excalibur Vol 1 100\" (rev 11313339, fetched 2026-12-18): release date June 19, 1996; Grand Comics Database, \"Excalibur (1988 series) #100\" (https://www.comics.org/issue/85451/, fetched 2026-12-17): on sale 1996-06-19; on sale 1996-06-19: both sources agree"
+   },
+   "order": 11,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 501,
+   "credits": {
+    "writers": [
+     "Warren Ellis"
+    ],
+    "artists": [
+     "Casey Jones",
+     "Randy Green",
+     "Rob Haynes"
+    ]
+   }
+  },
+  {
+   "issueId": "fantastic-four-1961-415",
+   "series": "Fantastic Four",
+   "vol": "1961",
+   "num": "415",
+   "title": "Fantastic Four (1961) #415",
+   "date": {
+    "cover": "1996-08",
+    "onsale": "1996-06-19",
+    "source": "Marvel Database, \"Fantastic Four Vol 1 415\" (rev 11314267, fetched 2026-12-18): cover August 1996; Marvel Database, \"Fantastic Four Vol 1 415\" (rev 11314267, fetched 2026-12-18): release date June 25, 1996; Grand Comics Database, \"Fantastic Four (1961 series) #415\" (https://www.comics.org/issue/97304/, fetched 2026-12-17): on sale 1996-06-19; on sale 1996-06-19: the sources disagree; a tie goes to GCD"
+   },
+   "order": 12,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 502,
+   "credits": {
+    "writers": [
+     "Tom DeFalco"
+    ],
+    "artists": [
+     "Carlos Pacheco"
+    ]
+   }
+  },
+  {
+   "issueId": "incredible-hulk-1968-444",
+   "series": "Incredible Hulk",
+   "vol": "1968",
+   "num": "444",
+   "title": "Incredible Hulk (1968) #444",
+   "date": {
+    "cover": "1996-08",
+    "onsale": "1996-06-19",
+    "source": "Marvel Database, \"Incredible Hulk Vol 1 444\" (rev 11317582, fetched 2026-12-18): cover August 1996; Marvel Database, \"Incredible Hulk Vol 1 444\" (rev 11317582, fetched 2026-12-18): release date June 19, 1996; on sale 1996-06-19: one source (Marvel Database)"
+   },
+   "order": 13,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 503,
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Angel Medina"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-55",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "55",
+   "title": "X-Men (1991) #55",
+   "date": {
+    "cover": "1996-08",
+    "onsale": "1996-06-26",
+    "source": "Marvel Database, \"X-Men Vol 2 55\" (rev 11338732, fetched 2026-12-16): cover August 1996; Marvel Database, \"X-Men Vol 2 55\" (rev 11338732, fetched 2026-12-16): release date June 26, 1996; on sale 1996-06-26: one source (Marvel Database)"
+   },
+   "order": 14,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Mark Waid"
+    ],
+    "artists": [
+     "Andy Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-1988-104",
+   "series": "Wolverine",
+   "vol": "1988",
+   "num": "104",
+   "title": "Wolverine #104",
+   "date": {
+    "cover": "1996-08",
+    "onsale": "1996-06-26",
+    "source": "Marvel Database, \"Wolverine Vol 2 104\" (rev 11336465, fetched 2026-12-16): cover August 1996; Marvel Database, \"Wolverine Vol 2 104\" (rev 11336465, fetched 2026-12-16): release date June 26, 1996; Grand Comics Database, \"Wolverine (1988 series) #104\" (https://www.comics.org/issue/68740/, fetched 2026-12-17): on sale 1996-06-26; on sale 1996-06-26: both sources agree"
+   },
+   "order": 15,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Larry Hama"
+    ],
+    "artists": [
+     "Val Semeiks"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-1963-401",
+   "series": "Avengers",
+   "vol": "1963",
+   "num": "401",
+   "title": "Avengers (1963) #401",
+   "date": {
+    "cover": "1996-08",
+    "onsale": "1996-06-26",
+    "source": "Marvel Database, \"Avengers Vol 1 401\" (rev 11306416, fetched 2026-12-18): cover August 1996; Marvel Database, \"Avengers Vol 1 401\" (rev 11306416, fetched 2026-12-18): release date June 26, 1996; Grand Comics Database, \"The Avengers (1963 series) #401\" (https://www.comics.org/issue/59158/, fetched 2026-12-17): on sale 1996-06-26; on sale 1996-06-26: both sources agree"
+   },
+   "order": 16,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 701,
+   "credits": {
+    "writers": [
+     "Mark Waid"
+    ],
+    "artists": [
+     "Mike Deodato Jr."
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-1991-57",
+   "series": "X-Force",
+   "vol": "1991",
+   "num": "57",
+   "title": "X-Force #57",
+   "date": {
+    "cover": "1996-08",
+    "onsale": "1996-06-26",
+    "source": "Marvel Database, \"X-Force Vol 1 57\" (rev 11337751, fetched 2026-12-18): cover August 1996; Marvel Database, \"X-Force Vol 1 57\" (rev 11337751, fetched 2026-12-18): release date June 26, 1996; on sale 1996-06-26: one source (Marvel Database)"
+   },
+   "order": 17,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 702,
+   "credits": {
+    "writers": [
+     "Jeph Loeb"
+    ],
+    "artists": [
+     "Anthony Castrillo"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-336",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "336",
+   "title": "Uncanny X-Men #336",
+   "date": {
+    "cover": "1996-09",
+    "onsale": "1996-07-03",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 336\" (rev 11334367, fetched 2026-12-16): cover September 1996; Marvel Database, \"Uncanny X-Men Vol 1 336\" (rev 11334367, fetched 2026-12-16): release date July 3, 1996; Grand Comics Database, \"The Uncanny X-Men (1981 series) #336\" (https://www.comics.org/issue/59296/, fetched 2026-12-17): on sale 1996-07-03; on sale 1996-07-03: both sources agree"
+   },
+   "order": 18,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Joe Madureira"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-1993-35",
+   "series": "Cable",
+   "vol": "1993",
+   "num": "35",
+   "title": "Cable #35",
+   "date": {
+    "cover": "1996-09",
+    "onsale": "1996-07-03",
+    "source": "Marvel Database, \"Cable Vol 1 35\" (rev 11308066, fetched 2026-12-16): cover September 1996; Marvel Database, \"Cable Vol 1 35\" (rev 11308066, fetched 2026-12-16): release date July 3, 1996; Grand Comics Database, \"Cable (1993 series) #35\" (https://www.comics.org/issue/59298/, fetched 2026-12-16): on sale 1996-07-03; on sale 1996-07-03: both sources agree"
+   },
+   "order": 19,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jeph Loeb"
+    ],
+    "artists": [
+     "Ian Churchill"
+    ]
+   }
+  },
+  {
+   "issueId": "generation-x-1994-19",
+   "series": "Generation X",
+   "vol": "1994",
+   "num": "19",
+   "title": "Generation X #19",
+   "date": {
+    "cover": "1996-09",
+    "onsale": "1996-07-10",
+    "source": "Marvel Database, \"Generation X Vol 1 19\" (rev 11315273, fetched 2026-12-16): cover September 1996; Marvel Database, \"Generation X Vol 1 19\" (rev 11315273, fetched 2026-12-16): release date July 10, 1996; Grand Comics Database, \"Generation X (1994 series) #19\" (https://www.comics.org/issue/59275/, fetched 2026-12-16): on sale 1996-07-10; on sale 1996-07-10: both sources agree"
+   },
+   "order": 20,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   }
+  },
+  {
+   "issueId": "amazing-spider-man-1963-415",
+   "series": "Amazing Spider-Man",
+   "vol": "1963",
+   "num": "415",
+   "title": "Amazing Spider-Man (1963) #415",
+   "date": {
+    "cover": "1996-09",
+    "onsale": "1996-07-10",
+    "source": "Marvel Database, \"Amazing Spider-Man Vol 1 415\" (rev 11303968, fetched 2026-12-18): cover September 1996; Marvel Database, \"Amazing Spider-Man Vol 1 415\" (rev 11303968, fetched 2026-12-18): release date July 10, 1996; Grand Comics Database, \"The Amazing Spider-Man (1963 series) #415\" (https://www.comics.org/issue/83386/, fetched 2026-12-17): on sale 1996-07-10; on sale 1996-07-10: both sources agree"
+   },
+   "order": 21,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 301,
+   "credits": {
+    "writers": [
+     "Tom DeFalco"
+    ],
+    "artists": [
+     "Mark Bagley"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-126",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "126",
+   "title": "X-Factor #126",
+   "date": {
+    "cover": "1996-09",
+    "onsale": "1996-07-10",
+    "source": "Marvel Database, \"X-Factor Vol 1 126\" (rev 11337421, fetched 2026-12-18): cover September 1996; Marvel Database, \"X-Factor Vol 1 126\" (rev 11337421, fetched 2026-12-18): release date July 10, 1996; Grand Comics Database, \"X-Factor (1986 series) #126\" (https://www.comics.org/issue/84744/, fetched 2026-12-18): on sale 1996-07-10; on sale 1996-07-10: both sources agree"
+   },
+   "order": 22,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 302,
+   "credits": {
+    "writers": [
+     "Howard Mackie"
+    ],
+    "artists": [
+     "Stefano Raffaele"
+    ]
+   }
+  },
+  {
+   "issueId": "x-man-1995-19",
+   "series": "X-Man",
+   "vol": "1995",
+   "num": "19",
+   "title": "X-Man #19",
+   "date": {
+    "cover": "1996-09",
+    "onsale": "1996-07-17",
+    "source": "Marvel Database, \"X-Man Vol 1 19\" (rev 11337948, fetched 2026-12-16): cover September 1996; Marvel Database, \"X-Man Vol 1 19\" (rev 11337948, fetched 2026-12-16): release date July 17, 1996; on sale 1996-07-17: one source (Marvel Database)"
+   },
+   "order": 23,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Steve Skroce"
+    ]
+   }
+  },
+  {
+   "issueId": "green-goblin-1995-12",
+   "series": "Green Goblin",
+   "vol": "1995",
+   "num": "12",
+   "title": "Green Goblin #12",
+   "date": {
+    "cover": "1996-09",
+    "onsale": "1996-07-17",
+    "source": "Marvel Database, \"Green Goblin Vol 1 12\" (rev 11315837, fetched 2026-12-18): cover September 1996; Marvel Database, \"Green Goblin Vol 1 12\" (rev 11315837, fetched 2026-12-18): release date July 17, 1996; on sale 1996-07-17: one source (Marvel Database)"
+   },
+   "order": 24,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 401,
+   "credits": {
+    "writers": [
+     "Tom DeFalco"
+    ],
+    "artists": [
+     "Josh Hood"
+    ]
+   }
+  },
+  {
+   "issueId": "incredible-hulk-1968-445",
+   "series": "Incredible Hulk",
+   "vol": "1968",
+   "num": "445",
+   "title": "Incredible Hulk (1968) #445",
+   "date": {
+    "cover": "1996-09",
+    "onsale": "1996-07-17",
+    "source": "Marvel Database, \"Incredible Hulk Vol 1 445\" (rev 11348982, fetched 2026-12-18): cover September 1996; Marvel Database, \"Incredible Hulk Vol 1 445\" (rev 11348982, fetched 2026-12-18): release date July 17, 1996; on sale 1996-07-17: one source (Marvel Database)"
+   },
+   "order": 25,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 402,
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Angel Medina"
+    ]
+   }
+  },
+  {
+   "issueId": "iron-man-1968-332",
+   "series": "Iron Man",
+   "vol": "1968",
+   "num": "332",
+   "title": "Iron Man (1968) #332",
+   "date": {
+    "cover": "1996-09",
+    "onsale": "1996-07-17",
+    "source": "Marvel Database, \"Iron Man Vol 1 332\" (rev 11318743, fetched 2026-12-18): cover September 1996; Marvel Database, \"Iron Man Vol 1 332\" (rev 11318743, fetched 2026-12-18): release date July 17, 1996; on sale 1996-07-17: one source (Marvel Database)"
+   },
+   "order": 26,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 403,
+   "credits": {
+    "writers": [
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Joe Bennett"
+    ]
+   }
+  },
+  {
+   "issueId": "punisher-1995-11",
+   "series": "Punisher",
+   "vol": "1995",
+   "num": "11",
+   "title": "Punisher (1995) #11",
+   "date": {
+    "cover": "1996-09",
+    "onsale": "1996-07-17",
+    "source": "Marvel Database, \"Punisher Vol 3 11\" (rev 11325914, fetched 2026-12-18): cover September 1996; Marvel Database, \"Punisher Vol 3 11\" (rev 11325914, fetched 2026-12-18): release date July 17, 1996; Grand Comics Database, \"Punisher (1995 series) #11\" (https://www.comics.org/issue/244360/, fetched 2026-12-18): on sale 1996-07-17; on sale 1996-07-17: both sources agree"
+   },
+   "order": 27,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 404,
+   "credits": {
+    "writers": [
+     "Jon Ostrander"
+    ],
+    "artists": [
+     "Tom Lyle"
+    ]
+   }
+  },
+  {
+   "issueId": "spider-man-1990-72",
+   "series": "Spider-Man",
+   "vol": "1990",
+   "num": "72",
+   "title": "Spider-Man (1990) #72",
+   "date": {
+    "cover": "1996-09",
+    "onsale": "1996-07-17",
+    "source": "Marvel Database, \"Spider-Man Vol 1 72\" (rev 11328923, fetched 2026-12-18): cover September 1996; Marvel Database, \"Spider-Man Vol 1 72\" (rev 11328923, fetched 2026-12-18): release date July 17, 1996; Grand Comics Database, \"Spider-Man (1990 series) #72\" (https://www.comics.org/issue/83616/, fetched 2026-12-18): on sale 1996-07-17; on sale 1996-07-17: both sources agree"
+   },
+   "order": 28,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 405,
+   "credits": {
+    "writers": [
+     "Howard Mackie"
+    ],
+    "artists": [
+     "John Romita Jr."
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-56",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "56",
+   "title": "X-Men (1991) #56",
+   "date": {
+    "cover": "1996-09",
+    "onsale": "1996-07-24",
+    "source": "Marvel Database, \"X-Men Vol 2 56\" (rev 11338733, fetched 2026-12-16): cover September 1996; Marvel Database, \"X-Men Vol 2 56\" (rev 11338733, fetched 2026-12-16): release date July 24, 1996; on sale 1996-07-24: one source (Marvel Database)"
+   },
+   "order": 29,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell",
+     "Mark Waid"
+    ],
+    "artists": [
+     "Andy Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-1988-105",
+   "series": "Wolverine",
+   "vol": "1988",
+   "num": "105",
+   "title": "Wolverine #105",
+   "date": {
+    "cover": "1996-09",
+    "onsale": "1996-07-24",
+    "source": "Marvel Database, \"Wolverine Vol 2 105\" (rev 11336466, fetched 2026-12-16): cover September 1996; Marvel Database, \"Wolverine Vol 2 105\" (rev 11336466, fetched 2026-12-16): release date July 24, 1996; Grand Comics Database, \"Wolverine (1988 series) #105\" (https://www.comics.org/issue/68741/, fetched 2026-12-17): on sale 1996-07-24; on sale 1996-07-24: both sources agree"
+   },
+   "order": 30,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Larry Hama"
+    ],
+    "artists": [
+     "Val Semeiks"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-1991-58",
+   "series": "X-Force",
+   "vol": "1991",
+   "num": "58",
+   "title": "X-Force #58",
+   "date": {
+    "cover": "1996-09",
+    "onsale": "1996-07-24",
+    "source": "Marvel Database, \"X-Force Vol 1 58\" (rev 11348806, fetched 2026-12-18): cover September 1996; Marvel Database, \"X-Force Vol 1 58\" (rev 11348806, fetched 2026-12-18): release date July 24, 1996; on sale 1996-07-24: one source (Marvel Database)"
+   },
+   "order": 31,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 601,
+   "credits": {
+    "writers": [
+     "Jeph Loeb"
+    ],
+    "artists": [
+     "Anthony Castrillo"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-unlimited-1993-12",
+   "series": "X-Men Unlimited",
+   "vol": "1993",
+   "num": "12",
+   "title": "X-Men Unlimited (1993) #12",
+   "date": {
+    "cover": "1996-09",
+    "onsale": "1996-07-24",
+    "source": "Marvel Database, \"X-Men Unlimited Vol 1 12\" (rev 11338445, fetched 2026-12-18): cover September 1996; Marvel Database, \"X-Men Unlimited Vol 1 12\" (rev 11338445, fetched 2026-12-18): release date July 24, 1996; on sale 1996-07-24: one source (Marvel Database)"
+   },
+   "order": 32,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 602,
+   "credits": {
+    "writers": [
+     "John Francis Moore"
+    ],
+    "artists": [
+     "Steve Epting",
+     "Ariel Olivetti"
+    ]
+   }
+  },
+  {
+   "issueId": "onslaught-marvel-universe-1996-1",
+   "series": "Onslaught: Marvel Universe",
+   "vol": "1996",
+   "num": "1",
+   "title": "Onslaught: Marvel Universe #1",
+   "date": {
+    "cover": "1996-10",
+    "onsale": "1996-08-07",
+    "source": "Marvel Database, \"Onslaught: Marvel Universe Vol 1 1\" (rev 11324920, fetched 2026-12-16): cover October 1996; Marvel Database, \"Onslaught: Marvel Universe Vol 1 1\" (rev 11324920, fetched 2026-12-16): release date August 7, 1996; Grand Comics Database, \"Onslaught: Marvel (1996 series) #1\" (https://www.comics.org/issue/125712/, fetched 2026-12-17): on sale 1996-08-07; on sale 1996-08-07: both sources agree"
+   },
+   "order": 33,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell",
+     "Mark Waid"
+    ],
+    "artists": [
+     "Andy Kubert",
+     "Joe Bennett"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-337",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "337",
+   "title": "Uncanny X-Men #337",
+   "date": {
+    "cover": "1996-10",
+    "onsale": "1996-08-07",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 337\" (rev 11334368, fetched 2026-12-16): cover October 1996; Marvel Database, \"Uncanny X-Men Vol 1 337\" (rev 11334368, fetched 2026-12-16): release date August 7, 1996; Grand Comics Database, \"The Uncanny X-Men (1981 series) #337\" (https://www.comics.org/issue/59401/, fetched 2026-12-17): on sale 1996-08-07; on sale 1996-08-07: both sources agree"
+   },
+   "order": 34,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Joe Madureira"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-1963-402",
+   "series": "Avengers",
+   "vol": "1963",
+   "num": "402",
+   "title": "Avengers (1963) #402",
+   "date": {
+    "cover": "1996-09",
+    "onsale": "1996-08-07",
+    "source": "Marvel Database, \"Avengers Vol 1 402\" (rev 11306417, fetched 2026-12-18): cover September 1996; Marvel Database, \"Avengers Vol 1 402\" (rev 11306417, fetched 2026-12-18): release date August 7, 1996; Grand Comics Database, \"The Avengers (1963 series) #402\" (https://www.comics.org/issue/59273/, fetched 2026-12-17): on sale 1996-08-07; on sale 1996-08-07: both sources agree"
+   },
+   "order": 35,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1000001,
+   "credits": {
+    "writers": [
+     "Mark Waid"
+    ],
+    "artists": [
+     "Mike Deodato Jr."
+    ]
+   }
+  },
+  {
+   "issueId": "fantastic-four-1961-416",
+   "series": "Fantastic Four",
+   "vol": "1961",
+   "num": "416",
+   "title": "Fantastic Four (1961) #416",
+   "date": {
+    "cover": "1996-09",
+    "onsale": "1996-08-07",
+    "source": "Marvel Database, \"Fantastic Four Vol 1 416\" (rev 11314268, fetched 2026-12-18): cover September 1996; Marvel Database, \"Fantastic Four Vol 1 416\" (rev 11314268, fetched 2026-12-18): release date July 30, 1996; Grand Comics Database, \"Fantastic Four (1961 series) #416\" (https://www.comics.org/issue/97305/, fetched 2026-12-17): on sale 1996-08-07; on sale 1996-08-07: the sources disagree; a tie goes to GCD"
+   },
+   "order": 36,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1000002,
+   "credits": {
+    "writers": [
+     "Tom DeFalco"
+    ],
+    "artists": [
+     "Carlos Pacheco"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-57",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "57",
+   "title": "X-Men (1991) #57",
+   "date": {
+    "cover": "1996-10",
+    "onsale": "1996-08-21",
+    "source": "Marvel Database, \"X-Men Vol 2 57\" (rev 11338734, fetched 2026-12-16): cover October 1996; Marvel Database, \"X-Men Vol 2 57\" (rev 11338734, fetched 2026-12-16): release date August 21, 1996; Grand Comics Database, \"X-Men (1991 series) #57\" (https://www.comics.org/issue/84800/, fetched 2026-12-17): on sale 1996-08-21; on sale 1996-08-21: both sources agree"
+   },
+   "order": 37,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Andy Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "onslaught-epilogue-1997-1",
+   "series": "Onslaught: Epilogue",
+   "vol": "1997",
+   "num": "1",
+   "title": "Onslaught: Epilogue #1",
+   "date": {
+    "cover": "1997-02",
+    "onsale": "1996-12-11",
+    "source": "Marvel Database, \"Onslaught: Epilogue Vol 1 1\" (rev 11324919, fetched 2026-12-18): cover February 1997; Marvel Database, \"Onslaught: Epilogue Vol 1 1\" (rev 11324919, fetched 2026-12-18): release date December 11, 1996; on sale 1996-12-11: one source (Marvel Database)"
+   },
+   "order": 38,
+   "role": "core",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Larry Hama"
+    ],
+    "artists": [
+     "Randy Green"
+    ]
+   }
+  }
+ ]
+}

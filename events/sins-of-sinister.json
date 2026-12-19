@@ -1,0 +1,294 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "sins-of-sinister",
+ "name": "Sins of Sinister",
+ "chapters": [
+  {
+   "issueId": "sins-of-sinister-2023-1",
+   "series": "Sins of Sinister",
+   "vol": "2023",
+   "num": "1",
+   "title": "Sins of Sinister #1",
+   "date": {
+    "cover": "2023-03",
+    "onsale": "2023-01-25",
+    "source": "Marvel Database, \"Sins of Sinister Vol 1 1\" (rev 11327932, fetched 2026-12-16): cover March 2023; Marvel Database, \"Sins of Sinister Vol 1 1\" (rev 11327932, fetched 2026-12-16): release date January 25, 2023; Grand Comics Database, \"Sins of Sinister (2023 series) #1\" (https://www.comics.org/issue/2485316/, fetched 2026-12-16): on sale 2023-01-25; on sale 2023-01-25: both sources agree"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Lucas Werneck",
+     "Geoff Shaw",
+     "Marco Checchetto",
+     "Juan Jose Ryp",
+     "David Baldeón",
+     "Travel Foreman",
+     "Carlos Gómez",
+     "Federico Vicentini",
+     "David López",
+     "Joshua Cassara",
+     "Stefano Caselli"
+    ]
+   }
+  },
+  {
+   "issueId": "immoral-x-men-2023-1",
+   "series": "Immoral X-Men",
+   "vol": "2023",
+   "num": "1",
+   "title": "Immoral X-Men #1",
+   "date": {
+    "cover": "2023-04",
+    "onsale": "2023-02-22",
+    "source": "Marvel Database, \"Immoral X-Men Vol 1 1\" (rev 11316970, fetched 2026-12-16): cover April 2023; Marvel Database, \"Immoral X-Men Vol 1 1\" (rev 11316970, fetched 2026-12-16): release date February 22, 2023; Grand Comics Database, \"Immoral X-Men (2023 series) #1\" (https://www.comics.org/issue/2495753/, fetched 2026-12-16): on sale 2023-02-22; on sale 2023-02-22: both sources agree"
+   },
+   "order": 2,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Paco Medina"
+    ]
+   }
+  },
+  {
+   "issueId": "storm-and-the-brotherhood-of-mutants-2023-1",
+   "series": "Storm and the Brotherhood of Mutants",
+   "vol": "2023",
+   "num": "1",
+   "title": "Storm and the Brotherhood of Mutants #1",
+   "date": {
+    "cover": "2023-04",
+    "onsale": "2023-02-08",
+    "source": "Marvel Database, \"Storm & the Brotherhood of Mutants Vol 1 1\" (rev 11330575, fetched 2026-12-16): cover April 2023; Marvel Database, \"Storm & the Brotherhood of Mutants Vol 1 1\" (rev 11330575, fetched 2026-12-16): release date February 8, 2023; Grand Comics Database, \"Storm and the Brotherhood of Mutants (2023 series) #1\" (https://www.comics.org/issue/2494346/, fetched 2026-12-16): on sale 2023-02-08; on sale 2023-02-08: both sources agree"
+   },
+   "order": 3,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Al Ewing"
+    ],
+    "artists": [
+     "Paco Medina"
+    ]
+   }
+  },
+  {
+   "issueId": "nightcrawlers-2023-1",
+   "series": "Nightcrawlers",
+   "vol": "2023",
+   "num": "1",
+   "title": "Nightcrawlers #1",
+   "date": {
+    "cover": "2023-04",
+    "onsale": "2023-02-15",
+    "source": "Marvel Database, \"Nightcrawlers Vol 1 1\" (rev 11324545, fetched 2026-12-16): cover April 2023; Marvel Database, \"Nightcrawlers Vol 1 1\" (rev 11324545, fetched 2026-12-16): release date February 15, 2023; Grand Comics Database, \"Nightcrawlers (2023 series) #1\" (https://www.comics.org/issue/2495146/, fetched 2026-12-16): on sale 2023-02-15; on sale 2023-02-15: both sources agree"
+   },
+   "order": 4,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Si Spurrier"
+    ],
+    "artists": [
+     "Paco Medina"
+    ]
+   }
+  },
+  {
+   "issueId": "nightcrawlers-2023-2",
+   "series": "Nightcrawlers",
+   "vol": "2023",
+   "num": "2",
+   "title": "Nightcrawlers #2",
+   "date": {
+    "cover": "2023-05",
+    "onsale": "2023-03-08",
+    "source": "Marvel Database, \"Nightcrawlers Vol 1 2\" (rev 11324546, fetched 2026-12-16): cover May 2023; Marvel Database, \"Nightcrawlers Vol 1 2\" (rev 11324546, fetched 2026-12-16): release date March 8, 2023; Grand Comics Database, \"Nightcrawlers (2023 series) #2\" (https://www.comics.org/issue/2505498/, fetched 2026-12-16): on sale 2023-03-08; on sale 2023-03-08: both sources agree"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Si Spurrier"
+    ],
+    "artists": [
+     "Andrea Di Vito"
+    ]
+   }
+  },
+  {
+   "issueId": "immoral-x-men-2023-2",
+   "series": "Immoral X-Men",
+   "vol": "2023",
+   "num": "2",
+   "title": "Immoral X-Men #2",
+   "date": {
+    "cover": "2023-05",
+    "onsale": "2023-03-15",
+    "source": "Marvel Database, \"Immoral X-Men Vol 1 2\" (rev 11316971, fetched 2026-12-16): cover May 2023; Marvel Database, \"Immoral X-Men Vol 1 2\" (rev 11316971, fetched 2026-12-16): release date March 15, 2023; Grand Comics Database, \"Immoral X-Men (2023 series) #2\" (https://www.comics.org/issue/2508739/, fetched 2026-12-16): on sale 2023-03-15; on sale 2023-03-15: both sources agree"
+   },
+   "order": 6,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Andrea Di Vito"
+    ]
+   }
+  },
+  {
+   "issueId": "storm-and-the-brotherhood-of-mutants-2023-2",
+   "series": "Storm and the Brotherhood of Mutants",
+   "vol": "2023",
+   "num": "2",
+   "title": "Storm and the Brotherhood of Mutants #2",
+   "date": {
+    "cover": "2023-05",
+    "onsale": "2023-03-22",
+    "source": "Marvel Database, \"Storm & the Brotherhood of Mutants Vol 1 2\" (rev 11330576, fetched 2026-12-16): cover May 2023; Marvel Database, \"Storm & the Brotherhood of Mutants Vol 1 2\" (rev 11330576, fetched 2026-12-16): release date March 22, 2023; Grand Comics Database, \"Storm and the Brotherhood of Mutants (2023 series) #2\" (https://www.comics.org/issue/2511233/, fetched 2026-12-16): on sale 2023-03-22; on sale 2023-03-22: both sources agree"
+   },
+   "order": 7,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Al Ewing"
+    ],
+    "artists": [
+     "Andrea Di Vito"
+    ]
+   }
+  },
+  {
+   "issueId": "storm-and-the-brotherhood-of-mutants-2023-3",
+   "series": "Storm and the Brotherhood of Mutants",
+   "vol": "2023",
+   "num": "3",
+   "title": "Storm and the Brotherhood of Mutants #3",
+   "date": {
+    "cover": "2023-06",
+    "onsale": "2023-04-12",
+    "source": "Marvel Database, \"Storm & the Brotherhood of Mutants Vol 1 3\" (rev 11330577, fetched 2026-12-16): cover June 2023; Marvel Database, \"Storm & the Brotherhood of Mutants Vol 1 3\" (rev 11330577, fetched 2026-12-16): release date April 12, 2023; Grand Comics Database, \"Storm and the Brotherhood of Mutants (2023 series) #3\" (https://www.comics.org/issue/2519678/, fetched 2026-12-16): on sale 2023-04-12; on sale 2023-04-12: both sources agree"
+   },
+   "order": 8,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Al Ewing"
+    ],
+    "artists": [
+     "Alessandro Vitti"
+    ]
+   }
+  },
+  {
+   "issueId": "nightcrawlers-2023-3",
+   "series": "Nightcrawlers",
+   "vol": "2023",
+   "num": "3",
+   "title": "Nightcrawlers #3",
+   "date": {
+    "cover": "2023-06",
+    "onsale": "2023-04-19",
+    "source": "Marvel Database, \"Nightcrawlers Vol 1 3\" (rev 11324548, fetched 2026-12-16): cover June 2023; Marvel Database, \"Nightcrawlers Vol 1 3\" (rev 11324548, fetched 2026-12-16): release date April 19, 2023; Grand Comics Database, \"Nightcrawlers (2023 series) #3\" (https://www.comics.org/issue/2523671/, fetched 2026-12-16): on sale 2023-04-19; on sale 2023-04-19: both sources agree"
+   },
+   "order": 9,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Si Spurrier"
+    ],
+    "artists": [
+     "Lorenzo Tammetta",
+     "Phillip Sevy"
+    ]
+   }
+  },
+  {
+   "issueId": "immoral-x-men-2023-3",
+   "series": "Immoral X-Men",
+   "vol": "2023",
+   "num": "3",
+   "title": "Immoral X-Men #3",
+   "date": {
+    "cover": "2023-06",
+    "onsale": "2023-04-05",
+    "source": "Marvel Database, \"Immoral X-Men Vol 1 3\" (rev 11316972, fetched 2026-12-16): cover June 2023; Marvel Database, \"Immoral X-Men Vol 1 3\" (rev 11316972, fetched 2026-12-16): release date April 5, 2023; Grand Comics Database, \"Immoral X-Men (2023 series) #3\" (https://www.comics.org/issue/2516400/, fetched 2026-12-16): on sale 2023-04-05; on sale 2023-04-05: both sources agree"
+   },
+   "order": 10,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Alessandro Vitti"
+    ]
+   }
+  },
+  {
+   "issueId": "sins-of-sinister-dominion-2023-1",
+   "series": "Sins of Sinister Dominion",
+   "vol": "2023",
+   "num": "1",
+   "title": "Sins of Sinister: Dominion #1",
+   "date": {
+    "cover": "2023-06",
+    "onsale": "2023-04-26",
+    "source": "Marvel Database, \"Sins of Sinister: Dominion Vol 1 1\" (rev 11327933, fetched 2026-12-16): cover June 2023; Marvel Database, \"Sins of Sinister: Dominion Vol 1 1\" (rev 11327933, fetched 2026-12-16): release date April 26, 2023; Grand Comics Database, \"Sins of Sinister Dominion (2023 series) #1\" (https://www.comics.org/issue/2526082/, fetched 2026-12-16): on sale 2023-04-26; on sale 2023-04-26: both sources agree"
+   },
+   "order": 11,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Lucas Werneck",
+     "Paco Medina"
+    ]
+   }
+  }
+ ]
+}

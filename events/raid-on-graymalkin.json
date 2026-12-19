@@ -1,0 +1,108 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "raid-on-graymalkin",
+ "name": "Raid on Graymalkin",
+ "chapters": [
+  {
+   "issueId": "x-men-2024-8",
+   "series": "X-Men",
+   "vol": "2024",
+   "num": "8",
+   "title": "X-Men (2024) #8",
+   "date": {
+    "cover": "2025-02",
+    "onsale": "2024-12-04",
+    "source": "Marvel Database, \"X-Men Vol 7 8\" (rev 11363478, fetched 2026-12-16): cover February 2025; Marvel Database, \"X-Men Vol 7 8\" (rev 11363478, fetched 2026-12-16): release date December 4, 2024; Grand Comics Database, \"X-Men (2024 series) #8 (308)\" (https://www.comics.org/issue/2684644/, fetched 2026-12-17): on sale 2024-12-04; on sale 2024-12-04: both sources agree"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Ryan Stegman"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-2024-7",
+   "series": "Uncanny X-Men",
+   "vol": "2024",
+   "num": "7",
+   "title": "Uncanny X-Men (2024) #7",
+   "date": {
+    "cover": "2025-02",
+    "onsale": "2024-12-11",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 6 7\" (rev 11334717, fetched 2026-12-16): cover February 2025; Marvel Database, \"Uncanny X-Men Vol 6 7\" (rev 11334717, fetched 2026-12-16): release date December 11, 2024; Grand Comics Database, \"Uncanny X-Men (2024 series) #7 (707)\" (https://www.comics.org/issue/2686316/, fetched 2026-12-17): on sale 2024-12-11; on sale 2024-12-11: both sources agree"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "David Marquez",
+     "Edgar Salazar"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2024-9",
+   "series": "X-Men",
+   "vol": "2024",
+   "num": "9",
+   "title": "X-Men (2024) #9",
+   "date": {
+    "cover": "2025-02",
+    "onsale": "2024-12-25",
+    "source": "Marvel Database, \"X-Men Vol 7 9\" (rev 11363481, fetched 2026-12-16): cover February 2025; Marvel Database, \"X-Men Vol 7 9\" (rev 11363481, fetched 2026-12-16): release date December 25, 2024; Grand Comics Database, \"X-Men (2024 series) #9 (309)\" (https://www.comics.org/issue/2689174/, fetched 2026-12-17): on sale 2024-12-25; on sale 2024-12-25: both sources agree"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Ryan Stegman"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-2024-8",
+   "series": "Uncanny X-Men",
+   "vol": "2024",
+   "num": "8",
+   "title": "Uncanny X-Men (2024) #8",
+   "date": {
+    "cover": "2025-03",
+    "onsale": "2025-01-08",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 6 8\" (rev 11363453, fetched 2026-12-16): cover March 2025; Marvel Database, \"Uncanny X-Men Vol 6 8\" (rev 11363453, fetched 2026-12-16): release date January 8, 2025; Grand Comics Database, \"Uncanny X-Men (2024 series) #8 (708)\" (https://www.comics.org/issue/2694917/, fetched 2026-12-17): on sale 2025-01-08; on sale 2025-01-08: both sources agree"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Javier Garrón"
+    ]
+   }
+  }
+ ]
+}

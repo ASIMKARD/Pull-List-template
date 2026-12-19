@@ -1,0 +1,352 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "fall-of-the-mutants",
+ "name": "Fall of the Mutants",
+ "chapters": [
+  {
+   "issueId": "new-mutants-1983-59",
+   "series": "New Mutants",
+   "vol": "1983",
+   "num": "59",
+   "title": "New Mutants #59",
+   "date": {
+    "cover": "1988-01",
+    "onsale": "1987-09-01",
+    "source": "Marvel Database, \"New Mutants Vol 1 59\" (rev 11324009, fetched 2026-12-16): cover January 1988; Marvel Database, \"New Mutants Vol 1 59\" (rev 11324009, fetched 2026-12-16): release date September 1, 1987; on sale 1987-09-01: one source (Marvel Database)"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Bret Blevins"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-225",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "225",
+   "title": "Uncanny X-Men #225",
+   "date": {
+    "cover": "1988-01",
+    "onsale": "1987-09-15",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 225\" (rev 11334248, fetched 2026-12-16): cover January 1988; Marvel Database, \"Uncanny X-Men Vol 1 225\" (rev 11334248, fetched 2026-12-16): release date September 15, 1987; on sale 1987-09-15: one source (Marvel Database)"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Marc Silvestri"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-24",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "24",
+   "title": "X-Factor #24",
+   "date": {
+    "cover": "1988-01",
+    "onsale": "1987-09-22",
+    "source": "Marvel Database, \"X-Factor Vol 1 24\" (rev 11337435, fetched 2026-12-16): cover January 1988; Marvel Database, \"X-Factor Vol 1 24\" (rev 11337435, fetched 2026-12-16): release date September 22, 1987; Grand Comics Database, \"X-Factor (1986 series) #24\" (https://www.comics.org/issue/43991/, fetched 2026-12-17): on sale 1987-09-22; on sale 1987-09-22: both sources agree"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Walter Simonson"
+    ]
+   }
+  },
+  {
+   "issueId": "new-mutants-1983-60",
+   "series": "New Mutants",
+   "vol": "1983",
+   "num": "60",
+   "title": "New Mutants #60",
+   "date": {
+    "cover": "1988-02",
+    "onsale": "1987-10-06",
+    "source": "Marvel Database, \"New Mutants Vol 1 60\" (rev 11324011, fetched 2026-12-16): cover February 1988; Marvel Database, \"New Mutants Vol 1 60\" (rev 11324011, fetched 2026-12-16): release date October 6, 1987; on sale 1987-10-06: one source (Marvel Database)"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Bret Blevins"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-226",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "226",
+   "title": "Uncanny X-Men #226",
+   "date": {
+    "cover": "1988-02",
+    "onsale": "1987-10-20",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 226\" (rev 11334249, fetched 2026-12-16): cover February 1988; Marvel Database, \"Uncanny X-Men Vol 1 226\" (rev 11334249, fetched 2026-12-16): release date October 20, 1987; on sale 1987-10-20: one source (Marvel Database)"
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Marc Silvestri"
+    ]
+   }
+  },
+  {
+   "issueId": "incredible-hulk-1968-340",
+   "series": "Incredible Hulk",
+   "vol": "1968",
+   "num": "340",
+   "title": "Incredible Hulk (1968) #340",
+   "date": {
+    "cover": "1988-02",
+    "onsale": "1987-10-20",
+    "source": "Marvel Database, \"Incredible Hulk Vol 1 340\" (rev 11317471, fetched 2026-12-18): cover February 1988; Marvel Database, \"Incredible Hulk Vol 1 340\" (rev 11317471, fetched 2026-12-18): release date October 20, 1987; on sale 1987-10-20: one source (Marvel Database)"
+   },
+   "order": 6,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 201,
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Todd McFarlane"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-25",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "25",
+   "title": "X-Factor #25",
+   "date": {
+    "cover": "1988-02",
+    "onsale": "1987-10-27",
+    "source": "Marvel Database, \"X-Factor Vol 1 25\" (rev 11337436, fetched 2026-12-16): cover February 1988; Marvel Database, \"X-Factor Vol 1 25\" (rev 11337436, fetched 2026-12-16): release date October 26, 1987; Grand Comics Database, \"X-Factor (1986 series) #25\" (https://www.comics.org/issue/44115/, fetched 2026-12-17): on sale 1987-10-27; on sale 1987-10-27: the sources disagree; a tie goes to GCD"
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Walter Simonson"
+    ]
+   }
+  },
+  {
+   "issueId": "power-pack-1984-35",
+   "series": "Power Pack",
+   "vol": "1984",
+   "num": "35",
+   "title": "Power Pack (1984) #35",
+   "date": {
+    "cover": "1988-02",
+    "onsale": "1987-10-27",
+    "source": "Marvel Database, \"Power Pack Vol 1 35\" (rev 11325540, fetched 2026-12-18): cover February 1988; Marvel Database, \"Power Pack Vol 1 35\" (rev 11325540, fetched 2026-12-18): release date October 27, 1987; on sale 1987-10-27: one source (Marvel Database)"
+   },
+   "order": 8,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 301,
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Jon Bogdanove"
+    ]
+   }
+  },
+  {
+   "issueId": "new-mutants-1983-61",
+   "series": "New Mutants",
+   "vol": "1983",
+   "num": "61",
+   "title": "New Mutants #61",
+   "date": {
+    "cover": "1988-03",
+    "onsale": "1987-11-03",
+    "source": "Marvel Database, \"New Mutants Vol 1 61\" (rev 11324012, fetched 2026-12-16): cover March 1988; Marvel Database, \"New Mutants Vol 1 61\" (rev 11324012, fetched 2026-12-16): release date November 3, 1987; on sale 1987-11-03: one source (Marvel Database)"
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Bret Blevins"
+    ]
+   }
+  },
+  {
+   "issueId": "daredevil-1964-252",
+   "series": "Daredevil",
+   "vol": "1964",
+   "num": "252",
+   "title": "Daredevil (1964) #252",
+   "date": {
+    "cover": "1988-03",
+    "onsale": "1987-11-03",
+    "source": "Marvel Database, \"Daredevil Vol 1 252\" (rev 11310412, fetched 2026-12-18): cover March 1988; Marvel Database, \"Daredevil Vol 1 252\" (rev 11310412, fetched 2026-12-18): release date November 3, 1987; on sale 1987-11-03: one source (Marvel Database)"
+   },
+   "order": 10,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 101,
+   "credits": {
+    "writers": [
+     "Ann Nocenti"
+    ],
+    "artists": [
+     "John Romita Jr."
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-227",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "227",
+   "title": "Uncanny X-Men #227",
+   "date": {
+    "cover": "1988-03",
+    "onsale": "1987-11-17",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 227\" (rev 11334250, fetched 2026-12-16): cover March 1988; Marvel Database, \"Uncanny X-Men Vol 1 227\" (rev 11334250, fetched 2026-12-16): release date November 17, 1987; on sale 1987-11-17: one source (Marvel Database)"
+   },
+   "order": 11,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Marc Silvestri"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-26",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "26",
+   "title": "X-Factor #26",
+   "date": {
+    "cover": "1988-03",
+    "onsale": "1987-11-24",
+    "source": "Marvel Database, \"X-Factor Vol 1 26\" (rev 11337437, fetched 2026-12-16): cover March 1988; Marvel Database, \"X-Factor Vol 1 26\" (rev 11337437, fetched 2026-12-16): release date November 24, 1987; Grand Comics Database, \"X-Factor (1986 series) #26\" (https://www.comics.org/issue/44235/, fetched 2026-12-17): on sale 1987-11-24; on sale 1987-11-24: both sources agree"
+   },
+   "order": 12,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Walter Simonson"
+    ]
+   }
+  },
+  {
+   "issueId": "fantastic-four-1961-312",
+   "series": "Fantastic Four",
+   "vol": "1961",
+   "num": "312",
+   "title": "Fantastic Four (1961) #312",
+   "date": {
+    "cover": "1988-03",
+    "onsale": "1987-11-24",
+    "source": "Marvel Database, \"Fantastic Four Vol 1 312\" (rev 11314151, fetched 2026-12-18): cover March 1988; Marvel Database, \"Fantastic Four Vol 1 312\" (rev 11314151, fetched 2026-12-18): release date November 24, 1987; on sale 1987-11-24: one source (Marvel Database)"
+   },
+   "order": 13,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 301,
+   "credits": {
+    "writers": [
+     "Steve Englehart"
+    ],
+    "artists": [
+     "Keith Pollard"
+    ]
+   }
+  },
+  {
+   "issueId": "captain-america-1968-339",
+   "series": "Captain America",
+   "vol": "1968",
+   "num": "339",
+   "title": "Captain America (1968) #339",
+   "date": {
+    "cover": "1988-03",
+    "onsale": "1988-01",
+    "source": "Marvel Database, \"Captain America Vol 1 339\" (rev 11355892, fetched 2026-12-18): cover March 1988; Marvel Database, \"Captain America Vol 1 339\" (rev 11355892, fetched 2026-12-18): release date November 10, 1987; Grand Comics Database, \"Captain America (1968 series) #339\" (https://www.comics.org/issue/44215/, fetched 2026-12-18): on sale 1988-01; on sale 1988-01: the sources disagree; a tie goes to GCD"
+   },
+   "order": 14,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 302,
+   "credits": {
+    "writers": [
+     "Mark Gruenwald"
+    ],
+    "artists": [
+     "Kieron Dwyer"
+    ]
+   }
+  }
+ ]
+}

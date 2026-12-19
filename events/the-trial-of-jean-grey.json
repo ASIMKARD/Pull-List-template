@@ -1,0 +1,153 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "the-trial-of-jean-grey",
+ "name": "The Trial of Jean Grey",
+ "chapters": [
+  {
+   "issueId": "all-new-x-men-2013-22",
+   "series": "All-New X-Men",
+   "vol": "2013",
+   "num": "22",
+   "title": "All-New X-Men #22",
+   "date": {
+    "cover": "2014-03",
+    "onsale": "2014-01-22",
+    "source": "Marvel Database, \"All-New X-Men Vol 1 22.NOW\" (rev 11303123, fetched 2026-12-16): cover March 2014; Marvel Database, \"All-New X-Men Vol 1 22.NOW\" (rev 11303123, fetched 2026-12-16): release date January 22, 2014; Grand Comics Database, \"All-New X-Men (2013 series) #22\" (https://www.comics.org/issue/1174434/, fetched 2026-12-16): on sale 2014-01-22; on sale 2014-01-22: both sources agree"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Stuart Immonen"
+    ]
+   }
+  },
+  {
+   "issueId": "guardians-of-the-galaxy-2013-11",
+   "series": "Guardians of the Galaxy",
+   "vol": "2013",
+   "num": "11",
+   "title": "Guardians of the Galaxy #11",
+   "date": {
+    "cover": "2014-03",
+    "onsale": "2014-01-29",
+    "source": "Marvel Database, \"Guardians of the Galaxy Vol 3 11.NOW\" (rev 11315995, fetched 2026-12-16): cover March 2014; Marvel Database, \"Guardians of the Galaxy Vol 3 11.NOW\" (rev 11315995, fetched 2026-12-16): release date January 29, 2014; Grand Comics Database, \"Guardians of the Galaxy (2013 series) #11.NOW\" (https://www.comics.org/issue/1175536/, fetched 2026-12-16): on sale 2014-01-29; on sale 2014-01-29: both sources agree"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Sara Pichelli"
+    ]
+   }
+  },
+  {
+   "issueId": "all-new-x-men-2013-23",
+   "series": "All-New X-Men",
+   "vol": "2013",
+   "num": "23",
+   "title": "All-New X-Men #23",
+   "date": {
+    "cover": "2014-04",
+    "onsale": "2014-02-12",
+    "source": "Marvel Database, \"All-New X-Men Vol 1 23\" (rev 11303124, fetched 2026-12-16): cover April 2014; Marvel Database, \"All-New X-Men Vol 1 23\" (rev 11303124, fetched 2026-12-16): release date February 12, 2014; Grand Comics Database, \"All-New X-Men (2013 series) #23\" (https://www.comics.org/issue/1179262/, fetched 2026-12-16): on sale 2014-02-12; on sale 2014-02-12: both sources agree"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Stuart Immonen"
+    ]
+   }
+  },
+  {
+   "issueId": "guardians-of-the-galaxy-2013-12",
+   "series": "Guardians of the Galaxy",
+   "vol": "2013",
+   "num": "12",
+   "title": "Guardians of the Galaxy #12",
+   "date": {
+    "cover": "2014-04",
+    "onsale": "2014-02-26",
+    "source": "Marvel Database, \"Guardians of the Galaxy Vol 3 12\" (rev 11315996, fetched 2026-12-16): cover April 2014; Marvel Database, \"Guardians of the Galaxy Vol 3 12\" (rev 11315996, fetched 2026-12-16): release date February 26, 2014; Grand Comics Database, \"Guardians of the Galaxy (2013 series) #12\" (https://www.comics.org/issue/1182896/, fetched 2026-12-16): on sale 2014-02-26; on sale 2014-02-26: both sources agree"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Sara Pichelli",
+     "Stuart Immonen"
+    ]
+   }
+  },
+  {
+   "issueId": "all-new-x-men-2013-24",
+   "series": "All-New X-Men",
+   "vol": "2013",
+   "num": "24",
+   "title": "All-New X-Men #24",
+   "date": {
+    "cover": "2014-05",
+    "onsale": "2014-03-12",
+    "source": "Marvel Database, \"All-New X-Men Vol 1 24\" (rev 11303125, fetched 2026-12-16): cover May 2014; Marvel Database, \"All-New X-Men Vol 1 24\" (rev 11303125, fetched 2026-12-16): release date March 12, 2014; Grand Comics Database, \"All-New X-Men (2013 series) #24\" (https://www.comics.org/issue/1187789/, fetched 2026-12-16): on sale 2014-03-12; on sale 2014-03-12: both sources agree"
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Stuart Immonen"
+    ]
+   }
+  },
+  {
+   "issueId": "guardians-of-the-galaxy-2013-13",
+   "series": "Guardians of the Galaxy",
+   "vol": "2013",
+   "num": "13",
+   "title": "Guardians of the Galaxy #13",
+   "date": {
+    "cover": "2014-05",
+    "onsale": "2014-03-26",
+    "source": "Marvel Database, \"Guardians of the Galaxy Vol 3 13\" (rev 11315997, fetched 2026-12-16): cover May 2014; Marvel Database, \"Guardians of the Galaxy Vol 3 13\" (rev 11315997, fetched 2026-12-16): release date March 26, 2014; Grand Comics Database, \"Guardians of the Galaxy (2013 series) #13\" (https://www.comics.org/issue/1192694/, fetched 2026-12-16): on sale 2014-03-26; on sale 2014-03-26: both sources agree"
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Sara Pichelli",
+     "David Marquez"
+    ]
+   }
+  }
+ ]
+}

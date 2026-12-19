@@ -1,0 +1,1397 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "age-of-revelation",
+ "name": "Age of Revelation",
+ "chapters": [
+  {
+   "issueId": "x-men-age-of-revelation-2025-0",
+   "series": "X-Men: Age of Revelation",
+   "vol": "2025",
+   "num": "0",
+   "title": "X-Men: Age of Revelation #0",
+   "date": {
+    "cover": "2025-09",
+    "onsale": "2025-07-16",
+    "source": "Marvel Database, \"X-Men: Age of Revelation Vol 1 0\" (rev 11339009, fetched 2026-12-16): cover September 2025; Marvel Database, \"X-Men: Age of Revelation Vol 1 0\" (rev 11339009, fetched 2026-12-16): release date July 16, 2025; Grand Comics Database, \"X-Men: Age of Revelation (2025 series) #0\" (https://www.comics.org/issue/2756293/, fetched 2026-12-17): on sale 2025-07-16; on sale 2025-07-16: both sources agree"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [],
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Humberto Ramos"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2024-22",
+   "series": "X-Men",
+   "vol": "2024",
+   "num": "22",
+   "title": "X-Men (2024) #22",
+   "date": {
+    "cover": "2025-11",
+    "onsale": "2025-09-24",
+    "source": "Marvel Database, \"X-Men Vol 7 22\" (rev 11338925, fetched 2026-12-16): cover November 2025; Marvel Database, \"X-Men Vol 7 22\" (rev 11338925, fetched 2026-12-16): release date September 24, 2025; Grand Comics Database, \"X-Men (2024 series) #22 (322)\" (https://www.comics.org/issue/2772207/, fetched 2026-12-17): on sale 2025-09-24; on sale 2025-09-24: both sources agree"
+   },
+   "order": 2,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "C.F. Villa"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-age-of-revelation-overture-2025-1",
+   "series": "X-Men: Age of Revelation Overture",
+   "vol": "2025",
+   "num": "1",
+   "title": "X-Men: Age of Revelation Overture #1",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-01",
+    "source": "Marvel Database, \"X-Men: Age of Revelation Overture Vol 1 1\" (rev 11339008, fetched 2026-12-16): cover December 2025; Marvel Database, \"X-Men: Age of Revelation Overture Vol 1 1\" (rev 11339008, fetched 2026-12-16): release date October 1, 2025; Grand Comics Database, \"X-Men: Age of Revelation Overture (2025 series) #1\" (https://www.comics.org/issue/2769876/, fetched 2026-12-17): on sale 2025-10-01; on sale 2025-10-01: both sources agree"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Ryan Stegman"
+    ]
+   }
+  },
+  {
+   "issueId": "amazing-x-men-2025-1",
+   "series": "Amazing X-Men",
+   "vol": "2025",
+   "num": "1",
+   "title": "Amazing X-Men (2025) #1",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-08",
+    "source": "Marvel Database, \"Amazing X-Men Vol 3 1\" (rev 11345155, fetched 2026-12-16): cover December 2025; Marvel Database, \"Amazing X-Men Vol 3 1\" (rev 11345155, fetched 2026-12-16): release date October 8, 2025; Grand Comics Database, \"Amazing X-Men (2025 series) #1\" (https://www.comics.org/issue/2774383/, fetched 2026-12-16): on sale 2025-10-08; on sale 2025-10-08: both sources agree"
+   },
+   "order": 4,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Mahmud Asrar"
+    ]
+   }
+  },
+  {
+   "issueId": "binary-2025-1",
+   "series": "Binary",
+   "vol": "2025",
+   "num": "1",
+   "title": "Binary (2025) #1",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-08",
+    "source": "Marvel Database, \"Binary Vol 1 1\" (rev 11307293, fetched 2026-12-16): cover December 2025; Marvel Database, \"Binary Vol 1 1\" (rev 11307293, fetched 2026-12-16): release date October 8, 2025; Grand Comics Database, \"Binary (2025 series) #1\" (https://www.comics.org/issue/2774362/, fetched 2026-12-16): on sale 2025-10-08; on sale 2025-10-08: both sources agree"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Stephanie Phillips"
+    ],
+    "artists": [
+     "Giada Belviso"
+    ]
+   }
+  },
+  {
+   "issueId": "laura-kinney-sabretooth-2025-1",
+   "series": "Laura Kinney: Sabretooth",
+   "vol": "2025",
+   "num": "1",
+   "title": "Laura Kinney: Sabretooth #1",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-08",
+    "source": "Marvel Database, \"Laura Kinney: Sabretooth Vol 1 1\" (rev 11319746, fetched 2026-12-16): cover December 2025; Marvel Database, \"Laura Kinney: Sabretooth Vol 1 1\" (rev 11319746, fetched 2026-12-16): release date October 8, 2025; Grand Comics Database, \"Laura Kinney: Sabretooth (2025 series) #1\" (https://www.comics.org/issue/2774329/, fetched 2026-12-16): on sale 2025-10-08; on sale 2025-10-08: both sources agree"
+   },
+   "order": 6,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Valentina Pinti"
+    ]
+   }
+  },
+  {
+   "issueId": "longshots-2025-1",
+   "series": "Longshots",
+   "vol": "2025",
+   "num": "1",
+   "title": "Longshots #1",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-08",
+    "source": "Marvel Database, \"Longshots Vol 1 1\" (rev 11358890, fetched 2026-12-16): cover December 2025; Marvel Database, \"Longshots Vol 1 1\" (rev 11358890, fetched 2026-12-16): release date October 8, 2025; Grand Comics Database, \"Longshots (2025 series) #1\" (https://www.comics.org/issue/2774327/, fetched 2026-12-16): on sale 2025-10-08; on sale 2025-10-08: both sources agree"
+   },
+   "order": 7,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan",
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Alan Robinson"
+    ]
+   }
+  },
+  {
+   "issueId": "world-of-revelation-2025-1",
+   "series": "World of Revelation",
+   "vol": "2025",
+   "num": "1",
+   "title": "World of Revelation #1 (anthology)",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-08",
+    "source": "Marvel Database, \"World of Revelation Vol 1 1\" (rev 11337268, fetched 2026-12-16): cover December 2025; Marvel Database, \"World of Revelation Vol 1 1\" (rev 11337268, fetched 2026-12-16): release date October 8, 2025; Grand Comics Database, \"World of Revelation (2025 series) #1\" (https://www.comics.org/issue/2770566/, fetched 2026-12-17): on sale 2025-10-08; on sale 2025-10-08: both sources agree"
+   },
+   "order": 8,
+   "role": "core",
+   "relevant": [],
+   "credits": {
+    "writers": [
+     "Al Ewing",
+     "Steve Foxe",
+     "Ryan North"
+    ],
+    "artists": [
+     "Agustín Alessio",
+     "Jesús Merino",
+     "Adam Szalowski"
+    ]
+   }
+  },
+  {
+   "issueId": "unbreakable-x-men-2025-1",
+   "series": "Unbreakable X-Men",
+   "vol": "2025",
+   "num": "1",
+   "title": "Unbreakable X-Men #1",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-15",
+    "source": "Marvel Database, \"Unbreakable X-Men Vol 1 1\" (rev 11333962, fetched 2026-12-16): cover December 2025; Marvel Database, \"Unbreakable X-Men Vol 1 1\" (rev 11333962, fetched 2026-12-16): release date October 15, 2025; Grand Comics Database, \"Unbreakable X-Men (2025 series) #1\" (https://www.comics.org/issue/2775767/, fetched 2026-12-16): on sale 2025-10-15; on sale 2025-10-15: both sources agree"
+   },
+   "order": 9,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Lucas Werneck"
+    ]
+   }
+  },
+  {
+   "issueId": "iron-and-frost-2025-1",
+   "series": "Iron & Frost",
+   "vol": "2025",
+   "num": "1",
+   "title": "Iron and Frost #1",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-15",
+    "source": "Marvel Database, \"Iron & Frost Vol 1 1\" (rev 11318322, fetched 2026-12-16): cover December 2025; Marvel Database, \"Iron & Frost Vol 1 1\" (rev 11318322, fetched 2026-12-16): release date October 15, 2025; Grand Comics Database, \"Iron & Frost (2025 series) #1\" (https://www.comics.org/issue/2775425/, fetched 2026-12-16): on sale 2025-10-15; on sale 2025-10-15: both sources agree"
+   },
+   "order": 10,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Cavan Scott"
+    ],
+    "artists": [
+     "Ruairí Coleman"
+    ]
+   }
+  },
+  {
+   "issueId": "rogue-storm-2025-1",
+   "series": "Rogue Storm",
+   "vol": "2025",
+   "num": "1",
+   "title": "Rogue Storm #1",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-15",
+    "source": "Marvel Database, \"Rogue Storm Vol 1 1\" (rev 11326456, fetched 2026-12-16): cover December 2025; Marvel Database, \"Rogue Storm Vol 1 1\" (rev 11326456, fetched 2026-12-16): release date October 15, 2025; Grand Comics Database, \"Rogue Storm (2025 series) #1\" (https://www.comics.org/issue/2775957/, fetched 2026-12-16): on sale 2025-10-15; on sale 2025-10-15: both sources agree"
+   },
+   "order": 11,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Murewa Ayodele"
+    ],
+    "artists": [
+     "Roland Boschi"
+    ]
+   }
+  },
+  {
+   "issueId": "sinisters-six-2025-1",
+   "series": "Sinister's Six",
+   "vol": "2025",
+   "num": "1",
+   "title": "Sinister's Six #1",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-15",
+    "source": "Marvel Database, \"Sinister's Six Vol 1 1\" (rev 11327928, fetched 2026-12-16): cover December 2025; Marvel Database, \"Sinister's Six Vol 1 1\" (rev 11327928, fetched 2026-12-16): release date October 15, 2025; Grand Comics Database, \"Sinister's Six (2025 series) #1\" (https://www.comics.org/issue/2775426/, fetched 2026-12-16): on sale 2025-10-15; on sale 2025-10-15: both sources agree"
+   },
+   "order": 12,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "David Marquez"
+    ],
+    "artists": [
+     "Rafael Loureiro"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-book-of-revelation-2025-1",
+   "series": "X-Men: Book of Revelation",
+   "vol": "2025",
+   "num": "1",
+   "title": "X-Men: Book of Revelation #1",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-22",
+    "source": "Marvel Database, \"X-Men: Book of Revelation Vol 1 1\" (rev 11339076, fetched 2026-12-16): cover December 2025; Marvel Database, \"X-Men: Book of Revelation Vol 1 1\" (rev 11339076, fetched 2026-12-16): release date October 22, 2025; Grand Comics Database, \"X-Men: Book of Revelation (2025 series) #1\" (https://www.comics.org/issue/2779189/, fetched 2026-12-17): on sale 2025-10-22; on sale 2025-10-22: both sources agree"
+   },
+   "order": 13,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Netho Diaz"
+    ]
+   }
+  },
+  {
+   "issueId": "radioactive-spider-man-2025-1",
+   "series": "Radioactive Spider-Man",
+   "vol": "2025",
+   "num": "1",
+   "title": "Radioactive Spider-Man #1",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-22",
+    "source": "Marvel Database, \"Radioactive Spider-Man Vol 1 1\" (rev 11326200, fetched 2026-12-16): cover December 2025; Marvel Database, \"Radioactive Spider-Man Vol 1 1\" (rev 11326200, fetched 2026-12-16): release date October 22, 2025; Grand Comics Database, \"Radioactive Spider-Man (2025 series) #1\" (https://www.comics.org/issue/2779274/, fetched 2026-12-16): on sale 2025-10-22; on sale 2025-10-22: both sources agree"
+   },
+   "order": 14,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Joe Kelly"
+    ],
+    "artists": [
+     "Kev Walker"
+    ]
+   }
+  },
+  {
+   "issueId": "last-wolverine-2025-1",
+   "series": "Last Wolverine",
+   "vol": "2025",
+   "num": "1",
+   "title": "The Last Wolverine #1",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-22",
+    "source": "Marvel Database, \"Last Wolverine Vol 1 1\" (rev 11319743, fetched 2026-12-16): cover December 2025; Marvel Database, \"Last Wolverine Vol 1 1\" (rev 11319743, fetched 2026-12-16): release date October 22, 2025; Grand Comics Database, \"The Last Wolverine (2025 series) #1\" (https://www.comics.org/issue/2779187/, fetched 2026-12-16): on sale 2025-10-22; on sale 2025-10-22: both sources agree"
+   },
+   "order": 15,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Saladin Ahmed"
+    ],
+    "artists": [
+     "Edgar Salazar"
+    ]
+   }
+  },
+  {
+   "issueId": "omega-kids-2025-1",
+   "series": "Omega Kids",
+   "vol": "2025",
+   "num": "1",
+   "title": "Omega Kids #1",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-22",
+    "source": "Marvel Database, \"Omega Kids Vol 1 1\" (rev 11324878, fetched 2026-12-16): cover December 2025; Marvel Database, \"Omega Kids Vol 1 1\" (rev 11324878, fetched 2026-12-16): release date October 22, 2025; Grand Comics Database, \"Omega Kids (2025 series) #1\" (https://www.comics.org/issue/2779188/, fetched 2026-12-16): on sale 2025-10-22; on sale 2025-10-22: both sources agree"
+   },
+   "order": 16,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Fleecs"
+    ],
+    "artists": [
+     "Andrés Genolet"
+    ]
+   }
+  },
+  {
+   "issueId": "cloak-or-dagger-2025-1",
+   "series": "Cloak or Dagger",
+   "vol": "2025",
+   "num": "1",
+   "title": "Cloak or Dagger #1",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-29",
+    "source": "Marvel Database, \"Cloak or Dagger Vol 1 1\" (rev 11309996, fetched 2026-12-16): cover December 2025; Marvel Database, \"Cloak or Dagger Vol 1 1\" (rev 11309996, fetched 2026-12-16): release date October 29, 2025; Grand Comics Database, \"Cloak or Dagger (2025 series) #1\" (https://www.comics.org/issue/2780483/, fetched 2026-12-16): on sale 2025-10-29; on sale 2025-10-29: both sources agree"
+   },
+   "order": 17,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Justina Ireland"
+    ],
+    "artists": [
+     "Lorenzo Tammetta"
+    ]
+   }
+  },
+  {
+   "issueId": "expatriate-x-men-2025-1",
+   "series": "Expatriate X-Men",
+   "vol": "2025",
+   "num": "1",
+   "title": "Expatriate X-Men #1",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-29",
+    "source": "Marvel Database, \"Expatriate X-Men Vol 1 1\" (rev 11356952, fetched 2026-12-16): cover December 2025; Marvel Database, \"Expatriate X-Men Vol 1 1\" (rev 11356952, fetched 2026-12-16): release date October 29, 2025; Grand Comics Database, \"Expatriate X-Men (2025 series) #1\" (https://www.comics.org/issue/2780662/, fetched 2026-12-16): on sale 2025-10-29; on sale 2025-10-29: both sources agree"
+   },
+   "order": 18,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Eve Ewing"
+    ],
+    "artists": [
+     "Francesco Mortarino"
+    ]
+   }
+  },
+  {
+   "issueId": "undeadpool-2025-1",
+   "series": "Undeadpool",
+   "vol": "2025",
+   "num": "1",
+   "title": "Undeadpool #1",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-29",
+    "source": "Marvel Database, \"Undeadpool Vol 1 1\" (rev 11334744, fetched 2026-12-16): cover December 2025; Marvel Database, \"Undeadpool Vol 1 1\" (rev 11334744, fetched 2026-12-16): release date October 29, 2025; Grand Comics Database, \"Undeadpool (2025 series) #1\" (https://www.comics.org/issue/2780484/, fetched 2026-12-17): on sale 2025-10-29; on sale 2025-10-29: both sources agree"
+   },
+   "order": 19,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Carlos Magno"
+    ]
+   }
+  },
+  {
+   "issueId": "x-vengers-2025-1",
+   "series": "X-Vengers",
+   "vol": "2025",
+   "num": "1",
+   "title": "X-Vengers #1",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-29",
+    "source": "Marvel Database, \"X-Vengers Vol 1 1\" (rev 11339661, fetched 2026-12-16): cover December 2025; Marvel Database, \"X-Vengers Vol 1 1\" (rev 11339661, fetched 2026-12-16): release date October 29, 2025; Grand Comics Database, \"X-Vengers (2025 series) #1\" (https://www.comics.org/issue/2780485/, fetched 2026-12-17): on sale 2025-10-29; on sale 2025-10-29: both sources agree"
+   },
+   "order": 20,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Loo"
+    ],
+    "artists": [
+     "Sergio Dávila"
+    ]
+   }
+  },
+  {
+   "issueId": "amazing-x-men-2025-2",
+   "series": "Amazing X-Men",
+   "vol": "2025",
+   "num": "2",
+   "title": "Amazing X-Men (2025) #2",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-05",
+    "source": "Marvel Database, \"Amazing X-Men Vol 3 2\" (rev 11304810, fetched 2026-12-16): cover January 2026; Marvel Database, \"Amazing X-Men Vol 3 2\" (rev 11304810, fetched 2026-12-16): release date November 5, 2025; Grand Comics Database, \"Amazing X-Men (2025 series) #2\" (https://www.comics.org/issue/2781809/, fetched 2026-12-16): on sale 2025-11-05; on sale 2025-11-05: both sources agree"
+   },
+   "order": 21,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Mahmud Asrar"
+    ]
+   }
+  },
+  {
+   "issueId": "binary-2025-2",
+   "series": "Binary",
+   "vol": "2025",
+   "num": "2",
+   "title": "Binary (2025) #2",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-05",
+    "source": "Marvel Database, \"Binary Vol 1 2\" (rev 11307294, fetched 2026-12-16): cover January 2026; Marvel Database, \"Binary Vol 1 2\" (rev 11307294, fetched 2026-12-16): release date November 5, 2025; Grand Comics Database, \"Binary (2025 series) #2\" (https://www.comics.org/issue/2781504/, fetched 2026-12-16): on sale 2025-11-05; on sale 2025-11-05: both sources agree"
+   },
+   "order": 22,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Stephanie Phillips"
+    ],
+    "artists": [
+     "Giada Belviso"
+    ]
+   }
+  },
+  {
+   "issueId": "laura-kinney-sabretooth-2025-2",
+   "series": "Laura Kinney: Sabretooth",
+   "vol": "2025",
+   "num": "2",
+   "title": "Laura Kinney: Sabretooth #2",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-05",
+    "source": "Marvel Database, \"Laura Kinney: Sabretooth Vol 1 2\" (rev 11319747, fetched 2026-12-16): cover January 2026; Marvel Database, \"Laura Kinney: Sabretooth Vol 1 2\" (rev 11319747, fetched 2026-12-16): release date November 5, 2025; Grand Comics Database, \"Laura Kinney: Sabretooth (2025 series) #2\" (https://www.comics.org/issue/2781716/, fetched 2026-12-16): on sale 2025-11-05; on sale 2025-11-05: both sources agree"
+   },
+   "order": 23,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Valentina Pinti"
+    ]
+   }
+  },
+  {
+   "issueId": "longshots-2025-2",
+   "series": "Longshots",
+   "vol": "2025",
+   "num": "2",
+   "title": "Longshots #2",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-05",
+    "source": "Marvel Database, \"Longshots Vol 1 2\" (rev 11319923, fetched 2026-12-16): cover January 2026; Marvel Database, \"Longshots Vol 1 2\" (rev 11319923, fetched 2026-12-16): release date November 5, 2025; Grand Comics Database, \"Longshots (2025 series) #2\" (https://www.comics.org/issue/2781505/, fetched 2026-12-16): on sale 2025-11-05; on sale 2025-11-05: both sources agree"
+   },
+   "order": 24,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan",
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Alan Robinson"
+    ]
+   }
+  },
+  {
+   "issueId": "iron-and-frost-2025-2",
+   "series": "Iron & Frost",
+   "vol": "2025",
+   "num": "2",
+   "title": "Iron and Frost #2",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-12",
+    "source": "Marvel Database, \"Iron & Frost Vol 1 2\" (rev 11318323, fetched 2026-12-16): cover January 2026; Marvel Database, \"Iron & Frost Vol 1 2\" (rev 11318323, fetched 2026-12-16): release date November 12, 2025; Grand Comics Database, \"Iron & Frost (2025 series) #2\" (https://www.comics.org/issue/2783228/, fetched 2026-12-16): on sale 2025-11-12; on sale 2025-11-12: both sources agree"
+   },
+   "order": 25,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Cavan Scott"
+    ],
+    "artists": [
+     "Ruairí Coleman"
+    ]
+   }
+  },
+  {
+   "issueId": "rogue-storm-2025-2",
+   "series": "Rogue Storm",
+   "vol": "2025",
+   "num": "2",
+   "title": "Rogue Storm #2",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-12",
+    "source": "Marvel Database, \"Rogue Storm Vol 1 2\" (rev 11326457, fetched 2026-12-16): cover January 2026; Marvel Database, \"Rogue Storm Vol 1 2\" (rev 11326457, fetched 2026-12-16): release date November 12, 2025; Grand Comics Database, \"Rogue Storm (2025 series) #2\" (https://www.comics.org/issue/2783231/, fetched 2026-12-16): on sale 2025-11-12; on sale 2025-11-12: both sources agree"
+   },
+   "order": 26,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Murewa Ayodele"
+    ],
+    "artists": [
+     "Roland Boschi"
+    ]
+   }
+  },
+  {
+   "issueId": "sinisters-six-2025-2",
+   "series": "Sinister's Six",
+   "vol": "2025",
+   "num": "2",
+   "title": "Sinister's Six #2",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-12",
+    "source": "Marvel Database, \"Sinister's Six Vol 1 2\" (rev 11327929, fetched 2026-12-16): cover January 2026; Marvel Database, \"Sinister's Six Vol 1 2\" (rev 11327929, fetched 2026-12-16): release date November 12, 2025; Grand Comics Database, \"Sinister's Six (2025 series) #2\" (https://www.comics.org/issue/2783232/, fetched 2026-12-16): on sale 2025-11-12; on sale 2025-11-12: both sources agree"
+   },
+   "order": 27,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "David Marquez"
+    ],
+    "artists": [
+     "Rafael Loureiro"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-book-of-revelation-2025-2",
+   "series": "X-Men: Book of Revelation",
+   "vol": "2025",
+   "num": "2",
+   "title": "X-Men: Book of Revelation #2",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-19",
+    "source": "Marvel Database, \"X-Men: Book of Revelation Vol 1 2\" (rev 11339077, fetched 2026-12-16): cover January 2026; Marvel Database, \"X-Men: Book of Revelation Vol 1 2\" (rev 11339077, fetched 2026-12-16): release date November 19, 2025; Grand Comics Database, \"X-Men: Book of Revelation (2025 series) #2\" (https://www.comics.org/issue/2785520/, fetched 2026-12-17): on sale 2025-11-19; on sale 2025-11-19: both sources agree"
+   },
+   "order": 28,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Netho Diaz"
+    ]
+   }
+  },
+  {
+   "issueId": "unbreakable-x-men-2025-2",
+   "series": "Unbreakable X-Men",
+   "vol": "2025",
+   "num": "2",
+   "title": "Unbreakable X-Men #2",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-19",
+    "source": "Marvel Database, \"Unbreakable X-Men Vol 1 2\" (rev 11333963, fetched 2026-12-16): cover January 2026; Marvel Database, \"Unbreakable X-Men Vol 1 2\" (rev 11333963, fetched 2026-12-16): release date November 19, 2025; Grand Comics Database, \"Unbreakable X-Men (2025 series) #2\" (https://www.comics.org/issue/2785519/, fetched 2026-12-16): on sale 2025-11-19; on sale 2025-11-19: both sources agree"
+   },
+   "order": 29,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Carlos Villa",
+     "Mario Santoro",
+     "Davide Tinto",
+     "David Marquez",
+     "R.B. Silva",
+     "Alessandro Cappuccio",
+     "Ramón Rosanas"
+    ]
+   }
+  },
+  {
+   "issueId": "radioactive-spider-man-2025-2",
+   "series": "Radioactive Spider-Man",
+   "vol": "2025",
+   "num": "2",
+   "title": "Radioactive Spider-Man #2",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-19",
+    "source": "Marvel Database, \"Radioactive Spider-Man Vol 1 2\" (rev 11326201, fetched 2026-12-16): cover January 2026; Marvel Database, \"Radioactive Spider-Man Vol 1 2\" (rev 11326201, fetched 2026-12-16): release date November 19, 2025; Grand Comics Database, \"Radioactive Spider-Man (2025 series) #2\" (https://www.comics.org/issue/2785602/, fetched 2026-12-16): on sale 2025-11-19; on sale 2025-11-19: both sources agree"
+   },
+   "order": 30,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Joe Kelly"
+    ],
+    "artists": [
+     "Kev Walker"
+    ]
+   }
+  },
+  {
+   "issueId": "last-wolverine-2025-2",
+   "series": "Last Wolverine",
+   "vol": "2025",
+   "num": "2",
+   "title": "The Last Wolverine #2",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-19",
+    "source": "Marvel Database, \"Last Wolverine Vol 1 2\" (rev 11319744, fetched 2026-12-16): cover January 2026; Marvel Database, \"Last Wolverine Vol 1 2\" (rev 11319744, fetched 2026-12-16): release date November 19, 2025; Grand Comics Database, \"The Last Wolverine (2025 series) #2\" (https://www.comics.org/issue/2785214/, fetched 2026-12-16): on sale 2025-11-19; on sale 2025-11-19: both sources agree"
+   },
+   "order": 31,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Saladin Ahmed"
+    ],
+    "artists": [
+     "Edgar Salazar"
+    ]
+   }
+  },
+  {
+   "issueId": "omega-kids-2025-2",
+   "series": "Omega Kids",
+   "vol": "2025",
+   "num": "2",
+   "title": "Omega Kids #2",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-19",
+    "source": "Marvel Database, \"Omega Kids Vol 1 2\" (rev 11324879, fetched 2026-12-16): cover January 2026; Marvel Database, \"Omega Kids Vol 1 2\" (rev 11324879, fetched 2026-12-16): release date November 19, 2025; Grand Comics Database, \"Omega Kids (2025 series) #2\" (https://www.comics.org/issue/2785216/, fetched 2026-12-16): on sale 2025-11-19; on sale 2025-11-19: both sources agree"
+   },
+   "order": 32,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Fleecs"
+    ],
+    "artists": [
+     "Andrés Genolet"
+    ]
+   }
+  },
+  {
+   "issueId": "cloak-or-dagger-2025-2",
+   "series": "Cloak or Dagger",
+   "vol": "2025",
+   "num": "2",
+   "title": "Cloak or Dagger #2",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-26",
+    "source": "Marvel Database, \"Cloak or Dagger Vol 1 2\" (rev 11309997, fetched 2026-12-16): cover January 2026; Marvel Database, \"Cloak or Dagger Vol 1 2\" (rev 11309997, fetched 2026-12-16): release date November 26, 2025; Grand Comics Database, \"Cloak or Dagger (2025 series) #2\" (https://www.comics.org/issue/2787118/, fetched 2026-12-16): on sale 2025-11-26; on sale 2025-11-26: both sources agree"
+   },
+   "order": 33,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Justina Ireland"
+    ],
+    "artists": [
+     "Lorenzo Tammetta"
+    ]
+   }
+  },
+  {
+   "issueId": "expatriate-x-men-2025-2",
+   "series": "Expatriate X-Men",
+   "vol": "2025",
+   "num": "2",
+   "title": "Expatriate X-Men #2",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-26",
+    "source": "Marvel Database, \"Expatriate X-Men Vol 1 2\" (rev 11313663, fetched 2026-12-16): cover January 2026; Marvel Database, \"Expatriate X-Men Vol 1 2\" (rev 11313663, fetched 2026-12-16): release date November 26, 2025; Grand Comics Database, \"Expatriate X-Men (2025 series) #2\" (https://www.comics.org/issue/2787130/, fetched 2026-12-16): on sale 2025-11-26; on sale 2025-11-26: both sources agree"
+   },
+   "order": 34,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Eve Ewing"
+    ],
+    "artists": [
+     "Francesco Mortarino"
+    ]
+   }
+  },
+  {
+   "issueId": "undeadpool-2025-2",
+   "series": "Undeadpool",
+   "vol": "2025",
+   "num": "2",
+   "title": "Undeadpool #2",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-26",
+    "source": "Marvel Database, \"Undeadpool Vol 1 2\" (rev 11334745, fetched 2026-12-16): cover January 2026; Marvel Database, \"Undeadpool Vol 1 2\" (rev 11334745, fetched 2026-12-16): release date November 26, 2025; Grand Comics Database, \"Undeadpool (2025 series) #2\" (https://www.comics.org/issue/2787122/, fetched 2026-12-17): on sale 2025-11-26; on sale 2025-11-26: both sources agree"
+   },
+   "order": 35,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Carlos Magno"
+    ]
+   }
+  },
+  {
+   "issueId": "x-vengers-2025-2",
+   "series": "X-Vengers",
+   "vol": "2025",
+   "num": "2",
+   "title": "X-Vengers #2",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-26",
+    "source": "Marvel Database, \"X-Vengers Vol 1 2\" (rev 11339662, fetched 2026-12-16): cover January 2026; Marvel Database, \"X-Vengers Vol 1 2\" (rev 11339662, fetched 2026-12-16): release date November 26, 2025; Grand Comics Database, \"X-Vengers (2025 series) #2\" (https://www.comics.org/issue/2787124/, fetched 2026-12-17): on sale 2025-11-26; on sale 2025-11-26: both sources agree"
+   },
+   "order": 36,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Loo"
+    ],
+    "artists": [
+     "Sergio Dávila"
+    ]
+   }
+  },
+  {
+   "issueId": "amazing-x-men-2025-3",
+   "series": "Amazing X-Men",
+   "vol": "2025",
+   "num": "3",
+   "title": "Amazing X-Men (2025) #3",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-03",
+    "source": "Marvel Database, \"Amazing X-Men Vol 3 3\" (rev 11304811, fetched 2026-12-16): cover February 2026; Marvel Database, \"Amazing X-Men Vol 3 3\" (rev 11304811, fetched 2026-12-16): release date December 3, 2025; Grand Comics Database, \"Amazing X-Men (2025 series) #3\" (https://www.comics.org/issue/2790855/, fetched 2026-12-16): on sale 2025-12-03; on sale 2025-12-03: both sources agree"
+   },
+   "order": 37,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Mahmud Asrar"
+    ]
+   }
+  },
+  {
+   "issueId": "binary-2025-3",
+   "series": "Binary",
+   "vol": "2025",
+   "num": "3",
+   "title": "Binary (2025) #3",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-03",
+    "source": "Marvel Database, \"Binary Vol 1 3\" (rev 11307296, fetched 2026-12-16): cover February 2026; Marvel Database, \"Binary Vol 1 3\" (rev 11307296, fetched 2026-12-16): release date December 3, 2025; Grand Comics Database, \"Binary (2025 series) #3\" (https://www.comics.org/issue/2790860/, fetched 2026-12-16): on sale 2025-12-03; on sale 2025-12-03: both sources agree"
+   },
+   "order": 38,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Stephanie Phillips"
+    ],
+    "artists": [
+     "Giada Belviso"
+    ]
+   }
+  },
+  {
+   "issueId": "laura-kinney-sabretooth-2025-3",
+   "series": "Laura Kinney: Sabretooth",
+   "vol": "2025",
+   "num": "3",
+   "title": "Laura Kinney: Sabretooth #3",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-03",
+    "source": "Marvel Database, \"Laura Kinney: Sabretooth Vol 1 3\" (rev 11319748, fetched 2026-12-16): cover February 2026; Marvel Database, \"Laura Kinney: Sabretooth Vol 1 3\" (rev 11319748, fetched 2026-12-16): release date December 3, 2025; Grand Comics Database, \"Laura Kinney: Sabretooth (2025 series) #3\" (https://www.comics.org/issue/2790856/, fetched 2026-12-16): on sale 2025-12-03; on sale 2025-12-03: both sources agree"
+   },
+   "order": 39,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Valentina Pinti"
+    ]
+   }
+  },
+  {
+   "issueId": "unbreakable-x-men-2025-3",
+   "series": "Unbreakable X-Men",
+   "vol": "2025",
+   "num": "3",
+   "title": "Unbreakable X-Men #3",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-10",
+    "source": "Marvel Database, \"Unbreakable X-Men Vol 1 3\" (rev 11333964, fetched 2026-12-16): cover February 2026; Marvel Database, \"Unbreakable X-Men Vol 1 3\" (rev 11333964, fetched 2026-12-16): release date December 10, 2025; Grand Comics Database, \"Unbreakable X-Men (2025 series) #3\" (https://www.comics.org/issue/2793157/, fetched 2026-12-16): on sale 2025-12-10; on sale 2025-12-10: both sources agree"
+   },
+   "order": 40,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Mario Santoro",
+     "Luciano Vecchio",
+     "Tiago Palma",
+     "Davide Tinto",
+     "R.B. Silva"
+    ]
+   }
+  },
+  {
+   "issueId": "iron-and-frost-2025-3",
+   "series": "Iron & Frost",
+   "vol": "2025",
+   "num": "3",
+   "title": "Iron and Frost #3",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-10",
+    "source": "Marvel Database, \"Iron & Frost Vol 1 3\" (rev 11318324, fetched 2026-12-16): cover February 2026; Marvel Database, \"Iron & Frost Vol 1 3\" (rev 11318324, fetched 2026-12-16): release date December 10, 2025; Grand Comics Database, \"Iron & Frost (2025 series) #3\" (https://www.comics.org/issue/2793149/, fetched 2026-12-16): on sale 2025-12-10; on sale 2025-12-10: both sources agree"
+   },
+   "order": 41,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Cavan Scott"
+    ],
+    "artists": [
+     "Ruairí Coleman"
+    ]
+   }
+  },
+  {
+   "issueId": "longshots-2025-3",
+   "series": "Longshots",
+   "vol": "2025",
+   "num": "3",
+   "title": "Longshots #3",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-10",
+    "source": "Marvel Database, \"Longshots Vol 1 3\" (rev 11319924, fetched 2026-12-16): cover February 2026; Marvel Database, \"Longshots Vol 1 3\" (rev 11319924, fetched 2026-12-16): release date December 10, 2025; Grand Comics Database, \"Longshots (2025 series) #3\" (https://www.comics.org/issue/2793150/, fetched 2026-12-16): on sale 2025-12-10; on sale 2025-12-10: both sources agree"
+   },
+   "order": 42,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan",
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Alan Robinson"
+    ]
+   }
+  },
+  {
+   "issueId": "sinisters-six-2025-3",
+   "series": "Sinister's Six",
+   "vol": "2025",
+   "num": "3",
+   "title": "Sinister's Six #3",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-10",
+    "source": "Marvel Database, \"Sinister's Six Vol 1 3\" (rev 11327931, fetched 2026-12-16): cover February 2026; Marvel Database, \"Sinister's Six Vol 1 3\" (rev 11327931, fetched 2026-12-16): release date December 10, 2025; Grand Comics Database, \"Sinister's Six (2025 series) #3\" (https://www.comics.org/issue/2793151/, fetched 2026-12-16): on sale 2025-12-10; on sale 2025-12-10: both sources agree"
+   },
+   "order": 43,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "David Marquez"
+    ],
+    "artists": [
+     "Rafael Loureiro"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-book-of-revelation-2025-3",
+   "series": "X-Men: Book of Revelation",
+   "vol": "2025",
+   "num": "3",
+   "title": "X-Men: Book of Revelation #3",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-17",
+    "source": "Marvel Database, \"X-Men: Book of Revelation Vol 1 3\" (rev 11339078, fetched 2026-12-16): cover February 2026; Marvel Database, \"X-Men: Book of Revelation Vol 1 3\" (rev 11339078, fetched 2026-12-16): release date December 17, 2025; Grand Comics Database, \"X-Men: Book of Revelation (2025 series) #3\" (https://www.comics.org/issue/2795884/, fetched 2026-12-17): on sale 2025-12-17; on sale 2025-12-17: both sources agree"
+   },
+   "order": 44,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Netho Diaz"
+    ]
+   }
+  },
+  {
+   "issueId": "radioactive-spider-man-2025-3",
+   "series": "Radioactive Spider-Man",
+   "vol": "2025",
+   "num": "3",
+   "title": "Radioactive Spider-Man #3",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-17",
+    "source": "Marvel Database, \"Radioactive Spider-Man Vol 1 3\" (rev 11326202, fetched 2026-12-16): cover February 2026; Marvel Database, \"Radioactive Spider-Man Vol 1 3\" (rev 11326202, fetched 2026-12-16): release date December 17, 2025; Grand Comics Database, \"Radioactive Spider-Man (2025 series) #3\" (https://www.comics.org/issue/2795900/, fetched 2026-12-16): on sale 2025-12-17; on sale 2025-12-17: both sources agree"
+   },
+   "order": 45,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Joe Kelly"
+    ],
+    "artists": [
+     "Kev Walker"
+    ]
+   }
+  },
+  {
+   "issueId": "rogue-storm-2025-3",
+   "series": "Rogue Storm",
+   "vol": "2025",
+   "num": "3",
+   "title": "Rogue Storm #3",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-17",
+    "source": "Marvel Database, \"Rogue Storm Vol 1 3\" (rev 11326458, fetched 2026-12-16): cover February 2026; Marvel Database, \"Rogue Storm Vol 1 3\" (rev 11326458, fetched 2026-12-16): release date December 17, 2025; Grand Comics Database, \"Rogue Storm (2025 series) #3\" (https://www.comics.org/issue/2795465/, fetched 2026-12-16): on sale 2025-12-17; on sale 2025-12-17: both sources agree"
+   },
+   "order": 46,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Murewa Ayodele"
+    ],
+    "artists": [
+     "Roland Boschi"
+    ]
+   }
+  },
+  {
+   "issueId": "last-wolverine-2025-3",
+   "series": "Last Wolverine",
+   "vol": "2025",
+   "num": "3",
+   "title": "The Last Wolverine #3",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-17",
+    "source": "Marvel Database, \"Last Wolverine Vol 1 3\" (rev 11319745, fetched 2026-12-16): cover February 2026; Marvel Database, \"Last Wolverine Vol 1 3\" (rev 11319745, fetched 2026-12-16): release date December 17, 2025; Grand Comics Database, \"The Last Wolverine (2025 series) #3\" (https://www.comics.org/issue/2795460/, fetched 2026-12-16): on sale 2025-12-17; on sale 2025-12-17: both sources agree"
+   },
+   "order": 47,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Saladin Ahmed"
+    ],
+    "artists": [
+     "Edgar Salazar"
+    ]
+   }
+  },
+  {
+   "issueId": "omega-kids-2025-3",
+   "series": "Omega Kids",
+   "vol": "2025",
+   "num": "3",
+   "title": "Omega Kids #3",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-17",
+    "source": "Marvel Database, \"Omega Kids Vol 1 3\" (rev 11324880, fetched 2026-12-16): cover February 2026; Marvel Database, \"Omega Kids Vol 1 3\" (rev 11324880, fetched 2026-12-16): release date December 17, 2025; Grand Comics Database, \"Omega Kids (2025 series) #3\" (https://www.comics.org/issue/2795461/, fetched 2026-12-16): on sale 2025-12-17; on sale 2025-12-17: both sources agree"
+   },
+   "order": 48,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Fleecs"
+    ],
+    "artists": [
+     "Andrés Genolet"
+    ]
+   }
+  },
+  {
+   "issueId": "cloak-or-dagger-2025-3",
+   "series": "Cloak or Dagger",
+   "vol": "2025",
+   "num": "3",
+   "title": "Cloak or Dagger #3",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-24",
+    "source": "Marvel Database, \"Cloak or Dagger Vol 1 3\" (rev 11309998, fetched 2026-12-16): cover February 2026; Marvel Database, \"Cloak or Dagger Vol 1 3\" (rev 11309998, fetched 2026-12-16): release date December 24, 2025; Grand Comics Database, \"Cloak or Dagger (2025 series) #3\" (https://www.comics.org/issue/2797313/, fetched 2026-12-16): on sale 2025-12-24; on sale 2025-12-24: both sources agree"
+   },
+   "order": 49,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Justina Ireland"
+    ],
+    "artists": [
+     "Lorenzo Tammetta",
+     "Edoardo Audino"
+    ]
+   }
+  },
+  {
+   "issueId": "expatriate-x-men-2025-3",
+   "series": "Expatriate X-Men",
+   "vol": "2025",
+   "num": "3",
+   "title": "Expatriate X-Men #3",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-24",
+    "source": "Marvel Database, \"Expatriate X-Men Vol 1 3\" (rev 11313664, fetched 2026-12-16): cover February 2026; Marvel Database, \"Expatriate X-Men Vol 1 3\" (rev 11313664, fetched 2026-12-16): release date December 24, 2025; Grand Comics Database, \"Expatriate X-Men (2025 series) #3\" (https://www.comics.org/issue/2797630/, fetched 2026-12-16): on sale 2025-12-24; on sale 2025-12-24: both sources agree"
+   },
+   "order": 50,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Eve L. Ewing"
+    ],
+    "artists": [
+     "Francesco Mortarino"
+    ]
+   }
+  },
+  {
+   "issueId": "undeadpool-2025-3",
+   "series": "Undeadpool",
+   "vol": "2025",
+   "num": "3",
+   "title": "Undeadpool #3",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-24",
+    "source": "Marvel Database, \"Undeadpool Vol 1 3\" (rev 11334746, fetched 2026-12-16): cover February 2026; Marvel Database, \"Undeadpool Vol 1 3\" (rev 11334746, fetched 2026-12-16): release date December 24, 2025; Grand Comics Database, \"Undeadpool (2025 series) #3\" (https://www.comics.org/issue/2797314/, fetched 2026-12-17): on sale 2025-12-24; on sale 2025-12-24: both sources agree"
+   },
+   "order": 51,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Carlos Magno"
+    ]
+   }
+  },
+  {
+   "issueId": "x-vengers-2025-3",
+   "series": "X-Vengers",
+   "vol": "2025",
+   "num": "3",
+   "title": "X-Vengers #3",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-24",
+    "source": "Marvel Database, \"X-Vengers Vol 1 3\" (rev 11339663, fetched 2026-12-16): cover February 2026; Marvel Database, \"X-Vengers Vol 1 3\" (rev 11339663, fetched 2026-12-16): release date December 24, 2025; Grand Comics Database, \"X-Vengers (2025 series) #3\" (https://www.comics.org/issue/2797315/, fetched 2026-12-17): on sale 2025-12-24; on sale 2025-12-24: both sources agree"
+   },
+   "order": 52,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Loo"
+    ],
+    "artists": [
+     "Sergio Dávila"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-age-of-revelation-finale-2026-1",
+   "series": "X-Men: Age of Revelation Finale",
+   "vol": "2026",
+   "num": "1",
+   "title": "X-Men: Age of Revelation Finale #1",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-31",
+    "source": "Marvel Database, \"X-Men: Age of Revelation Finale Vol 1 1\" (rev 11338997, fetched 2026-12-16): cover February 2026; Marvel Database, \"X-Men: Age of Revelation Finale Vol 1 1\" (rev 11338997, fetched 2026-12-16): release date December 31, 2025; Grand Comics Database, \"X-Men: Age of Revelation Finale (2026 series) #1\" (https://www.comics.org/issue/2791430/, fetched 2026-12-17): on sale 2025-12-31; on sale 2025-12-31: both sources agree"
+   },
+   "order": 53,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Ryan Stegman",
+     "Netho Diaz"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2024-23",
+   "series": "X-Men",
+   "vol": "2024",
+   "num": "23",
+   "title": "X-Men (2024) #23",
+   "date": {
+    "cover": "2026-03",
+    "onsale": "2026-01-07",
+    "source": "Marvel Database, \"X-Men Vol 7 23\" (rev 11338926, fetched 2026-12-16): cover March 2026; Marvel Database, \"X-Men Vol 7 23\" (rev 11338926, fetched 2026-12-16): release date January 7, 2026; Grand Comics Database, \"X-Men (2024 series) #23 (323)\" (https://www.comics.org/issue/2802563/, fetched 2026-12-17): on sale 2026-01-07; on sale 2026-01-07: both sources agree"
+   },
+   "order": 54,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Tony S. Daniel"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2024-24",
+   "series": "X-Men",
+   "vol": "2024",
+   "num": "24",
+   "title": "X-Men (2024) #24",
+   "date": {
+    "cover": "2026-03",
+    "onsale": "2026-01-21",
+    "source": "Marvel Database, \"X-Men Vol 7 24\" (rev 11338927, fetched 2026-12-16): cover March 2026; Marvel Database, \"X-Men Vol 7 24\" (rev 11338927, fetched 2026-12-16): release date January 21, 2026; Grand Comics Database, \"X-Men (2024 series) #24 (324)\" (https://www.comics.org/issue/2808204/, fetched 2026-12-17): on sale 2026-01-21; on sale 2026-01-21: both sources agree"
+   },
+   "order": 55,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Tony S. Daniel"
+    ]
+   }
+  }
+ ]
+}

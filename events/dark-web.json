@@ -1,0 +1,595 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "dark-web",
+ "name": "Dark Web",
+ "chapters": [
+  {
+   "issueId": "venom-2021-13",
+   "series": "Venom",
+   "vol": "2021",
+   "num": "13",
+   "title": "Venom (2021) #13",
+   "date": {
+    "cover": "2023-01",
+    "onsale": "2022-11-09",
+    "source": "Marvel Database, \"Venom Vol 5 13\" (rev 11335047, fetched 2026-12-18): cover January 2023; Marvel Database, \"Venom Vol 5 13\" (rev 11335047, fetched 2026-12-18): release date November 9, 2022; Grand Comics Database, \"Venom (2021 series) #13 (213)\" (https://www.comics.org/issue/2449892/, fetched 2026-12-18): on sale 2022-11-09; on sale 2022-11-09: both sources agree"
+   },
+   "order": 1,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 701,
+   "credits": {
+    "writers": [
+     "Al Ewing"
+    ],
+    "artists": [
+     "Bryan Hitch"
+    ]
+   }
+  },
+  {
+   "issueId": "gold-goblin-2023-1",
+   "series": "Gold Goblin",
+   "vol": "2023",
+   "num": "1",
+   "title": "Gold Goblin #1",
+   "date": {
+    "cover": "2023-01",
+    "onsale": "2022-11-16",
+    "source": "Marvel Database, \"Gold Goblin Vol 1 1\" (rev 11315812, fetched 2026-12-18): cover January 2023; Marvel Database, \"Gold Goblin Vol 1 1\" (rev 11315812, fetched 2026-12-18): release date November 16, 2022; Grand Comics Database, \"Gold Goblin (2023 series) #1\" (https://www.comics.org/issue/2454729/, fetched 2026-12-17): on sale 2022-11-16; on sale 2022-11-16: both sources agree"
+   },
+   "order": 2,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 702,
+   "credits": {
+    "writers": [
+     "Christopher Cantwell"
+    ],
+    "artists": [
+     "Lan Medina"
+    ]
+   }
+  },
+  {
+   "issueId": "amazing-spider-man-2022-14",
+   "series": "Amazing Spider-Man",
+   "vol": "2022",
+   "num": "14",
+   "title": "Amazing Spider-Man (2022) #14",
+   "date": {
+    "cover": "2023-01",
+    "onsale": "2022-11-23",
+    "source": "Marvel Database, \"Amazing Spider-Man Vol 6 14\" (rev 11304563, fetched 2026-12-18): cover January 2023; Marvel Database, \"Amazing Spider-Man Vol 6 14\" (rev 11304563, fetched 2026-12-18): release date November 23, 2022; Grand Comics Database, \"The Amazing Spider-Man (2022 series) #14 (908)\" (https://www.comics.org/issue/2457585/, fetched 2026-12-17): on sale 2022-11-23; on sale 2022-11-23: both sources agree"
+   },
+   "order": 3,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 703,
+   "credits": {
+    "writers": [
+     "Zeb Wells"
+    ],
+    "artists": [
+     "Michael Dowling",
+     "Kyle Hotz",
+     "Terry Dodson",
+     "Ryan Stegman"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-web-x-men-2023-1",
+   "series": "Dark Web: X-Men",
+   "vol": "2023",
+   "num": "1",
+   "title": "Dark Web: X-Men #1",
+   "date": {
+    "cover": "2023-02",
+    "onsale": "2022-12-14",
+    "source": "Marvel Database, \"Dark Web: X-Men Vol 1 1\" (rev 11311191, fetched 2026-12-18): cover February 2023; Marvel Database, \"Dark Web: X-Men Vol 1 1\" (rev 11311191, fetched 2026-12-18): release date December 14, 2022; Grand Comics Database, \"Dark Web: X-Men (2023 series) #1\" (https://www.comics.org/issue/2466065/, fetched 2026-12-17): on sale 2022-12-14; on sale 2022-12-14: both sources agree"
+   },
+   "order": 4,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Rod Reis"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-web-x-men-2023-2",
+   "series": "Dark Web: X-Men",
+   "vol": "2023",
+   "num": "2",
+   "title": "Dark Web: X-Men #2",
+   "date": {
+    "cover": "2023-02",
+    "onsale": "2022-12-28",
+    "source": "Marvel Database, \"Dark Web: X-Men Vol 1 2\" (rev 11311192, fetched 2026-12-18): cover February 2023; Marvel Database, \"Dark Web: X-Men Vol 1 2\" (rev 11311192, fetched 2026-12-18): release date December 28, 2022; Grand Comics Database, \"Dark Web: X-Men (2023 series) #2\" (https://www.comics.org/issue/2470998/, fetched 2026-12-17): on sale 2022-12-28; on sale 2022-12-28: both sources agree"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Rod Reis",
+     "Phil Noto"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-web-2023-1",
+   "series": "Dark Web",
+   "vol": "2023",
+   "num": "1",
+   "title": "Dark Web #1",
+   "date": {
+    "cover": "2023-02",
+    "onsale": "2022-12-07",
+    "source": "Marvel Database, \"Dark Web Vol 1 1\" (rev 11363315, fetched 2026-12-18): cover February 2023; Marvel Database, \"Dark Web Vol 1 1\" (rev 11363315, fetched 2026-12-18): release date December 7, 2022; Grand Comics Database, \"Dark Web (2023 series) #1\" (https://www.comics.org/issue/2465552/, fetched 2026-12-17): on sale 2022-12-07; on sale 2022-12-07: both sources agree"
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Zeb Wells"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "amazing-spider-man-2022-15",
+   "series": "Amazing Spider-Man",
+   "vol": "2022",
+   "num": "15",
+   "title": "Amazing Spider-Man (2022) #15",
+   "date": {
+    "cover": "2023-02",
+    "onsale": "2022-12-14",
+    "source": "Marvel Database, \"Amazing Spider-Man Vol 6 15\" (rev 11362550, fetched 2026-12-18): cover February 2023; Marvel Database, \"Amazing Spider-Man Vol 6 15\" (rev 11362550, fetched 2026-12-18): release date December 14, 2022; Grand Comics Database, \"The Amazing Spider-Man (2022 series) #15 (909)\" (https://www.comics.org/issue/2465966/, fetched 2026-12-17): on sale 2022-12-14; on sale 2022-12-14: both sources agree"
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [],
+   "seq": 1401,
+   "credits": {
+    "writers": [
+     "Zeb Wells"
+    ],
+    "artists": [
+     "Ed McGuinness"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-web-ms-marvel-2023-1",
+   "series": "Dark Web: Ms. Marvel",
+   "vol": "2023",
+   "num": "1",
+   "title": "Dark Web: Ms. Marvel #1",
+   "date": {
+    "cover": "2023-02",
+    "onsale": "2022-12-21",
+    "source": "Marvel Database, \"Dark Web: Ms. Marvel Vol 1 1\" (rev 11311189, fetched 2026-12-18): cover February 2023; Marvel Database, \"Dark Web: Ms. Marvel Vol 1 1\" (rev 11311189, fetched 2026-12-18): release date December 21, 2022; Grand Comics Database, \"Dark Web: Ms. Marvel (2023 series) #1\" (https://www.comics.org/issue/2467670/, fetched 2026-12-17): on sale 2022-12-21; on sale 2022-12-21: both sources agree"
+   },
+   "order": 8,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1402,
+   "credits": {
+    "writers": [
+     "Sabir Pirzada"
+    ],
+    "artists": [
+     "Francesco Mortarino"
+    ]
+   }
+  },
+  {
+   "issueId": "gold-goblin-2023-2",
+   "series": "Gold Goblin",
+   "vol": "2023",
+   "num": "2",
+   "title": "Gold Goblin #2",
+   "date": {
+    "cover": "2023-02",
+    "onsale": "2022-12-21",
+    "source": "Marvel Database, \"Gold Goblin Vol 1 2\" (rev 11315813, fetched 2026-12-18): cover February 2023; Marvel Database, \"Gold Goblin Vol 1 2\" (rev 11315813, fetched 2026-12-18): release date December 21, 2022; Grand Comics Database, \"Gold Goblin (2023 series) #2\" (https://www.comics.org/issue/2467637/, fetched 2026-12-17): on sale 2022-12-21; on sale 2022-12-21: both sources agree"
+   },
+   "order": 9,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1403,
+   "credits": {
+    "writers": [
+     "Christopher Cantwell"
+    ],
+    "artists": [
+     "Lan Medina"
+    ]
+   }
+  },
+  {
+   "issueId": "mary-jane-and-black-cat-2023-1",
+   "series": "Mary Jane & Black Cat",
+   "vol": "2023",
+   "num": "1",
+   "title": "Mary Jane & Black Cat #1",
+   "date": {
+    "cover": "2023-02",
+    "onsale": "2022-12-21",
+    "source": "Marvel Database, \"Mary Jane & Black Cat Vol 1 1\" (rev 11322453, fetched 2026-12-18): cover February 2023; Marvel Database, \"Mary Jane & Black Cat Vol 1 1\" (rev 11322453, fetched 2026-12-18): release date December 21, 2022; Grand Comics Database, \"Mary Jane & Black Cat (2023 series) #1\" (https://www.comics.org/issue/2467669/, fetched 2026-12-18): on sale 2022-12-21; on sale 2022-12-21: both sources agree"
+   },
+   "order": 10,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1404,
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Vicenzo Carratù",
+     "Michael Dowling"
+    ]
+   }
+  },
+  {
+   "issueId": "amazing-spider-man-2022-16",
+   "series": "Amazing Spider-Man",
+   "vol": "2022",
+   "num": "16",
+   "title": "Amazing Spider-Man (2022) #16",
+   "date": {
+    "cover": "2023-02",
+    "onsale": "2022-12-28",
+    "source": "Marvel Database, \"Amazing Spider-Man Vol 6 16\" (rev 11362553, fetched 2026-12-18): cover February 2023; Marvel Database, \"Amazing Spider-Man Vol 6 16\" (rev 11362553, fetched 2026-12-18): release date December 28, 2022; Grand Comics Database, \"The Amazing Spider-Man (2022 series) #16 (910)\" (https://www.comics.org/issue/2470997/, fetched 2026-12-17): on sale 2022-12-28; on sale 2022-12-28: both sources agree"
+   },
+   "order": 11,
+   "role": "core",
+   "relevant": [],
+   "seq": 1405,
+   "credits": {
+    "writers": [
+     "Zeb Wells"
+    ],
+    "artists": [
+     "Ed McGuinness"
+    ]
+   }
+  },
+  {
+   "issueId": "venom-2021-14",
+   "series": "Venom",
+   "vol": "2021",
+   "num": "14",
+   "title": "Venom (2021) #14",
+   "date": {
+    "cover": "2023-02",
+    "onsale": "2022-12-28",
+    "source": "Marvel Database, \"Venom Vol 5 14\" (rev 11335048, fetched 2026-12-18): cover February 2023; Marvel Database, \"Venom Vol 5 14\" (rev 11335048, fetched 2026-12-18): release date December 28, 2022; Grand Comics Database, \"Venom (2021 series) #14 (214)\" (https://www.comics.org/issue/2470999/, fetched 2026-12-18): on sale 2022-12-28; on sale 2022-12-28: both sources agree"
+   },
+   "order": 12,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1406,
+   "credits": {
+    "writers": [
+     "Al Ewing"
+    ],
+    "artists": [
+     "Bryan Hitch"
+    ]
+   }
+  },
+  {
+   "issueId": "gold-goblin-2023-3",
+   "series": "Gold Goblin",
+   "vol": "2023",
+   "num": "3",
+   "title": "Gold Goblin #3",
+   "date": {
+    "cover": "2023-03",
+    "onsale": "2023-01-04",
+    "source": "Marvel Database, \"Gold Goblin Vol 1 3\" (rev 11315814, fetched 2026-12-18): cover March 2023; Marvel Database, \"Gold Goblin Vol 1 3\" (rev 11315814, fetched 2026-12-18): release date January 4, 2023; Grand Comics Database, \"Gold Goblin (2023 series) #3\" (https://www.comics.org/issue/2477125/, fetched 2026-12-17): on sale 2023-01-04; on sale 2023-01-04: both sources agree"
+   },
+   "order": 13,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Christopher Cantwell"
+    ],
+    "artists": [
+     "Lan Medina"
+    ]
+   }
+  },
+  {
+   "issueId": "amazing-spider-man-2022-17",
+   "series": "Amazing Spider-Man",
+   "vol": "2022",
+   "num": "17",
+   "title": "Amazing Spider-Man (2022) #17",
+   "date": {
+    "cover": "2023-03",
+    "onsale": "2023-01-11",
+    "source": "Marvel Database, \"Amazing Spider-Man Vol 6 17\" (rev 11362555, fetched 2026-12-18): cover March 2023; Marvel Database, \"Amazing Spider-Man Vol 6 17\" (rev 11362555, fetched 2026-12-18): release date January 11, 2023; Grand Comics Database, \"The Amazing Spider-Man (2022 series) #17 (911)\" (https://www.comics.org/issue/2478890/, fetched 2026-12-17): on sale 2023-01-11; on sale 2023-01-11: both sources agree"
+   },
+   "order": 14,
+   "role": "core",
+   "relevant": [],
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Zeb Wells"
+    ],
+    "artists": [
+     "Ed McGuinness"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-web-ms-marvel-2023-2",
+   "series": "Dark Web: Ms. Marvel",
+   "vol": "2023",
+   "num": "2",
+   "title": "Dark Web: Ms. Marvel #2",
+   "date": {
+    "cover": "2023-03",
+    "onsale": "2023-01-11",
+    "source": "Marvel Database, \"Dark Web: Ms. Marvel Vol 1 2\" (rev 11311190, fetched 2026-12-18): cover March 2023; Marvel Database, \"Dark Web: Ms. Marvel Vol 1 2\" (rev 11311190, fetched 2026-12-18): release date January 11, 2023; Grand Comics Database, \"Dark Web: Ms. Marvel (2023 series) #2\" (https://www.comics.org/issue/2478888/, fetched 2026-12-17): on sale 2023-01-11; on sale 2023-01-11: both sources agree"
+   },
+   "order": 15,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "Sabir Pirzada"
+    ],
+    "artists": [
+     "Francesco Mortarino"
+    ]
+   }
+  },
+  {
+   "issueId": "mary-jane-and-black-cat-2023-2",
+   "series": "Mary Jane & Black Cat",
+   "vol": "2023",
+   "num": "2",
+   "title": "Mary Jane & Black Cat #2",
+   "date": {
+    "cover": "2023-03",
+    "onsale": "2023-01-11",
+    "source": "Marvel Database, \"Mary Jane & Black Cat Vol 1 2\" (rev 11322454, fetched 2026-12-18): cover March 2023; Marvel Database, \"Mary Jane & Black Cat Vol 1 2\" (rev 11322454, fetched 2026-12-18): release date January 11, 2023; Grand Comics Database, \"Mary Jane & Black Cat (2023 series) #2\" (https://www.comics.org/issue/2478889/, fetched 2026-12-18): on sale 2023-01-11; on sale 2023-01-11: both sources agree"
+   },
+   "order": 16,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Vicenzo Carratù"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-web-x-men-2023-3",
+   "series": "Dark Web: X-Men",
+   "vol": "2023",
+   "num": "3",
+   "title": "Dark Web: X-Men #3",
+   "date": {
+    "cover": "2023-03",
+    "onsale": "2023-01-18",
+    "source": "Marvel Database, \"Dark Web: X-Men Vol 1 3\" (rev 11311193, fetched 2026-12-18): cover March 2023; Marvel Database, \"Dark Web: X-Men Vol 1 3\" (rev 11311193, fetched 2026-12-18): release date January 18, 2023; Grand Comics Database, \"Dark Web: X-Men (2023 series) #3\" (https://www.comics.org/issue/2482263/, fetched 2026-12-17): on sale 2023-01-18; on sale 2023-01-18: both sources agree"
+   },
+   "order": 17,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Rod Reis",
+     "Phil Noto"
+    ]
+   }
+  },
+  {
+   "issueId": "venom-2021-15",
+   "series": "Venom",
+   "vol": "2021",
+   "num": "15",
+   "title": "Venom (2021) #15",
+   "date": {
+    "cover": "2023-03",
+    "onsale": "2023-01-18",
+    "source": "Marvel Database, \"Venom Vol 5 15\" (rev 11335049, fetched 2026-12-18): cover March 2023; Marvel Database, \"Venom Vol 5 15\" (rev 11335049, fetched 2026-12-18): release date January 18, 2023; Grand Comics Database, \"Venom (2021 series) #15 (215)\" (https://www.comics.org/issue/2482262/, fetched 2026-12-18): on sale 2023-01-18; on sale 2023-01-18: both sources agree"
+   },
+   "order": 18,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 801,
+   "credits": {
+    "writers": [
+     "Ram V"
+    ],
+    "artists": [
+     "Bryan Hitch"
+    ]
+   }
+  },
+  {
+   "issueId": "amazing-spider-man-2022-18",
+   "series": "Amazing Spider-Man",
+   "vol": "2022",
+   "num": "18",
+   "title": "Amazing Spider-Man (2022) #18",
+   "date": {
+    "cover": "2023-03",
+    "onsale": "2023-01-25",
+    "source": "Marvel Database, \"Amazing Spider-Man Vol 6 18\" (rev 11362558, fetched 2026-12-18): cover March 2023; Marvel Database, \"Amazing Spider-Man Vol 6 18\" (rev 11362558, fetched 2026-12-18): release date January 25, 2023; Grand Comics Database, \"The Amazing Spider-Man (2022 series) #18 (912)\" (https://www.comics.org/issue/2485318/, fetched 2026-12-17): on sale 2023-01-25; on sale 2023-01-25: both sources agree"
+   },
+   "order": 19,
+   "role": "core",
+   "relevant": [],
+   "seq": 802,
+   "credits": {
+    "writers": [
+     "Zeb Wells"
+    ],
+    "artists": [
+     "Ed McGuinness"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-web-finale-2023-1",
+   "series": "Dark Web Finale",
+   "vol": "2023",
+   "num": "1",
+   "title": "Dark Web Finale #1",
+   "date": {
+    "cover": "2023-04",
+    "onsale": "2023-02-01",
+    "source": "Marvel Database, \"Dark Web Finale Vol 1 1\" (rev 11363314, fetched 2026-12-18): cover April 2023; Marvel Database, \"Dark Web Finale Vol 1 1\" (rev 11363314, fetched 2026-12-18): release date February 1, 2023; Grand Comics Database, \"Dark Web Finale (2023 series) #1\" (https://www.comics.org/issue/2488487/, fetched 2026-12-17): on sale 2023-02-01; on sale 2023-02-01: both sources agree"
+   },
+   "order": 20,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Zeb Wells"
+    ],
+    "artists": [
+     "Adam Kubert",
+     "Francesco Mortarino"
+    ]
+   }
+  },
+  {
+   "issueId": "venom-2021-16",
+   "series": "Venom",
+   "vol": "2021",
+   "num": "16",
+   "title": "Venom (2021) #16",
+   "date": {
+    "cover": "2023-04",
+    "onsale": "2023-02-01",
+    "source": "Marvel Database, \"Venom Vol 5 16\" (rev 11335050, fetched 2026-12-18): cover April 2023; Marvel Database, \"Venom Vol 5 16\" (rev 11335050, fetched 2026-12-18): release date February 1, 2023; Grand Comics Database, \"Venom (2021 series) #16 (216)\" (https://www.comics.org/issue/2488489/, fetched 2026-12-18): on sale 2023-02-01; on sale 2023-02-01: both sources agree"
+   },
+   "order": 21,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 101,
+   "credits": {
+    "writers": [
+     "Al Ewing"
+    ],
+    "artists": [
+     "Bryan Hitch"
+    ]
+   }
+  },
+  {
+   "issueId": "mary-jane-and-black-cat-2023-3",
+   "series": "Mary Jane & Black Cat",
+   "vol": "2023",
+   "num": "3",
+   "title": "Mary Jane & Black Cat #3",
+   "date": {
+    "cover": "2023-04",
+    "onsale": "2023-02-15",
+    "source": "Marvel Database, \"Mary Jane & Black Cat Vol 1 3\" (rev 11322455, fetched 2026-12-18): cover April 2023; Marvel Database, \"Mary Jane & Black Cat Vol 1 3\" (rev 11322455, fetched 2026-12-18): release date February 15, 2023; Grand Comics Database, \"Mary Jane & Black Cat (2023 series) #3\" (https://www.comics.org/issue/2494736/, fetched 2026-12-18): on sale 2023-02-15; on sale 2023-02-15: both sources agree"
+   },
+   "order": 22,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 102,
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Vicenzo Carratù"
+    ]
+   }
+  },
+  {
+   "issueId": "mary-jane-and-black-cat-2023-4",
+   "series": "Mary Jane & Black Cat",
+   "vol": "2023",
+   "num": "4",
+   "title": "Mary Jane & Black Cat #4",
+   "date": {
+    "cover": "2023-05",
+    "onsale": "2023-03-08",
+    "source": "Marvel Database, \"Mary Jane & Black Cat Vol 1 4\" (rev 11322456, fetched 2026-12-18): cover May 2023; Marvel Database, \"Mary Jane & Black Cat Vol 1 4\" (rev 11322456, fetched 2026-12-18): release date March 8, 2023; Grand Comics Database, \"Mary Jane & Black Cat (2023 series) #4\" (https://www.comics.org/issue/2502556/, fetched 2026-12-18): on sale 2023-03-08; on sale 2023-03-08: both sources agree"
+   },
+   "order": 23,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Vicenzo Carratù"
+    ]
+   }
+  },
+  {
+   "issueId": "mary-jane-and-black-cat-2023-5",
+   "series": "Mary Jane & Black Cat",
+   "vol": "2023",
+   "num": "5",
+   "title": "Mary Jane & Black Cat #5",
+   "date": {
+    "cover": "2023-06",
+    "onsale": "2023-04-26",
+    "source": "Marvel Database, \"Mary Jane & Black Cat Vol 1 5\" (rev 11322457, fetched 2026-12-18): cover June 2023; Marvel Database, \"Mary Jane & Black Cat Vol 1 5\" (rev 11322457, fetched 2026-12-18): release date April 26, 2023; Grand Comics Database, \"Mary Jane & Black Cat (2023 series) #5\" (https://www.comics.org/issue/2525995/, fetched 2026-12-18): on sale 2023-04-26; on sale 2023-04-26: both sources agree"
+   },
+   "order": 24,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Vicenzo Carratù"
+    ]
+   }
+  }
+ ]
+}

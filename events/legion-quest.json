@@ -1,0 +1,162 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "legion-quest",
+ "name": "Legion Quest",
+ "chapters": [
+  {
+   "issueId": "x-factor-1986-109",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "109",
+   "title": "X-Factor #109",
+   "date": {
+    "cover": "1994-12",
+    "onsale": "1994-10-11",
+    "source": "Marvel Database, \"X-Factor Vol 1 109\" (rev 11337401, fetched 2026-12-18): cover December 1994; Marvel Database, \"X-Factor Vol 1 109\" (rev 11337401, fetched 2026-12-18): release date October 11, 1994; Grand Comics Database, \"X-Factor (1986 series) #109\" (https://www.comics.org/issue/84727/, fetched 2026-12-18): on sale 1994-10-11; on sale 1994-10-11: both sources agree"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 301,
+   "credits": {
+    "writers": [
+     "Todd DeZago",
+     "John Francis Moore"
+    ],
+    "artists": [
+     "Jan Duursema"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-320",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "320",
+   "title": "Uncanny X-Men #320",
+   "date": {
+    "cover": "1995-01",
+    "onsale": "1994-11-01",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 320\" (rev 11334351, fetched 2026-12-16): cover January 1995; Marvel Database, \"Uncanny X-Men Vol 1 320\" (rev 11334351, fetched 2026-12-16): release date November 1, 1994; on sale 1994-11-01: one source (Marvel Database)"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell",
+     "Mark Waid"
+    ],
+    "artists": [
+     "Roger Cruz"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-40",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "40",
+   "title": "X-Men (1991) #40",
+   "date": {
+    "cover": "1995-01",
+    "onsale": "1994-11-15",
+    "source": "Marvel Database, \"X-Men Vol 2 40\" (rev 11338714, fetched 2026-12-16): cover January 1995; Marvel Database, \"X-Men Vol 2 40\" (rev 11338714, fetched 2026-12-16): release date November 15, 1994; on sale 1994-11-15: one source (Marvel Database)"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Andy Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-321",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "321",
+   "title": "Uncanny X-Men #321",
+   "date": {
+    "cover": "1995-02",
+    "onsale": "1994-12-06",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 321\" (rev 11334352, fetched 2026-12-16): cover February 1995; Marvel Database, \"Uncanny X-Men Vol 1 321\" (rev 11334352, fetched 2026-12-16): release date December 6, 1994; on sale 1994-12-06: one source (Marvel Database)"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell",
+     "Mark Waid"
+    ],
+    "artists": [
+     "Ron Garney"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-1993-20",
+   "series": "Cable",
+   "vol": "1993",
+   "num": "20",
+   "title": "Cable #20",
+   "date": {
+    "cover": "1995-02",
+    "onsale": "1994-12-06",
+    "source": "Marvel Database, \"Cable Vol 1 20\" (rev 11308050, fetched 2026-12-16): cover February 1995; Marvel Database, \"Cable Vol 1 20\" (rev 11308050, fetched 2026-12-16): release date December 6, 1994; on sale 1994-12-06: one source (Marvel Database)"
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jeph Loeb"
+    ],
+    "artists": [
+     "Ian Churchill"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-41",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "41",
+   "title": "X-Men (1991) #41",
+   "date": {
+    "cover": "1995-02",
+    "onsale": "1994-12-20",
+    "source": "Marvel Database, \"X-Men Vol 2 41\" (rev 11338715, fetched 2026-12-16): cover February 1995; Marvel Database, \"X-Men Vol 2 41\" (rev 11338715, fetched 2026-12-16): release date December 20, 1994; on sale 1994-12-20: one source (Marvel Database)"
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Andy Kubert",
+     "Ron Garney"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1583 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "house-of-m",
+ "name": "House of M",
+ "chapters": [
+  {
+   "issueId": "excalibur-2004-13",
+   "series": "Excalibur",
+   "vol": "2004",
+   "num": "13",
+   "title": "Excalibur (2004) #13",
+   "date": {
+    "cover": "2005-07",
+    "onsale": "2005-05-11",
+    "source": "Marvel Database, \"Excalibur Vol 3 13\" (rev 11313486, fetched 2026-12-18): cover July 2005; Marvel Database, \"Excalibur Vol 3 13\" (rev 11313486, fetched 2026-12-18): release date May 11, 2005; Grand Comics Database, \"Excalibur (2004 series) #13\" (https://www.comics.org/issue/265754/, fetched 2026-12-17): on sale 2005-05-11; on sale 2005-05-11: both sources agree"
+   },
+   "order": 1,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Aaron Lopresti"
+    ]
+   }
+  },
+  {
+   "issueId": "excalibur-2004-14",
+   "series": "Excalibur",
+   "vol": "2004",
+   "num": "14",
+   "title": "Excalibur (2004) #14",
+   "date": {
+    "cover": "2005-07",
+    "onsale": "2005-05-25",
+    "source": "Marvel Database, \"Excalibur Vol 3 14\" (rev 11313487, fetched 2026-12-18): cover July 2005; Marvel Database, \"Excalibur Vol 3 14\" (rev 11313487, fetched 2026-12-18): release date May 25, 2005; Grand Comics Database, \"Excalibur (2004 series) #14\" (https://www.comics.org/issue/265755/, fetched 2026-12-17): on sale 2005-05-25; on sale 2005-05-25: both sources agree"
+   },
+   "order": 2,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Aaron Lopresti"
+    ]
+   }
+  },
+  {
+   "issueId": "house-of-m-2005-1",
+   "series": "House of M",
+   "vol": "2005",
+   "num": "1",
+   "title": "House of M #1",
+   "date": {
+    "cover": "2005-08",
+    "onsale": "2005-06-02",
+    "source": "Marvel Database, \"House of M Vol 1 1\" (rev 11316539, fetched 2026-12-16): cover August 2005; Marvel Database, \"House of M Vol 1 1\" (rev 11316539, fetched 2026-12-16): release date June 2, 2005; on sale 2005-06-02: one source (Marvel Database)"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Olivier Coipel"
+    ]
+   }
+  },
+  {
+   "issueId": "house-of-m-2005-2",
+   "series": "House of M",
+   "vol": "2005",
+   "num": "2",
+   "title": "House of M #2",
+   "date": {
+    "cover": "2005-08",
+    "onsale": "2005-06-22",
+    "source": "Marvel Database, \"House of M Vol 1 2\" (rev 11316540, fetched 2026-12-16): cover August 2005; Marvel Database, \"House of M Vol 1 2\" (rev 11316540, fetched 2026-12-16): release date June 22, 2005; on sale 2005-06-22: one source (Marvel Database)"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Olivier Coipel"
+    ]
+   }
+  },
+  {
+   "issueId": "civil-war-house-of-m-2008-1",
+   "series": "Civil War: House of M",
+   "vol": "2008",
+   "num": "1",
+   "title": "Civil War: House of M #1",
+   "date": {
+    "cover": "2008-11",
+    "onsale": "2008-09-10",
+    "source": "Marvel Database, \"Civil War: House of M Vol 1 1\" (rev 11309885, fetched 2026-12-18): cover November 2008; Marvel Database, \"Civil War: House of M Vol 1 1\" (rev 11309885, fetched 2026-12-18): release date September 10, 2008; Grand Comics Database, \"Civil War: House of M (2008 series) #1\" (https://www.comics.org/issue/542160/, fetched 2026-12-18): on sale 2008-09-10; on sale 2008-09-10: both sources agree"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Andrea Di Vito"
+    ]
+   }
+  },
+  {
+   "issueId": "civil-war-house-of-m-2008-2",
+   "series": "Civil War: House of M",
+   "vol": "2008",
+   "num": "2",
+   "title": "Civil War: House of M #2",
+   "date": {
+    "cover": "2008-12",
+    "onsale": "2008-10-01",
+    "source": "Marvel Database, \"Civil War: House of M Vol 1 2\" (rev 11309886, fetched 2026-12-18): cover December 2008; Marvel Database, \"Civil War: House of M Vol 1 2\" (rev 11309886, fetched 2026-12-18): release date October 1, 2008; Grand Comics Database, \"Civil War: House of M (2008 series) #2\" (https://www.comics.org/issue/542161/, fetched 2026-12-18): on sale 2008-10-01; on sale 2008-10-01: both sources agree"
+   },
+   "order": 6,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Andrea Di Vito"
+    ]
+   }
+  },
+  {
+   "issueId": "civil-war-house-of-m-2008-3",
+   "series": "Civil War: House of M",
+   "vol": "2008",
+   "num": "3",
+   "title": "Civil War: House of M #3",
+   "date": {
+    "cover": "2009-01",
+    "onsale": "2008-11-05",
+    "source": "Marvel Database, \"Civil War: House of M Vol 1 3\" (rev 11309887, fetched 2026-12-18): cover January 2009; Marvel Database, \"Civil War: House of M Vol 1 3\" (rev 11309887, fetched 2026-12-18): release date November 5, 2008; Grand Comics Database, \"Civil War: House of M (2008 series) #3\" (https://www.comics.org/issue/542162/, fetched 2026-12-18): on sale 2008-11-05; on sale 2008-11-05: both sources agree"
+   },
+   "order": 7,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Andrea Di Vito"
+    ]
+   }
+  },
+  {
+   "issueId": "civil-war-house-of-m-2008-4",
+   "series": "Civil War: House of M",
+   "vol": "2008",
+   "num": "4",
+   "title": "Civil War: House of M #4",
+   "date": {
+    "cover": "2009-02",
+    "onsale": "2008-12-10",
+    "source": "Marvel Database, \"Civil War: House of M Vol 1 4\" (rev 11309888, fetched 2026-12-18): cover February 2009; Marvel Database, \"Civil War: House of M Vol 1 4\" (rev 11309888, fetched 2026-12-18): release date December 10, 2008; Grand Comics Database, \"Civil War: House of M (2008 series) #4\" (https://www.comics.org/issue/542163/, fetched 2026-12-18): on sale 2008-12-10; on sale 2008-12-10: both sources agree"
+   },
+   "order": 8,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Andrea Di Vito"
+    ]
+   }
+  },
+  {
+   "issueId": "civil-war-house-of-m-2008-5",
+   "series": "Civil War: House of M",
+   "vol": "2008",
+   "num": "5",
+   "title": "Civil War: House of M #5",
+   "date": {
+    "cover": "2009-03",
+    "onsale": "2009-01-14",
+    "source": "Marvel Database, \"Civil War: House of M Vol 1 5\" (rev 11309889, fetched 2026-12-18): cover March 2009; Marvel Database, \"Civil War: House of M Vol 1 5\" (rev 11309889, fetched 2026-12-18): release date January 14, 2009; Grand Comics Database, \"Civil War: House of M (2008 series) #5\" (https://www.comics.org/issue/542164/, fetched 2026-12-18): on sale 2009-01-14; on sale 2009-01-14: both sources agree"
+   },
+   "order": 9,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Andrea Di Vito"
+    ]
+   }
+  },
+  {
+   "issueId": "house-of-m-masters-of-evil-2009-1",
+   "series": "House of M: Masters of Evil",
+   "vol": "2009",
+   "num": "1",
+   "title": "House of M: Masters of Evil #1",
+   "date": {
+    "cover": "2009-10",
+    "onsale": "2009-08-05",
+    "source": "Marvel Database, \"House of M: Masters of Evil Vol 1 1\" (rev 11316556, fetched 2026-12-18): cover October 2009; Marvel Database, \"House of M: Masters of Evil Vol 1 1\" (rev 11316556, fetched 2026-12-18): release date August 5, 2009; on sale 2009-08-05: one source (Marvel Database)"
+   },
+   "order": 10,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Manuel Garcia"
+    ]
+   }
+  },
+  {
+   "issueId": "house-of-m-masters-of-evil-2009-2",
+   "series": "House of M: Masters of Evil",
+   "vol": "2009",
+   "num": "2",
+   "title": "House of M: Masters of Evil #2",
+   "date": {
+    "cover": "2009-11",
+    "onsale": "2009-09-02",
+    "source": "Marvel Database, \"House of M: Masters of Evil Vol 1 2\" (rev 11316557, fetched 2026-12-18): cover November 2009; Marvel Database, \"House of M: Masters of Evil Vol 1 2\" (rev 11316557, fetched 2026-12-18): release date September 2, 2009; on sale 2009-09-02: one source (Marvel Database)"
+   },
+   "order": 11,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Manuel Garcia"
+    ]
+   }
+  },
+  {
+   "issueId": "house-of-m-masters-of-evil-2009-3",
+   "series": "House of M: Masters of Evil",
+   "vol": "2009",
+   "num": "3",
+   "title": "House of M: Masters of Evil #3",
+   "date": {
+    "cover": "2009-12",
+    "onsale": "2009-10-07",
+    "source": "Marvel Database, \"House of M: Masters of Evil Vol 1 3\" (rev 11316558, fetched 2026-12-18): cover December 2009; Marvel Database, \"House of M: Masters of Evil Vol 1 3\" (rev 11316558, fetched 2026-12-18): release date October 7, 2009; Grand Comics Database, \"House of M: Masters of Evil (2009 series) #3\" (https://www.comics.org/issue/672431/, fetched 2026-12-18): on sale 2009-10-07; on sale 2009-10-07: both sources agree"
+   },
+   "order": 12,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Manuel Garcia"
+    ]
+   }
+  },
+  {
+   "issueId": "house-of-m-masters-of-evil-2009-4",
+   "series": "House of M: Masters of Evil",
+   "vol": "2009",
+   "num": "4",
+   "title": "House of M: Masters of Evil #4",
+   "date": {
+    "cover": "2010-01",
+    "onsale": "2009-11-04",
+    "source": "Marvel Database, \"House of M: Masters of Evil Vol 1 4\" (rev 11316559, fetched 2026-12-18): cover January 2010; Marvel Database, \"House of M: Masters of Evil Vol 1 4\" (rev 11316559, fetched 2026-12-18): release date November 4, 2009; on sale 2009-11-04: one source (Marvel Database)"
+   },
+   "order": 13,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Manuel Garcia"
+    ]
+   }
+  },
+  {
+   "issueId": "house-of-m-avengers-2008-1",
+   "series": "House of M: Avengers",
+   "vol": "2008",
+   "num": "1",
+   "title": "House of M: Avengers #1",
+   "date": {
+    "cover": "2008-01",
+    "onsale": "2007-11-14",
+    "source": "Marvel Database, \"House of M: Avengers Vol 1 1\" (rev 11316551, fetched 2026-12-18): cover January 2008; Marvel Database, \"House of M: Avengers Vol 1 1\" (rev 11316551, fetched 2026-12-18): release date November 14, 2007; Grand Comics Database, \"House of M: Avengers (2008 series) #1\" (https://www.comics.org/issue/410911/, fetched 2026-12-18): on sale 2007-11-14; on sale 2007-11-14: both sources agree"
+   },
+   "order": 14,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1000001,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Mike Perkins"
+    ]
+   }
+  },
+  {
+   "issueId": "house-of-m-avengers-2008-2",
+   "series": "House of M: Avengers",
+   "vol": "2008",
+   "num": "2",
+   "title": "House of M: Avengers #2",
+   "date": {
+    "cover": "2008-02",
+    "onsale": "2007-12-05",
+    "source": "Marvel Database, \"House of M: Avengers Vol 1 2\" (rev 11316552, fetched 2026-12-18): cover February 2008; Marvel Database, \"House of M: Avengers Vol 1 2\" (rev 11316552, fetched 2026-12-18): release date December 5, 2007; Grand Comics Database, \"House of M: Avengers (2008 series) #2\" (https://www.comics.org/issue/410912/, fetched 2026-12-18): on sale 2007-12-05; on sale 2007-12-05: both sources agree"
+   },
+   "order": 15,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Mike Perkins"
+    ]
+   }
+  },
+  {
+   "issueId": "house-of-m-avengers-2008-3",
+   "series": "House of M: Avengers",
+   "vol": "2008",
+   "num": "3",
+   "title": "House of M: Avengers #3",
+   "date": {
+    "cover": "2008-02",
+    "onsale": "2007-12-26",
+    "source": "Marvel Database, \"House of M: Avengers Vol 1 3\" (rev 11316553, fetched 2026-12-18): cover February 2008; Marvel Database, \"House of M: Avengers Vol 1 3\" (rev 11316553, fetched 2026-12-18): release date December 28, 2007; Grand Comics Database, \"House of M: Avengers (2008 series) #3\" (https://www.comics.org/issue/410913/, fetched 2026-12-18): on sale 2007-12-26; on sale 2007-12-26: the sources disagree; a tie goes to GCD"
+   },
+   "order": 16,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Mike Perkins"
+    ]
+   }
+  },
+  {
+   "issueId": "house-of-m-avengers-2008-4",
+   "series": "House of M: Avengers",
+   "vol": "2008",
+   "num": "4",
+   "title": "House of M: Avengers #4",
+   "date": {
+    "cover": "2008-03",
+    "onsale": "2008-01-30",
+    "source": "Marvel Database, \"House of M: Avengers Vol 1 4\" (rev 11316554, fetched 2026-12-18): cover March 2008; Marvel Database, \"House of M: Avengers Vol 1 4\" (rev 11316554, fetched 2026-12-18): release date January 30, 2008; Grand Comics Database, \"House of M: Avengers (2008 series) #4\" (https://www.comics.org/issue/410914/, fetched 2026-12-18): on sale 2008-01-30; on sale 2008-01-30: both sources agree"
+   },
+   "order": 17,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Mike Perkins"
+    ]
+   }
+  },
+  {
+   "issueId": "house-of-m-avengers-2008-5",
+   "series": "House of M: Avengers",
+   "vol": "2008",
+   "num": "5",
+   "title": "House of M: Avengers #5",
+   "date": {
+    "cover": "2008-04",
+    "onsale": "2008-02-27",
+    "source": "Marvel Database, \"House of M: Avengers Vol 1 5\" (rev 11316555, fetched 2026-12-18): cover April 2008; Marvel Database, \"House of M: Avengers Vol 1 5\" (rev 11316555, fetched 2026-12-18): release date February 27, 2008; Grand Comics Database, \"House of M: Avengers (2008 series) #5\" (https://www.comics.org/issue/410915/, fetched 2026-12-18): on sale 2008-02-27; on sale 2008-02-27: both sources agree"
+   },
+   "order": 18,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Mike Perkins"
+    ]
+   }
+  },
+  {
+   "issueId": "spider-man-house-of-m-2005-1",
+   "series": "Spider-Man: House of M",
+   "vol": "2005",
+   "num": "1",
+   "title": "Spider-Man: House of M #1",
+   "date": {
+    "cover": "2005-08",
+    "onsale": "2005-06-22",
+    "source": "Marvel Database, \"Spider-Man: House of M Vol 1 1\" (rev 11329192, fetched 2026-12-18): cover August 2005; Marvel Database, \"Spider-Man: House of M Vol 1 1\" (rev 11329192, fetched 2026-12-18): release date June 22, 2005; Grand Comics Database, \"Spider-Man: House of M (2005 series) #1\" (https://www.comics.org/issue/247149/, fetched 2026-12-18): on sale 2005-06-22; on sale 2005-06-22: both sources agree"
+   },
+   "order": 19,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1000001,
+   "credits": {
+    "writers": [
+     "Mark Waid",
+     "Tom Peyer"
+    ],
+    "artists": [
+     "Salvador Larroca"
+    ]
+   }
+  },
+  {
+   "issueId": "incredible-hulk-2000-83",
+   "series": "Incredible Hulk",
+   "vol": "2000",
+   "num": "83",
+   "title": "Incredible Hulk (2000) #83",
+   "date": {
+    "cover": "2005-09",
+    "onsale": "2005-07-06",
+    "source": "Marvel Database, \"Incredible Hulk Vol 2 83\" (rev 11317700, fetched 2026-12-18): cover September 2005; Marvel Database, \"Incredible Hulk Vol 2 83\" (rev 11317700, fetched 2026-12-18): release date July 7, 2005; Grand Comics Database, \"Incredible Hulk (2000 series) #83\" (https://www.comics.org/issue/240831/, fetched 2026-12-18): on sale 2005-07-06; on sale 2005-07-06: the sources disagree; a tie goes to GCD"
+   },
+   "order": 20,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Jorge Lucas"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-462",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "462",
+   "title": "Uncanny X-Men #462",
+   "date": {
+    "cover": "2005-09",
+    "onsale": "2005-07-06",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 462\" (rev 11334498, fetched 2026-12-18): cover September 2005; Marvel Database, \"Uncanny X-Men Vol 1 462\" (rev 11334498, fetched 2026-12-18): release date July 6, 2005; Grand Comics Database, \"The Uncanny X-Men (1981 series) #462\" (https://www.comics.org/issue/243078/, fetched 2026-12-18): on sale 2005-07-06; on sale 2005-07-06: both sources agree"
+   },
+   "order": 21,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   }
+  },
+  {
+   "issueId": "house-of-m-2005-3",
+   "series": "House of M",
+   "vol": "2005",
+   "num": "3",
+   "title": "House of M #3",
+   "date": {
+    "cover": "2005-09",
+    "onsale": "2005-07-07",
+    "source": "Marvel Database, \"House of M Vol 1 3\" (rev 11316541, fetched 2026-12-16): cover September 2005; Marvel Database, \"House of M Vol 1 3\" (rev 11316541, fetched 2026-12-16): release date July 7, 2005; on sale 2005-07-07: one source (Marvel Database)"
+   },
+   "order": 22,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Olivier Coipel"
+    ]
+   }
+  },
+  {
+   "issueId": "iron-man-house-of-m-2005-1",
+   "series": "Iron Man: House of M",
+   "vol": "2005",
+   "num": "1",
+   "title": "Iron Man: House of M #1",
+   "date": {
+    "cover": "2005-09",
+    "onsale": "2005-07-07",
+    "source": "Marvel Database, \"Iron Man: House of M Vol 1 1\" (rev 11319051, fetched 2026-12-18): cover September 2005; Marvel Database, \"Iron Man: House of M Vol 1 1\" (rev 11319051, fetched 2026-12-18): release date July 7, 2005; Grand Comics Database, \"Iron Man: House of M (2005 series) #1\" (https://www.comics.org/issue/303642/, fetched 2026-12-18): on sale 2005-07-07; on sale 2005-07-07: both sources agree"
+   },
+   "order": 23,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 101,
+   "credits": {
+    "writers": [
+     "Greg Pak"
+    ],
+    "artists": [
+     "Pat Lee"
+    ]
+   }
+  },
+  {
+   "issueId": "fantastic-four-house-of-m-2005-1",
+   "series": "Fantastic Four: House of M",
+   "vol": "2005",
+   "num": "1",
+   "title": "Fantastic Four: House of M #1",
+   "date": {
+    "cover": "2005-09",
+    "onsale": "2005-07-08",
+    "source": "Marvel Database, \"Fantastic Four: House of M Vol 1 1\" (rev 11314712, fetched 2026-12-18): cover September 2005; Marvel Database, \"Fantastic Four: House of M Vol 1 1\" (rev 11314712, fetched 2026-12-18): release date July 7, 2005; Grand Comics Database, \"Fantastic Four: House of M (2005 series) #1\" (https://www.comics.org/issue/230746/, fetched 2026-12-17): on sale 2005-07-08; on sale 2005-07-08: the sources disagree; a tie goes to GCD"
+   },
+   "order": 24,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 102,
+   "credits": {
+    "writers": [
+     "John Layman"
+    ],
+    "artists": [
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
+   "issueId": "mutopia-x-2005-1",
+   "series": "Mutopia X",
+   "vol": "2005",
+   "num": "1",
+   "title": "Mutopia X #1",
+   "date": {
+    "cover": "2005-09",
+    "onsale": "2005-07-13",
+    "source": "Marvel Database, \"Mutopia X Vol 1 1\" (rev 11323449, fetched 2026-12-18): cover September 2005; Marvel Database, \"Mutopia X Vol 1 1\" (rev 11323449, fetched 2026-12-18): release date July 13, 2005; on sale 2005-07-13: one source (Marvel Database)"
+   },
+   "order": 25,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 103,
+   "credits": {
+    "writers": [
+     "David Hine"
+    ],
+    "artists": [
+     "Lan Medina"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-and-deadpool-2004-17",
+   "series": "Cable & Deadpool",
+   "vol": "2004",
+   "num": "17",
+   "title": "Cable and Deadpool #17",
+   "date": {
+    "cover": "2005-09",
+    "onsale": "2005-07-20",
+    "source": "Marvel Database, \"Cable & Deadpool Vol 1 17\" (rev 11307978, fetched 2026-12-16): cover September 2005; Marvel Database, \"Cable & Deadpool Vol 1 17\" (rev 11307978, fetched 2026-12-16): release date July 20, 2005; Grand Comics Database, \"Cable / Deadpool (2004 series) #17\" (https://www.comics.org/issue/289367/, fetched 2026-12-17): on sale 2005-07-20; on sale 2005-07-20: both sources agree"
+   },
+   "order": 26,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Patrick Zircher"
+    ]
+   }
+  },
+  {
+   "issueId": "house-of-m-2005-4",
+   "series": "House of M",
+   "vol": "2005",
+   "num": "4",
+   "title": "House of M #4",
+   "date": {
+    "cover": "2005-09",
+    "onsale": "2005-07-20",
+    "source": "Marvel Database, \"House of M Vol 1 4\" (rev 11316542, fetched 2026-12-16): cover September 2005; Marvel Database, \"House of M Vol 1 4\" (rev 11316542, fetched 2026-12-16): release date July 20, 2005; on sale 2005-07-20: one source (Marvel Database)"
+   },
+   "order": 27,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Olivier Coipel"
+    ]
+   }
+  },
+  {
+   "issueId": "incredible-hulk-2000-84",
+   "series": "Incredible Hulk",
+   "vol": "2000",
+   "num": "84",
+   "title": "Incredible Hulk (2000) #84",
+   "date": {
+    "cover": "2005-09",
+    "onsale": "2005-07-20",
+    "source": "Marvel Database, \"Incredible Hulk Vol 2 84\" (rev 11317701, fetched 2026-12-18): cover September 2005; Marvel Database, \"Incredible Hulk Vol 2 84\" (rev 11317701, fetched 2026-12-18): release date July 20, 2005; Grand Comics Database, \"Incredible Hulk (2000 series) #84\" (https://www.comics.org/issue/240832/, fetched 2026-12-18): on sale 2005-07-20; on sale 2005-07-20: both sources agree"
+   },
+   "order": 28,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 401,
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Jorge Lucas"
+    ]
+   }
+  },
+  {
+   "issueId": "spider-man-house-of-m-2005-2",
+   "series": "Spider-Man: House of M",
+   "vol": "2005",
+   "num": "2",
+   "title": "Spider-Man: House of M #2",
+   "date": {
+    "cover": "2005-09",
+    "onsale": "2005-07-20",
+    "source": "Marvel Database, \"Spider-Man: House of M Vol 1 2\" (rev 11329193, fetched 2026-12-18): cover September 2005; Marvel Database, \"Spider-Man: House of M Vol 1 2\" (rev 11329193, fetched 2026-12-18): release date July 20, 2005; Grand Comics Database, \"Spider-Man: House of M (2005 series) #2\" (https://www.comics.org/issue/247150/, fetched 2026-12-18): on sale 2005-07-20; on sale 2005-07-20: both sources agree"
+   },
+   "order": 29,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 402,
+   "credits": {
+    "writers": [
+     "Mark Waid",
+     "Tom Peyer"
+    ],
+    "artists": [
+     "Salvador Larroca"
+    ]
+   }
+  },
+  {
+   "issueId": "new-x-men-2004-16",
+   "series": "New X-Men",
+   "vol": "2004",
+   "num": "16",
+   "title": "New X-Men (2004) #16",
+   "date": {
+    "cover": "2005-09",
+    "onsale": "2005-07-27",
+    "source": "Marvel Database, \"New X-Men Vol 2 16\" (rev 11339999, fetched 2026-12-18): cover September 2005; Marvel Database, \"New X-Men Vol 2 16\" (rev 11339999, fetched 2026-12-18): release date July 27, 2005; Grand Comics Database, \"New X-Men (2004 series) #16\" (https://www.comics.org/issue/291243/, fetched 2026-12-18): on sale 2005-07-27; on sale 2005-07-27: both sources agree"
+   },
+   "order": 30,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 403,
+   "credits": {
+    "writers": [
+     "Nunzio DeFilippis",
+     "Christina Weir"
+    ],
+    "artists": [
+     "Aaron Lopresti"
+    ]
+   }
+  },
+  {
+   "issueId": "pulse-2004-10",
+   "series": "Pulse",
+   "vol": "2004",
+   "num": "10",
+   "title": "The Pulse #10",
+   "date": {
+    "cover": "2005-09",
+    "onsale": "2005-07-27",
+    "source": "Marvel Database, \"The Pulse Vol 1 10\" (rev 11331652, fetched 2026-12-18): cover September 2005; Marvel Database, \"The Pulse Vol 1 10\" (rev 11331652, fetched 2026-12-18): release date July 27, 2005; on sale 2005-07-27: one source (Marvel Database)"
+   },
+   "order": 31,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 404,
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Michael Lark"
+    ]
+   }
+  },
+  {
+   "issueId": "pulse-house-of-m-special-2005-1",
+   "series": "Pulse: House of M Special",
+   "vol": "2005",
+   "num": "1",
+   "title": "The Pulse House of M Special #1",
+   "date": {
+    "cover": "2005-09",
+    "onsale": "2005-07-27",
+    "source": "Marvel Database, \"The Pulse House of M Special Vol 1 1\" (rev 11179753, fetched 2026-12-18): cover September 2005; Marvel Database, \"The Pulse House of M Special Vol 1 1\" (rev 11179753, fetched 2026-12-18): release date July 27, 2005; on sale 2005-07-27: one source (Marvel Database)"
+   },
+   "order": 32,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 405,
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis",
+     "Ed Brubaker",
+     "Chris Claremont",
+     "Nunzio DeFilippis",
+     "Peter David",
+     "David Hine",
+     "Reginald Hudlin",
+     "Fabian Nicieza",
+     "John Layman",
+     "Greg Pak",
+     "Daniel Way",
+     "Tom Peyer",
+     "Christina Weir"
+    ],
+    "artists": [
+     "Mike Mayhew"
+    ]
+   }
+  },
+  {
+   "issueId": "fantastic-four-house-of-m-2005-2",
+   "series": "Fantastic Four: House of M",
+   "vol": "2005",
+   "num": "2",
+   "title": "Fantastic Four: House of M #2",
+   "date": {
+    "cover": "2005-10",
+    "onsale": "2005-08-03",
+    "source": "Marvel Database, \"Fantastic Four: House of M Vol 1 2\" (rev 11314713, fetched 2026-12-18): cover October 2005; Marvel Database, \"Fantastic Four: House of M Vol 1 2\" (rev 11314713, fetched 2026-12-18): release date August 3, 2005; Grand Comics Database, \"Fantastic Four: House of M (2005 series) #2\" (https://www.comics.org/issue/230747/, fetched 2026-12-17): on sale 2005-08-03; on sale 2005-08-03: both sources agree"
+   },
+   "order": 33,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "John Layman"
+    ],
+    "artists": [
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-463",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "463",
+   "title": "Uncanny X-Men #463",
+   "date": {
+    "cover": "2005-10",
+    "onsale": "2005-08-03",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 463\" (rev 11334499, fetched 2026-12-18): cover October 2005; Marvel Database, \"Uncanny X-Men Vol 1 463\" (rev 11334499, fetched 2026-12-18): release date August 3, 2005; Grand Comics Database, \"The Uncanny X-Men (1981 series) #463\" (https://www.comics.org/issue/250048/, fetched 2026-12-18): on sale 2005-08-03; on sale 2005-08-03: both sources agree"
+   },
+   "order": 34,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   }
+  },
+  {
+   "issueId": "house-of-m-2005-5",
+   "series": "House of M",
+   "vol": "2005",
+   "num": "5",
+   "title": "House of M #5",
+   "date": {
+    "cover": "2005-10",
+    "onsale": "2005-08-10",
+    "source": "Marvel Database, \"House of M Vol 1 5\" (rev 11316543, fetched 2026-12-16): cover October 2005; Marvel Database, \"House of M Vol 1 5\" (rev 11316543, fetched 2026-12-16): release date August 10, 2005; on sale 2005-08-10: one source (Marvel Database)"
+   },
+   "order": 35,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Olivier Coipel"
+    ]
+   }
+  },
+  {
+   "issueId": "incredible-hulk-2000-85",
+   "series": "Incredible Hulk",
+   "vol": "2000",
+   "num": "85",
+   "title": "Incredible Hulk (2000) #85",
+   "date": {
+    "cover": "2005-10",
+    "onsale": "2005-08-10",
+    "source": "Marvel Database, \"Incredible Hulk Vol 2 85\" (rev 11317702, fetched 2026-12-18): cover October 2005; Marvel Database, \"Incredible Hulk Vol 2 85\" (rev 11317702, fetched 2026-12-18): release date August 10, 2005; Grand Comics Database, \"Incredible Hulk (2000 series) #85\" (https://www.comics.org/issue/240833/, fetched 2026-12-18): on sale 2005-08-10; on sale 2005-08-10: both sources agree"
+   },
+   "order": 36,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 101,
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Jorge Lucas"
+    ]
+   }
+  },
+  {
+   "issueId": "mutopia-x-2005-2",
+   "series": "Mutopia X",
+   "vol": "2005",
+   "num": "2",
+   "title": "Mutopia X #2",
+   "date": {
+    "cover": "2005-10",
+    "onsale": "2005-08-17",
+    "source": "Marvel Database, \"Mutopia X Vol 1 2\" (rev 11323450, fetched 2026-12-18): cover October 2005; Marvel Database, \"Mutopia X Vol 1 2\" (rev 11323450, fetched 2026-12-18): release date August 17, 2005; on sale 2005-08-17: one source (Marvel Database)"
+   },
+   "order": 37,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 102,
+   "credits": {
+    "writers": [
+     "David Hine"
+    ],
+    "artists": [
+     "Lan Medina"
+    ]
+   }
+  },
+  {
+   "issueId": "new-thunderbolts-2005-11",
+   "series": "New Thunderbolts",
+   "vol": "2005",
+   "num": "11",
+   "title": "New Thunderbolts #11",
+   "date": {
+    "cover": "2005-10",
+    "onsale": "2005-08-17",
+    "source": "Marvel Database, \"New Thunderbolts Vol 1 11\" (rev 11324166, fetched 2026-12-18): cover October 2005; Marvel Database, \"New Thunderbolts Vol 1 11\" (rev 11324166, fetched 2026-12-18): release date August 17, 2005; Grand Comics Database, \"New Thunderbolts (2005 series) #11 (92)\" (https://www.comics.org/issue/219506/, fetched 2026-12-18): on sale 2005-08-17; on sale 2005-08-17: both sources agree"
+   },
+   "order": 38,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 103,
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Tom Grummett"
+    ]
+   }
+  },
+  {
+   "issueId": "spider-man-house-of-m-2005-3",
+   "series": "Spider-Man: House of M",
+   "vol": "2005",
+   "num": "3",
+   "title": "Spider-Man: House of M #3",
+   "date": {
+    "cover": "2005-10",
+    "onsale": "2005-08-17",
+    "source": "Marvel Database, \"Spider-Man: House of M Vol 1 3\" (rev 11329194, fetched 2026-12-18): cover October 2005; Marvel Database, \"Spider-Man: House of M Vol 1 3\" (rev 11329194, fetched 2026-12-18): release date August 17, 2005; Grand Comics Database, \"Spider-Man: House of M (2005 series) #3\" (https://www.comics.org/issue/247151/, fetched 2026-12-18): on sale 2005-08-17; on sale 2005-08-17: both sources agree"
+   },
+   "order": 39,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 104,
+   "credits": {
+    "writers": [
+     "Mark Waid",
+     "Tom Peyer"
+    ],
+    "artists": [
+     "Salvador Larroca"
+    ]
+   }
+  },
+  {
+   "issueId": "black-panther-2005-7",
+   "series": "Black Panther",
+   "vol": "2005",
+   "num": "7",
+   "title": "Black Panther (2005) #7",
+   "date": {
+    "cover": "2005-10",
+    "onsale": "2005-08-24",
+    "source": "Marvel Database, \"Black Panther Vol 4 7\" (rev 11307563, fetched 2026-12-18): cover October 2005; Marvel Database, \"Black Panther Vol 4 7\" (rev 11307563, fetched 2026-12-18): release date August 24, 2005; Grand Comics Database, \"Black Panther (2005 series) #7\" (https://www.comics.org/issue/244712/, fetched 2026-12-17): on sale 2005-08-24; on sale 2005-08-24: both sources agree"
+   },
+   "order": 40,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 105,
+   "credits": {
+    "writers": [
+     "Reginald Hudlin"
+    ],
+    "artists": [
+     "Trevor Hairsine"
+    ]
+   }
+  },
+  {
+   "issueId": "new-x-men-2004-17",
+   "series": "New X-Men",
+   "vol": "2004",
+   "num": "17",
+   "title": "New X-Men (2004) #17",
+   "date": {
+    "cover": "2005-10",
+    "onsale": "2005-08-24",
+    "source": "Marvel Database, \"New X-Men Vol 2 17\" (rev 11340003, fetched 2026-12-18): cover October 2005; Marvel Database, \"New X-Men Vol 2 17\" (rev 11340003, fetched 2026-12-18): release date August 24, 2005; Grand Comics Database, \"New X-Men (2004 series) #17\" (https://www.comics.org/issue/291244/, fetched 2026-12-18): on sale 2005-08-24; on sale 2005-08-24: both sources agree"
+   },
+   "order": 41,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 106,
+   "credits": {
+    "writers": [
+     "Nunzio DeFilippis",
+     "Christina Weir"
+    ],
+    "artists": [
+     "Aaron Lopresti"
+    ]
+   }
+  },
+  {
+   "issueId": "incredible-hulk-2000-86",
+   "series": "Incredible Hulk",
+   "vol": "2000",
+   "num": "86",
+   "title": "Incredible Hulk (2000) #86",
+   "date": {
+    "cover": "2005-11",
+    "onsale": "2005-09-07",
+    "source": "Marvel Database, \"Incredible Hulk Vol 2 86\" (rev 11317703, fetched 2026-12-18): cover November 2005; Marvel Database, \"Incredible Hulk Vol 2 86\" (rev 11317703, fetched 2026-12-18): release date September 8, 2005; Grand Comics Database, \"Incredible Hulk (2000 series) #86\" (https://www.comics.org/issue/240834/, fetched 2026-12-18): on sale 2005-09-07; on sale 2005-09-07: the sources disagree; a tie goes to GCD"
+   },
+   "order": 42,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Jorge Lucas"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-464",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "464",
+   "title": "Uncanny X-Men #464",
+   "date": {
+    "cover": "2005-11",
+    "onsale": "2005-09-07",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 464\" (rev 11334500, fetched 2026-12-18): cover November 2005; Marvel Database, \"Uncanny X-Men Vol 1 464\" (rev 11334500, fetched 2026-12-18): release date September 7, 2005; on sale 2005-09-07: one source (Marvel Database)"
+   },
+   "order": 43,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   }
+  },
+  {
+   "issueId": "house-of-m-2005-6",
+   "series": "House of M",
+   "vol": "2005",
+   "num": "6",
+   "title": "House of M #6",
+   "date": {
+    "cover": "2005-10",
+    "onsale": "2005-09-08",
+    "source": "Marvel Database, \"House of M Vol 1 6\" (rev 11316544, fetched 2026-12-16): cover October 2005; Marvel Database, \"House of M Vol 1 6\" (rev 11316544, fetched 2026-12-16): release date September 8, 2005; on sale 2005-09-08: one source (Marvel Database)"
+   },
+   "order": 44,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Olivier Coipel"
+    ]
+   }
+  },
+  {
+   "issueId": "fantastic-four-house-of-m-2005-3",
+   "series": "Fantastic Four: House of M",
+   "vol": "2005",
+   "num": "3",
+   "title": "Fantastic Four: House of M #3",
+   "date": {
+    "cover": "2005-11",
+    "onsale": "2005-09-08",
+    "source": "Marvel Database, \"Fantastic Four: House of M Vol 1 3\" (rev 11314714, fetched 2026-12-18): cover November 2005; Marvel Database, \"Fantastic Four: House of M Vol 1 3\" (rev 11314714, fetched 2026-12-18): release date September 8, 2005; Grand Comics Database, \"Fantastic Four: House of M (2005 series) #3\" (https://www.comics.org/issue/230748/, fetched 2026-12-17): on sale 2005-09-08; on sale 2005-09-08: both sources agree"
+   },
+   "order": 45,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 3,
+   "credits": {
+    "writers": [
+     "John Layman"
+    ],
+    "artists": [
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
+   "issueId": "iron-man-house-of-m-2005-3",
+   "series": "Iron Man: House of M",
+   "vol": "2005",
+   "num": "3",
+   "title": "Iron Man: House of M #3",
+   "date": {
+    "cover": "2005-11",
+    "onsale": "2005-09-08",
+    "source": "Marvel Database, \"Iron Man: House of M Vol 1 3\" (rev 11319053, fetched 2026-12-18): cover November 2005; Marvel Database, \"Iron Man: House of M Vol 1 3\" (rev 11319053, fetched 2026-12-18): release date September 8, 2005; on sale 2005-09-08: one source (Marvel Database)"
+   },
+   "order": 46,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 4,
+   "credits": {
+    "writers": [
+     "Greg Pak"
+    ],
+    "artists": [
+     "Pat Lee"
+    ]
+   }
+  },
+  {
+   "issueId": "mutopia-x-2005-3",
+   "series": "Mutopia X",
+   "vol": "2005",
+   "num": "3",
+   "title": "Mutopia X #3",
+   "date": {
+    "cover": "2005-11",
+    "onsale": "2005-09-14",
+    "source": "Marvel Database, \"Mutopia X Vol 1 3\" (rev 11323451, fetched 2026-12-18): cover November 2005; Marvel Database, \"Mutopia X Vol 1 3\" (rev 11323451, fetched 2026-12-18): release date September 14, 2005; on sale 2005-09-14: one source (Marvel Database)"
+   },
+   "order": 47,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 5,
+   "credits": {
+    "writers": [
+     "David Hine"
+    ],
+    "artists": [
+     "Lan Medina"
+    ]
+   }
+  },
+  {
+   "issueId": "captain-america-2005-10",
+   "series": "Captain America",
+   "vol": "2005",
+   "num": "10",
+   "title": "Captain America (2005) #10",
+   "date": {
+    "cover": "2005-10",
+    "onsale": "2005-09-21",
+    "source": "Marvel Database, \"Captain America Vol 5 10\" (rev 11308875, fetched 2026-12-18): cover October 2005; Marvel Database, \"Captain America Vol 5 10\" (rev 11308875, fetched 2026-12-18): release date September 21, 2005; Grand Comics Database, \"Captain America (2005 series) #10\" (https://www.comics.org/issue/276054/, fetched 2026-12-17): on sale 2005-09-21; on sale 2005-09-21: both sources agree"
+   },
+   "order": 48,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1000001,
+   "credits": {
+    "writers": [
+     "Ed Brubaker"
+    ],
+    "artists": [
+     "Lee Weeks"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2003-33",
+   "series": "Wolverine",
+   "vol": "2003",
+   "num": "33",
+   "title": "Wolverine (2003) #33",
+   "date": {
+    "cover": "2005-11",
+    "onsale": "2005-09-28",
+    "source": "Marvel Database, \"Wolverine Vol 3 33\" (rev 11336695, fetched 2026-12-16): cover November 2005; Marvel Database, \"Wolverine Vol 3 33\" (rev 11336695, fetched 2026-12-16): release date September 28, 2005; Grand Comics Database, \"Wolverine (2003 series) #33\" (https://www.comics.org/issue/258658/, fetched 2026-12-17): on sale 2005-09-28; on sale 2005-09-28: both sources agree"
+   },
+   "order": 49,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Daniel Way"
+    ],
+    "artists": [
+     "Javier Saltares"
+    ]
+   }
+  },
+  {
+   "issueId": "new-x-men-2004-18",
+   "series": "New X-Men",
+   "vol": "2004",
+   "num": "18",
+   "title": "New X-Men (2004) #18",
+   "date": {
+    "cover": "2005-11",
+    "onsale": "2005-09-28",
+    "source": "Marvel Database, \"New X-Men Vol 2 18\" (rev 11340002, fetched 2026-12-18): cover November 2005; Marvel Database, \"New X-Men Vol 2 18\" (rev 11340002, fetched 2026-12-18): release date September 28, 2005; Grand Comics Database, \"New X-Men (2004 series) #18\" (https://www.comics.org/issue/291245/, fetched 2026-12-18): on sale 2005-09-28; on sale 2005-09-28: both sources agree"
+   },
+   "order": 50,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 401,
+   "credits": {
+    "writers": [
+     "Nunzio DeFilippis",
+     "Christina Weir"
+    ],
+    "artists": [
+     "Aaron Lopresti"
+    ]
+   }
+  },
+  {
+   "issueId": "spider-man-house-of-m-2005-4",
+   "series": "Spider-Man: House of M",
+   "vol": "2005",
+   "num": "4",
+   "title": "Spider-Man: House of M #4",
+   "date": {
+    "cover": "2005-11",
+    "onsale": "2005-09-28",
+    "source": "Marvel Database, \"Spider-Man: House of M Vol 1 4\" (rev 11329195, fetched 2026-12-18): cover November 2005; Marvel Database, \"Spider-Man: House of M Vol 1 4\" (rev 11329195, fetched 2026-12-18): release date September 28, 2005; Grand Comics Database, \"Spider-Man: House of M (2005 series) #4\" (https://www.comics.org/issue/247152/, fetched 2026-12-18): on sale 2005-09-28; on sale 2005-09-28: both sources agree"
+   },
+   "order": 51,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 402,
+   "credits": {
+    "writers": [
+     "Mark Waid",
+     "Tom Peyer"
+    ],
+    "artists": [
+     "Salvador Larroca"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-465",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "465",
+   "title": "Uncanny X-Men #465",
+   "date": {
+    "cover": "2005-12",
+    "onsale": "2005-10-05",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 465\" (rev 11334501, fetched 2026-12-18): cover December 2005; Marvel Database, \"Uncanny X-Men Vol 1 465\" (rev 11334501, fetched 2026-12-18): release date October 5, 2005; on sale 2005-10-05: one source (Marvel Database)"
+   },
+   "order": 52,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   }
+  },
+  {
+   "issueId": "house-of-m-2005-7",
+   "series": "House of M",
+   "vol": "2005",
+   "num": "7",
+   "title": "House of M #7",
+   "date": {
+    "cover": "2005-11",
+    "onsale": "2005-10-12",
+    "source": "Marvel Database, \"House of M Vol 1 7\" (rev 11316545, fetched 2026-12-16): cover November 2005; Marvel Database, \"House of M Vol 1 7\" (rev 11316545, fetched 2026-12-16): release date October 12, 2005; Grand Comics Database, \"House of M (2005 series) #7\" (https://www.comics.org/issue/233886/, fetched 2026-12-16): on sale 2005-10-12; on sale 2005-10-12: both sources agree"
+   },
+   "order": 53,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Olivier Coipel"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2003-34",
+   "series": "Wolverine",
+   "vol": "2003",
+   "num": "34",
+   "title": "Wolverine (2003) #34",
+   "date": {
+    "cover": "2005-12",
+    "onsale": "2005-10-12",
+    "source": "Marvel Database, \"Wolverine Vol 3 34\" (rev 11336696, fetched 2026-12-16): cover December 2005; Marvel Database, \"Wolverine Vol 3 34\" (rev 11336696, fetched 2026-12-16): release date October 12, 2005; Grand Comics Database, \"Wolverine (2003 series) #34\" (https://www.comics.org/issue/258659/, fetched 2026-12-17): on sale 2005-10-12; on sale 2005-10-12: both sources agree"
+   },
+   "order": 54,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Daniel Way"
+    ],
+    "artists": [
+     "Javier Saltares"
+    ]
+   }
+  },
+  {
+   "issueId": "mutopia-x-2005-4",
+   "series": "Mutopia X",
+   "vol": "2005",
+   "num": "4",
+   "title": "Mutopia X #4",
+   "date": {
+    "cover": "2005-12",
+    "onsale": "2005-10-12",
+    "source": "Marvel Database, \"Mutopia X Vol 1 4\" (rev 11323452, fetched 2026-12-18): cover December 2005; Marvel Database, \"Mutopia X Vol 1 4\" (rev 11323452, fetched 2026-12-18): release date October 12, 2005; on sale 2005-10-12: one source (Marvel Database)"
+   },
+   "order": 55,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 201,
+   "credits": {
+    "writers": [
+     "David Hine"
+    ],
+    "artists": [
+     "Lan Medina"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2003-35",
+   "series": "Wolverine",
+   "vol": "2003",
+   "num": "35",
+   "title": "Wolverine (2003) #35",
+   "date": {
+    "cover": "2005-12",
+    "onsale": "2005-10-26",
+    "source": "Marvel Database, \"Wolverine Vol 3 35\" (rev 11336697, fetched 2026-12-16): cover December 2005; Marvel Database, \"Wolverine Vol 3 35\" (rev 11336697, fetched 2026-12-16): release date October 26, 2005; Grand Comics Database, \"Wolverine (2003 series) #35\" (https://www.comics.org/issue/258660/, fetched 2026-12-17): on sale 2005-10-26; on sale 2005-10-26: both sources agree"
+   },
+   "order": 56,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Daniel Way"
+    ],
+    "artists": [
+     "Javier Saltares"
+    ]
+   }
+  },
+  {
+   "issueId": "new-x-men-2004-19",
+   "series": "New X-Men",
+   "vol": "2004",
+   "num": "19",
+   "title": "New X-Men (2004) #19",
+   "date": {
+    "cover": "2005-12",
+    "onsale": "2005-10-26",
+    "source": "Marvel Database, \"New X-Men Vol 2 19\" (rev 11340004, fetched 2026-12-18): cover December 2005; Marvel Database, \"New X-Men Vol 2 19\" (rev 11340004, fetched 2026-12-18): release date October 26, 2005; Grand Comics Database, \"New X-Men (2004 series) #19\" (https://www.comics.org/issue/291246/, fetched 2026-12-18): on sale 2005-10-26; on sale 2005-10-26: both sources agree"
+   },
+   "order": 57,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 301,
+   "credits": {
+    "writers": [
+     "Nunzio DeFilippis",
+     "Christina Weir"
+    ],
+    "artists": [
+     "Aaron Lopresti"
+    ]
+   }
+  },
+  {
+   "issueId": "house-of-m-2005-8",
+   "series": "House of M",
+   "vol": "2005",
+   "num": "8",
+   "title": "House of M #8",
+   "date": {
+    "cover": "2005-12",
+    "onsale": "2005-11-02",
+    "source": "Marvel Database, \"House of M Vol 1 8\" (rev 11316546, fetched 2026-12-16): cover December 2005; Marvel Database, \"House of M Vol 1 8\" (rev 11316546, fetched 2026-12-16): release date November 2, 2005; Grand Comics Database, \"House of M (2005 series) #8\" (https://www.comics.org/issue/233887/, fetched 2026-12-16): on sale 2005-11-02; on sale 2005-11-02: both sources agree"
+   },
+   "order": 58,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Olivier Coipel"
+    ]
+   }
+  },
+  {
+   "issueId": "spider-man-house-of-m-2005-5",
+   "series": "Spider-Man: House of M",
+   "vol": "2005",
+   "num": "5",
+   "title": "Spider-Man: House of M #5",
+   "date": {
+    "cover": "2005-12",
+    "onsale": "2005-11-02",
+    "source": "Marvel Database, \"Spider-Man: House of M Vol 1 5\" (rev 11329196, fetched 2026-12-18): cover December 2005; Marvel Database, \"Spider-Man: House of M Vol 1 5\" (rev 11329196, fetched 2026-12-18): release date November 2, 2005; Grand Comics Database, \"Spider-Man: House of M (2005 series) #5\" (https://www.comics.org/issue/247153/, fetched 2026-12-18): on sale 2005-11-02; on sale 2005-11-02: both sources agree"
+   },
+   "order": 59,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 401,
+   "credits": {
+    "writers": [
+     "Mark Waid",
+     "Tom Peyer"
+    ],
+    "artists": [
+     "Salvador Larroca"
+    ]
+   }
+  },
+  {
+   "issueId": "giant-size-ms-marvel-2006-1",
+   "series": "Giant-Size Ms. Marvel",
+   "vol": "2006",
+   "num": "1",
+   "title": "Giant-Size Ms. Marvel #1",
+   "date": {
+    "cover": "2006-04",
+    "onsale": "2006-02-15",
+    "source": "Marvel Database, \"Giant-Size Ms. Marvel Vol 1 1\" (rev 11315749, fetched 2026-12-18): cover April 2006; Marvel Database, \"Giant-Size Ms. Marvel Vol 1 1\" (rev 11315749, fetched 2026-12-18): release date February 15, 2006; Grand Comics Database, \"Giant-Size Ms. Marvel (2006 series) #1\" (https://www.comics.org/issue/273644/, fetched 2026-12-18): on sale 2006-02-15; on sale 2006-02-15: both sources agree"
+   },
+   "order": 60,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Brian Reed"
+    ],
+    "artists": [
+     "Roberto De La Torre"
+    ]
+   }
+  },
+  {
+   "issueId": "exiles-2001-69",
+   "series": "Exiles",
+   "vol": "2001",
+   "num": "69",
+   "title": "Exiles #69",
+   "date": {
+    "cover": "2005-11",
+    "onsale": "2005-09-07",
+    "source": "Marvel Database, \"Exiles Vol 1 69\" (rev 11313608, fetched 2026-12-16): cover November 2005; Marvel Database, \"Exiles Vol 1 69\" (rev 11313608, fetched 2026-12-16): release date September 7, 2005; on sale 2005-09-07: one source (Marvel Database)"
+   },
+   "order": 61,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Paul Pelletier"
+    ]
+   }
+  },
+  {
+   "issueId": "exiles-2001-70",
+   "series": "Exiles",
+   "vol": "2001",
+   "num": "70",
+   "title": "Exiles #70",
+   "date": {
+    "cover": "2005-11",
+    "onsale": "2005-09-21",
+    "source": "Marvel Database, \"Exiles Vol 1 70\" (rev 11313610, fetched 2026-12-16): cover November 2005; Marvel Database, \"Exiles Vol 1 70\" (rev 11313610, fetched 2026-12-16): release date September 21, 2005; on sale 2005-09-21: one source (Marvel Database)"
+   },
+   "order": 62,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Paul Pelletier"
+    ]
+   }
+  },
+  {
+   "issueId": "exiles-2001-71",
+   "series": "Exiles",
+   "vol": "2001",
+   "num": "71",
+   "title": "Exiles #71",
+   "date": {
+    "cover": "2005-12",
+    "onsale": "2005-10-12",
+    "source": "Marvel Database, \"Exiles Vol 1 71\" (rev 11313611, fetched 2026-12-16): cover December 2005; Marvel Database, \"Exiles Vol 1 71\" (rev 11313611, fetched 2026-12-16): release date October 12, 2005; on sale 2005-10-12: one source (Marvel Database)"
+   },
+   "order": 63,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tony Bedard"
+    ],
+    "artists": [
+     "Paul Pelletier"
+    ]
+   }
+  }
+ ]
+}

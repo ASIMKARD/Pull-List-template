@@ -32,4 +32,53 @@ From Green Lantern (Green Lantern #2, 3 Dec 2026; live in that tracker as v4), b
 | Godhead | `events/godhead.json` | 20 |
 | Uprising | `events/uprising.json` | 6 |
 
+From X-Men (X-Men Code #1, 19 Dec 2026; live in that tracker as v2, build `153c03610394`), byte for byte the
+tracker's copies, in the order of their first chapter's cover date:
+
+| Event | File | Chapters |
+|---|---|---:|
+| Secret Wars (1984) | `events/secret-wars-1984.json` | 20 |
+| Secret Wars II | `events/secret-wars-ii.json` | 46 |
+| Mutant Massacre | `events/mutant-massacre.json` | 12 |
+| Fall of the Mutants | `events/fall-of-the-mutants.json` | 14 |
+| Inferno (1988) | `events/inferno-1988.json` | 42 |
+| X-Tinction Agenda | `events/x-tinction-agenda.json` | 9 |
+| Muir Island Saga | `events/muir-island-saga.json` | 5 |
+| X-Cutioner's Song | `events/x-cutioners-song.json` | 13 |
+| Fatal Attractions | `events/fatal-attractions.json` | 6 |
+| Age of Apocalypse | `events/age-of-apocalypse.json` | 43 |
+| Phalanx Covenant | `events/phalanx-covenant.json` | 9 |
+| Legion Quest | `events/legion-quest.json` | 6 |
+| Onslaught | `events/onslaught.json` | 38 |
+| Operation: Zero Tolerance | `events/operation-zero-tolerance.json` | 24 |
+| Magneto War | `events/magneto-war.json` | 5 |
+| Apocalypse: The Twelve | `events/apocalypse-the-twelve.json` | 39 |
+| House of M | `events/house-of-m.json` | 63 |
+| Decimation | `events/decimation.json` | 43 |
+| Endangered Species | `events/endangered-species.json` | 17 |
+| Messiah Complex | `events/messiah-complex.json` | 13 |
+| Messiah War | `events/messiah-war.json` | 10 |
+| Utopia | `events/utopia.json` | 12 |
+| Necrosha | `events/necrosha.json` | 16 |
+| Second Coming | `events/second-coming.json` | 22 |
+| Schism | `events/schism.json` | 9 |
+| Avengers vs. X-Men | `events/avengers-vs-x-men.json` | 79 |
+| Battle of the Atom | `events/battle-of-the-atom.json` | 10 |
+| The Trial of Jean Grey | `events/the-trial-of-jean-grey.json` | 6 |
+| Secret Wars (2015) | `events/secret-wars-2015.json` | 240 |
+| Inhumans vs. X-Men | `events/inhumans-vs-x-men.json` | 20 |
+| A.X.E.: Judgment Day | `events/a-x-e-judgment-day.json` | 39 |
+| Age of X-Man | `events/age-of-x-man.json` | 32 |
+| House of X / Powers of X | `events/house-of-x-powers-of-x.json` | 12 |
+| X of Swords | `events/x-of-swords.json` | 30 |
+| Hellfire Gala | `events/hellfire-gala.json` | 22 |
+| Inferno (2021) | `events/inferno-2021.json` | 4 |
+| Dark Web | `events/dark-web.json` | 24 |
+| Sins of Sinister | `events/sins-of-sinister.json` | 11 |
+| Fall of X | `events/fall-of-x.json` | 81 |
+| Fall of the House of X | `events/fall-of-the-house-of-x.json` | 43 |
+| Raid on Graymalkin | `events/raid-on-graymalkin.json` | 4 |
+| X-Manhunt | `events/x-manhunt.json` | 8 |
+| Age of Revelation | `events/age-of-revelation.json` | 55 |
+
 A tracker that copies one keeps it byte for byte, so its built hash equals this master's.

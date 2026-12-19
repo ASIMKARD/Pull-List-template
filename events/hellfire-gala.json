@@ -1,0 +1,611 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "hellfire-gala",
+ "name": "Hellfire Gala",
+ "chapters": [
+  {
+   "issueId": "hellfire-gala-guide-2021-1",
+   "series": "Hellfire Gala Guide",
+   "vol": "2021",
+   "num": "1",
+   "title": "Hellfire Gala Guide (2021) #1",
+   "date": {
+    "cover": "2021-04",
+    "onsale": "2021-04-28",
+    "source": "Marvel Database, \"Hellfire Gala Guide Vol 1 1\" (rev 11316300, fetched 2026-12-18): cover April 2021; Marvel Database, \"Hellfire Gala Guide Vol 1 1\" (rev 11316300, fetched 2026-12-18): release date April 28, 2021; on sale 2021-04-28: one source (Marvel Database)"
+   },
+   "order": 1,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 1001,
+   "credits": {
+    "writers": [
+     "| Penciler1_1         ="
+    ],
+    "artists": [
+     "| Inker1_1            ="
+    ]
+   }
+  },
+  {
+   "issueId": "marauders-2019-21",
+   "series": "Marauders",
+   "vol": "2019",
+   "num": "21",
+   "title": "Marauders #21",
+   "date": {
+    "cover": "2021-08",
+    "onsale": "2021-06-02",
+    "source": "Marvel Database, \"Marauders Vol 1 21\" (rev 11320241, fetched 2026-12-16): cover August 2021; Marvel Database, \"Marauders Vol 1 21\" (rev 11320241, fetched 2026-12-16): release date June 2, 2021; Grand Comics Database, \"Marauders (2019 series) #21\" (https://www.comics.org/issue/2227493/, fetched 2026-12-16): on sale 2021-06-02; on sale 2021-06-02: both sources agree"
+   },
+   "order": 2,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Matteo Lolli"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2020-20",
+   "series": "X-Force",
+   "vol": "2020",
+   "num": "20",
+   "title": "X-Force (2019) #20",
+   "date": {
+    "cover": "2021-08",
+    "onsale": "2021-06-02",
+    "source": "Marvel Database, \"X-Force Vol 6 20\" (rev 11337867, fetched 2026-12-16): cover August 2021; Marvel Database, \"X-Force Vol 6 20\" (rev 11337867, fetched 2026-12-16): release date June 2, 2021; Grand Comics Database, \"X-Force (2020 series) #20\" (https://www.comics.org/issue/2227928/, fetched 2026-12-17): on sale 2021-06-02; on sale 2021-06-02: both sources agree"
+   },
+   "order": 3,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Joshua Cassara"
+    ]
+   }
+  },
+  {
+   "issueId": "hellions-2020-12",
+   "series": "Hellions",
+   "vol": "2020",
+   "num": "12",
+   "title": "Hellions #12",
+   "date": {
+    "cover": "2021-08",
+    "onsale": "2021-06-02",
+    "source": "Marvel Database, \"Hellions Vol 1 12\" (rev 11316310, fetched 2026-12-16): cover August 2021; Marvel Database, \"Hellions Vol 1 12\" (rev 11316310, fetched 2026-12-16): release date June 2, 2021; Grand Comics Database, \"Hellions (2020 series) #12\" (https://www.comics.org/issue/2227492/, fetched 2026-12-16): on sale 2021-06-02; on sale 2021-06-02: both sources agree"
+   },
+   "order": 4,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Zeb Wells"
+    ],
+    "artists": [
+     "Stephen Segovia"
+    ]
+   }
+  },
+  {
+   "issueId": "excalibur-2019-21",
+   "series": "Excalibur",
+   "vol": "2019",
+   "num": "21",
+   "title": "Excalibur (2019) #21",
+   "date": {
+    "cover": "2021-08",
+    "onsale": "2021-06-09",
+    "source": "Marvel Database, \"Excalibur Vol 4 21\" (rev 11313509, fetched 2026-12-16): cover August 2021; Marvel Database, \"Excalibur Vol 4 21\" (rev 11313509, fetched 2026-12-16): release date June 9, 2021; Grand Comics Database, \"Excalibur (2019 series) #21\" (https://www.comics.org/issue/2228778/, fetched 2026-12-16): on sale 2021-06-09; on sale 2021-06-09: both sources agree"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tini Howard"
+    ],
+    "artists": [
+     "Marcus To"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2019-21",
+   "series": "X-Men",
+   "vol": "2019",
+   "num": "21",
+   "title": "X-Men (2019) #21",
+   "date": {
+    "cover": "2021-08",
+    "onsale": "2021-06-09",
+    "source": "Marvel Database, \"X-Men Vol 5 21\" (rev 11338864, fetched 2026-12-16): cover August 2021; Marvel Database, \"X-Men Vol 5 21\" (rev 11338864, fetched 2026-12-16): release date June 9, 2021; Grand Comics Database, \"X-Men (2019 series) #21\" (https://www.comics.org/issue/2228777/, fetched 2026-12-17): on sale 2021-06-09; on sale 2021-06-09: both sources agree"
+   },
+   "order": 6,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Nick Dragotta",
+     "Russell Dauterman",
+     "Lucas Werneck",
+     "Sara Pichelli"
+    ]
+   }
+  },
+  {
+   "issueId": "planet-size-x-men-2021-1",
+   "series": "Planet-Size X-Men",
+   "vol": "2021",
+   "num": "1",
+   "title": "Planet-Size X-Men #1",
+   "date": {
+    "cover": "2021-08",
+    "onsale": "2021-06-16",
+    "source": "Marvel Database, \"Planet-Size X-Men Vol 1 1\" (rev 11325369, fetched 2026-12-16): cover August 2021; Marvel Database, \"Planet-Size X-Men Vol 1 1\" (rev 11325369, fetched 2026-12-16): release date June 16, 2021; Grand Comics Database, \"Planet-Size X-Men (2021 series) #1\" (https://www.comics.org/issue/2229721/, fetched 2026-12-16): on sale 2021-06-16; on sale 2021-06-16: both sources agree"
+   },
+   "order": 7,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Pepe Larraz"
+    ]
+   }
+  },
+  {
+   "issueId": "x-corp-2021-2",
+   "series": "X-Corp",
+   "vol": "2021",
+   "num": "2",
+   "title": "X-Corp #2",
+   "date": {
+    "cover": "2021-08",
+    "onsale": "2021-06-16",
+    "source": "Marvel Database, \"X-Corp Vol 1 2\" (rev 11337370, fetched 2026-12-16): cover August 2021; Marvel Database, \"X-Corp Vol 1 2\" (rev 11337370, fetched 2026-12-16): release date June 16, 2021; Grand Comics Database, \"X-Corp (2021 series) #2\" (https://www.comics.org/issue/2229702/, fetched 2026-12-17): on sale 2021-06-16; on sale 2021-06-16: both sources agree"
+   },
+   "order": 8,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Tini Howard"
+    ],
+    "artists": [
+     "Alberto Foche"
+    ]
+   }
+  },
+  {
+   "issueId": "new-mutants-2020-19",
+   "series": "New Mutants",
+   "vol": "2020",
+   "num": "19",
+   "title": "New Mutants (2019) #19",
+   "date": {
+    "cover": "2021-08",
+    "onsale": "2021-06-16",
+    "source": "Marvel Database, \"New Mutants Vol 4 19\" (rev 11324131, fetched 2026-12-16): cover August 2021; Marvel Database, \"New Mutants Vol 4 19\" (rev 11324131, fetched 2026-12-16): release date June 16, 2021; Grand Comics Database, \"New Mutants (2020 series) #19\" (https://www.comics.org/issue/2229709/, fetched 2026-12-16): on sale 2021-06-16; on sale 2021-06-16: both sources agree"
+   },
+   "order": 9,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Vita Ayala"
+    ],
+    "artists": [
+     "Alex Lins"
+    ]
+   }
+  },
+  {
+   "issueId": "s-w-o-r-d-2021-6",
+   "series": "S.W.O.R.D.",
+   "vol": "2021",
+   "num": "6",
+   "title": "S.W.O.R.D. #6",
+   "date": {
+    "cover": "2021-08",
+    "onsale": "2021-06-23",
+    "source": "Marvel Database, \"S.W.O.R.D. Vol 2 6\" (rev 11326666, fetched 2026-12-16): cover August 2021; Marvel Database, \"S.W.O.R.D. Vol 2 6\" (rev 11326666, fetched 2026-12-16): release date June 23, 2021; Grand Comics Database, \"S.W.O.R.D. (2021 series) #6\" (https://www.comics.org/issue/2231041/, fetched 2026-12-16): on sale 2021-06-23; on sale 2021-06-23: both sources agree"
+   },
+   "order": 10,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Al Ewing"
+    ],
+    "artists": [
+     "Valerio Schiti"
+    ]
+   }
+  },
+  {
+   "issueId": "way-of-x-2021-3",
+   "series": "Way of X",
+   "vol": "2021",
+   "num": "3",
+   "title": "Way of X #3",
+   "date": {
+    "cover": "2021-08",
+    "onsale": "2021-06-23",
+    "source": "Marvel Database, \"Way of X Vol 1 3\" (rev 11335560, fetched 2026-12-16): cover August 2021; Marvel Database, \"Way of X Vol 1 3\" (rev 11335560, fetched 2026-12-16): release date June 23, 2021; Grand Comics Database, \"Way of X (2021 series) #3\" (https://www.comics.org/issue/2231042/, fetched 2026-12-17): on sale 2021-06-23; on sale 2021-06-23: both sources agree"
+   },
+   "order": 11,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Si Spurrier"
+    ],
+    "artists": [
+     "Bob Quinn"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-13",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "13",
+   "title": "Wolverine (2020) #13",
+   "date": {
+    "cover": "2021-08",
+    "onsale": "2021-06-23",
+    "source": "Marvel Database, \"Wolverine Vol 7 13\" (rev 11336821, fetched 2026-12-16): cover August 2021; Marvel Database, \"Wolverine Vol 7 13\" (rev 11336821, fetched 2026-12-16): release date June 23, 2021; Grand Comics Database, \"Wolverine (2020 series) #13 (355)\" (https://www.comics.org/issue/2231043/, fetched 2026-12-17): on sale 2021-06-23; on sale 2021-06-23: both sources agree"
+   },
+   "order": 12,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-2020-10",
+   "series": "X-Factor",
+   "vol": "2020",
+   "num": "10",
+   "title": "X-Factor (2020) #10",
+   "date": {
+    "cover": "2021-08",
+    "onsale": "2021-06-30",
+    "source": "Marvel Database, \"X-Factor Vol 4 10\" (rev 11337632, fetched 2026-12-16): cover August 2021; Marvel Database, \"X-Factor Vol 4 10\" (rev 11337632, fetched 2026-12-16): release date June 30, 2021; Grand Comics Database, \"X-Factor (2020 series) #10\" (https://www.comics.org/issue/2235508/, fetched 2026-12-17): on sale 2021-06-30; on sale 2021-06-30: both sources agree"
+   },
+   "order": 13,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Leah Williams",
+     "David Baldeón"
+    ],
+    "artists": [
+     "David Baldeón",
+     "Lucas Werneck"
+    ]
+   }
+  },
+  {
+   "issueId": "x-corp-2021-3",
+   "series": "X-Corp",
+   "vol": "2021",
+   "num": "3",
+   "title": "X-Corp #3",
+   "date": {
+    "cover": "2021-09",
+    "onsale": "2021-07-14",
+    "source": "Marvel Database, \"X-Corp Vol 1 3\" (rev 11337371, fetched 2026-12-18): cover September 2021; Marvel Database, \"X-Corp Vol 1 3\" (rev 11337371, fetched 2026-12-18): release date July 14, 2021; Grand Comics Database, \"X-Corp (2021 series) #3\" (https://www.comics.org/issue/2239799/, fetched 2026-12-18): on sale 2021-07-14; on sale 2021-07-14: both sources agree"
+   },
+   "order": 14,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Tini Howard",
+     "Jason Loo"
+    ],
+    "artists": [
+     "Valentine De Landro",
+     "Jason Loo"
+    ]
+   }
+  },
+  {
+   "issueId": "new-mutants-2020-20",
+   "series": "New Mutants",
+   "vol": "2020",
+   "num": "20",
+   "title": "New Mutants (2019) #20",
+   "date": {
+    "cover": "2021-09",
+    "onsale": "2021-07-21",
+    "source": "Marvel Database, \"New Mutants Vol 4 20\" (rev 11324133, fetched 2026-12-16): cover September 2021; Marvel Database, \"New Mutants Vol 4 20\" (rev 11324133, fetched 2026-12-16): release date July 21, 2021; Grand Comics Database, \"New Mutants (2020 series) #20\" (https://www.comics.org/issue/2248901/, fetched 2026-12-16): on sale 2021-07-21; on sale 2021-07-21: both sources agree"
+   },
+   "order": 15,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Vita Ayala"
+    ],
+    "artists": [
+     "Alex Lins"
+    ]
+   }
+  },
+  {
+   "issueId": "children-of-the-atom-2021-6",
+   "series": "Children of the Atom",
+   "vol": "2021",
+   "num": "6",
+   "title": "Children of the Atom #6",
+   "date": {
+    "cover": "2021-10",
+    "onsale": "2021-08-11",
+    "source": "Marvel Database, \"Children of the Atom Vol 1 6\" (rev 11309801, fetched 2026-12-18): cover October 2021; Marvel Database, \"Children of the Atom Vol 1 6\" (rev 11309801, fetched 2026-12-18): release date August 11, 2021; Grand Comics Database, \"Children of the Atom (2021 series) #6\" (https://www.comics.org/issue/2261513/, fetched 2026-12-17): on sale 2021-08-11; on sale 2021-08-11: both sources agree"
+   },
+   "order": 16,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Vita Ayala"
+    ],
+    "artists": [
+     "Paco Medina"
+    ]
+   }
+  },
+  {
+   "issueId": "hellfire-gala-guide-2022-1",
+   "series": "Hellfire Gala Guide",
+   "vol": "2022",
+   "num": "1",
+   "title": "Hellfire Gala Guide (2022) #1",
+   "date": {
+    "cover": "2022-06",
+    "onsale": "2022-06-08",
+    "source": "Marvel Database, \"Hellfire Gala Guide Vol 2 1\" (rev 11316301, fetched 2026-12-18): cover June 2022; Marvel Database, \"Hellfire Gala Guide Vol 2 1\" (rev 11316301, fetched 2026-12-18): release date June 8, 2022; on sale 2022-06-08: one source (Marvel Database)"
+   },
+   "order": 17,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "| Penciler1_1         ="
+    ],
+    "artists": [
+     "| Inker1_1            ="
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-hellfire-gala-2022-1",
+   "series": "X-Men: Hellfire Gala",
+   "vol": "2022",
+   "num": "1",
+   "title": "X-Men: Hellfire Gala (2022) #1",
+   "date": {
+    "cover": "2022-09",
+    "onsale": "2022-07-13",
+    "source": "Marvel Database, \"X-Men: Hellfire Gala Vol 1 1\" (rev 11339235, fetched 2026-12-16): cover September 2022; Marvel Database, \"X-Men: Hellfire Gala Vol 1 1\" (rev 11339235, fetched 2026-12-16): release date July 13, 2022; Grand Comics Database, \"X-Men: Hellfire Gala (2022 series) #1\" (https://www.comics.org/issue/2418520/, fetched 2026-12-17): on sale 2022-07-13; on sale 2022-07-13: both sources agree"
+   },
+   "order": 18,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Kris Anka",
+     "Russell Dauterman",
+     "Matteo Lolli",
+     "Carlos Villa"
+    ]
+   }
+  },
+  {
+   "issueId": "free-comic-book-day-2023-avengers-x-men-2023-1",
+   "series": "Free Comic Book Day 2023: Avengers / X-Men",
+   "vol": "2023",
+   "num": "1",
+   "title": "Free Comic Book Day 2023: Avengers/X-Men #1",
+   "date": {
+    "cover": "2023-07",
+    "onsale": "2023-05-06",
+    "source": "Marvel Database, \"Free Comic Book Day 2023: Avengers/X-Men Vol 1 1\" (rev 11315017, fetched 2026-12-18): cover July 2023; Marvel Database, \"Free Comic Book Day 2023: Avengers/X-Men Vol 1 1\" (rev 11315017, fetched 2026-12-18): release date May 6, 2023; Grand Comics Database, \"Free Comic Book Day 2023: Avengers / X-Men (2023 series) #1\" (https://www.comics.org/issue/2523359/, fetched 2026-12-17): on sale 2023-05-06; on sale 2023-05-06: both sources agree"
+   },
+   "order": 19,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Gerry Duggan",
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Joshua Cassara",
+     "Javier Garrón",
+     "Valerio Schiti"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-hellfire-gala-2023-2023-1",
+   "series": "X-Men: Hellfire Gala 2023",
+   "vol": "2023",
+   "num": "1",
+   "title": "X-Men: Hellfire Gala 2023 #1",
+   "date": {
+    "cover": "2023-09",
+    "onsale": "2023-07-26",
+    "source": "Marvel Database, \"X-Men: Hellfire Gala 2023 Vol 1 1\" (rev 11339232, fetched 2026-12-16): cover September 2023; Marvel Database, \"X-Men: Hellfire Gala 2023 Vol 1 1\" (rev 11339232, fetched 2026-12-16): release date July 26, 2023; Grand Comics Database, \"X-Men: Hellfire Gala (2023 series) #1\" (https://www.comics.org/issue/2557268/, fetched 2026-12-17): on sale 2023-07-26; on sale 2023-07-26: both sources agree"
+   },
+   "order": 20,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan",
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Adam Kubert",
+     "Luciano Vecchio",
+     "Matteo Lolli",
+     "Russell Dauterman",
+     "Javier Pina",
+     "R.B. Silva",
+     "Joshua Cassara",
+     "Kris Anka",
+     "Pepe Larraz",
+     "Valerio Schiti"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-hellfire-vigil-2025-1",
+   "series": "X-Men: Hellfire Vigil",
+   "vol": "2025",
+   "num": "1",
+   "title": "X-Men: Hellfire Vigil #1",
+   "date": {
+    "cover": "2025-09",
+    "onsale": "2025-07-02",
+    "source": "Marvel Database, \"X-Men: Hellfire Vigil Vol 1 1\" (rev 11339237, fetched 2026-12-16): cover September 2025; Marvel Database, \"X-Men: Hellfire Vigil Vol 1 1\" (rev 11339237, fetched 2026-12-16): release date July 2, 2025; Grand Comics Database, \"X-Men: Hellfire Vigil (2025 series) #1\" (https://www.comics.org/issue/2746436/, fetched 2026-12-17): on sale 2025-07-02; on sale 2025-07-02: both sources agree"
+   },
+   "order": 21,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jackson Lanzing",
+     "Collin Kelly",
+     "Jed MacKay",
+     "Stephanie Phillips",
+     "Geoffrey Thorne",
+     "Gail Simone",
+     "Eve Ewing",
+     "Alex Paknadel",
+     "Jason Loo",
+     "Murewa Ayodele"
+    ],
+    "artists": [
+     "Javier Garrón",
+     "Netho Diaz",
+     "Roi Mercado",
+     "Marcus To",
+     "Luciano Vecchio",
+     "Federica Mancin",
+     "Declan Shalvey",
+     "Sara Pichelli"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-the-hellfire-murder-2026-1",
+   "series": "X-Men: The Hellfire Murder",
+   "vol": "2026",
+   "num": "1",
+   "title": "X-Men: The Hellfire Murder #1",
+   "date": {
+    "cover": "2026-09",
+    "onsale": "2026-07-22",
+    "source": "Marvel Database, \"X-Men: The Hellfire Murder Vol 1 1\" (rev 11339462, fetched 2026-12-18): cover September 2026; Marvel Database, \"X-Men: The Hellfire Murder Vol 1 1\" (rev 11339462, fetched 2026-12-18): release date July 22, 2026; Grand Comics Database, \"X-Men: The Hellfire Murder (2026 series) #1\" (https://www.comics.org/issue/2846928/, fetched 2026-12-18): on sale 2026-07-22; on sale 2026-07-22: both sources agree"
+   },
+   "order": 22,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Saladin Ahmed",
+     "Gail Simone",
+     "Erica Schultz",
+     "Jed MacKay",
+     "Eve Ewing"
+    ],
+    "artists": [
+     "Joëlle Jones",
+     "Luciano Vecchio",
+     "Aaron Kuder",
+     "Tony S. Daniel",
+     "Federica Mancin",
+     "Cory Smith"
+    ]
+   }
+  }
+ ]
+}

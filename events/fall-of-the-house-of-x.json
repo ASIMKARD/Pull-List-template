@@ -1,0 +1,1128 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "fall-of-the-house-of-x",
+ "name": "Fall of the House of X",
+ "chapters": [
+  {
+   "issueId": "fall-of-the-house-of-x-2024-1",
+   "series": "Fall of the House of X",
+   "vol": "2024",
+   "num": "1",
+   "title": "Fall of the House of X #1",
+   "date": {
+    "cover": "2024-03",
+    "onsale": "2024-01-03",
+    "source": "Marvel Database, \"Fall of the House of X Vol 1 1\" (rev 11313775, fetched 2026-12-16): cover March 2024; Marvel Database, \"Fall of the House of X Vol 1 1\" (rev 11313775, fetched 2026-12-16): release date January 3, 2024; Grand Comics Database, \"Fall of the House of X (2024 series) #1\" (https://www.comics.org/issue/2595039/, fetched 2026-12-16): on sale 2024-01-03; on sale 2024-01-03: both sources agree"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Lucas Werneck"
+    ]
+   }
+  },
+  {
+   "issueId": "rise-of-the-powers-of-x-2024-1",
+   "series": "Rise of the Powers of X",
+   "vol": "2024",
+   "num": "1",
+   "title": "Rise of the Powers of X #1",
+   "date": {
+    "cover": "2024-03",
+    "onsale": "2024-01-10",
+    "source": "Marvel Database, \"Rise of the Powers of X Vol 1 1\" (rev 11326374, fetched 2026-12-16): cover March 2024; Marvel Database, \"Rise of the Powers of X Vol 1 1\" (rev 11326374, fetched 2026-12-16): release date January 10, 2024; Grand Comics Database, \"Rise of the Powers of X (2024 series) #1\" (https://www.comics.org/issue/2597346/, fetched 2026-12-16): on sale 2024-01-10; on sale 2024-01-10: both sources agree"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "R.B. Silva"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2021-30",
+   "series": "X-Men",
+   "vol": "2021",
+   "num": "30",
+   "title": "X-Men (2021) #30",
+   "date": {
+    "cover": "2024-03",
+    "onsale": "2024-01-17",
+    "source": "Marvel Database, \"X-Men Vol 6 30\" (rev 11338898, fetched 2026-12-16): cover March 2024; Marvel Database, \"X-Men Vol 6 30\" (rev 11338898, fetched 2026-12-16): release date January 17, 2024; Grand Comics Database, \"X-Men (2021 series) #30\" (https://www.comics.org/issue/2600122/, fetched 2026-12-17): on sale 2024-01-17; on sale 2024-01-17: both sources agree"
+   },
+   "order": 3,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Phil Noto"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-2024-1",
+   "series": "Cable",
+   "vol": "2024",
+   "num": "1",
+   "title": "Cable (2024) #1",
+   "date": {
+    "cover": "2024-03",
+    "onsale": "2024-01-17",
+    "source": "Marvel Database, \"Cable Vol 5 1\" (rev 11308191, fetched 2026-12-18): cover March 2024; Marvel Database, \"Cable Vol 5 1\" (rev 11308191, fetched 2026-12-18): release date January 17, 2024; Grand Comics Database, \"Cable (2024 series) #1\" (https://www.comics.org/issue/2600099/, fetched 2026-12-17): on sale 2024-01-17; on sale 2024-01-17: both sources agree"
+   },
+   "order": 4,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 601,
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
+   "issueId": "invincible-iron-man-2023-14",
+   "series": "Invincible Iron Man",
+   "vol": "2023",
+   "num": "14",
+   "title": "Invincible Iron Man (2023) #14",
+   "date": {
+    "cover": "2024-03",
+    "onsale": "2024-01-17",
+    "source": "Marvel Database, \"Invincible Iron Man Vol 5 14\" (rev 11318301, fetched 2026-12-18): cover March 2024; Marvel Database, \"Invincible Iron Man Vol 5 14\" (rev 11318301, fetched 2026-12-18): release date January 17, 2024; Grand Comics Database, \"Invincible Iron Man (2023 series) #14 (664)\" (https://www.comics.org/issue/2600116/, fetched 2026-12-18): on sale 2024-01-17; on sale 2024-01-17: both sources agree"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 602,
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Andrea Di Vito"
+    ]
+   }
+  },
+  {
+   "issueId": "resurrection-of-magneto-2024-1",
+   "series": "Resurrection of Magneto",
+   "vol": "2024",
+   "num": "1",
+   "title": "Resurrection of Magneto #1",
+   "date": {
+    "cover": "2024-03",
+    "onsale": "2024-01-24",
+    "source": "Marvel Database, \"Resurrection of Magneto Vol 1 1\" (rev 11326329, fetched 2026-12-18): cover March 2024; Marvel Database, \"Resurrection of Magneto Vol 1 1\" (rev 11326329, fetched 2026-12-18): release date January 24, 2024; Grand Comics Database, \"Resurrection of Magneto (2024 series) #1\" (https://www.comics.org/issue/2603159/, fetched 2026-12-18): on sale 2024-01-24; on sale 2024-01-24: both sources agree"
+   },
+   "order": 6,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 603,
+   "credits": {
+    "writers": [
+     "Al Ewing"
+    ],
+    "artists": [
+     "Luciano Vecchio"
+    ]
+   }
+  },
+  {
+   "issueId": "dead-x-men-2024-1",
+   "series": "Dead X-Men",
+   "vol": "2024",
+   "num": "1",
+   "title": "Dead X-Men #1",
+   "date": {
+    "cover": "2024-03",
+    "onsale": "2024-01-31",
+    "source": "Marvel Database, \"Dead X-Men Vol 1 1\" (rev 11311426, fetched 2026-12-18): cover March 2024; Marvel Database, \"Dead X-Men Vol 1 1\" (rev 11311426, fetched 2026-12-18): release date January 31, 2024; Grand Comics Database, \"Dead X-Men (2024 series) #1\" (https://www.comics.org/issue/2605653/, fetched 2026-12-17): on sale 2024-01-31; on sale 2024-01-31: both sources agree"
+   },
+   "order": 7,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 604,
+   "credits": {
+    "writers": [
+     "Steve Foxe"
+    ],
+    "artists": [
+     "Jonas Scharf",
+     "Bernard Chang",
+     "Vincenzo Carratù"
+    ]
+   }
+  },
+  {
+   "issueId": "fall-of-the-house-of-x-2024-2",
+   "series": "Fall of the House of X",
+   "vol": "2024",
+   "num": "2",
+   "title": "Fall of the House of X #2",
+   "date": {
+    "cover": "2024-04",
+    "onsale": "2024-02-14",
+    "source": "Marvel Database, \"Fall of the House of X Vol 1 2\" (rev 11313776, fetched 2026-12-16): cover April 2024; Marvel Database, \"Fall of the House of X Vol 1 2\" (rev 11313776, fetched 2026-12-16): release date February 14, 2024; Grand Comics Database, \"Fall of the House of X (2024 series) #2\" (https://www.comics.org/issue/2608968/, fetched 2026-12-16): on sale 2024-02-14; on sale 2024-02-14: both sources agree"
+   },
+   "order": 8,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Lucas Werneck"
+    ]
+   }
+  },
+  {
+   "issueId": "rise-of-the-powers-of-x-2024-2",
+   "series": "Rise of the Powers of X",
+   "vol": "2024",
+   "num": "2",
+   "title": "Rise of the Powers of X #2",
+   "date": {
+    "cover": "2024-04",
+    "onsale": "2024-02-21",
+    "source": "Marvel Database, \"Rise of the Powers of X Vol 1 2\" (rev 11326375, fetched 2026-12-16): cover April 2024; Marvel Database, \"Rise of the Powers of X Vol 1 2\" (rev 11326375, fetched 2026-12-16): release date February 21, 2024; Grand Comics Database, \"Rise of the Powers of X (2024 series) #2\" (https://www.comics.org/issue/2611017/, fetched 2026-12-16): on sale 2024-02-21; on sale 2024-02-21: both sources agree"
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "R.B. Silva"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2021-31",
+   "series": "X-Men",
+   "vol": "2021",
+   "num": "31",
+   "title": "X-Men (2021) #31",
+   "date": {
+    "cover": "2024-04",
+    "onsale": "2024-02-07",
+    "source": "Marvel Database, \"X-Men Vol 6 31\" (rev 11338899, fetched 2026-12-16): cover April 2024; Marvel Database, \"X-Men Vol 6 31\" (rev 11338899, fetched 2026-12-16): release date February 7, 2024; Grand Comics Database, \"X-Men (2021 series) #31\" (https://www.comics.org/issue/2608274/, fetched 2026-12-17): on sale 2024-02-07; on sale 2024-02-07: both sources agree"
+   },
+   "order": 10,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Phil Noto"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-2024-2",
+   "series": "Cable",
+   "vol": "2024",
+   "num": "2",
+   "title": "Cable (2024) #2",
+   "date": {
+    "cover": "2024-04",
+    "onsale": "2024-02-28",
+    "source": "Marvel Database, \"Cable Vol 5 2\" (rev 11308192, fetched 2026-12-18): cover April 2024; Marvel Database, \"Cable Vol 5 2\" (rev 11308192, fetched 2026-12-18): release date February 28, 2024; Grand Comics Database, \"Cable (2024 series) #2\" (https://www.comics.org/issue/2612501/, fetched 2026-12-17): on sale 2024-02-28; on sale 2024-02-28: both sources agree"
+   },
+   "order": 11,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 601,
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Scot Eaton",
+     "Lan Medina"
+    ]
+   }
+  },
+  {
+   "issueId": "dead-x-men-2024-2",
+   "series": "Dead X-Men",
+   "vol": "2024",
+   "num": "2",
+   "title": "Dead X-Men #2",
+   "date": {
+    "cover": "2024-04",
+    "onsale": "2024-02-28",
+    "source": "Marvel Database, \"Dead X-Men Vol 1 2\" (rev 11311427, fetched 2026-12-18): cover April 2024; Marvel Database, \"Dead X-Men Vol 1 2\" (rev 11311427, fetched 2026-12-18): release date February 28, 2024; Grand Comics Database, \"Dead X-Men (2024 series) #2\" (https://www.comics.org/issue/2612514/, fetched 2026-12-17): on sale 2024-02-28; on sale 2024-02-28: both sources agree"
+   },
+   "order": 12,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 602,
+   "credits": {
+    "writers": [
+     "Steve Foxe"
+    ],
+    "artists": [
+     "Peter Nguyen",
+     "Bernard Chang",
+     "Guillermo Sanna Bauza"
+    ]
+   }
+  },
+  {
+   "issueId": "invincible-iron-man-2023-15",
+   "series": "Invincible Iron Man",
+   "vol": "2023",
+   "num": "15",
+   "title": "Invincible Iron Man (2023) #15",
+   "date": {
+    "cover": "2024-04",
+    "onsale": "2024-02-28",
+    "source": "Marvel Database, \"Invincible Iron Man Vol 5 15\" (rev 11318302, fetched 2026-12-18): cover April 2024; Marvel Database, \"Invincible Iron Man Vol 5 15\" (rev 11318302, fetched 2026-12-18): release date February 28, 2024; Grand Comics Database, \"Invincible Iron Man (2023 series) #15 (665)\" (https://www.comics.org/issue/2612523/, fetched 2026-12-18): on sale 2024-02-28; on sale 2024-02-28: both sources agree"
+   },
+   "order": 13,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 603,
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Creees Lee"
+    ]
+   }
+  },
+  {
+   "issueId": "resurrection-of-magneto-2024-2",
+   "series": "Resurrection of Magneto",
+   "vol": "2024",
+   "num": "2",
+   "title": "Resurrection of Magneto #2",
+   "date": {
+    "cover": "2024-04",
+    "onsale": "2024-02-28",
+    "source": "Marvel Database, \"Resurrection of Magneto Vol 1 2\" (rev 11326330, fetched 2026-12-18): cover April 2024; Marvel Database, \"Resurrection of Magneto Vol 1 2\" (rev 11326330, fetched 2026-12-18): release date February 28, 2024; Grand Comics Database, \"Resurrection of Magneto (2024 series) #2\" (https://www.comics.org/issue/2612533/, fetched 2026-12-18): on sale 2024-02-28; on sale 2024-02-28: both sources agree"
+   },
+   "order": 14,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 604,
+   "credits": {
+    "writers": [
+     "Al Ewing"
+    ],
+    "artists": [
+     "Luciano Vecchio"
+    ]
+   }
+  },
+  {
+   "issueId": "fall-of-the-house-of-x-2024-3",
+   "series": "Fall of the House of X",
+   "vol": "2024",
+   "num": "3",
+   "title": "Fall of the House of X #3",
+   "date": {
+    "cover": "2024-05",
+    "onsale": "2024-03-13",
+    "source": "Marvel Database, \"Fall of the House of X Vol 1 3\" (rev 11313777, fetched 2026-12-16): cover May 2024; Marvel Database, \"Fall of the House of X Vol 1 3\" (rev 11313777, fetched 2026-12-16): release date March 13, 2024; Grand Comics Database, \"Fall of the House of X (2024 series) #3\" (https://www.comics.org/issue/2614492/, fetched 2026-12-16): on sale 2024-03-13; on sale 2024-03-13: both sources agree"
+   },
+   "order": 15,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Lucas Werneck",
+     "Jethro Morales"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-forever-2024-1",
+   "series": "X-Men: Forever",
+   "vol": "2024",
+   "num": "1",
+   "title": "X-Men Forever (2024) #1",
+   "date": {
+    "cover": "2024-05",
+    "onsale": "2024-03-20",
+    "source": "Marvel Database, \"X-Men: Forever Vol 1 1\" (rev 11339141, fetched 2026-12-16): cover May 2024; Marvel Database, \"X-Men: Forever Vol 1 1\" (rev 11339141, fetched 2026-12-16): release date March 20, 2024; Grand Comics Database, \"X-Men: Forever (2024 series) #1\" (https://www.comics.org/issue/2617367/, fetched 2026-12-17): on sale 2024-03-20; on sale 2024-03-20: both sources agree"
+   },
+   "order": 16,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Luca Maresca"
+    ]
+   }
+  },
+  {
+   "issueId": "rise-of-the-powers-of-x-2024-3",
+   "series": "Rise of the Powers of X",
+   "vol": "2024",
+   "num": "3",
+   "title": "Rise of the Powers of X #3",
+   "date": {
+    "cover": "2024-05",
+    "onsale": "2024-03-27",
+    "source": "Marvel Database, \"Rise of the Powers of X Vol 1 3\" (rev 11326376, fetched 2026-12-16): cover May 2024; Marvel Database, \"Rise of the Powers of X Vol 1 3\" (rev 11326376, fetched 2026-12-16): release date March 27, 2024; Grand Comics Database, \"Rise of the Powers of X (2024 series) #3\" (https://www.comics.org/issue/2619598/, fetched 2026-12-16): on sale 2024-03-27; on sale 2024-03-27: both sources agree"
+   },
+   "order": 17,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "R.B. Silva"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2021-32",
+   "series": "X-Men",
+   "vol": "2021",
+   "num": "32",
+   "title": "X-Men (2021) #32",
+   "date": {
+    "cover": "2024-05",
+    "onsale": "2024-03-06",
+    "source": "Marvel Database, \"X-Men Vol 6 32\" (rev 11338900, fetched 2026-12-16): cover May 2024; Marvel Database, \"X-Men Vol 6 32\" (rev 11338900, fetched 2026-12-16): release date March 6, 2024; Grand Comics Database, \"X-Men (2021 series) #32\" (https://www.comics.org/issue/2614050/, fetched 2026-12-17): on sale 2024-03-06; on sale 2024-03-06: both sources agree"
+   },
+   "order": 18,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Phil Noto"
+    ]
+   }
+  },
+  {
+   "issueId": "ms-marvel-mutant-menace-2024-1",
+   "series": "Ms. Marvel: Mutant Menace",
+   "vol": "2024",
+   "num": "1",
+   "title": "Ms. Marvel: Mutant Menace #1",
+   "date": {
+    "cover": "2024-05",
+    "onsale": "2024-03-06",
+    "source": "Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 1\" (rev 11323357, fetched 2026-12-18): cover May 2024; Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 1\" (rev 11323357, fetched 2026-12-18): release date March 6, 2024; Grand Comics Database, \"Ms. Marvel: Mutant Menace (2024 series) #1\" (https://www.comics.org/issue/2614038/, fetched 2026-12-18): on sale 2024-03-06; on sale 2024-03-06: both sources agree"
+   },
+   "order": 19,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 601,
+   "credits": {
+    "writers": [
+     "Iman Vellani",
+     "Sabir Pirzada"
+    ],
+    "artists": [
+     "Scott Godlewski"
+    ]
+   }
+  },
+  {
+   "issueId": "dead-x-men-2024-3",
+   "series": "Dead X-Men",
+   "vol": "2024",
+   "num": "3",
+   "title": "Dead X-Men #3",
+   "date": {
+    "cover": "2024-05",
+    "onsale": "2024-03-13",
+    "source": "Marvel Database, \"Dead X-Men Vol 1 3\" (rev 11311428, fetched 2026-12-18): cover May 2024; Marvel Database, \"Dead X-Men Vol 1 3\" (rev 11311428, fetched 2026-12-18): release date March 13, 2024; Grand Comics Database, \"Dead X-Men (2024 series) #3\" (https://www.comics.org/issue/2616329/, fetched 2026-12-17): on sale 2024-03-13; on sale 2024-03-13: both sources agree"
+   },
+   "order": 20,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 602,
+   "credits": {
+    "writers": [
+     "Steve Foxe"
+    ],
+    "artists": [
+     "Lynne Yoshii",
+     "Bernard Chang",
+     "Javier Pina",
+     "David Baldeón"
+    ]
+   }
+  },
+  {
+   "issueId": "invincible-iron-man-2023-16",
+   "series": "Invincible Iron Man",
+   "vol": "2023",
+   "num": "16",
+   "title": "Invincible Iron Man (2023) #16",
+   "date": {
+    "cover": "2024-05",
+    "onsale": "2024-03-20",
+    "source": "Marvel Database, \"Invincible Iron Man Vol 5 16\" (rev 11318303, fetched 2026-12-18): cover May 2024; Marvel Database, \"Invincible Iron Man Vol 5 16\" (rev 11318303, fetched 2026-12-18): release date March 20, 2024; Grand Comics Database, \"Invincible Iron Man (2023 series) #16 (666)\" (https://www.comics.org/issue/2617360/, fetched 2026-12-18): on sale 2024-03-20; on sale 2024-03-20: both sources agree"
+   },
+   "order": 21,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 603,
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Creees Lee"
+    ]
+   }
+  },
+  {
+   "issueId": "resurrection-of-magneto-2024-3",
+   "series": "Resurrection of Magneto",
+   "vol": "2024",
+   "num": "3",
+   "title": "Resurrection of Magneto #3",
+   "date": {
+    "cover": "2024-05",
+    "onsale": "2024-03-20",
+    "source": "Marvel Database, \"Resurrection of Magneto Vol 1 3\" (rev 11326331, fetched 2026-12-18): cover May 2024; Marvel Database, \"Resurrection of Magneto Vol 1 3\" (rev 11326331, fetched 2026-12-18): release date March 20, 2024; Grand Comics Database, \"Resurrection of Magneto (2024 series) #3\" (https://www.comics.org/issue/2617362/, fetched 2026-12-18): on sale 2024-03-20; on sale 2024-03-20: both sources agree"
+   },
+   "order": 22,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 604,
+   "credits": {
+    "writers": [
+     "Al Ewing"
+    ],
+    "artists": [
+     "Luciano Vecchio"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-2024-3",
+   "series": "Cable",
+   "vol": "2024",
+   "num": "3",
+   "title": "Cable (2024) #3",
+   "date": {
+    "cover": "2024-06",
+    "onsale": "2024-03-27",
+    "source": "Marvel Database, \"Cable Vol 5 3\" (rev 11308193, fetched 2026-12-18): cover June 2024; Marvel Database, \"Cable Vol 5 3\" (rev 11308193, fetched 2026-12-18): release date March 27, 2024; Grand Comics Database, \"Cable (2024 series) #3\" (https://www.comics.org/issue/2619584/, fetched 2026-12-17): on sale 2024-03-27; on sale 2024-03-27: both sources agree"
+   },
+   "order": 23,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Scot Eaton",
+     "Lan Medina"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2021-33",
+   "series": "X-Men",
+   "vol": "2021",
+   "num": "33",
+   "title": "X-Men (2021) #33",
+   "date": {
+    "cover": "2024-06",
+    "onsale": "2024-04-03",
+    "source": "Marvel Database, \"X-Men Vol 6 33\" (rev 11338901, fetched 2026-12-16): cover June 2024; Marvel Database, \"X-Men Vol 6 33\" (rev 11338901, fetched 2026-12-16): release date April 3, 2024; Grand Comics Database, \"X-Men (2021 series) #33\" (https://www.comics.org/issue/2621006/, fetched 2026-12-17): on sale 2024-04-03; on sale 2024-04-03: both sources agree"
+   },
+   "order": 24,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Joshua Cassara"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-2023-12",
+   "series": "Avengers",
+   "vol": "2023",
+   "num": "12",
+   "title": "Avengers (2023) #12",
+   "date": {
+    "cover": "2024-06",
+    "onsale": "2024-04-03",
+    "source": "Marvel Database, \"Avengers Vol 9 12\" (rev 11306784, fetched 2026-12-18): cover June 2024; Marvel Database, \"Avengers Vol 9 12\" (rev 11306784, fetched 2026-12-18): release date April 3, 2024; Grand Comics Database, \"Avengers (2023 series) #12 (778)\" (https://www.comics.org/issue/2620994/, fetched 2026-12-17): on sale 2024-04-03; on sale 2024-04-03: both sources agree"
+   },
+   "order": 25,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 301,
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Francesco Mortarino"
+    ]
+   }
+  },
+  {
+   "issueId": "invincible-iron-man-2023-17",
+   "series": "Invincible Iron Man",
+   "vol": "2023",
+   "num": "17",
+   "title": "Invincible Iron Man (2023) #17",
+   "date": {
+    "cover": "2024-06",
+    "onsale": "2024-04-10",
+    "source": "Marvel Database, \"Invincible Iron Man Vol 5 17\" (rev 11318304, fetched 2026-12-18): cover June 2024; Marvel Database, \"Invincible Iron Man Vol 5 17\" (rev 11318304, fetched 2026-12-18): release date April 10, 2024; Grand Comics Database, \"Invincible Iron Man (2023 series) #17 (667)\" (https://www.comics.org/issue/2622323/, fetched 2026-12-18): on sale 2024-04-10; on sale 2024-04-10: both sources agree"
+   },
+   "order": 26,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 302,
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Patrick Zircher"
+    ]
+   }
+  },
+  {
+   "issueId": "ms-marvel-mutant-menace-2024-2",
+   "series": "Ms. Marvel: Mutant Menace",
+   "vol": "2024",
+   "num": "2",
+   "title": "Ms. Marvel: Mutant Menace #2",
+   "date": {
+    "cover": "2024-06",
+    "onsale": "2024-04-10",
+    "source": "Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 2\" (rev 11323358, fetched 2026-12-18): cover June 2024; Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 2\" (rev 11323358, fetched 2026-12-18): release date April 10, 2024; Grand Comics Database, \"Ms. Marvel: Mutant Menace (2024 series) #2\" (https://www.comics.org/issue/2622324/, fetched 2026-12-18): on sale 2024-04-10; on sale 2024-04-10: both sources agree"
+   },
+   "order": 27,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 303,
+   "credits": {
+    "writers": [
+     "Iman Vellani",
+     "Sabir Pirzada"
+    ],
+    "artists": [
+     "Scott Godlewski"
+    ]
+   }
+  },
+  {
+   "issueId": "resurrection-of-magneto-2024-4",
+   "series": "Resurrection of Magneto",
+   "vol": "2024",
+   "num": "4",
+   "title": "Resurrection of Magneto #4",
+   "date": {
+    "cover": "2024-06",
+    "onsale": "2024-04-10",
+    "source": "Marvel Database, \"Resurrection of Magneto Vol 1 4\" (rev 11326332, fetched 2026-12-18): cover June 2024; Marvel Database, \"Resurrection of Magneto Vol 1 4\" (rev 11326332, fetched 2026-12-18): release date April 10, 2024; Grand Comics Database, \"Resurrection of Magneto (2024 series) #4\" (https://www.comics.org/issue/2622325/, fetched 2026-12-18): on sale 2024-04-10; on sale 2024-04-10: both sources agree"
+   },
+   "order": 28,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 304,
+   "credits": {
+    "writers": [
+     "Al Ewing"
+    ],
+    "artists": [
+     "Luciano Vecchio"
+    ]
+   }
+  },
+  {
+   "issueId": "fall-of-the-house-of-x-2024-4",
+   "series": "Fall of the House of X",
+   "vol": "2024",
+   "num": "4",
+   "title": "Fall of the House of X #4",
+   "date": {
+    "cover": "2024-06",
+    "onsale": "2024-04-17",
+    "source": "Marvel Database, \"Fall of the House of X Vol 1 4\" (rev 11313778, fetched 2026-12-16): cover June 2024; Marvel Database, \"Fall of the House of X Vol 1 4\" (rev 11313778, fetched 2026-12-16): release date April 17, 2024; Grand Comics Database, \"Fall of the House of X (2024 series) #4\" (https://www.comics.org/issue/2622655/, fetched 2026-12-16): on sale 2024-04-17; on sale 2024-04-17: both sources agree"
+   },
+   "order": 29,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Lucas Werneck",
+     "Jethro Morales"
+    ]
+   }
+  },
+  {
+   "issueId": "dead-x-men-2024-4",
+   "series": "Dead X-Men",
+   "vol": "2024",
+   "num": "4",
+   "title": "Dead X-Men #4",
+   "date": {
+    "cover": "2024-06",
+    "onsale": "2024-04-17",
+    "source": "Marvel Database, \"Dead X-Men Vol 1 4\" (rev 11311429, fetched 2026-12-18): cover June 2024; Marvel Database, \"Dead X-Men Vol 1 4\" (rev 11311429, fetched 2026-12-18): release date April 17, 2024; Grand Comics Database, \"Dead X-Men (2024 series) #4\" (https://www.comics.org/issue/2625259/, fetched 2026-12-17): on sale 2024-04-17; on sale 2024-04-17: both sources agree"
+   },
+   "order": 30,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 401,
+   "credits": {
+    "writers": [
+     "Steve Foxe"
+    ],
+    "artists": [
+     "Bernard Chang",
+     "David Baldeón",
+     "Vincenzo Carratù"
+    ]
+   }
+  },
+  {
+   "issueId": "rise-of-the-powers-of-x-2024-4",
+   "series": "Rise of the Powers of X",
+   "vol": "2024",
+   "num": "4",
+   "title": "Rise of the Powers of X #4",
+   "date": {
+    "cover": "2024-06",
+    "onsale": "2024-04-24",
+    "source": "Marvel Database, \"Rise of the Powers of X Vol 1 4\" (rev 11326377, fetched 2026-12-16): cover June 2024; Marvel Database, \"Rise of the Powers of X Vol 1 4\" (rev 11326377, fetched 2026-12-16): release date April 24, 2024; Grand Comics Database, \"Rise of the Powers of X (2024 series) #4\" (https://www.comics.org/issue/2626447/, fetched 2026-12-16): on sale 2024-04-24; on sale 2024-04-24: both sources agree"
+   },
+   "order": 31,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "R.B. Silva"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-forever-2024-2",
+   "series": "X-Men: Forever",
+   "vol": "2024",
+   "num": "2",
+   "title": "X-Men Forever (2024) #2",
+   "date": {
+    "cover": "2024-06",
+    "onsale": "2024-04-24",
+    "source": "Marvel Database, \"X-Men: Forever Vol 1 2\" (rev 11339142, fetched 2026-12-16): cover June 2024; Marvel Database, \"X-Men: Forever Vol 1 2\" (rev 11339142, fetched 2026-12-16): release date April 24, 2024; Grand Comics Database, \"X-Men: Forever (2024 series) #2\" (https://www.comics.org/issue/2626462/, fetched 2026-12-17): on sale 2024-04-24; on sale 2024-04-24: both sources agree"
+   },
+   "order": 32,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Luca Maresca"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-2023-13",
+   "series": "Avengers",
+   "vol": "2023",
+   "num": "13",
+   "title": "Avengers (2023) #13",
+   "date": {
+    "cover": "2024-06",
+    "onsale": "2024-04-24",
+    "source": "Marvel Database, \"Avengers Vol 9 13\" (rev 11306785, fetched 2026-12-18): cover June 2024; Marvel Database, \"Avengers Vol 9 13\" (rev 11306785, fetched 2026-12-18): release date April 24, 2024; Grand Comics Database, \"Avengers (2023 series) #13 (779)\" (https://www.comics.org/issue/2626420/, fetched 2026-12-17): on sale 2024-04-24; on sale 2024-04-24: both sources agree"
+   },
+   "order": 33,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 601,
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Francesco Mortarino"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2021-34",
+   "series": "X-Men",
+   "vol": "2021",
+   "num": "34",
+   "title": "X-Men (2021) #34",
+   "date": {
+    "cover": "2024-07",
+    "onsale": "2024-05-01",
+    "source": "Marvel Database, \"X-Men Vol 6 34\" (rev 11338902, fetched 2026-12-16): cover July 2024; Marvel Database, \"X-Men Vol 6 34\" (rev 11338902, fetched 2026-12-16): release date May 1, 2024; Grand Comics Database, \"X-Men (2021 series) #34\" (https://www.comics.org/issue/2627411/, fetched 2026-12-17): on sale 2024-05-01; on sale 2024-05-01: both sources agree"
+   },
+   "order": 34,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Joshua Cassara"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-2024-4",
+   "series": "Cable",
+   "vol": "2024",
+   "num": "4",
+   "title": "Cable (2024) #4",
+   "date": {
+    "cover": "2024-07",
+    "onsale": "2024-05-01",
+    "source": "Marvel Database, \"Cable Vol 5 4\" (rev 11308194, fetched 2026-12-18): cover July 2024; Marvel Database, \"Cable Vol 5 4\" (rev 11308194, fetched 2026-12-18): release date May 1, 2024; Grand Comics Database, \"Cable (2024 series) #4\" (https://www.comics.org/issue/2627389/, fetched 2026-12-17): on sale 2024-05-01; on sale 2024-05-01: both sources agree"
+   },
+   "order": 35,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 101,
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Scot Eaton",
+     "Lan Medina"
+    ]
+   }
+  },
+  {
+   "issueId": "invincible-iron-man-2023-18",
+   "series": "Invincible Iron Man",
+   "vol": "2023",
+   "num": "18",
+   "title": "Invincible Iron Man (2023) #18",
+   "date": {
+    "cover": "2024-07",
+    "onsale": "2024-05-01",
+    "source": "Marvel Database, \"Invincible Iron Man Vol 5 18\" (rev 11318305, fetched 2026-12-18): cover July 2024; Marvel Database, \"Invincible Iron Man Vol 5 18\" (rev 11318305, fetched 2026-12-18): release date May 1, 2024; Grand Comics Database, \"Invincible Iron Man (2023 series) #18 (668)\" (https://www.comics.org/issue/2627400/, fetched 2026-12-18): on sale 2024-05-01; on sale 2024-05-01: both sources agree"
+   },
+   "order": 36,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 102,
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Creees Lee"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-forever-2024-3",
+   "series": "X-Men: Forever",
+   "vol": "2024",
+   "num": "3",
+   "title": "X-Men Forever (2024) #3",
+   "date": {
+    "cover": "2024-07",
+    "onsale": "2024-05-08",
+    "source": "Marvel Database, \"X-Men: Forever Vol 1 3\" (rev 11339143, fetched 2026-12-16): cover July 2024; Marvel Database, \"X-Men: Forever Vol 1 3\" (rev 11339143, fetched 2026-12-16): release date May 8, 2024; Grand Comics Database, \"X-Men: Forever (2024 series) #3\" (https://www.comics.org/issue/2629233/, fetched 2026-12-17): on sale 2024-05-08; on sale 2024-05-08: both sources agree"
+   },
+   "order": 37,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Luca Maresca"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-forever-2024-4",
+   "series": "X-Men: Forever",
+   "vol": "2024",
+   "num": "4",
+   "title": "X-Men Forever (2024) #4",
+   "date": {
+    "cover": "2024-07",
+    "onsale": "2024-05-15",
+    "source": "Marvel Database, \"X-Men: Forever Vol 1 4\" (rev 11339144, fetched 2026-12-16): cover July 2024; Marvel Database, \"X-Men: Forever Vol 1 4\" (rev 11339144, fetched 2026-12-16): release date May 15, 2024; Grand Comics Database, \"X-Men: Forever (2024 series) #4\" (https://www.comics.org/issue/2631399/, fetched 2026-12-17): on sale 2024-05-15; on sale 2024-05-15: both sources agree"
+   },
+   "order": 38,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Luca Maresca"
+    ]
+   }
+  },
+  {
+   "issueId": "ms-marvel-mutant-menace-2024-3",
+   "series": "Ms. Marvel: Mutant Menace",
+   "vol": "2024",
+   "num": "3",
+   "title": "Ms. Marvel: Mutant Menace #3",
+   "date": {
+    "cover": "2024-07",
+    "onsale": "2024-05-15",
+    "source": "Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 3\" (rev 11323359, fetched 2026-12-18): cover July 2024; Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 3\" (rev 11323359, fetched 2026-12-18): release date May 15, 2024; Grand Comics Database, \"Ms. Marvel: Mutant Menace (2024 series) #3\" (https://www.comics.org/issue/2631559/, fetched 2026-12-18): on sale 2024-05-15; on sale 2024-05-15: both sources agree"
+   },
+   "order": 39,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 401,
+   "credits": {
+    "writers": [
+     "Iman Vellani",
+     "Sabir Pirzada"
+    ],
+    "artists": [
+     "Scott Godlewski"
+    ]
+   }
+  },
+  {
+   "issueId": "fall-of-the-house-of-x-2024-5",
+   "series": "Fall of the House of X",
+   "vol": "2024",
+   "num": "5",
+   "title": "Fall of the House of X #5",
+   "date": {
+    "cover": "2024-07",
+    "onsale": "2024-05-22",
+    "source": "Marvel Database, \"Fall of the House of X Vol 1 5\" (rev 11313779, fetched 2026-12-16): cover July 2024; Marvel Database, \"Fall of the House of X Vol 1 5\" (rev 11313779, fetched 2026-12-16): release date May 22, 2024; Grand Comics Database, \"Fall of the House of X (2024 series) #5\" (https://www.comics.org/issue/2631666/, fetched 2026-12-16): on sale 2024-05-22; on sale 2024-05-22: both sources agree"
+   },
+   "order": 40,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Lucas Werneck",
+     "Stefano Caselli"
+    ]
+   }
+  },
+  {
+   "issueId": "rise-of-the-powers-of-x-2024-5",
+   "series": "Rise of the Powers of X",
+   "vol": "2024",
+   "num": "5",
+   "title": "Rise of the Powers of X #5",
+   "date": {
+    "cover": "2024-07",
+    "onsale": "2024-05-29",
+    "source": "Marvel Database, \"Rise of the Powers of X Vol 1 5\" (rev 11326379, fetched 2026-12-16): cover July 2024; Marvel Database, \"Rise of the Powers of X Vol 1 5\" (rev 11326379, fetched 2026-12-16): release date May 29, 2024; Grand Comics Database, \"Rise of the Powers of X (2024 series) #5\" (https://www.comics.org/issue/2633819/, fetched 2026-12-16): on sale 2024-05-29; on sale 2024-05-29: both sources agree"
+   },
+   "order": 41,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Luciano Vecchio"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2021-35",
+   "series": "X-Men",
+   "vol": "2021",
+   "num": "35",
+   "title": "X-Men (2021) #35",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-06-05",
+    "source": "Marvel Database, \"X-Men Vol 6 35\" (rev 11338903, fetched 2026-12-16): cover August 2024; Marvel Database, \"X-Men Vol 6 35\" (rev 11338903, fetched 2026-12-16): release date June 5, 2024; Grand Comics Database, \"X-Men (2021 series) #35 (700)\" (https://www.comics.org/issue/2635724/, fetched 2026-12-17): on sale 2024-06-05; on sale 2024-06-05: both sources agree"
+   },
+   "order": 42,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan",
+     "Al Ewing",
+     "Kieron Gillen",
+     "Chris Claremont",
+     "Jed MacKay",
+     "Gail Simone"
+    ],
+    "artists": [
+     "Joshua Cassara",
+     "Phil Noto",
+     "Lucas Werneck",
+     "Leinil Francis Yu",
+     "Walter Simonson",
+     "Mark Brooks",
+     "John Romita Jr.",
+     "Scott Hanna",
+     "Jerome Opena",
+     "Luciano Vecchio",
+     "Stefano Caselli",
+     "Sara Pichelli",
+     "Salvador Larroca",
+     "Javier Garrón"
+    ]
+   }
+  },
+  {
+   "issueId": "ms-marvel-mutant-menace-2024-4",
+   "series": "Ms. Marvel: Mutant Menace",
+   "vol": "2024",
+   "num": "4",
+   "title": "Ms. Marvel: Mutant Menace #4",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-06-05",
+    "source": "Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 4\" (rev 11323360, fetched 2026-12-18): cover August 2024; Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 4\" (rev 11323360, fetched 2026-12-18): release date June 5, 2024; Grand Comics Database, \"Ms. Marvel: Mutant Menace (2024 series) #4\" (https://www.comics.org/issue/2635840/, fetched 2026-12-18): on sale 2024-06-05; on sale 2024-06-05: both sources agree"
+   },
+   "order": 43,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 101,
+   "credits": {
+    "writers": [
+     "Iman Vellani",
+     "Sabir Pirzada"
+    ],
+    "artists": [
+     "Scott Godlewski"
+    ]
+   }
+  }
+ ]
+}

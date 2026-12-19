@@ -1,0 +1,2013 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "avengers-vs-x-men",
+ "name": "Avengers vs. X-Men",
+ "chapters": [
+  {
+   "issueId": "avengers-x-sanction-2012-1",
+   "series": "Avengers: X-Sanction",
+   "vol": "2012",
+   "num": "1",
+   "title": "Avengers: X-Sanction #1",
+   "date": {
+    "cover": "2012-02",
+    "onsale": "2011-12-14",
+    "source": "Marvel Database, \"Avengers: X-Sanction Vol 1 1\" (rev 11307143, fetched 2026-12-18): cover February 2012; Marvel Database, \"Avengers: X-Sanction Vol 1 1\" (rev 11307143, fetched 2026-12-18): release date December 14, 2011; Grand Comics Database, \"Avengers: X-Sanction (2012 series) #1\" (https://www.comics.org/issue/901415/, fetched 2026-12-18): on sale 2011-12-14; on sale 2011-12-14: both sources agree"
+   },
+   "order": 1,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 201,
+   "credits": {
+    "writers": [
+     "Jeph Loeb"
+    ],
+    "artists": [
+     "Ed McGuinness"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-x-sanction-2012-2",
+   "series": "Avengers: X-Sanction",
+   "vol": "2012",
+   "num": "2",
+   "title": "Avengers: X-Sanction #2",
+   "date": {
+    "cover": "2012-03",
+    "onsale": "2012-01-04",
+    "source": "Marvel Database, \"Avengers: X-Sanction Vol 1 2\" (rev 11307144, fetched 2026-12-18): cover March 2012; Marvel Database, \"Avengers: X-Sanction Vol 1 2\" (rev 11307144, fetched 2026-12-18): release date January 4, 2012; Grand Comics Database, \"Avengers: X-Sanction (2012 series) #2\" (https://www.comics.org/issue/903971/, fetched 2026-12-18): on sale 2012-01-04; on sale 2012-01-04: both sources agree"
+   },
+   "order": 2,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Jeph Loeb"
+    ],
+    "artists": [
+     "Ed McGuinness"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-x-sanction-2012-3",
+   "series": "Avengers: X-Sanction",
+   "vol": "2012",
+   "num": "3",
+   "title": "Avengers: X-Sanction #3",
+   "date": {
+    "cover": "2012-04",
+    "onsale": "2012-02-01",
+    "source": "Marvel Database, \"Avengers: X-Sanction Vol 1 3\" (rev 11307145, fetched 2026-12-18): cover April 2012; Marvel Database, \"Avengers: X-Sanction Vol 1 3\" (rev 11307145, fetched 2026-12-18): release date February 1, 2012; Grand Comics Database, \"Avengers: X-Sanction (2012 series) #3\" (https://www.comics.org/issue/911629/, fetched 2026-12-18): on sale 2012-02-01; on sale 2012-02-01: both sources agree"
+   },
+   "order": 3,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Jeph Loeb"
+    ],
+    "artists": [
+     "Ed McGuinness"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-x-sanction-2012-4",
+   "series": "Avengers: X-Sanction",
+   "vol": "2012",
+   "num": "4",
+   "title": "Avengers: X-Sanction #4",
+   "date": {
+    "cover": "2012-05",
+    "onsale": "2012-03-21",
+    "source": "Marvel Database, \"Avengers: X-Sanction Vol 1 4\" (rev 11307146, fetched 2026-12-18): cover May 2012; Marvel Database, \"Avengers: X-Sanction Vol 1 4\" (rev 11307146, fetched 2026-12-18): release date March 21, 2012; Grand Comics Database, \"Avengers: X-Sanction (2012 series) #4\" (https://www.comics.org/issue/932084/, fetched 2026-12-18): on sale 2012-03-21; on sale 2012-03-21: both sources agree"
+   },
+   "order": 4,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Jeph Loeb"
+    ],
+    "artists": [
+     "Ed McGuinness"
+    ]
+   }
+  },
+  {
+   "issueId": "marvel-now-point-one-2012-1",
+   "series": "Marvel Now! Point One",
+   "vol": "2012",
+   "num": "1",
+   "title": "Marvel NOW! Point One #1",
+   "date": {
+    "cover": "2012-12",
+    "onsale": "2012-10-17",
+    "source": "Marvel Database, \"Marvel NOW! Point One Vol 1 1\" (rev 11321293, fetched 2026-12-18): cover December 2012; Marvel Database, \"Marvel NOW! Point One Vol 1 1\" (rev 11321293, fetched 2026-12-18): release date October 17, 2012; Grand Comics Database, \"Marvel Now! Point One (2012 series) #1\" (https://www.comics.org/issue/1023391/, fetched 2026-12-18): on sale 2012-10-17; on sale 2012-10-17: both sources agree"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Nick Spencer",
+     "Brian Michael Bendis",
+     "Jeph Loeb",
+     "Kieron Gillen",
+     "Matt Fraction",
+     "Dennis Hallum"
+    ],
+    "artists": [
+     "Luke Ross",
+     "Steve McNiven",
+     "Ed McGuinness",
+     "Jamie McKelvie",
+     "Mike Norton",
+     "Mike Allred",
+     "Gabriel Hernandez Walta"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-2010-24-1",
+   "series": "Avengers",
+   "vol": "2010",
+   "num": "24.1",
+   "title": "Avengers (2010) #24.1",
+   "date": {
+    "cover": "2012-05",
+    "onsale": "2012-03-28",
+    "source": "Marvel Database, \"Avengers Vol 4 24.1\" (rev 11306609, fetched 2026-12-18): cover May 2012; Marvel Database, \"Avengers Vol 4 24.1\" (rev 11306609, fetched 2026-12-18): release date March 28, 2012; Grand Comics Database, \"Avengers (2010 series) #24.1\" (https://www.comics.org/issue/933516/, fetched 2026-12-18): on sale 2012-03-28; on sale 2012-03-28: both sources agree"
+   },
+   "order": 6,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1000001,
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Brandon Peterson",
+     "David Finch"
+    ]
+   },
+   "flags": [
+    "SPECIAL_NUMBERING"
+   ]
+  },
+  {
+   "issueId": "avengers-vs-x-men-2012-0",
+   "series": "Avengers vs. X-Men",
+   "vol": "2012",
+   "num": "0",
+   "title": "Avengers vs. X-Men #0",
+   "date": {
+    "cover": "2012-05",
+    "onsale": "2012-03-28",
+    "source": "Marvel Database, \"Avengers vs. X-Men Vol 1 0\" (rev 11306926, fetched 2026-12-16): cover May 2012; Marvel Database, \"Avengers vs. X-Men Vol 1 0\" (rev 11306926, fetched 2026-12-16): release date March 28, 2012; Grand Comics Database, \"Avengers vs. X-Men (2012 series) #0\" (https://www.comics.org/issue/934750/, fetched 2026-12-16): on sale 2012-03-28; on sale 2012-03-28: both sources agree"
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis",
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Frank Cho"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-vs-x-men-2012-1",
+   "series": "Avengers vs. X-Men",
+   "vol": "2012",
+   "num": "1",
+   "title": "Avengers vs. X-Men #1",
+   "date": {
+    "cover": "2012-06",
+    "onsale": "2012-04-03",
+    "source": "Marvel Database, \"Avengers vs. X-Men Vol 1 1\" (rev 11306928, fetched 2026-12-16): cover June 2012; Marvel Database, \"Avengers vs. X-Men Vol 1 1\" (rev 11306928, fetched 2026-12-16): release date April 4, 2012; Grand Comics Database, \"Avengers vs. X-Men (2012 series) #1\" (https://www.comics.org/issue/934752/, fetched 2026-12-16): on sale 2012-04-03; on sale 2012-04-03: the sources disagree; a tie goes to GCD"
+   },
+   "order": 8,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis",
+     "Jason Aaron",
+     "Ed Brubaker",
+     "Jonathan Hickman",
+     "Matt Fraction"
+    ],
+    "artists": [
+     "John Romita Jr."
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-vs-x-men-infinite-2012-1",
+   "series": "Avengers vs. X-Men: Infinite",
+   "vol": "2012",
+   "num": "1",
+   "title": "Avengers vs. X-Men: Infinite #1",
+   "date": {
+    "cover": "2012-04",
+    "onsale": "2012-04-04",
+    "source": "Marvel Database, \"Avengers vs. X-Men: Infinite Vol 1 1\" (rev 11306942, fetched 2026-12-18): cover April 2012; Marvel Database, \"Avengers vs. X-Men: Infinite Vol 1 1\" (rev 11306942, fetched 2026-12-18): release date April 4, 2012; on sale 2012-04-04: one source (Marvel Database)"
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [],
+   "seq": 1000001,
+   "credits": {
+    "writers": [
+     "Mark Waid"
+    ],
+    "artists": [
+     "Stuart Immonen"
+    ]
+   }
+  },
+  {
+   "issueId": "new-avengers-2010-24",
+   "series": "New Avengers",
+   "vol": "2010",
+   "num": "24",
+   "title": "New Avengers (2010) #24",
+   "date": {
+    "cover": "2012-06",
+    "onsale": "2012-04-11",
+    "source": "Marvel Database, \"New Avengers Vol 2 24\" (rev 11323749, fetched 2026-12-18): cover June 2012; Marvel Database, \"New Avengers Vol 2 24\" (rev 11323749, fetched 2026-12-18): release date April 11, 2012; Grand Comics Database, \"New Avengers (2010 series) #24\" (https://www.comics.org/issue/936541/, fetched 2026-12-18): on sale 2012-04-11; on sale 2012-04-11: both sources agree"
+   },
+   "order": 10,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Mike Deodato",
+     "Will Conrad"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-vs-x-men-2012-2",
+   "series": "Avengers vs. X-Men",
+   "vol": "2012",
+   "num": "2",
+   "title": "Avengers vs. X-Men #2",
+   "date": {
+    "cover": "2012-06",
+    "onsale": "2012-04-18",
+    "source": "Marvel Database, \"Avengers vs. X-Men Vol 1 2\" (rev 11306932, fetched 2026-12-16): cover June 2012; Marvel Database, \"Avengers vs. X-Men Vol 1 2\" (rev 11306932, fetched 2026-12-16): release date April 18, 2012; Grand Comics Database, \"Avengers vs. X-Men (2012 series) #2\" (https://www.comics.org/issue/940680/, fetched 2026-12-16): on sale 2012-04-18; on sale 2012-04-18: both sources agree"
+   },
+   "order": 11,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "John Romita Jr."
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-and-the-x-men-2011-9",
+   "series": "Wolverine & the X-Men",
+   "vol": "2011",
+   "num": "9",
+   "title": "Wolverine and the X-Men #9",
+   "date": {
+    "cover": "2012-06",
+    "onsale": "2012-04-18",
+    "source": "Marvel Database, \"Wolverine & the X-Men Vol 1 9\" (rev 11336413, fetched 2026-12-16): cover June 2012; Marvel Database, \"Wolverine & the X-Men Vol 1 9\" (rev 11336413, fetched 2026-12-16): release date April 18, 2012; Grand Comics Database, \"Wolverine & the X-Men (2011 series) #9\" (https://www.comics.org/issue/940747/, fetched 2026-12-17): on sale 2012-04-18; on sale 2012-04-18: both sources agree"
+   },
+   "order": 12,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-2010-25",
+   "series": "Avengers",
+   "vol": "2010",
+   "num": "25",
+   "title": "Avengers (2010) #25",
+   "date": {
+    "cover": "2012-06",
+    "onsale": "2012-04-18",
+    "source": "Marvel Database, \"Avengers Vol 4 25\" (rev 11306610, fetched 2026-12-18): cover June 2012; Marvel Database, \"Avengers Vol 4 25\" (rev 11306610, fetched 2026-12-18): release date April 18, 2012; Grand Comics Database, \"Avengers (2010 series) #25\" (https://www.comics.org/issue/940679/, fetched 2026-12-17): on sale 2012-04-18; on sale 2012-04-18: both sources agree"
+   },
+   "order": 13,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 701,
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Walt Simonson"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-2012-11",
+   "series": "Uncanny X-Men",
+   "vol": "2012",
+   "num": "11",
+   "title": "Uncanny X-Men (2011) #11",
+   "date": {
+    "cover": "2012-06",
+    "onsale": "2012-04-25",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 2 11\" (rev 11334588, fetched 2026-12-16): cover June 2012; Marvel Database, \"Uncanny X-Men Vol 2 11\" (rev 11334588, fetched 2026-12-16): release date April 25, 2012; Grand Comics Database, \"Uncanny X-Men (2012 series) #11\" (https://www.comics.org/issue/941146/, fetched 2026-12-16): on sale 2012-04-25; on sale 2012-04-25: both sources agree"
+   },
+   "order": 14,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Greg Land"
+    ]
+   }
+  },
+  {
+   "issueId": "avx-vs-2012-1",
+   "series": "AVX Vs",
+   "vol": "2012",
+   "num": "1",
+   "title": "AVX: Vs #1",
+   "date": {
+    "cover": "2012-06",
+    "onsale": "2012-04-25",
+    "source": "Marvel Database, \"AVX: Vs Vol 1 1\" (rev 11302605, fetched 2026-12-18): cover June 2012; Marvel Database, \"AVX: Vs Vol 1 1\" (rev 11302605, fetched 2026-12-18): release date April 25, 2012; Grand Comics Database, \"AVX Vs (2012 series) #1\" (https://www.comics.org/issue/941619/, fetched 2026-12-17): on sale 2012-04-25; on sale 2012-04-25: both sources agree"
+   },
+   "order": 15,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 801,
+   "credits": {
+    "writers": [
+     "Jason Aaron",
+     "Kathryn Immonen"
+    ],
+    "artists": [
+     "Adam Kubert",
+     "Stuart Immonen"
+    ]
+   }
+  },
+  {
+   "issueId": "new-avengers-2010-25",
+   "series": "New Avengers",
+   "vol": "2010",
+   "num": "25",
+   "title": "New Avengers (2010) #25",
+   "date": {
+    "cover": "2012-06",
+    "onsale": "2012-04-25",
+    "source": "Marvel Database, \"New Avengers Vol 2 25\" (rev 11323750, fetched 2026-12-18): cover June 2012; Marvel Database, \"New Avengers Vol 2 25\" (rev 11323750, fetched 2026-12-18): release date April 25, 2012; Grand Comics Database, \"New Avengers (2010 series) #25\" (https://www.comics.org/issue/941143/, fetched 2026-12-18): on sale 2012-04-25; on sale 2012-04-25: both sources agree"
+   },
+   "order": 16,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 802,
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Mike Deodato",
+     "Will Conrad"
+    ]
+   }
+  },
+  {
+   "issueId": "secret-avengers-2010-26",
+   "series": "Secret Avengers",
+   "vol": "2010",
+   "num": "26",
+   "title": "Secret Avengers (2010) #26",
+   "date": {
+    "cover": "2012-06",
+    "onsale": "2012-04-25",
+    "source": "Marvel Database, \"Secret Avengers Vol 1 26\" (rev 11326915, fetched 2026-12-18): cover June 2012; Marvel Database, \"Secret Avengers Vol 1 26\" (rev 11326915, fetched 2026-12-18): release date April 25, 2012; Grand Comics Database, \"Secret Avengers (2010 series) #26\" (https://www.comics.org/issue/941144/, fetched 2026-12-18): on sale 2012-04-25; on sale 2012-04-25: both sources agree"
+   },
+   "order": 17,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 803,
+   "credits": {
+    "writers": [
+     "Rick Remender"
+    ],
+    "artists": [
+     "Renato Guedes"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-vs-x-men-2012-3",
+   "series": "Avengers vs. X-Men",
+   "vol": "2012",
+   "num": "3",
+   "title": "Avengers vs. X-Men #3",
+   "date": {
+    "cover": "2012-07",
+    "onsale": "2012-05-02",
+    "source": "Marvel Database, \"Avengers vs. X-Men Vol 1 3\" (rev 11306933, fetched 2026-12-16): cover July 2012; Marvel Database, \"Avengers vs. X-Men Vol 1 3\" (rev 11306933, fetched 2026-12-16): release date May 2, 2012; Grand Comics Database, \"Avengers vs. X-Men (2012 series) #3\" (https://www.comics.org/issue/942144/, fetched 2026-12-16): on sale 2012-05-02; on sale 2012-05-02: both sources agree"
+   },
+   "order": 18,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Ed Brubaker"
+    ],
+    "artists": [
+     "John Romita Jr."
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-academy-2010-29",
+   "series": "Avengers Academy",
+   "vol": "2010",
+   "num": "29",
+   "title": "Avengers Academy #29",
+   "date": {
+    "cover": "2012-07",
+    "onsale": "2012-05-02",
+    "source": "Marvel Database, \"Avengers Academy Vol 1 29\" (rev 11305423, fetched 2026-12-18): cover July 2012; Marvel Database, \"Avengers Academy Vol 1 29\" (rev 11305423, fetched 2026-12-18): release date May 2, 2012; Grand Comics Database, \"Avengers Academy (2010 series) #29\" (https://www.comics.org/issue/942143/, fetched 2026-12-17): on sale 2012-05-02; on sale 2012-05-02: both sources agree"
+   },
+   "order": 19,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 101,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Tom Grummett"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-and-the-x-men-2011-10",
+   "series": "Wolverine & the X-Men",
+   "vol": "2011",
+   "num": "10",
+   "title": "Wolverine and the X-Men #10",
+   "date": {
+    "cover": "2012-07",
+    "onsale": "2012-05-09",
+    "source": "Marvel Database, \"Wolverine & the X-Men Vol 1 10\" (rev 11336368, fetched 2026-12-16): cover July 2012; Marvel Database, \"Wolverine & the X-Men Vol 1 10\" (rev 11336368, fetched 2026-12-16): release date May 9, 2012; Grand Comics Database, \"Wolverine & the X-Men (2011 series) #10\" (https://www.comics.org/issue/943247/, fetched 2026-12-17): on sale 2012-05-09; on sale 2012-05-09: both sources agree"
+   },
+   "order": 20,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   }
+  },
+  {
+   "issueId": "new-avengers-2010-26",
+   "series": "New Avengers",
+   "vol": "2010",
+   "num": "26",
+   "title": "New Avengers (2010) #26",
+   "date": {
+    "cover": "2012-07",
+    "onsale": "2012-05-09",
+    "source": "Marvel Database, \"New Avengers Vol 2 26\" (rev 11323751, fetched 2026-12-18): cover July 2012; Marvel Database, \"New Avengers Vol 2 26\" (rev 11323751, fetched 2026-12-18): release date May 9, 2012; Grand Comics Database, \"New Avengers (2010 series) #26\" (https://www.comics.org/issue/943241/, fetched 2026-12-18): on sale 2012-05-09; on sale 2012-05-09: both sources agree"
+   },
+   "order": 21,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 301,
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Mike Deodato"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-legacy-2008-266",
+   "series": "X-Men: Legacy",
+   "vol": "2008",
+   "num": "266",
+   "title": "X-Men Legacy #266",
+   "date": {
+    "cover": "2012-07",
+    "onsale": "2012-05-09",
+    "source": "Marvel Database, \"X-Men: Legacy Vol 1 266\" (rev 11339308, fetched 2026-12-18): cover July 2012; Marvel Database, \"X-Men: Legacy Vol 1 266\" (rev 11339308, fetched 2026-12-18): release date May 9, 2012; Grand Comics Database, \"X-Men: Legacy (2008 series) #266\" (https://www.comics.org/issue/943249/, fetched 2026-12-18): on sale 2012-05-09; on sale 2012-05-09: both sources agree"
+   },
+   "order": 22,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 302,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Rafa Sandoval"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-vs-x-men-2012-4",
+   "series": "Avengers vs. X-Men",
+   "vol": "2012",
+   "num": "4",
+   "title": "Avengers vs. X-Men #4",
+   "date": {
+    "cover": "2012-07",
+    "onsale": "2012-05-16",
+    "source": "Marvel Database, \"Avengers vs. X-Men Vol 1 4\" (rev 11306934, fetched 2026-12-16): cover July 2012; Marvel Database, \"Avengers vs. X-Men Vol 1 4\" (rev 11306934, fetched 2026-12-16): release date May 16, 2012; Grand Comics Database, \"Avengers vs. X-Men (2012 series) #4\" (https://www.comics.org/issue/944804/, fetched 2026-12-16): on sale 2012-05-16; on sale 2012-05-16: both sources agree"
+   },
+   "order": 23,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "John Romita Jr."
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-2012-12",
+   "series": "Uncanny X-Men",
+   "vol": "2012",
+   "num": "12",
+   "title": "Uncanny X-Men (2011) #12",
+   "date": {
+    "cover": "2012-07",
+    "onsale": "2012-05-16",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 2 12\" (rev 11334589, fetched 2026-12-16): cover July 2012; Marvel Database, \"Uncanny X-Men Vol 2 12\" (rev 11334589, fetched 2026-12-16): release date May 16, 2012; Grand Comics Database, \"Uncanny X-Men (2012 series) #12\" (https://www.comics.org/issue/944839/, fetched 2026-12-16): on sale 2012-05-16; on sale 2012-05-16: both sources agree"
+   },
+   "order": 24,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Greg Land"
+    ]
+   }
+  },
+  {
+   "issueId": "avx-vs-2012-2",
+   "series": "AVX Vs",
+   "vol": "2012",
+   "num": "2",
+   "title": "AVX: Vs #2",
+   "date": {
+    "cover": "2012-07",
+    "onsale": "2012-05-16",
+    "source": "Marvel Database, \"AVX: Vs Vol 1 2\" (rev 11302606, fetched 2026-12-18): cover July 2012; Marvel Database, \"AVX: Vs Vol 1 2\" (rev 11302606, fetched 2026-12-18): release date May 16, 2012; Grand Comics Database, \"AVX Vs (2012 series) #2\" (https://www.comics.org/issue/944805/, fetched 2026-12-17): on sale 2012-05-16; on sale 2012-05-16: both sources agree"
+   },
+   "order": 25,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 601,
+   "credits": {
+    "writers": [
+     "Steve McNiven",
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Steve McNiven",
+     "Salvador Larroca"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-2010-26",
+   "series": "Avengers",
+   "vol": "2010",
+   "num": "26",
+   "title": "Avengers (2010) #26",
+   "date": {
+    "cover": "2012-07",
+    "onsale": "2012-05-16",
+    "source": "Marvel Database, \"Avengers Vol 4 26\" (rev 11306611, fetched 2026-12-18): cover July 2012; Marvel Database, \"Avengers Vol 4 26\" (rev 11306611, fetched 2026-12-18): release date May 16, 2012; Grand Comics Database, \"Avengers (2010 series) #26\" (https://www.comics.org/issue/944803/, fetched 2026-12-17): on sale 2012-05-16; on sale 2012-05-16: both sources agree"
+   },
+   "order": 26,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 602,
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Walt Simonson"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-academy-2010-30",
+   "series": "Avengers Academy",
+   "vol": "2010",
+   "num": "30",
+   "title": "Avengers Academy #30",
+   "date": {
+    "cover": "2012-07",
+    "onsale": "2012-05-16",
+    "source": "Marvel Database, \"Avengers Academy Vol 1 30\" (rev 11305425, fetched 2026-12-18): cover July 2012; Marvel Database, \"Avengers Academy Vol 1 30\" (rev 11305425, fetched 2026-12-18): release date May 16, 2012; Grand Comics Database, \"Avengers Academy (2010 series) #30\" (https://www.comics.org/issue/944802/, fetched 2026-12-17): on sale 2012-05-16; on sale 2012-05-16: both sources agree"
+   },
+   "order": 27,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 603,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Tom Grummett"
+    ]
+   }
+  },
+  {
+   "issueId": "secret-avengers-2010-27",
+   "series": "Secret Avengers",
+   "vol": "2010",
+   "num": "27",
+   "title": "Secret Avengers (2010) #27",
+   "date": {
+    "cover": "2012-07",
+    "onsale": "2012-05-23",
+    "source": "Marvel Database, \"Secret Avengers Vol 1 27\" (rev 11326916, fetched 2026-12-18): cover July 2012; Marvel Database, \"Secret Avengers Vol 1 27\" (rev 11326916, fetched 2026-12-18): release date May 23, 2012; Grand Comics Database, \"Secret Avengers (2010 series) #27\" (https://www.comics.org/issue/946724/, fetched 2026-12-18): on sale 2012-05-23; on sale 2012-05-23: both sources agree"
+   },
+   "order": 28,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 604,
+   "credits": {
+    "writers": [
+     "Rick Remender"
+    ],
+    "artists": [
+     "Renato Guedes"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-and-the-x-men-2011-11",
+   "series": "Wolverine & the X-Men",
+   "vol": "2011",
+   "num": "11",
+   "title": "Wolverine and the X-Men #11",
+   "date": {
+    "cover": "2012-07",
+    "onsale": "2012-05-30",
+    "source": "Marvel Database, \"Wolverine & the X-Men Vol 1 11\" (rev 11336369, fetched 2026-12-16): cover July 2012; Marvel Database, \"Wolverine & the X-Men Vol 1 11\" (rev 11336369, fetched 2026-12-16): release date May 30, 2012; Grand Comics Database, \"Wolverine & the X-Men (2011 series) #11\" (https://www.comics.org/issue/948113/, fetched 2026-12-17): on sale 2012-05-30; on sale 2012-05-30: both sources agree"
+   },
+   "order": 29,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Nick Bradshaw"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-legacy-2008-267",
+   "series": "X-Men: Legacy",
+   "vol": "2008",
+   "num": "267",
+   "title": "X-Men Legacy #267",
+   "date": {
+    "cover": "2012-07",
+    "onsale": "2012-05-30",
+    "source": "Marvel Database, \"X-Men: Legacy Vol 1 267\" (rev 11339309, fetched 2026-12-18): cover July 2012; Marvel Database, \"X-Men: Legacy Vol 1 267\" (rev 11339309, fetched 2026-12-18): release date May 30, 2012; Grand Comics Database, \"X-Men: Legacy (2008 series) #267\" (https://www.comics.org/issue/948116/, fetched 2026-12-18): on sale 2012-05-30; on sale 2012-05-30: both sources agree"
+   },
+   "order": 30,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 801,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Rafa Sandoval"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-vs-x-men-2012-5",
+   "series": "Avengers vs. X-Men",
+   "vol": "2012",
+   "num": "5",
+   "title": "Avengers vs. X-Men #5",
+   "date": {
+    "cover": "2012-08",
+    "onsale": "2012-06-06",
+    "source": "Marvel Database, \"Avengers vs. X-Men Vol 1 5\" (rev 11306935, fetched 2026-12-16): cover August 2012; Marvel Database, \"Avengers vs. X-Men Vol 1 5\" (rev 11306935, fetched 2026-12-16): release date June 6, 2012; Grand Comics Database, \"Avengers vs. X-Men (2012 series) #5\" (https://www.comics.org/issue/951436/, fetched 2026-12-16): on sale 2012-06-06; on sale 2012-06-06: both sources agree"
+   },
+   "order": 31,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Matt Fraction"
+    ],
+    "artists": [
+     "John Romita Jr."
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-2012-13",
+   "series": "Uncanny X-Men",
+   "vol": "2012",
+   "num": "13",
+   "title": "Uncanny X-Men (2011) #13",
+   "date": {
+    "cover": "2012-08",
+    "onsale": "2012-06-06",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 2 13\" (rev 11334590, fetched 2026-12-16): cover August 2012; Marvel Database, \"Uncanny X-Men Vol 2 13\" (rev 11334590, fetched 2026-12-16): release date June 6, 2012; Grand Comics Database, \"Uncanny X-Men (2012 series) #13\" (https://www.comics.org/issue/951443/, fetched 2026-12-16): on sale 2012-06-06; on sale 2012-06-06: both sources agree"
+   },
+   "order": 32,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Billy Tan"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-academy-2010-31",
+   "series": "Avengers Academy",
+   "vol": "2010",
+   "num": "31",
+   "title": "Avengers Academy #31",
+   "date": {
+    "cover": "2012-08",
+    "onsale": "2012-06-06",
+    "source": "Marvel Database, \"Avengers Academy Vol 1 31\" (rev 11305426, fetched 2026-12-18): cover August 2012; Marvel Database, \"Avengers Academy Vol 1 31\" (rev 11305426, fetched 2026-12-18): release date June 6, 2012; Grand Comics Database, \"Avengers Academy (2010 series) #31\" (https://www.comics.org/issue/951434/, fetched 2026-12-17): on sale 2012-06-06; on sale 2012-06-06: both sources agree"
+   },
+   "order": 33,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 201,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Tom Grummett"
+    ]
+   }
+  },
+  {
+   "issueId": "avx-vs-2012-3",
+   "series": "AVX Vs",
+   "vol": "2012",
+   "num": "3",
+   "title": "AVX: Vs #3",
+   "date": {
+    "cover": "2012-08",
+    "onsale": "2012-06-13",
+    "source": "Marvel Database, \"AVX: Vs Vol 1 3\" (rev 11302607, fetched 2026-12-18): cover August 2012; Marvel Database, \"AVX: Vs Vol 1 3\" (rev 11302607, fetched 2026-12-18): release date June 13, 2012; Grand Comics Database, \"AVX Vs (2012 series) #3\" (https://www.comics.org/issue/952387/, fetched 2026-12-17): on sale 2012-06-13; on sale 2012-06-13: both sources agree"
+   },
+   "order": 34,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 202,
+   "credits": {
+    "writers": [
+     "Jeph Loeb",
+     "Christopher Yost"
+    ],
+    "artists": [
+     "Ed McGuinness",
+     "Terry Dodson"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-2010-27",
+   "series": "Avengers",
+   "vol": "2010",
+   "num": "27",
+   "title": "Avengers (2010) #27",
+   "date": {
+    "cover": "2012-08",
+    "onsale": "2012-06-13",
+    "source": "Marvel Database, \"Avengers Vol 4 27\" (rev 11306612, fetched 2026-12-18): cover August 2012; Marvel Database, \"Avengers Vol 4 27\" (rev 11306612, fetched 2026-12-18): release date June 13, 2012; Grand Comics Database, \"Avengers (2010 series) #27\" (https://www.comics.org/issue/952384/, fetched 2026-12-17): on sale 2012-06-13; on sale 2012-06-13: both sources agree"
+   },
+   "order": 35,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 203,
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Walter Simonson"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-legacy-2008-268",
+   "series": "X-Men: Legacy",
+   "vol": "2008",
+   "num": "268",
+   "title": "X-Men Legacy #268",
+   "date": {
+    "cover": "2012-08",
+    "onsale": "2012-06-13",
+    "source": "Marvel Database, \"X-Men: Legacy Vol 1 268\" (rev 11339310, fetched 2026-12-18): cover August 2012; Marvel Database, \"X-Men: Legacy Vol 1 268\" (rev 11339310, fetched 2026-12-18): release date June 13, 2012; Grand Comics Database, \"X-Men: Legacy (2008 series) #268\" (https://www.comics.org/issue/952401/, fetched 2026-12-18): on sale 2012-06-13; on sale 2012-06-13: both sources agree"
+   },
+   "order": 36,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 204,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "David Baldeón"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-vs-x-men-2012-6",
+   "series": "Avengers vs. X-Men",
+   "vol": "2012",
+   "num": "6",
+   "title": "Avengers vs. X-Men #6",
+   "date": {
+    "cover": "2012-08",
+    "onsale": "2012-06-20",
+    "source": "Marvel Database, \"Avengers vs. X-Men Vol 1 6\" (rev 11306936, fetched 2026-12-16): cover August 2012; Marvel Database, \"Avengers vs. X-Men Vol 1 6\" (rev 11306936, fetched 2026-12-16): release date June 20, 2012; Grand Comics Database, \"Avengers vs. X-Men (2012 series) #6\" (https://www.comics.org/issue/953448/, fetched 2026-12-16): on sale 2012-06-20; on sale 2012-06-20: both sources agree"
+   },
+   "order": 37,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Olivier Coipel"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-2012-14",
+   "series": "Uncanny X-Men",
+   "vol": "2012",
+   "num": "14",
+   "title": "Uncanny X-Men (2011) #14",
+   "date": {
+    "cover": "2012-08",
+    "onsale": "2012-06-20",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 2 14\" (rev 11334591, fetched 2026-12-16): cover August 2012; Marvel Database, \"Uncanny X-Men Vol 2 14\" (rev 11334591, fetched 2026-12-16): release date June 20, 2012; Grand Comics Database, \"Uncanny X-Men (2012 series) #14\" (https://www.comics.org/issue/953480/, fetched 2026-12-16): on sale 2012-06-20; on sale 2012-06-20: both sources agree"
+   },
+   "order": 38,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Dustin Weaver"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-academy-2010-32",
+   "series": "Avengers Academy",
+   "vol": "2010",
+   "num": "32",
+   "title": "Avengers Academy #32",
+   "date": {
+    "cover": "2012-08",
+    "onsale": "2012-06-20",
+    "source": "Marvel Database, \"Avengers Academy Vol 1 32\" (rev 11305427, fetched 2026-12-18): cover August 2012; Marvel Database, \"Avengers Academy Vol 1 32\" (rev 11305427, fetched 2026-12-18): release date June 20, 2012; Grand Comics Database, \"Avengers Academy (2010 series) #32\" (https://www.comics.org/issue/953446/, fetched 2026-12-17): on sale 2012-06-20; on sale 2012-06-20: both sources agree"
+   },
+   "order": 39,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 601,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Timothy Green II"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-vs-x-men-infinite-2012-6",
+   "series": "Avengers vs. X-Men: Infinite",
+   "vol": "2012",
+   "num": "6",
+   "title": "Avengers vs. X-Men: Infinite #6",
+   "date": {
+    "cover": "2012-06",
+    "onsale": "2012-06-20",
+    "source": "Marvel Database, \"Avengers vs. X-Men: Infinite Vol 1 6\" (rev 11306944, fetched 2026-12-18): cover June 2012; Marvel Database, \"Avengers vs. X-Men: Infinite Vol 1 6\" (rev 11306944, fetched 2026-12-18): release date June 20, 2012; on sale 2012-06-20: one source (Marvel Database)"
+   },
+   "order": 40,
+   "role": "core",
+   "relevant": [],
+   "seq": 1000001,
+   "credits": {
+    "writers": [
+     "Mark Waid",
+     "Yves Bigerel"
+    ],
+    "artists": [
+     "Carlo Barberi"
+    ]
+   }
+  },
+  {
+   "issueId": "new-avengers-2010-27",
+   "series": "New Avengers",
+   "vol": "2010",
+   "num": "27",
+   "title": "New Avengers (2010) #27",
+   "date": {
+    "cover": "2012-08",
+    "onsale": "2012-06-20",
+    "source": "Marvel Database, \"New Avengers Vol 2 27\" (rev 11323752, fetched 2026-12-18): cover August 2012; Marvel Database, \"New Avengers Vol 2 27\" (rev 11323752, fetched 2026-12-18): release date June 20, 2012; Grand Comics Database, \"New Avengers (2010 series) #27\" (https://www.comics.org/issue/953477/, fetched 2026-12-18): on sale 2012-06-20; on sale 2012-06-20: both sources agree"
+   },
+   "order": 41,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1,
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Mike Deodato"
+    ]
+   }
+  },
+  {
+   "issueId": "secret-avengers-2010-28",
+   "series": "Secret Avengers",
+   "vol": "2010",
+   "num": "28",
+   "title": "Secret Avengers (2010) #28",
+   "date": {
+    "cover": "2012-08",
+    "onsale": "2012-06-20",
+    "source": "Marvel Database, \"Secret Avengers Vol 1 28\" (rev 11326917, fetched 2026-12-18): cover August 2012; Marvel Database, \"Secret Avengers Vol 1 28\" (rev 11326917, fetched 2026-12-18): release date June 20, 2012; Grand Comics Database, \"Secret Avengers (2010 series) #28\" (https://www.comics.org/issue/953452/, fetched 2026-12-18): on sale 2012-06-20; on sale 2012-06-20: both sources agree"
+   },
+   "order": 42,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 2,
+   "credits": {
+    "writers": [
+     "Rick Remender"
+    ],
+    "artists": [
+     "Renato Guedes"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-and-the-x-men-2011-12",
+   "series": "Wolverine & the X-Men",
+   "vol": "2011",
+   "num": "12",
+   "title": "Wolverine and the X-Men #12",
+   "date": {
+    "cover": "2012-08",
+    "onsale": "2012-06-27",
+    "source": "Marvel Database, \"Wolverine & the X-Men Vol 1 12\" (rev 11336370, fetched 2026-12-16): cover August 2012; Marvel Database, \"Wolverine & the X-Men Vol 1 12\" (rev 11336370, fetched 2026-12-16): release date June 27, 2012; Grand Comics Database, \"Wolverine & the X-Men (2011 series) #12\" (https://www.comics.org/issue/954280/, fetched 2026-12-17): on sale 2012-06-27; on sale 2012-06-27: both sources agree"
+   },
+   "order": 43,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-legacy-2008-269",
+   "series": "X-Men: Legacy",
+   "vol": "2008",
+   "num": "269",
+   "title": "X-Men Legacy #269",
+   "date": {
+    "cover": "2012-08",
+    "onsale": "2012-06-27",
+    "source": "Marvel Database, \"X-Men: Legacy Vol 1 269\" (rev 11339311, fetched 2026-12-18): cover August 2012; Marvel Database, \"X-Men: Legacy Vol 1 269\" (rev 11339311, fetched 2026-12-18): release date June 27, 2012; Grand Comics Database, \"X-Men: Legacy (2008 series) #269\" (https://www.comics.org/issue/954281/, fetched 2026-12-18): on sale 2012-06-27; on sale 2012-06-27: both sources agree"
+   },
+   "order": 44,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 701,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "David Baldeón"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-vs-x-men-2012-7",
+   "series": "Avengers vs. X-Men",
+   "vol": "2012",
+   "num": "7",
+   "title": "Avengers vs. X-Men #7",
+   "date": {
+    "cover": "2012-09",
+    "onsale": "2012-07-04",
+    "source": "Marvel Database, \"Avengers vs. X-Men Vol 1 7\" (rev 11306937, fetched 2026-12-16): cover September 2012; Marvel Database, \"Avengers vs. X-Men Vol 1 7\" (rev 11306937, fetched 2026-12-16): release date July 4, 2012; Grand Comics Database, \"Avengers vs. X-Men (2012 series) #7\" (https://www.comics.org/issue/956084/, fetched 2026-12-16): on sale 2012-07-04; on sale 2012-07-04: both sources agree"
+   },
+   "order": 45,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Matt Fraction"
+    ],
+    "artists": [
+     "Olivier Coipel"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-2012-15",
+   "series": "Uncanny X-Men",
+   "vol": "2012",
+   "num": "15",
+   "title": "Uncanny X-Men (2011) #15",
+   "date": {
+    "cover": "2012-09",
+    "onsale": "2012-07-04",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 2 15\" (rev 11334592, fetched 2026-12-16): cover September 2012; Marvel Database, \"Uncanny X-Men Vol 2 15\" (rev 11334592, fetched 2026-12-16): release date July 4, 2012; Grand Comics Database, \"Uncanny X-Men (2012 series) #15\" (https://www.comics.org/issue/956090/, fetched 2026-12-16): on sale 2012-07-04; on sale 2012-07-04: both sources agree"
+   },
+   "order": 46,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Daniel Acuña"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-and-the-x-men-2011-13",
+   "series": "Wolverine & the X-Men",
+   "vol": "2011",
+   "num": "13",
+   "title": "Wolverine and the X-Men #13",
+   "date": {
+    "cover": "2012-09",
+    "onsale": "2012-07-11",
+    "source": "Marvel Database, \"Wolverine & the X-Men Vol 1 13\" (rev 11336371, fetched 2026-12-16): cover September 2012; Marvel Database, \"Wolverine & the X-Men Vol 1 13\" (rev 11336371, fetched 2026-12-16): release date July 11, 2012; Grand Comics Database, \"Wolverine & the X-Men (2011 series) #13\" (https://www.comics.org/issue/957589/, fetched 2026-12-17): on sale 2012-07-11; on sale 2012-07-11: both sources agree"
+   },
+   "order": 47,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Nick Bradshaw"
+    ]
+   }
+  },
+  {
+   "issueId": "avx-vs-2012-4",
+   "series": "AVX Vs",
+   "vol": "2012",
+   "num": "4",
+   "title": "AVX: Vs #4",
+   "date": {
+    "cover": "2012-09",
+    "onsale": "2012-07-11",
+    "source": "Marvel Database, \"AVX: Vs Vol 1 4\" (rev 11302608, fetched 2026-12-18): cover September 2012; Marvel Database, \"AVX: Vs Vol 1 4\" (rev 11302608, fetched 2026-12-18): release date July 11, 2012; Grand Comics Database, \"AVX Vs (2012 series) #4\" (https://www.comics.org/issue/957578/, fetched 2026-12-17): on sale 2012-07-11; on sale 2012-07-11: both sources agree"
+   },
+   "order": 48,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 501,
+   "credits": {
+    "writers": [
+     "Rick Remender",
+     "Kaare Andrews"
+    ],
+    "artists": [
+     "Brandon Peterson",
+     "Kaare Andrews"
+    ]
+   }
+  },
+  {
+   "issueId": "new-avengers-2010-28",
+   "series": "New Avengers",
+   "vol": "2010",
+   "num": "28",
+   "title": "New Avengers (2010) #28",
+   "date": {
+    "cover": "2012-09",
+    "onsale": "2012-07-11",
+    "source": "Marvel Database, \"New Avengers Vol 2 28\" (rev 11323753, fetched 2026-12-18): cover September 2012; Marvel Database, \"New Avengers Vol 2 28\" (rev 11323753, fetched 2026-12-18): release date July 11, 2012; Grand Comics Database, \"New Avengers (2010 series) #28\" (https://www.comics.org/issue/957582/, fetched 2026-12-18): on sale 2012-07-11; on sale 2012-07-11: both sources agree"
+   },
+   "order": 49,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 502,
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Mike Deodato"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-vs-x-men-2012-8",
+   "series": "Avengers vs. X-Men",
+   "vol": "2012",
+   "num": "8",
+   "title": "Avengers vs. X-Men #8",
+   "date": {
+    "cover": "2012-09",
+    "onsale": "2012-07-18",
+    "source": "Marvel Database, \"Avengers vs. X-Men Vol 1 8\" (rev 11306938, fetched 2026-12-16): cover September 2012; Marvel Database, \"Avengers vs. X-Men Vol 1 8\" (rev 11306938, fetched 2026-12-16): release date July 18, 2012; Grand Comics Database, \"Avengers vs. X-Men (2012 series) #8\" (https://www.comics.org/issue/968125/, fetched 2026-12-16): on sale 2012-07-18; on sale 2012-07-18: both sources agree"
+   },
+   "order": 50,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-2012-16",
+   "series": "Uncanny X-Men",
+   "vol": "2012",
+   "num": "16",
+   "title": "Uncanny X-Men (2011) #16",
+   "date": {
+    "cover": "2012-09",
+    "onsale": "2012-07-18",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 2 16\" (rev 11334593, fetched 2026-12-16): cover September 2012; Marvel Database, \"Uncanny X-Men Vol 2 16\" (rev 11334593, fetched 2026-12-16): release date July 18, 2012; Grand Comics Database, \"Uncanny X-Men (2012 series) #16\" (https://www.comics.org/issue/968123/, fetched 2026-12-16): on sale 2012-07-18; on sale 2012-07-18: both sources agree"
+   },
+   "order": 51,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Daniel Acuña"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-academy-2010-33",
+   "series": "Avengers Academy",
+   "vol": "2010",
+   "num": "33",
+   "title": "Avengers Academy #33",
+   "date": {
+    "cover": "2012-09",
+    "onsale": "2012-07-18",
+    "source": "Marvel Database, \"Avengers Academy Vol 1 33\" (rev 11305429, fetched 2026-12-18): cover September 2012; Marvel Database, \"Avengers Academy Vol 1 33\" (rev 11305429, fetched 2026-12-18): release date July 18, 2012; Grand Comics Database, \"Avengers Academy (2010 series) #33\" (https://www.comics.org/issue/968113/, fetched 2026-12-17): on sale 2012-07-18; on sale 2012-07-18: both sources agree"
+   },
+   "order": 52,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 701,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Timothy Green II"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-and-the-x-men-2011-14",
+   "series": "Wolverine & the X-Men",
+   "vol": "2011",
+   "num": "14",
+   "title": "Wolverine and the X-Men #14",
+   "date": {
+    "cover": "2012-09",
+    "onsale": "2012-07-25",
+    "source": "Marvel Database, \"Wolverine & the X-Men Vol 1 14\" (rev 11336373, fetched 2026-12-16): cover September 2012; Marvel Database, \"Wolverine & the X-Men Vol 1 14\" (rev 11336373, fetched 2026-12-16): release date July 25, 2012; Grand Comics Database, \"Wolverine & the X-Men (2011 series) #14\" (https://www.comics.org/issue/974130/, fetched 2026-12-17): on sale 2012-07-25; on sale 2012-07-25: both sources agree"
+   },
+   "order": 53,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Jorge Molina"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-2010-28",
+   "series": "Avengers",
+   "vol": "2010",
+   "num": "28",
+   "title": "Avengers (2010) #28",
+   "date": {
+    "cover": "2012-09",
+    "onsale": "2012-07-25",
+    "source": "Marvel Database, \"Avengers Vol 4 28\" (rev 11306613, fetched 2026-12-18): cover September 2012; Marvel Database, \"Avengers Vol 4 28\" (rev 11306613, fetched 2026-12-18): release date July 25, 2012; Grand Comics Database, \"Avengers (2010 series) #28\" (https://www.comics.org/issue/974115/, fetched 2026-12-17): on sale 2012-07-25; on sale 2012-07-25: both sources agree"
+   },
+   "order": 54,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 901,
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Walt Simonson"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-legacy-2008-270",
+   "series": "X-Men: Legacy",
+   "vol": "2008",
+   "num": "270",
+   "title": "X-Men Legacy #270",
+   "date": {
+    "cover": "2012-09",
+    "onsale": "2012-07-25",
+    "source": "Marvel Database, \"X-Men: Legacy Vol 1 270\" (rev 11339312, fetched 2026-12-18): cover September 2012; Marvel Database, \"X-Men: Legacy Vol 1 270\" (rev 11339312, fetched 2026-12-18): release date July 25, 2012; Grand Comics Database, \"X-Men: Legacy (2008 series) #270\" (https://www.comics.org/issue/974131/, fetched 2026-12-18): on sale 2012-07-25; on sale 2012-07-25: both sources agree"
+   },
+   "order": 55,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 902,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "David Baldeón"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-vs-x-men-2012-9",
+   "series": "Avengers vs. X-Men",
+   "vol": "2012",
+   "num": "9",
+   "title": "Avengers vs. X-Men #9",
+   "date": {
+    "cover": "2012-10",
+    "onsale": "2012-08-01",
+    "source": "Marvel Database, \"Avengers vs. X-Men Vol 1 9\" (rev 11306939, fetched 2026-12-16): cover October 2012; Marvel Database, \"Avengers vs. X-Men Vol 1 9\" (rev 11306939, fetched 2026-12-16): release date August 1, 2012; Grand Comics Database, \"Avengers vs. X-Men (2012 series) #9\" (https://www.comics.org/issue/977374/, fetched 2026-12-16): on sale 2012-08-01; on sale 2012-08-01: both sources agree"
+   },
+   "order": 56,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-academy-2010-34",
+   "series": "Avengers Academy",
+   "vol": "2010",
+   "num": "34",
+   "title": "Avengers Academy #34",
+   "date": {
+    "cover": "2012-10",
+    "onsale": "2012-08-01",
+    "source": "Marvel Database, \"Avengers Academy Vol 1 34\" (rev 11305430, fetched 2026-12-18): cover October 2012; Marvel Database, \"Avengers Academy Vol 1 34\" (rev 11305430, fetched 2026-12-18): release date August 1, 2012; Grand Comics Database, \"Avengers Academy (2010 series) #34\" (https://www.comics.org/issue/977414/, fetched 2026-12-17): on sale 2012-08-01; on sale 2012-08-01: both sources agree"
+   },
+   "order": 57,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 101,
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Tom Grummett"
+    ]
+   }
+  },
+  {
+   "issueId": "new-avengers-2010-29",
+   "series": "New Avengers",
+   "vol": "2010",
+   "num": "29",
+   "title": "New Avengers (2010) #29",
+   "date": {
+    "cover": "2012-10",
+    "onsale": "2012-08-08",
+    "source": "Marvel Database, \"New Avengers Vol 2 29\" (rev 11323754, fetched 2026-12-18): cover October 2012; Marvel Database, \"New Avengers Vol 2 29\" (rev 11323754, fetched 2026-12-18): release date August 8, 2012; Grand Comics Database, \"New Avengers (2010 series) #29\" (https://www.comics.org/issue/979887/, fetched 2026-12-18): on sale 2012-08-08; on sale 2012-08-08: both sources agree"
+   },
+   "order": 58,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 102,
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Mike Deodato"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-vs-x-men-2012-10",
+   "series": "Avengers vs. X-Men",
+   "vol": "2012",
+   "num": "10",
+   "title": "Avengers vs. X-Men #10",
+   "date": {
+    "cover": "2012-10",
+    "onsale": "2012-08-15",
+    "source": "Marvel Database, \"Avengers vs. X-Men Vol 1 10\" (rev 11306929, fetched 2026-12-16): cover October 2012; Marvel Database, \"Avengers vs. X-Men Vol 1 10\" (rev 11306929, fetched 2026-12-16): release date August 15, 2012; Grand Comics Database, \"Avengers vs. X-Men (2012 series) #10\" (https://www.comics.org/issue/990975/, fetched 2026-12-16): on sale 2012-08-15; on sale 2012-08-15: both sources agree"
+   },
+   "order": 59,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Ed Brubaker"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-2010-29",
+   "series": "Avengers",
+   "vol": "2010",
+   "num": "29",
+   "title": "Avengers (2010) #29",
+   "date": {
+    "cover": "2012-10",
+    "onsale": "2012-08-15",
+    "source": "Marvel Database, \"Avengers Vol 4 29\" (rev 11306614, fetched 2026-12-18): cover October 2012; Marvel Database, \"Avengers Vol 4 29\" (rev 11306614, fetched 2026-12-18): release date August 15, 2012; Grand Comics Database, \"Avengers (2010 series) #29\" (https://www.comics.org/issue/990974/, fetched 2026-12-17): on sale 2012-08-15; on sale 2012-08-15: both sources agree"
+   },
+   "order": 60,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 301,
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Walt Simonson"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-vs-x-men-infinite-2012-10",
+   "series": "Avengers vs. X-Men: Infinite",
+   "vol": "2012",
+   "num": "10",
+   "title": "Avengers vs. X-Men: Infinite #10",
+   "date": {
+    "cover": "2012-08",
+    "onsale": "2012-08-16",
+    "source": "Marvel Database, \"Avengers vs. X-Men: Infinite Vol 1 10\" (rev 11306943, fetched 2026-12-18): cover August 2012; Marvel Database, \"Avengers vs. X-Men: Infinite Vol 1 10\" (rev 11306943, fetched 2026-12-18): release date August 16, 2012; on sale 2012-08-16: one source (Marvel Database)"
+   },
+   "order": 61,
+   "role": "core",
+   "relevant": [],
+   "seq": 1000001,
+   "credits": {
+    "writers": [
+     "Mark Waid",
+     "Yves Bigerel"
+    ],
+    "artists": [
+     "Carlo Barberi"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-2012-17",
+   "series": "Uncanny X-Men",
+   "vol": "2012",
+   "num": "17",
+   "title": "Uncanny X-Men (2011) #17",
+   "date": {
+    "cover": "2012-10",
+    "onsale": "2012-08-22",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 2 17\" (rev 11334594, fetched 2026-12-16): cover October 2012; Marvel Database, \"Uncanny X-Men Vol 2 17\" (rev 11334594, fetched 2026-12-16): release date August 22, 2012; Grand Comics Database, \"Uncanny X-Men (2012 series) #17\" (https://www.comics.org/issue/992126/, fetched 2026-12-16): on sale 2012-08-22; on sale 2012-08-22: both sources agree"
+   },
+   "order": 62,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Daniel Acuña",
+     "Michael Del Mundo",
+     "Diego Olmos"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-and-the-x-men-2011-15",
+   "series": "Wolverine & the X-Men",
+   "vol": "2011",
+   "num": "15",
+   "title": "Wolverine and the X-Men #15",
+   "date": {
+    "cover": "2012-10",
+    "onsale": "2012-08-29",
+    "source": "Marvel Database, \"Wolverine & the X-Men Vol 1 15\" (rev 11336374, fetched 2026-12-16): cover October 2012; Marvel Database, \"Wolverine & the X-Men Vol 1 15\" (rev 11336374, fetched 2026-12-16): release date August 29, 2012; Grand Comics Database, \"Wolverine & the X-Men (2011 series) #15\" (https://www.comics.org/issue/996659/, fetched 2026-12-17): on sale 2012-08-29; on sale 2012-08-29: both sources agree"
+   },
+   "order": 63,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Jorge Molina"
+    ]
+   }
+  },
+  {
+   "issueId": "avx-vs-2012-5",
+   "series": "AVX Vs",
+   "vol": "2012",
+   "num": "5",
+   "title": "AVX: Vs #5",
+   "date": {
+    "cover": "2012-10",
+    "onsale": "2012-08-29",
+    "source": "Marvel Database, \"AVX: Vs Vol 1 5\" (rev 11302609, fetched 2026-12-18): cover October 2012; Marvel Database, \"AVX: Vs Vol 1 5\" (rev 11302609, fetched 2026-12-18): release date August 29, 2012; Grand Comics Database, \"AVX Vs (2012 series) #5\" (https://www.comics.org/issue/996650/, fetched 2026-12-17): on sale 2012-08-29; on sale 2012-08-29: both sources agree"
+   },
+   "order": 64,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 701,
+   "credits": {
+    "writers": [
+     "Matt Fraction",
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Leinil Francis Yu",
+     "Tom Raney"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-vs-x-men-2012-11",
+   "series": "Avengers vs. X-Men",
+   "vol": "2012",
+   "num": "11",
+   "title": "Avengers vs. X-Men #11",
+   "date": {
+    "cover": "2012-11",
+    "onsale": "2012-09-12",
+    "source": "Marvel Database, \"Avengers vs. X-Men Vol 1 11\" (rev 11306930, fetched 2026-12-16): cover November 2012; Marvel Database, \"Avengers vs. X-Men Vol 1 11\" (rev 11306930, fetched 2026-12-16): release date September 12, 2012; Grand Comics Database, \"Avengers vs. X-Men (2012 series) #11\" (https://www.comics.org/issue/998587/, fetched 2026-12-16): on sale 2012-09-12; on sale 2012-09-12: both sources agree"
+   },
+   "order": 65,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Olivier Coipel"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-2012-18",
+   "series": "Uncanny X-Men",
+   "vol": "2012",
+   "num": "18",
+   "title": "Uncanny X-Men (2011) #18",
+   "date": {
+    "cover": "2012-11",
+    "onsale": "2012-09-12",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 2 18\" (rev 11334595, fetched 2026-12-16): cover November 2012; Marvel Database, \"Uncanny X-Men Vol 2 18\" (rev 11334595, fetched 2026-12-16): release date September 12, 2012; Grand Comics Database, \"Uncanny X-Men (2012 series) #18\" (https://www.comics.org/issue/999081/, fetched 2026-12-16): on sale 2012-09-12; on sale 2012-09-12: both sources agree"
+   },
+   "order": 66,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Ron Garney"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-and-the-x-men-2011-16",
+   "series": "Wolverine & the X-Men",
+   "vol": "2011",
+   "num": "16",
+   "title": "Wolverine and the X-Men #16",
+   "date": {
+    "cover": "2012-11",
+    "onsale": "2012-09-12",
+    "source": "Marvel Database, \"Wolverine & the X-Men Vol 1 16\" (rev 11336375, fetched 2026-12-16): cover November 2012; Marvel Database, \"Wolverine & the X-Men Vol 1 16\" (rev 11336375, fetched 2026-12-16): release date September 12, 2012; Grand Comics Database, \"Wolverine & the X-Men (2011 series) #16\" (https://www.comics.org/issue/999083/, fetched 2026-12-17): on sale 2012-09-12; on sale 2012-09-12: both sources agree"
+   },
+   "order": 67,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   }
+  },
+  {
+   "issueId": "new-avengers-2010-30",
+   "series": "New Avengers",
+   "vol": "2010",
+   "num": "30",
+   "title": "New Avengers (2010) #30",
+   "date": {
+    "cover": "2012-11",
+    "onsale": "2012-09-12",
+    "source": "Marvel Database, \"New Avengers Vol 2 30\" (rev 11323756, fetched 2026-12-18): cover November 2012; Marvel Database, \"New Avengers Vol 2 30\" (rev 11323756, fetched 2026-12-18): release date September 12, 2012; Grand Comics Database, \"New Avengers (2010 series) #30\" (https://www.comics.org/issue/999077/, fetched 2026-12-18): on sale 2012-09-12; on sale 2012-09-12: both sources agree"
+   },
+   "order": 68,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 401,
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Mike Deodato"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-2010-30",
+   "series": "Avengers",
+   "vol": "2010",
+   "num": "30",
+   "title": "Avengers (2010) #30",
+   "date": {
+    "cover": "2012-11",
+    "onsale": "2012-09-19",
+    "source": "Marvel Database, \"Avengers Vol 4 30\" (rev 11306616, fetched 2026-12-18): cover November 2012; Marvel Database, \"Avengers Vol 4 30\" (rev 11306616, fetched 2026-12-18): release date September 19, 2012; Grand Comics Database, \"Avengers (2010 series) #30\" (https://www.comics.org/issue/1005573/, fetched 2026-12-17): on sale 2012-09-19; on sale 2012-09-19: both sources agree"
+   },
+   "order": 69,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 402,
+   "credits": {
+    "writers": [
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Walt Simonson"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-vs-x-men-2012-12",
+   "series": "Avengers vs. X-Men",
+   "vol": "2012",
+   "num": "12",
+   "title": "Avengers vs. X-Men #12",
+   "date": {
+    "cover": "2012-12",
+    "onsale": "2012-10-03",
+    "source": "Marvel Database, \"Avengers vs. X-Men Vol 1 12\" (rev 11306931, fetched 2026-12-16): cover December 2012; Marvel Database, \"Avengers vs. X-Men Vol 1 12\" (rev 11306931, fetched 2026-12-16): release date October 3, 2012; Grand Comics Database, \"Avengers vs. X-Men (2012 series) #12\" (https://www.comics.org/issue/1012957/, fetched 2026-12-16): on sale 2012-10-03; on sale 2012-10-03: both sources agree"
+   },
+   "order": 70,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-2012-19",
+   "series": "Uncanny X-Men",
+   "vol": "2012",
+   "num": "19",
+   "title": "Uncanny X-Men (2011) #19",
+   "date": {
+    "cover": "2012-12",
+    "onsale": "2012-10-03",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 2 19\" (rev 11334596, fetched 2026-12-16): cover December 2012; Marvel Database, \"Uncanny X-Men Vol 2 19\" (rev 11334596, fetched 2026-12-16): release date October 3, 2012; Grand Comics Database, \"Uncanny X-Men (2012 series) #19\" (https://www.comics.org/issue/1012958/, fetched 2026-12-16): on sale 2012-10-03; on sale 2012-10-03: both sources agree"
+   },
+   "order": 71,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Dale Eaglesham"
+    ]
+   }
+  },
+  {
+   "issueId": "avx-vs-2012-6",
+   "series": "AVX Vs",
+   "vol": "2012",
+   "num": "6",
+   "title": "AVX: Vs #6",
+   "date": {
+    "cover": "2012-11",
+    "onsale": "2012-10-03",
+    "source": "Marvel Database, \"AVX: Vs Vol 1 6\" (rev 11302610, fetched 2026-12-18): cover November 2012; Marvel Database, \"AVX: Vs Vol 1 6\" (rev 11302610, fetched 2026-12-18): release date October 3, 2012; Grand Comics Database, \"AVX Vs (2012 series) #6\" (https://www.comics.org/issue/1012951/, fetched 2026-12-17): on sale 2012-10-03; on sale 2012-10-03: both sources agree"
+   },
+   "order": 72,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 1000001,
+   "credits": {
+    "writers": [
+     "Kieron Gillen",
+     "Brian Michael Bendis",
+     "Kathryn Immonen",
+     "Mike Deodato",
+     "Ed McGuinness",
+     "Christopher Hastings",
+     "Jeph Loeb",
+     "Jason Aaron",
+     "Dan Slott"
+    ],
+    "artists": [
+     "Jim Cheung",
+     "Jim Mahfood",
+     "Stuart Immonen",
+     "Mike Deodato",
+     "Ed McGuinness",
+     "Jacob Chabot",
+     "Arthur Adams",
+     "Ramon Perez",
+     "Katie Cook"
+    ]
+   }
+  },
+  {
+   "issueId": "avx-consequences-2012-1",
+   "series": "AVX: Consequences",
+   "vol": "2012",
+   "num": "1",
+   "title": "AvX: Consequences #1",
+   "date": {
+    "cover": "2012-12",
+    "onsale": "2012-10-10",
+    "source": "Marvel Database, \"AVX: Consequences Vol 1 1\" (rev 11302599, fetched 2026-12-16): cover December 2012; Marvel Database, \"AVX: Consequences Vol 1 1\" (rev 11302599, fetched 2026-12-16): release date October 10, 2012; Grand Comics Database, \"AVX: Consequences (2012 series) #1\" (https://www.comics.org/issue/1013894/, fetched 2026-12-16): on sale 2012-10-10; on sale 2012-10-10: both sources agree"
+   },
+   "order": 73,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Tom Raney"
+    ]
+   }
+  },
+  {
+   "issueId": "avx-consequences-2012-2",
+   "series": "AVX: Consequences",
+   "vol": "2012",
+   "num": "2",
+   "title": "AvX: Consequences #2",
+   "date": {
+    "cover": "2012-12",
+    "onsale": "2012-10-17",
+    "source": "Marvel Database, \"AVX: Consequences Vol 1 2\" (rev 11302600, fetched 2026-12-16): cover December 2012; Marvel Database, \"AVX: Consequences Vol 1 2\" (rev 11302600, fetched 2026-12-16): release date October 17, 2012; Grand Comics Database, \"AVX: Consequences (2012 series) #2\" (https://www.comics.org/issue/1016252/, fetched 2026-12-16): on sale 2012-10-17; on sale 2012-10-17: both sources agree"
+   },
+   "order": 74,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Steve Kurth"
+    ]
+   }
+  },
+  {
+   "issueId": "avx-consequences-2012-3",
+   "series": "AVX: Consequences",
+   "vol": "2012",
+   "num": "3",
+   "title": "AvX: Consequences #3",
+   "date": {
+    "cover": "2012-12",
+    "onsale": "2012-10-24",
+    "source": "Marvel Database, \"AVX: Consequences Vol 1 3\" (rev 11302601, fetched 2026-12-16): cover December 2012; Marvel Database, \"AVX: Consequences Vol 1 3\" (rev 11302601, fetched 2026-12-16): release date October 24, 2012; Grand Comics Database, \"AVX: Consequences (2012 series) #3\" (https://www.comics.org/issue/1027547/, fetched 2026-12-16): on sale 2012-10-24; on sale 2012-10-24: both sources agree"
+   },
+   "order": 75,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Scot Eaton"
+    ]
+   }
+  },
+  {
+   "issueId": "avx-consequences-2012-4",
+   "series": "AVX: Consequences",
+   "vol": "2012",
+   "num": "4",
+   "title": "AvX: Consequences #4",
+   "date": {
+    "cover": "2012-12",
+    "onsale": "2012-10-31",
+    "source": "Marvel Database, \"AVX: Consequences Vol 1 4\" (rev 11302603, fetched 2026-12-16): cover December 2012; Marvel Database, \"AVX: Consequences Vol 1 4\" (rev 11302603, fetched 2026-12-16): release date October 31, 2012; Grand Comics Database, \"AVX: Consequences (2012 series) #4\" (https://www.comics.org/issue/1029049/, fetched 2026-12-16): on sale 2012-10-31; on sale 2012-10-31: both sources agree"
+   },
+   "order": 76,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Mark Brooks"
+    ]
+   }
+  },
+  {
+   "issueId": "avx-consequences-2012-5",
+   "series": "AVX: Consequences",
+   "vol": "2012",
+   "num": "5",
+   "title": "AvX: Consequences #5",
+   "date": {
+    "cover": "2013-01",
+    "onsale": "2012-11-07",
+    "source": "Marvel Database, \"AVX: Consequences Vol 1 5\" (rev 11302604, fetched 2026-12-16): cover January 2013; Marvel Database, \"AVX: Consequences Vol 1 5\" (rev 11302604, fetched 2026-12-16): release date November 7, 2012; Grand Comics Database, \"AVX: Consequences (2012 series) #5\" (https://www.comics.org/issue/1030280/, fetched 2026-12-16): on sale 2012-11-07; on sale 2012-11-07: both sources agree"
+   },
+   "order": 77,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Gabriel Hernandez Walta"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-and-the-x-men-2011-18",
+   "series": "Wolverine & the X-Men",
+   "vol": "2011",
+   "num": "18",
+   "title": "Wolverine and the X-Men #18",
+   "date": {
+    "cover": "2012-12",
+    "onsale": "2012-10-10",
+    "source": "Marvel Database, \"Wolverine & the X-Men Vol 1 18\" (rev 11336377, fetched 2026-12-16): cover December 2012; Marvel Database, \"Wolverine & the X-Men Vol 1 18\" (rev 11336377, fetched 2026-12-16): release date October 10, 2012; Grand Comics Database, \"Wolverine & the X-Men (2011 series) #18\" (https://www.comics.org/issue/1015265/, fetched 2026-12-17): on sale 2012-10-10; on sale 2012-10-10: both sources agree"
+   },
+   "order": 78,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jason Aaron"
+    ],
+    "artists": [
+     "Jorge Molina"
+    ]
+   }
+  },
+  {
+   "issueId": "a-babies-vs-x-babies-2012-1",
+   "series": "A-Babies vs. X-Babies",
+   "vol": "2012",
+   "num": "1",
+   "title": "A-Babies vs. X-Babies #1",
+   "date": {
+    "cover": "2012-12",
+    "onsale": "2012-10-24",
+    "source": "Marvel Database, \"A-Babies vs. X-Babies Vol 1 1\" (rev 11302553, fetched 2026-12-18): cover December 2012; Marvel Database, \"A-Babies vs. X-Babies Vol 1 1\" (rev 11302553, fetched 2026-12-18): release date October 24, 2012; Grand Comics Database, \"A-Babies vs. X-Babies (2012 series) #1\" (https://www.comics.org/issue/1027561/, fetched 2026-12-18): on sale 2012-10-24; on sale 2012-10-24: both sources agree"
+   },
+   "order": 79,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 901,
+   "credits": {
+    "writers": [
+     "Skottie Young"
+    ],
+    "artists": [
+     "Gurihiru"
+    ]
+   }
+  }
+ ]
+}

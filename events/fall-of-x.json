@@ -1,0 +1,2080 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "fall-of-x",
+ "name": "Fall of X",
+ "chapters": [
+  {
+   "issueId": "free-comic-book-day-2023-avengers-x-men-2023-1",
+   "series": "Free Comic Book Day 2023: Avengers / X-Men",
+   "vol": "2023",
+   "num": "1",
+   "title": "Free Comic Book Day 2023: Avengers/X-Men #1",
+   "date": {
+    "cover": "2023-07",
+    "onsale": "2023-05-06",
+    "source": "Marvel Database, \"Free Comic Book Day 2023: Avengers/X-Men Vol 1 1\" (rev 11315017, fetched 2026-12-18): cover July 2023; Marvel Database, \"Free Comic Book Day 2023: Avengers/X-Men Vol 1 1\" (rev 11315017, fetched 2026-12-18): release date May 6, 2023; Grand Comics Database, \"Free Comic Book Day 2023: Avengers / X-Men (2023 series) #1\" (https://www.comics.org/issue/2523359/, fetched 2026-12-17): on sale 2023-05-06; on sale 2023-05-06: both sources agree"
+   },
+   "order": 1,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 101,
+   "credits": {
+    "writers": [
+     "Gerry Duggan",
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Joshua Cassara",
+     "Javier Garrón",
+     "Valerio Schiti"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-hellfire-gala-2023-2023-1",
+   "series": "X-Men: Hellfire Gala 2023",
+   "vol": "2023",
+   "num": "1",
+   "title": "X-Men: Hellfire Gala 2023 #1",
+   "date": {
+    "cover": "2023-09",
+    "onsale": "2023-07-26",
+    "source": "Marvel Database, \"X-Men: Hellfire Gala 2023 Vol 1 1\" (rev 11339232, fetched 2026-12-16): cover September 2023; Marvel Database, \"X-Men: Hellfire Gala 2023 Vol 1 1\" (rev 11339232, fetched 2026-12-16): release date July 26, 2023; Grand Comics Database, \"X-Men: Hellfire Gala (2023 series) #1\" (https://www.comics.org/issue/2557268/, fetched 2026-12-17): on sale 2023-07-26; on sale 2023-07-26: both sources agree"
+   },
+   "order": 2,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan",
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Adam Kubert",
+     "Luciano Vecchio",
+     "Matteo Lolli",
+     "Russell Dauterman",
+     "Javier Pina",
+     "R.B. Silva",
+     "Joshua Cassara",
+     "Kris Anka",
+     "Pepe Larraz",
+     "Valerio Schiti"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2021-25",
+   "series": "X-Men",
+   "vol": "2021",
+   "num": "25",
+   "title": "X-Men (2021) #25",
+   "date": {
+    "cover": "2023-10",
+    "onsale": "2023-08-02",
+    "source": "Marvel Database, \"X-Men Vol 6 25\" (rev 11338892, fetched 2026-12-16): cover October 2023; Marvel Database, \"X-Men Vol 6 25\" (rev 11338892, fetched 2026-12-16): release date August 2, 2023; Grand Comics Database, \"X-Men (2021 series) #25\" (https://www.comics.org/issue/2559790/, fetched 2026-12-17): on sale 2023-08-02; on sale 2023-08-02: both sources agree"
+   },
+   "order": 3,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Stefano Caselli"
+    ]
+   }
+  },
+  {
+   "issueId": "astonishing-iceman-2023-1",
+   "series": "Astonishing Iceman",
+   "vol": "2023",
+   "num": "1",
+   "title": "Astonishing Iceman #1",
+   "date": {
+    "cover": "2023-10",
+    "onsale": "2023-08-02",
+    "source": "Marvel Database, \"Astonishing Iceman Vol 1 1\" (rev 11305051, fetched 2026-12-18): cover October 2023; Marvel Database, \"Astonishing Iceman Vol 1 1\" (rev 11305051, fetched 2026-12-18): release date August 2, 2023; Grand Comics Database, \"Astonishing Iceman (2023 series) #1\" (https://www.comics.org/issue/2560615/, fetched 2026-12-17): on sale 2023-08-02; on sale 2023-08-02: both sources agree"
+   },
+   "order": 4,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 101,
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Vincenzo Carratù"
+    ]
+   }
+  },
+  {
+   "issueId": "immortal-x-men-2022-14",
+   "series": "Immortal X-Men",
+   "vol": "2022",
+   "num": "14",
+   "title": "Immortal X-Men #14",
+   "date": {
+    "cover": "2023-10",
+    "onsale": "2023-08-09",
+    "source": "Marvel Database, \"Immortal X-Men Vol 1 14\" (rev 11317120, fetched 2026-12-16): cover October 2023; Marvel Database, \"Immortal X-Men Vol 1 14\" (rev 11317120, fetched 2026-12-16): release date August 9, 2023; Grand Comics Database, \"Immortal X-Men (2022 series) #14\" (https://www.comics.org/issue/2563190/, fetched 2026-12-16): on sale 2023-08-09; on sale 2023-08-09: both sources agree"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Lucas Werneck"
+    ]
+   }
+  },
+  {
+   "issueId": "children-of-the-vault-2023-1",
+   "series": "Children of the Vault",
+   "vol": "2023",
+   "num": "1",
+   "title": "Children of the Vault #1",
+   "date": {
+    "cover": "2023-10",
+    "onsale": "2023-08-09",
+    "source": "Marvel Database, \"Children of the Vault Vol 1 1\" (rev 11309802, fetched 2026-12-18): cover October 2023; Marvel Database, \"Children of the Vault Vol 1 1\" (rev 11309802, fetched 2026-12-18): release date August 9, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #1\" (https://www.comics.org/issue/2562527/, fetched 2026-12-17): on sale 2023-08-09; on sale 2023-08-09: both sources agree"
+   },
+   "order": 6,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Deniz Camp"
+    ],
+    "artists": [
+     "Luca Maresca"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-red-2022-14",
+   "series": "X-Men Red",
+   "vol": "2022",
+   "num": "14",
+   "title": "X-Men Red (2022) #14",
+   "date": {
+    "cover": "2023-10",
+    "onsale": "2023-08-16",
+    "source": "Marvel Database, \"X-Men: Red Vol 2 14\" (rev 11339402, fetched 2026-12-16): cover October 2023; Marvel Database, \"X-Men: Red Vol 2 14\" (rev 11339402, fetched 2026-12-16): release date August 16, 2023; Grand Comics Database, \"X-Men Red (2022 series) #14\" (https://www.comics.org/issue/2564061/, fetched 2026-12-17): on sale 2023-08-16; on sale 2023-08-16: both sources agree"
+   },
+   "order": 7,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Al Ewing"
+    ],
+    "artists": [
+     "Yıldıray Çınar"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-avengers-2023-1",
+   "series": "Uncanny Avengers",
+   "vol": "2023",
+   "num": "1",
+   "title": "Uncanny Avengers (2023) #1",
+   "date": {
+    "cover": "2023-10",
+    "onsale": "2023-08-16",
+    "source": "Marvel Database, \"Uncanny Avengers Vol 4 1\" (rev 11334030, fetched 2026-12-18): cover October 2023; Marvel Database, \"Uncanny Avengers Vol 4 1\" (rev 11334030, fetched 2026-12-18): release date August 16, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #1\" (https://www.comics.org/issue/2563953/, fetched 2026-12-17): on sale 2023-08-16; on sale 2023-08-16: both sources agree"
+   },
+   "order": 8,
+   "role": "tie-in",
+   "relevant": [],
+   "credits": {
+    "writers": [
+     "Gerry Duggan",
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Javier Garrón"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-x-men-2023-1",
+   "series": "Dark X-Men",
+   "vol": "2023",
+   "num": "1",
+   "title": "Dark X-Men (2023) #1",
+   "date": {
+    "cover": "2023-10",
+    "onsale": "2023-08-16",
+    "source": "Marvel Database, \"Dark X-Men Vol 2 1\" (rev 11311216, fetched 2026-12-18): cover October 2023; Marvel Database, \"Dark X-Men Vol 2 1\" (rev 11311216, fetched 2026-12-18): release date August 16, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #1\" (https://www.comics.org/issue/2563957/, fetched 2026-12-17): on sale 2023-08-16; on sale 2023-08-16: both sources agree"
+   },
+   "order": 9,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Steve Foxe"
+    ],
+    "artists": [
+     "Jonas Scharf",
+     "Nelson Dániel"
+    ]
+   }
+  },
+  {
+   "issueId": "alpha-flight-2023-1",
+   "series": "Alpha Flight",
+   "vol": "2023",
+   "num": "1",
+   "title": "Alpha Flight (2023) #1",
+   "date": {
+    "cover": "2023-10",
+    "onsale": "2023-08-16",
+    "source": "Marvel Database, \"Alpha Flight Vol 5 1\" (rev 11303353, fetched 2026-12-18): cover October 2023; Marvel Database, \"Alpha Flight Vol 5 1\" (rev 11303353, fetched 2026-12-18): release date August 16, 2023; Grand Comics Database, \"Alpha Flight (2023 series) #1\" (https://www.comics.org/issue/2564015/, fetched 2026-12-17): on sale 2023-08-16; on sale 2023-08-16: both sources agree"
+   },
+   "order": 10,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 601,
+   "credits": {
+    "writers": [
+     "Ed Brisson"
+    ],
+    "artists": [
+     "Scott Godlewski"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2020-43",
+   "series": "X-Force",
+   "vol": "2020",
+   "num": "43",
+   "title": "X-Force (2019) #43",
+   "date": {
+    "cover": "2023-10",
+    "onsale": "2023-08-23",
+    "source": "Marvel Database, \"X-Force Vol 6 43\" (rev 11337895, fetched 2026-12-16): cover October 2023; Marvel Database, \"X-Force Vol 6 43\" (rev 11337895, fetched 2026-12-16): release date August 23, 2023; Grand Comics Database, \"X-Force (2020 series) #43\" (https://www.comics.org/issue/2565001/, fetched 2026-12-17): on sale 2023-08-23; on sale 2023-08-23: both sources agree"
+   },
+   "order": 11,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Robert Gill"
+    ]
+   }
+  },
+  {
+   "issueId": "realm-of-x-2023-1",
+   "series": "Realm of X",
+   "vol": "2023",
+   "num": "1",
+   "title": "Realm of X #1",
+   "date": {
+    "cover": "2023-10",
+    "onsale": "2023-08-23",
+    "source": "Marvel Database, \"Realm of X Vol 1 1\" (rev 11326257, fetched 2026-12-18): cover October 2023; Marvel Database, \"Realm of X Vol 1 1\" (rev 11326257, fetched 2026-12-18): release date August 23, 2023; Grand Comics Database, \"Realm of X (2023 series) #1\" (https://www.comics.org/issue/2564970/, fetched 2026-12-17): on sale 2023-08-23; on sale 2023-08-23: both sources agree"
+   },
+   "order": 12,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Torunn Grønbekk"
+    ],
+    "artists": [
+     "Diógenes Neves"
+    ]
+   }
+  },
+  {
+   "issueId": "deadpool-2023-10",
+   "series": "Deadpool",
+   "vol": "2023",
+   "num": "10",
+   "title": "Deadpool (2022) #10",
+   "date": {
+    "cover": "2023-10",
+    "onsale": "2023-08-23",
+    "source": "Marvel Database, \"Deadpool Vol 8 10\" (rev 11311839, fetched 2026-12-16): cover October 2023; Marvel Database, \"Deadpool Vol 8 10\" (rev 11311839, fetched 2026-12-16): release date August 23, 2023; Grand Comics Database, \"Deadpool (2023 series) #10\" (https://www.comics.org/issue/2564998/, fetched 2026-12-16): on sale 2023-08-23; on sale 2023-08-23: both sources agree"
+   },
+   "order": 13,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alyssa Wong"
+    ],
+    "artists": [
+     "Luigi Zagaria"
+    ]
+   }
+  },
+  {
+   "issueId": "jean-grey-2023-1",
+   "series": "Jean Grey",
+   "vol": "2023",
+   "num": "1",
+   "title": "Jean Grey (2023) #1",
+   "date": {
+    "cover": "2023-10",
+    "onsale": "2023-08-23",
+    "source": "Marvel Database, \"Jean Grey Vol 2 1\" (rev 11319223, fetched 2026-12-18): cover October 2023; Marvel Database, \"Jean Grey Vol 2 1\" (rev 11319223, fetched 2026-12-18): release date August 23, 2023; Grand Comics Database, \"Jean Grey (2023 series) #1\" (https://www.comics.org/issue/2564994/, fetched 2026-12-18): on sale 2023-08-23; on sale 2023-08-23: both sources agree"
+   },
+   "order": 14,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 1001,
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-36",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "36",
+   "title": "Wolverine (2020) #36",
+   "date": {
+    "cover": "2023-10",
+    "onsale": "2023-08-30",
+    "source": "Marvel Database, \"Wolverine Vol 7 36\" (rev 11363464, fetched 2026-12-16): cover October 2023; Marvel Database, \"Wolverine Vol 7 36\" (rev 11363464, fetched 2026-12-16): release date August 30, 2023; Grand Comics Database, \"Wolverine (2020 series) #36\" (https://www.comics.org/issue/2566045/, fetched 2026-12-17): on sale 2023-08-30; on sale 2023-08-30: both sources agree"
+   },
+   "order": 15,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Geoff Shaw"
+    ]
+   }
+  },
+  {
+   "issueId": "ms-marvel-the-new-mutant-2023-1",
+   "series": "Ms. Marvel: The New Mutant",
+   "vol": "2023",
+   "num": "1",
+   "title": "Ms. Marvel: The New Mutant #1",
+   "date": {
+    "cover": "2023-10",
+    "onsale": "2023-08-30",
+    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 1\" (rev 11323374, fetched 2026-12-18): cover October 2023; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 1\" (rev 11323374, fetched 2026-12-18): release date August 30, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #1\" (https://www.comics.org/issue/2565934/, fetched 2026-12-17): on sale 2023-08-30; on sale 2023-08-30: both sources agree"
+   },
+   "order": 16,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Iman Vellani",
+     "Sabir Pirzada"
+    ],
+    "artists": [
+     "Carlos Gómez",
+     "Adam Gorham"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2020-44",
+   "series": "X-Force",
+   "vol": "2020",
+   "num": "44",
+   "title": "X-Force (2019) #44",
+   "date": {
+    "cover": "2023-11",
+    "onsale": "2023-09-13",
+    "source": "Marvel Database, \"X-Force Vol 6 44\" (rev 11337896, fetched 2026-12-16): cover November 2023; Marvel Database, \"X-Force Vol 6 44\" (rev 11337896, fetched 2026-12-16): release date September 13, 2023; Grand Comics Database, \"X-Force (2020 series) #44\" (https://www.comics.org/issue/2568510/, fetched 2026-12-17): on sale 2023-09-13; on sale 2023-09-13: both sources agree"
+   },
+   "order": 17,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Robert Gill"
+    ]
+   }
+  },
+  {
+   "issueId": "children-of-the-vault-2023-2",
+   "series": "Children of the Vault",
+   "vol": "2023",
+   "num": "2",
+   "title": "Children of the Vault #2",
+   "date": {
+    "cover": "2023-11",
+    "onsale": "2023-09-13",
+    "source": "Marvel Database, \"Children of the Vault Vol 1 2\" (rev 11309803, fetched 2026-12-18): cover November 2023; Marvel Database, \"Children of the Vault Vol 1 2\" (rev 11309803, fetched 2026-12-18): release date September 13, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #2\" (https://www.comics.org/issue/2568496/, fetched 2026-12-17): on sale 2023-09-13; on sale 2023-09-13: both sources agree"
+   },
+   "order": 18,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Deniz Camp"
+    ],
+    "artists": [
+     "Luca Maresca"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-red-2022-15",
+   "series": "X-Men Red",
+   "vol": "2022",
+   "num": "15",
+   "title": "X-Men Red (2022) #15",
+   "date": {
+    "cover": "2023-11",
+    "onsale": "2023-09-13",
+    "source": "Marvel Database, \"X-Men: Red Vol 2 15\" (rev 11339403, fetched 2026-12-16): cover November 2023; Marvel Database, \"X-Men: Red Vol 2 15\" (rev 11339403, fetched 2026-12-16): release date September 13, 2023; Grand Comics Database, \"X-Men Red (2022 series) #15\" (https://www.comics.org/issue/2568511/, fetched 2026-12-17): on sale 2023-09-13; on sale 2023-09-13: both sources agree"
+   },
+   "order": 19,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Al Ewing"
+    ],
+    "artists": [
+     "Yıldıray Çınar"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-37",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "37",
+   "title": "Wolverine (2020) #37",
+   "date": {
+    "cover": "2023-11",
+    "onsale": "2023-09-20",
+    "source": "Marvel Database, \"Wolverine Vol 7 37\" (rev 11356805, fetched 2026-12-16): cover November 2023; Marvel Database, \"Wolverine Vol 7 37\" (rev 11356805, fetched 2026-12-16): release date September 20, 2023; Grand Comics Database, \"Wolverine (2020 series) #37\" (https://www.comics.org/issue/2569823/, fetched 2026-12-17): on sale 2023-09-20; on sale 2023-09-20: both sources agree"
+   },
+   "order": 20,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Juan Jose Ryp"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-avengers-2023-2",
+   "series": "Uncanny Avengers",
+   "vol": "2023",
+   "num": "2",
+   "title": "Uncanny Avengers (2023) #2",
+   "date": {
+    "cover": "2023-11",
+    "onsale": "2023-09-20",
+    "source": "Marvel Database, \"Uncanny Avengers Vol 4 2\" (rev 11334031, fetched 2026-12-18): cover November 2023; Marvel Database, \"Uncanny Avengers Vol 4 2\" (rev 11334031, fetched 2026-12-18): release date September 20, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #2\" (https://www.comics.org/issue/2569718/, fetched 2026-12-17): on sale 2023-09-20; on sale 2023-09-20: both sources agree"
+   },
+   "order": 21,
+   "role": "tie-in",
+   "relevant": [],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Javier Garrón"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-x-men-2023-2",
+   "series": "Dark X-Men",
+   "vol": "2023",
+   "num": "2",
+   "title": "Dark X-Men (2023) #2",
+   "date": {
+    "cover": "2023-11",
+    "onsale": "2023-09-20",
+    "source": "Marvel Database, \"Dark X-Men Vol 2 2\" (rev 11311217, fetched 2026-12-18): cover November 2023; Marvel Database, \"Dark X-Men Vol 2 2\" (rev 11311217, fetched 2026-12-18): release date September 20, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #2\" (https://www.comics.org/issue/2569712/, fetched 2026-12-17): on sale 2023-09-20; on sale 2023-09-20: both sources agree"
+   },
+   "order": 22,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Steve Foxe"
+    ],
+    "artists": [
+     "Jonas Scharf"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2021-26",
+   "series": "X-Men",
+   "vol": "2021",
+   "num": "26",
+   "title": "X-Men (2021) #26",
+   "date": {
+    "cover": "2023-11",
+    "onsale": "2023-09-06",
+    "source": "Marvel Database, \"X-Men Vol 6 26\" (rev 11338893, fetched 2026-12-16): cover November 2023; Marvel Database, \"X-Men Vol 6 26\" (rev 11338893, fetched 2026-12-16): release date September 6, 2023; Grand Comics Database, \"X-Men (2021 series) #26\" (https://www.comics.org/issue/2567165/, fetched 2026-12-17): on sale 2023-09-06; on sale 2023-09-06: both sources agree"
+   },
+   "order": 23,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Jim Towe",
+     "Javier Pina"
+    ]
+   }
+  },
+  {
+   "issueId": "immortal-x-men-2022-15",
+   "series": "Immortal X-Men",
+   "vol": "2022",
+   "num": "15",
+   "title": "Immortal X-Men #15",
+   "date": {
+    "cover": "2023-11",
+    "onsale": "2023-09-06",
+    "source": "Marvel Database, \"Immortal X-Men Vol 1 15\" (rev 11317121, fetched 2026-12-16): cover November 2023; Marvel Database, \"Immortal X-Men Vol 1 15\" (rev 11317121, fetched 2026-12-16): release date September 6, 2023; Grand Comics Database, \"Immortal X-Men (2022 series) #15\" (https://www.comics.org/issue/2567167/, fetched 2026-12-16): on sale 2023-09-06; on sale 2023-09-06: both sources agree"
+   },
+   "order": 24,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Paco Medina"
+    ]
+   }
+  },
+  {
+   "issueId": "alpha-flight-2023-2",
+   "series": "Alpha Flight",
+   "vol": "2023",
+   "num": "2",
+   "title": "Alpha Flight (2023) #2",
+   "date": {
+    "cover": "2023-11",
+    "onsale": "2023-09-20",
+    "source": "Marvel Database, \"Alpha Flight Vol 5 2\" (rev 11303354, fetched 2026-12-18): cover November 2023; Marvel Database, \"Alpha Flight Vol 5 2\" (rev 11303354, fetched 2026-12-18): release date September 20, 2023; Grand Comics Database, \"Alpha Flight (2023 series) #2\" (https://www.comics.org/issue/2569709/, fetched 2026-12-17): on sale 2023-09-20; on sale 2023-09-20: both sources agree"
+   },
+   "order": 25,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 801,
+   "credits": {
+    "writers": [
+     "Ed Brisson"
+    ],
+    "artists": [
+     "Scott Godlewski"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-spider-man-2023-1",
+   "series": "Uncanny Spider-Man",
+   "vol": "2023",
+   "num": "1",
+   "title": "Uncanny Spider-Man #1",
+   "date": {
+    "cover": "2023-11",
+    "onsale": "2023-09-20",
+    "source": "Marvel Database, \"Uncanny Spider-Man Vol 1 1\" (rev 11334073, fetched 2026-12-18): cover November 2023; Marvel Database, \"Uncanny Spider-Man Vol 1 1\" (rev 11334073, fetched 2026-12-18): release date September 20, 2023; Grand Comics Database, \"Uncanny Spider-Man (2023 series) #1\" (https://www.comics.org/issue/2569708/, fetched 2026-12-18): on sale 2023-09-20; on sale 2023-09-20: both sources agree"
+   },
+   "order": 26,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 802,
+   "credits": {
+    "writers": [
+     "Simon Spurrier"
+    ],
+    "artists": [
+     "Lee Garbett"
+    ]
+   }
+  },
+  {
+   "issueId": "realm-of-x-2023-2",
+   "series": "Realm of X",
+   "vol": "2023",
+   "num": "2",
+   "title": "Realm of X #2",
+   "date": {
+    "cover": "2023-11",
+    "onsale": "2023-09-27",
+    "source": "Marvel Database, \"Realm of X Vol 1 2\" (rev 11326258, fetched 2026-12-18): cover November 2023; Marvel Database, \"Realm of X Vol 1 2\" (rev 11326258, fetched 2026-12-18): release date September 27, 2023; Grand Comics Database, \"Realm of X (2023 series) #2\" (https://www.comics.org/issue/2571178/, fetched 2026-12-17): on sale 2023-09-27; on sale 2023-09-27: both sources agree"
+   },
+   "order": 27,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Torunn Grønbekk"
+    ],
+    "artists": [
+     "Diógenes Neves"
+    ]
+   }
+  },
+  {
+   "issueId": "ms-marvel-the-new-mutant-2023-2",
+   "series": "Ms. Marvel: The New Mutant",
+   "vol": "2023",
+   "num": "2",
+   "title": "Ms. Marvel: The New Mutant #2",
+   "date": {
+    "cover": "2023-11",
+    "onsale": "2023-09-27",
+    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 2\" (rev 11323375, fetched 2026-12-18): cover November 2023; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 2\" (rev 11323375, fetched 2026-12-18): release date September 27, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #2\" (https://www.comics.org/issue/2570906/, fetched 2026-12-17): on sale 2023-09-27; on sale 2023-09-27: both sources agree"
+   },
+   "order": 28,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Iman Vellani",
+     "Sabir Pirzada"
+    ],
+    "artists": [
+     "Carlos Gómez",
+     "Adam Gorham"
+    ]
+   }
+  },
+  {
+   "issueId": "jean-grey-2023-2",
+   "series": "Jean Grey",
+   "vol": "2023",
+   "num": "2",
+   "title": "Jean Grey (2023) #2",
+   "date": {
+    "cover": "2023-11",
+    "onsale": "2023-09-27",
+    "source": "Marvel Database, \"Jean Grey Vol 2 2\" (rev 11319224, fetched 2026-12-18): cover November 2023; Marvel Database, \"Jean Grey Vol 2 2\" (rev 11319224, fetched 2026-12-18): release date September 27, 2023; Grand Comics Database, \"Jean Grey (2023 series) #2\" (https://www.comics.org/issue/2571174/, fetched 2026-12-18): on sale 2023-09-27; on sale 2023-09-27: both sources agree"
+   },
+   "order": 29,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 1001,
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2020-45",
+   "series": "X-Force",
+   "vol": "2020",
+   "num": "45",
+   "title": "X-Force (2019) #45",
+   "date": {
+    "cover": "2023-12",
+    "onsale": "2023-10-04",
+    "source": "Marvel Database, \"X-Force Vol 6 45\" (rev 11337897, fetched 2026-12-16): cover December 2023; Marvel Database, \"X-Force Vol 6 45\" (rev 11337897, fetched 2026-12-16): release date October 4, 2023; Grand Comics Database, \"X-Force (2020 series) #45\" (https://www.comics.org/issue/2572083/, fetched 2026-12-17): on sale 2023-10-04; on sale 2023-10-04: both sources agree"
+   },
+   "order": 30,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Robert Gill"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-38",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "38",
+   "title": "Wolverine (2020) #38",
+   "date": {
+    "cover": "2023-12",
+    "onsale": "2023-10-11",
+    "source": "Marvel Database, \"Wolverine Vol 7 38\" (rev 11336850, fetched 2026-12-16): cover December 2023; Marvel Database, \"Wolverine Vol 7 38\" (rev 11336850, fetched 2026-12-16): release date October 11, 2023; Grand Comics Database, \"Wolverine (2020 series) #38\" (https://www.comics.org/issue/2572854/, fetched 2026-12-17): on sale 2023-10-11; on sale 2023-10-11: both sources agree"
+   },
+   "order": 31,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Juan Jose Ryp"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-red-2022-16",
+   "series": "X-Men Red",
+   "vol": "2022",
+   "num": "16",
+   "title": "X-Men Red (2022) #16",
+   "date": {
+    "cover": "2023-12",
+    "onsale": "2023-10-11",
+    "source": "Marvel Database, \"X-Men: Red Vol 2 16\" (rev 11339404, fetched 2026-12-16): cover December 2023; Marvel Database, \"X-Men: Red Vol 2 16\" (rev 11339404, fetched 2026-12-16): release date October 11, 2023; Grand Comics Database, \"X-Men Red (2022 series) #16\" (https://www.comics.org/issue/2572853/, fetched 2026-12-17): on sale 2023-10-11; on sale 2023-10-11: both sources agree"
+   },
+   "order": 32,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Al Ewing",
+     "Raphael Dracoon",
+     "Carolina Munhóz"
+    ],
+    "artists": [
+     "Yıldıray Çınar",
+     "Marcelo Costa"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2021-27",
+   "series": "X-Men",
+   "vol": "2021",
+   "num": "27",
+   "title": "X-Men (2021) #27",
+   "date": {
+    "cover": "2023-12",
+    "onsale": "2023-10-04",
+    "source": "Marvel Database, \"X-Men Vol 6 27\" (rev 11338894, fetched 2026-12-16): cover December 2023; Marvel Database, \"X-Men Vol 6 27\" (rev 11338894, fetched 2026-12-16): release date October 4, 2023; Grand Comics Database, \"X-Men (2021 series) #27\" (https://www.comics.org/issue/2572073/, fetched 2026-12-17): on sale 2023-10-04; on sale 2023-10-04: both sources agree"
+   },
+   "order": 33,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Phil Noto"
+    ]
+   }
+  },
+  {
+   "issueId": "immortal-x-men-2022-16",
+   "series": "Immortal X-Men",
+   "vol": "2022",
+   "num": "16",
+   "title": "Immortal X-Men #16",
+   "date": {
+    "cover": "2023-12",
+    "onsale": "2023-10-04",
+    "source": "Marvel Database, \"Immortal X-Men Vol 1 16\" (rev 11317122, fetched 2026-12-16): cover December 2023; Marvel Database, \"Immortal X-Men Vol 1 16\" (rev 11317122, fetched 2026-12-16): release date October 4, 2023; Grand Comics Database, \"Immortal X-Men (2022 series) #16\" (https://www.comics.org/issue/2572072/, fetched 2026-12-16): on sale 2023-10-04; on sale 2023-10-04: both sources agree"
+   },
+   "order": 34,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Lucas Werneck"
+    ]
+   }
+  },
+  {
+   "issueId": "children-of-the-vault-2023-3",
+   "series": "Children of the Vault",
+   "vol": "2023",
+   "num": "3",
+   "title": "Children of the Vault #3",
+   "date": {
+    "cover": "2023-12",
+    "onsale": "2023-10-18",
+    "source": "Marvel Database, \"Children of the Vault Vol 1 3\" (rev 11309804, fetched 2026-12-18): cover December 2023; Marvel Database, \"Children of the Vault Vol 1 3\" (rev 11309804, fetched 2026-12-18): release date October 18, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #3\" (https://www.comics.org/issue/2574277/, fetched 2026-12-17): on sale 2023-10-18; on sale 2023-10-18: both sources agree"
+   },
+   "order": 35,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Deniz Camp"
+    ],
+    "artists": [
+     "Luca Maresca"
+    ]
+   }
+  },
+  {
+   "issueId": "invincible-iron-man-2023-11",
+   "series": "Invincible Iron Man",
+   "vol": "2023",
+   "num": "11",
+   "title": "Invincible Iron Man (2023) #11",
+   "date": {
+    "cover": "2023-11",
+    "onsale": "2023-10-18",
+    "source": "Marvel Database, \"Invincible Iron Man Vol 5 11\" (rev 11318297, fetched 2026-12-18): cover November 2023; Marvel Database, \"Invincible Iron Man Vol 5 11\" (rev 11318297, fetched 2026-12-18): release date October 18, 2023; Grand Comics Database, \"Invincible Iron Man (2023 series) #11 (661)\" (https://www.comics.org/issue/2574268/, fetched 2026-12-18): on sale 2023-10-18; on sale 2023-10-18: both sources agree"
+   },
+   "order": 36,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1000001,
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Andrea Di Vito"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-avengers-2023-3",
+   "series": "Uncanny Avengers",
+   "vol": "2023",
+   "num": "3",
+   "title": "Uncanny Avengers (2023) #3",
+   "date": {
+    "cover": "2023-12",
+    "onsale": "2023-10-25",
+    "source": "Marvel Database, \"Uncanny Avengers Vol 4 3\" (rev 11334032, fetched 2026-12-18): cover December 2023; Marvel Database, \"Uncanny Avengers Vol 4 3\" (rev 11334032, fetched 2026-12-18): release date October 25, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #3\" (https://www.comics.org/issue/2574702/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
+   },
+   "order": 37,
+   "role": "tie-in",
+   "relevant": [],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Javier Garrón"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-x-men-2023-3",
+   "series": "Dark X-Men",
+   "vol": "2023",
+   "num": "3",
+   "title": "Dark X-Men (2023) #3",
+   "date": {
+    "cover": "2023-12",
+    "onsale": "2023-10-25",
+    "source": "Marvel Database, \"Dark X-Men Vol 2 3\" (rev 11311218, fetched 2026-12-18): cover December 2023; Marvel Database, \"Dark X-Men Vol 2 3\" (rev 11311218, fetched 2026-12-18): release date October 25, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #3\" (https://www.comics.org/issue/2574692/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
+   },
+   "order": 38,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Steve Foxe"
+    ],
+    "artists": [
+     "Jonas Scharf"
+    ]
+   }
+  },
+  {
+   "issueId": "realm-of-x-2023-3",
+   "series": "Realm of X",
+   "vol": "2023",
+   "num": "3",
+   "title": "Realm of X #3",
+   "date": {
+    "cover": "2023-12",
+    "onsale": "2023-10-25",
+    "source": "Marvel Database, \"Realm of X Vol 1 3\" (rev 11326259, fetched 2026-12-18): cover December 2023; Marvel Database, \"Realm of X Vol 1 3\" (rev 11326259, fetched 2026-12-18): release date October 25, 2023; Grand Comics Database, \"Realm of X (2023 series) #3\" (https://www.comics.org/issue/2574700/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
+   },
+   "order": 39,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Torunn Grønbekk"
+    ],
+    "artists": [
+     "Bruno Oliveira"
+    ]
+   }
+  },
+  {
+   "issueId": "ms-marvel-the-new-mutant-2023-3",
+   "series": "Ms. Marvel: The New Mutant",
+   "vol": "2023",
+   "num": "3",
+   "title": "Ms. Marvel: The New Mutant #3",
+   "date": {
+    "cover": "2023-12",
+    "onsale": "2023-10-25",
+    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 3\" (rev 11323376, fetched 2026-12-18): cover December 2023; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 3\" (rev 11323376, fetched 2026-12-18): release date October 25, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #3\" (https://www.comics.org/issue/2575009/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
+   },
+   "order": 40,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Iman Vellani",
+     "Sabir Pirzada"
+    ],
+    "artists": [
+     "Carlos Gómez",
+     "Adam Gorham"
+    ]
+   }
+  },
+  {
+   "issueId": "alpha-flight-2023-3",
+   "series": "Alpha Flight",
+   "vol": "2023",
+   "num": "3",
+   "title": "Alpha Flight (2023) #3",
+   "date": {
+    "cover": "2023-12",
+    "onsale": "2023-10-25",
+    "source": "Marvel Database, \"Alpha Flight Vol 5 3\" (rev 11303355, fetched 2026-12-18): cover December 2023; Marvel Database, \"Alpha Flight Vol 5 3\" (rev 11303355, fetched 2026-12-18): release date October 25, 2023; Grand Comics Database, \"Alpha Flight (2023 series) #3\" (https://www.comics.org/issue/2574690/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
+   },
+   "order": 41,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 1001,
+   "credits": {
+    "writers": [
+     "Ed Brisson"
+    ],
+    "artists": [
+     "Scott Godlewski"
+    ]
+   }
+  },
+  {
+   "issueId": "jean-grey-2023-3",
+   "series": "Jean Grey",
+   "vol": "2023",
+   "num": "3",
+   "title": "Jean Grey (2023) #3",
+   "date": {
+    "cover": "2023-12",
+    "onsale": "2023-10-25",
+    "source": "Marvel Database, \"Jean Grey Vol 2 3\" (rev 11319225, fetched 2026-12-18): cover December 2023; Marvel Database, \"Jean Grey Vol 2 3\" (rev 11319225, fetched 2026-12-18): release date October 25, 2023; Grand Comics Database, \"Jean Grey (2023 series) #3\" (https://www.comics.org/issue/2574693/, fetched 2026-12-18): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
+   },
+   "order": 42,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 1002,
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-spider-man-2023-2",
+   "series": "Uncanny Spider-Man",
+   "vol": "2023",
+   "num": "2",
+   "title": "Uncanny Spider-Man #2",
+   "date": {
+    "cover": "2023-12",
+    "onsale": "2023-10-25",
+    "source": "Marvel Database, \"Uncanny Spider-Man Vol 1 2\" (rev 11334074, fetched 2026-12-18): cover December 2023; Marvel Database, \"Uncanny Spider-Man Vol 1 2\" (rev 11334074, fetched 2026-12-18): release date October 25, 2023; Grand Comics Database, \"Uncanny Spider-Man (2023 series) #2\" (https://www.comics.org/issue/2574706/, fetched 2026-12-18): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
+   },
+   "order": 43,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 1003,
+   "credits": {
+    "writers": [
+     "Simon Spurrier"
+    ],
+    "artists": [
+     "Lee Garbett"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2020-46",
+   "series": "X-Force",
+   "vol": "2020",
+   "num": "46",
+   "title": "X-Force (2019) #46",
+   "date": {
+    "cover": "2024-01",
+    "onsale": "2023-11-08",
+    "source": "Marvel Database, \"X-Force Vol 6 46\" (rev 11337898, fetched 2026-12-16): cover January 2024; Marvel Database, \"X-Force Vol 6 46\" (rev 11337898, fetched 2026-12-16): release date November 8, 2023; Grand Comics Database, \"X-Force (2020 series) #46\" (https://www.comics.org/issue/2577567/, fetched 2026-12-17): on sale 2023-11-08; on sale 2023-11-08: both sources agree"
+   },
+   "order": 44,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Robert Gill"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-red-2022-17",
+   "series": "X-Men Red",
+   "vol": "2022",
+   "num": "17",
+   "title": "X-Men Red (2022) #17",
+   "date": {
+    "cover": "2024-01",
+    "onsale": "2023-11-08",
+    "source": "Marvel Database, \"X-Men: Red Vol 2 17\" (rev 11339405, fetched 2026-12-16): cover January 2024; Marvel Database, \"X-Men: Red Vol 2 17\" (rev 11339405, fetched 2026-12-16): release date November 8, 2023; Grand Comics Database, \"X-Men Red (2022 series) #17\" (https://www.comics.org/issue/2577568/, fetched 2026-12-17): on sale 2023-11-08; on sale 2023-11-08: both sources agree"
+   },
+   "order": 45,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Al Ewing"
+    ],
+    "artists": [
+     "Yıldıray Çınar"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-avengers-2023-4",
+   "series": "Uncanny Avengers",
+   "vol": "2023",
+   "num": "4",
+   "title": "Uncanny Avengers (2023) #4",
+   "date": {
+    "cover": "2024-01",
+    "onsale": "2023-11-15",
+    "source": "Marvel Database, \"Uncanny Avengers Vol 4 4\" (rev 11334033, fetched 2026-12-18): cover January 2024; Marvel Database, \"Uncanny Avengers Vol 4 4\" (rev 11334033, fetched 2026-12-18): release date November 15, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #4\" (https://www.comics.org/issue/2580055/, fetched 2026-12-17): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
+   },
+   "order": 46,
+   "role": "tie-in",
+   "relevant": [],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Javier Garrón"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-x-men-2023-4",
+   "series": "Dark X-Men",
+   "vol": "2023",
+   "num": "4",
+   "title": "Dark X-Men (2023) #4",
+   "date": {
+    "cover": "2024-01",
+    "onsale": "2023-11-15",
+    "source": "Marvel Database, \"Dark X-Men Vol 2 4\" (rev 11311220, fetched 2026-12-18): cover January 2024; Marvel Database, \"Dark X-Men Vol 2 4\" (rev 11311220, fetched 2026-12-18): release date November 15, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #4\" (https://www.comics.org/issue/2580046/, fetched 2026-12-17): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
+   },
+   "order": 47,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Steve Foxe"
+    ],
+    "artists": [
+     "Jonas Scharf"
+    ]
+   }
+  },
+  {
+   "issueId": "children-of-the-vault-2023-4",
+   "series": "Children of the Vault",
+   "vol": "2023",
+   "num": "4",
+   "title": "Children of the Vault #4",
+   "date": {
+    "cover": "2024-01",
+    "onsale": "2023-11-15",
+    "source": "Marvel Database, \"Children of the Vault Vol 1 4\" (rev 11309805, fetched 2026-12-18): cover January 2024; Marvel Database, \"Children of the Vault Vol 1 4\" (rev 11309805, fetched 2026-12-18): release date November 15, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #4\" (https://www.comics.org/issue/2583526/, fetched 2026-12-17): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
+   },
+   "order": 48,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Deniz Camp"
+    ],
+    "artists": [
+     "Luca Maresca"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-39",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "39",
+   "title": "Wolverine (2020) #39",
+   "date": {
+    "cover": "2024-01",
+    "onsale": "2023-11-22",
+    "source": "Marvel Database, \"Wolverine Vol 7 39\" (rev 11336851, fetched 2026-12-16): cover January 2024; Marvel Database, \"Wolverine Vol 7 39\" (rev 11336851, fetched 2026-12-16): release date November 22, 2023; Grand Comics Database, \"Wolverine (2020 series) #39\" (https://www.comics.org/issue/2581919/, fetched 2026-12-17): on sale 2023-11-22; on sale 2023-11-22: both sources agree"
+   },
+   "order": 49,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Juan Jose Ryp"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2021-28",
+   "series": "X-Men",
+   "vol": "2021",
+   "num": "28",
+   "title": "X-Men (2021) #28",
+   "date": {
+    "cover": "2024-01",
+    "onsale": "2023-11-01",
+    "source": "Marvel Database, \"X-Men Vol 6 28\" (rev 11338895, fetched 2026-12-16): cover January 2024; Marvel Database, \"X-Men Vol 6 28\" (rev 11338895, fetched 2026-12-16): release date November 1, 2023; Grand Comics Database, \"X-Men (2021 series) #28\" (https://www.comics.org/issue/2575826/, fetched 2026-12-17): on sale 2023-11-01; on sale 2023-11-01: both sources agree"
+   },
+   "order": 50,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Joshua Cassara"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-spider-man-2023-3",
+   "series": "Uncanny Spider-Man",
+   "vol": "2023",
+   "num": "3",
+   "title": "Uncanny Spider-Man #3",
+   "date": {
+    "cover": "2024-01",
+    "onsale": "2023-11-08",
+    "source": "Marvel Database, \"Uncanny Spider-Man Vol 1 3\" (rev 11334075, fetched 2026-12-18): cover January 2024; Marvel Database, \"Uncanny Spider-Man Vol 1 3\" (rev 11334075, fetched 2026-12-18): release date November 8, 2023; Grand Comics Database, \"Uncanny Spider-Man (2023 series) #3\" (https://www.comics.org/issue/2577566/, fetched 2026-12-18): on sale 2023-11-08; on sale 2023-11-08: both sources agree"
+   },
+   "order": 51,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 701,
+   "credits": {
+    "writers": [
+     "Simon Spurrier"
+    ],
+    "artists": [
+     "Javier Pina"
+    ]
+   }
+  },
+  {
+   "issueId": "alpha-flight-2023-4",
+   "series": "Alpha Flight",
+   "vol": "2023",
+   "num": "4",
+   "title": "Alpha Flight (2023) #4",
+   "date": {
+    "cover": "2024-01",
+    "onsale": "2023-11-15",
+    "source": "Marvel Database, \"Alpha Flight Vol 5 4\" (rev 11303356, fetched 2026-12-18): cover January 2024; Marvel Database, \"Alpha Flight Vol 5 4\" (rev 11303356, fetched 2026-12-18): release date November 15, 2023; Grand Comics Database, \"Alpha Flight (2023 series) #4\" (https://www.comics.org/issue/2580023/, fetched 2026-12-17): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
+   },
+   "order": 52,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 702,
+   "credits": {
+    "writers": [
+     "Ed Brisson"
+    ],
+    "artists": [
+     "Scott Godlewski"
+    ]
+   }
+  },
+  {
+   "issueId": "jean-grey-2023-4",
+   "series": "Jean Grey",
+   "vol": "2023",
+   "num": "4",
+   "title": "Jean Grey (2023) #4",
+   "date": {
+    "cover": "2024-01",
+    "onsale": "2023-11-15",
+    "source": "Marvel Database, \"Jean Grey Vol 2 4\" (rev 11319226, fetched 2026-12-18): cover January 2024; Marvel Database, \"Jean Grey Vol 2 4\" (rev 11319226, fetched 2026-12-18): release date November 15, 2023; Grand Comics Database, \"Jean Grey (2023 series) #4\" (https://www.comics.org/issue/2580048/, fetched 2026-12-18): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
+   },
+   "order": 53,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 703,
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   }
+  },
+  {
+   "issueId": "immortal-x-men-2022-17",
+   "series": "Immortal X-Men",
+   "vol": "2022",
+   "num": "17",
+   "title": "Immortal X-Men #17",
+   "date": {
+    "cover": "2024-01",
+    "onsale": "2023-11-22",
+    "source": "Marvel Database, \"Immortal X-Men Vol 1 17\" (rev 11317123, fetched 2026-12-16): cover January 2024; Marvel Database, \"Immortal X-Men Vol 1 17\" (rev 11317123, fetched 2026-12-16): release date November 22, 2023; Grand Comics Database, \"Immortal X-Men (2022 series) #17\" (https://www.comics.org/issue/2581778/, fetched 2026-12-16): on sale 2023-11-22; on sale 2023-11-22: both sources agree"
+   },
+   "order": 54,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Juan Jose Ryp"
+    ]
+   }
+  },
+  {
+   "issueId": "invincible-iron-man-2023-12",
+   "series": "Invincible Iron Man",
+   "vol": "2023",
+   "num": "12",
+   "title": "Invincible Iron Man (2023) #12",
+   "date": {
+    "cover": "2024-01",
+    "onsale": "2023-11-22",
+    "source": "Marvel Database, \"Invincible Iron Man Vol 5 12\" (rev 11318298, fetched 2026-12-18): cover January 2024; Marvel Database, \"Invincible Iron Man Vol 5 12\" (rev 11318298, fetched 2026-12-18): release date November 22, 2023; Grand Comics Database, \"Invincible Iron Man (2023 series) #12 (662)\" (https://www.comics.org/issue/2581914/, fetched 2026-12-18): on sale 2023-11-22; on sale 2023-11-22: both sources agree"
+   },
+   "order": 55,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 801,
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Ig Guara"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-spider-man-2023-4",
+   "series": "Uncanny Spider-Man",
+   "vol": "2023",
+   "num": "4",
+   "title": "Uncanny Spider-Man #4",
+   "date": {
+    "cover": "2024-01",
+    "onsale": "2023-11-22",
+    "source": "Marvel Database, \"Uncanny Spider-Man Vol 1 4\" (rev 11334076, fetched 2026-12-18): cover January 2024; Marvel Database, \"Uncanny Spider-Man Vol 1 4\" (rev 11334076, fetched 2026-12-18): release date November 22, 2023; Grand Comics Database, \"Uncanny Spider-Man (2023 series) #4\" (https://www.comics.org/issue/2581920/, fetched 2026-12-18): on sale 2023-11-22; on sale 2023-11-22: both sources agree"
+   },
+   "order": 56,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 802,
+   "credits": {
+    "writers": [
+     "Simon Spurrier"
+    ],
+    "artists": [
+     "Lee Garbett"
+    ]
+   }
+  },
+  {
+   "issueId": "realm-of-x-2023-4",
+   "series": "Realm of X",
+   "vol": "2023",
+   "num": "4",
+   "title": "Realm of X #4",
+   "date": {
+    "cover": "2024-01",
+    "onsale": "2023-11-29",
+    "source": "Marvel Database, \"Realm of X Vol 1 4\" (rev 11326260, fetched 2026-12-18): cover January 2024; Marvel Database, \"Realm of X Vol 1 4\" (rev 11326260, fetched 2026-12-18): release date November 29, 2023; Grand Comics Database, \"Realm of X (2023 series) #4\" (https://www.comics.org/issue/2585394/, fetched 2026-12-17): on sale 2023-11-29; on sale 2023-11-29: both sources agree"
+   },
+   "order": 57,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Torunn Grønbekk"
+    ],
+    "artists": [
+     "Diógenes Neves",
+     "Rafael Pimentel"
+    ]
+   }
+  },
+  {
+   "issueId": "ms-marvel-the-new-mutant-2023-4",
+   "series": "Ms. Marvel: The New Mutant",
+   "vol": "2023",
+   "num": "4",
+   "title": "Ms. Marvel: The New Mutant #4",
+   "date": {
+    "cover": "2024-01",
+    "onsale": "2023-11-29",
+    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 4\" (rev 11323377, fetched 2026-12-18): cover January 2024; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 4\" (rev 11323377, fetched 2026-12-18): release date November 29, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #4\" (https://www.comics.org/issue/2585585/, fetched 2026-12-17): on sale 2023-11-29; on sale 2023-11-29: both sources agree"
+   },
+   "order": 58,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Iman Vellani",
+     "Sabir Pirzada"
+    ],
+    "artists": [
+     "Carlos Gómez",
+     "Adam Gorham"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-x-men-2023-5",
+   "series": "Dark X-Men",
+   "vol": "2023",
+   "num": "5",
+   "title": "Dark X-Men (2023) #5",
+   "date": {
+    "cover": "2024-02",
+    "onsale": "2023-12-13",
+    "source": "Marvel Database, \"Dark X-Men Vol 2 5\" (rev 11311221, fetched 2026-12-18): cover February 2024; Marvel Database, \"Dark X-Men Vol 2 5\" (rev 11311221, fetched 2026-12-18): release date December 13, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #5\" (https://www.comics.org/issue/2589135/, fetched 2026-12-17): on sale 2023-12-13; on sale 2023-12-13: both sources agree"
+   },
+   "order": 59,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Steve Foxe"
+    ],
+    "artists": [
+     "Jonas Scharf"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-red-2022-18",
+   "series": "X-Men Red",
+   "vol": "2022",
+   "num": "18",
+   "title": "X-Men Red (2022) #18",
+   "date": {
+    "cover": "2024-02",
+    "onsale": "2023-12-13",
+    "source": "Marvel Database, \"X-Men: Red Vol 2 18\" (rev 11339406, fetched 2026-12-16): cover February 2024; Marvel Database, \"X-Men: Red Vol 2 18\" (rev 11339406, fetched 2026-12-16): release date December 13, 2023; Grand Comics Database, \"X-Men Red (2022 series) #18\" (https://www.comics.org/issue/2589150/, fetched 2026-12-17): on sale 2023-12-13; on sale 2023-12-13: both sources agree"
+   },
+   "order": 60,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Al Ewing"
+    ],
+    "artists": [
+     "Yıldıray Çınar"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-avengers-2023-5",
+   "series": "Uncanny Avengers",
+   "vol": "2023",
+   "num": "5",
+   "title": "Uncanny Avengers (2023) #5",
+   "date": {
+    "cover": "2024-02",
+    "onsale": "2023-12-20",
+    "source": "Marvel Database, \"Uncanny Avengers Vol 4 5\" (rev 11334034, fetched 2026-12-18): cover February 2024; Marvel Database, \"Uncanny Avengers Vol 4 5\" (rev 11334034, fetched 2026-12-18): release date December 20, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #5\" (https://www.comics.org/issue/2590812/, fetched 2026-12-17): on sale 2023-12-20; on sale 2023-12-20: both sources agree"
+   },
+   "order": 61,
+   "role": "tie-in",
+   "relevant": [],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Javier Garrón"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2020-47",
+   "series": "X-Force",
+   "vol": "2020",
+   "num": "47",
+   "title": "X-Force (2019) #47",
+   "date": {
+    "cover": "2024-02",
+    "onsale": "2023-12-27",
+    "source": "Marvel Database, \"X-Force Vol 6 47\" (rev 11337899, fetched 2026-12-16): cover February 2024; Marvel Database, \"X-Force Vol 6 47\" (rev 11337899, fetched 2026-12-16): release date December 27, 2023; Grand Comics Database, \"X-Force (2020 series) #47\" (https://www.comics.org/issue/2593119/, fetched 2026-12-17): on sale 2023-12-27; on sale 2023-12-27: both sources agree"
+   },
+   "order": 62,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Daniel Picciotto"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-40",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "40",
+   "title": "Wolverine (2020) #40",
+   "date": {
+    "cover": "2024-02",
+    "onsale": "2023-12-20",
+    "source": "Marvel Database, \"Wolverine Vol 7 40\" (rev 11336853, fetched 2026-12-16): cover February 2024; Marvel Database, \"Wolverine Vol 7 40\" (rev 11336853, fetched 2026-12-16): release date December 20, 2023; Grand Comics Database, \"Wolverine (2020 series) #40\" (https://www.comics.org/issue/2590814/, fetched 2026-12-17): on sale 2023-12-20; on sale 2023-12-20: both sources agree"
+   },
+   "order": 63,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Ibrahim Moustafa"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-2021-29",
+   "series": "X-Men",
+   "vol": "2021",
+   "num": "29",
+   "title": "X-Men (2021) #29",
+   "date": {
+    "cover": "2024-02",
+    "onsale": "2023-12-06",
+    "source": "Marvel Database, \"X-Men Vol 6 29\" (rev 11338896, fetched 2026-12-16): cover February 2024; Marvel Database, \"X-Men Vol 6 29\" (rev 11338896, fetched 2026-12-16): release date December 6, 2023; Grand Comics Database, \"X-Men (2021 series) #29\" (https://www.comics.org/issue/2587608/, fetched 2026-12-17): on sale 2023-12-06; on sale 2023-12-06: both sources agree"
+   },
+   "order": 64,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Joshua Cassara"
+    ]
+   }
+  },
+  {
+   "issueId": "alpha-flight-2023-5",
+   "series": "Alpha Flight",
+   "vol": "2023",
+   "num": "5",
+   "title": "Alpha Flight (2023) #5",
+   "date": {
+    "cover": "2024-02",
+    "onsale": "2023-12-06",
+    "source": "Marvel Database, \"Alpha Flight Vol 5 5\" (rev 11303357, fetched 2026-12-18): cover February 2024; Marvel Database, \"Alpha Flight Vol 5 5\" (rev 11303357, fetched 2026-12-18): release date December 6, 2023; Grand Comics Database, \"Alpha Flight (2023 series) #5\" (https://www.comics.org/issue/2587609/, fetched 2026-12-17): on sale 2023-12-06; on sale 2023-12-06: both sources agree"
+   },
+   "order": 65,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 601,
+   "credits": {
+    "writers": [
+     "Ed Brisson"
+    ],
+    "artists": [
+     "Scott Godlewski",
+     "David Cutler"
+    ]
+   }
+  },
+  {
+   "issueId": "invincible-iron-man-2023-13",
+   "series": "Invincible Iron Man",
+   "vol": "2023",
+   "num": "13",
+   "title": "Invincible Iron Man (2023) #13",
+   "date": {
+    "cover": "2024-02",
+    "onsale": "2023-12-06",
+    "source": "Marvel Database, \"Invincible Iron Man Vol 5 13\" (rev 11318299, fetched 2026-12-18): cover February 2024; Marvel Database, \"Invincible Iron Man Vol 5 13\" (rev 11318299, fetched 2026-12-18): release date December 6, 2023; Grand Comics Database, \"Invincible Iron Man (2023 series) #13 (663)\" (https://www.comics.org/issue/2587610/, fetched 2026-12-18): on sale 2023-12-06; on sale 2023-12-06: both sources agree"
+   },
+   "order": 66,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 602,
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Juan Frigeri"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-spider-man-2023-5",
+   "series": "Uncanny Spider-Man",
+   "vol": "2023",
+   "num": "5",
+   "title": "Uncanny Spider-Man #5",
+   "date": {
+    "cover": "2024-02",
+    "onsale": "2023-12-20",
+    "source": "Marvel Database, \"Uncanny Spider-Man Vol 1 5\" (rev 11334077, fetched 2026-12-18): cover February 2024; Marvel Database, \"Uncanny Spider-Man Vol 1 5\" (rev 11334077, fetched 2026-12-18): release date December 20, 2023; Grand Comics Database, \"Uncanny Spider-Man (2023 series) #5\" (https://www.comics.org/issue/2590813/, fetched 2026-12-18): on sale 2023-12-20; on sale 2023-12-20: both sources agree"
+   },
+   "order": 67,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 603,
+   "credits": {
+    "writers": [
+     "Simon Spurrier"
+    ],
+    "artists": [
+     "Lee Garbett",
+     "Simone Buonfantino"
+    ]
+   }
+  },
+  {
+   "issueId": "immortal-x-men-2022-18",
+   "series": "Immortal X-Men",
+   "vol": "2022",
+   "num": "18",
+   "title": "Immortal X-Men #18",
+   "date": {
+    "cover": "2024-02",
+    "onsale": "2023-12-27",
+    "source": "Marvel Database, \"Immortal X-Men Vol 1 18\" (rev 11317124, fetched 2026-12-16): cover February 2024; Marvel Database, \"Immortal X-Men Vol 1 18\" (rev 11317124, fetched 2026-12-16): release date December 27, 2023; Grand Comics Database, \"Immortal X-Men (2022 series) #18\" (https://www.comics.org/issue/2592232/, fetched 2026-12-16): on sale 2023-12-27; on sale 2023-12-27: both sources agree"
+   },
+   "order": 68,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Juan Jose Ryp"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-41",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "41",
+   "title": "Wolverine (2020) #41",
+   "date": {
+    "cover": "2024-03",
+    "onsale": "2024-01-10",
+    "source": "Marvel Database, \"Wolverine Vol 7 41\" (rev 11336854, fetched 2026-12-16): cover March 2024; Marvel Database, \"Wolverine Vol 7 41\" (rev 11336854, fetched 2026-12-16): release date January 10, 2024; Grand Comics Database, \"Wolverine (2020 series) #41\" (https://www.comics.org/issue/2597354/, fetched 2026-12-17): on sale 2024-01-10; on sale 2024-01-10: both sources agree"
+   },
+   "order": 69,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Victor LaValle",
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Geoff Shaw",
+     "Cory Smith"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2020-48",
+   "series": "X-Force",
+   "vol": "2020",
+   "num": "48",
+   "title": "X-Force (2019) #48",
+   "date": {
+    "cover": "2024-03",
+    "onsale": "2024-01-24",
+    "source": "Marvel Database, \"X-Force Vol 6 48\" (rev 11337900, fetched 2026-12-16): cover March 2024; Marvel Database, \"X-Force Vol 6 48\" (rev 11337900, fetched 2026-12-16): release date January 24, 2024; Grand Comics Database, \"X-Force (2020 series) #48\" (https://www.comics.org/issue/2603122/, fetched 2026-12-17): on sale 2024-01-24; on sale 2024-01-24: both sources agree"
+   },
+   "order": 70,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Robert Gill"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-42",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "42",
+   "title": "Wolverine (2020) #42",
+   "date": {
+    "cover": "2024-03",
+    "onsale": "2024-01-31",
+    "source": "Marvel Database, \"Wolverine Vol 7 42\" (rev 11336855, fetched 2026-12-16): cover March 2024; Marvel Database, \"Wolverine Vol 7 42\" (rev 11336855, fetched 2026-12-16): release date January 31, 2024; Grand Comics Database, \"Wolverine (2020 series) #42\" (https://www.comics.org/issue/2605717/, fetched 2026-12-17): on sale 2024-01-31; on sale 2024-01-31: both sources agree"
+   },
+   "order": 71,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy",
+     "Victor LaValle"
+    ],
+    "artists": [
+     "Cory Smith"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2020-49",
+   "series": "X-Force",
+   "vol": "2020",
+   "num": "49",
+   "title": "X-Force (2019) #49",
+   "date": {
+    "cover": "2024-04",
+    "onsale": "2024-02-21",
+    "source": "Marvel Database, \"X-Force Vol 6 49\" (rev 11337901, fetched 2026-12-16): cover April 2024; Marvel Database, \"X-Force Vol 6 49\" (rev 11337901, fetched 2026-12-16): release date February 21, 2024; Grand Comics Database, \"X-Force (2020 series) #49\" (https://www.comics.org/issue/2611020/, fetched 2026-12-17): on sale 2024-02-21; on sale 2024-02-21: both sources agree"
+   },
+   "order": 72,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Robert Gill"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-43",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "43",
+   "title": "Wolverine (2020) #43",
+   "date": {
+    "cover": "2024-04",
+    "onsale": "2024-02-14",
+    "source": "Marvel Database, \"Wolverine Vol 7 43\" (rev 11336856, fetched 2026-12-16): cover April 2024; Marvel Database, \"Wolverine Vol 7 43\" (rev 11336856, fetched 2026-12-16): release date February 14, 2024; Grand Comics Database, \"Wolverine (2020 series) #43\" (https://www.comics.org/issue/2609525/, fetched 2026-12-17): on sale 2024-02-14; on sale 2024-02-14: both sources agree"
+   },
+   "order": 73,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Victor LaValle",
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Geoff Shaw"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-44",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "44",
+   "title": "Wolverine (2020) #44",
+   "date": {
+    "cover": "2024-04",
+    "onsale": "2024-02-28",
+    "source": "Marvel Database, \"Wolverine Vol 7 44\" (rev 11336857, fetched 2026-12-16): cover April 2024; Marvel Database, \"Wolverine Vol 7 44\" (rev 11336857, fetched 2026-12-16): release date February 28, 2024; Grand Comics Database, \"Wolverine (2020 series) #44\" (https://www.comics.org/issue/2612538/, fetched 2026-12-17): on sale 2024-02-28; on sale 2024-02-28: both sources agree"
+   },
+   "order": 74,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy",
+     "Victor LaValle"
+    ],
+    "artists": [
+     "Cory Smith"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-2020-50",
+   "series": "X-Force",
+   "vol": "2020",
+   "num": "50",
+   "title": "X-Force (2019) #50",
+   "date": {
+    "cover": "2024-05",
+    "onsale": "2024-03-27",
+    "source": "Marvel Database, \"X-Force Vol 6 50\" (rev 11337903, fetched 2026-12-16): cover May 2024; Marvel Database, \"X-Force Vol 6 50\" (rev 11337903, fetched 2026-12-16): release date March 27, 2024; Grand Comics Database, \"X-Force (2020 series) #50\" (https://www.comics.org/issue/2619624/, fetched 2026-12-17): on sale 2024-03-27; on sale 2024-03-27: both sources agree"
+   },
+   "order": 75,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Robert Gill"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-45",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "45",
+   "title": "Wolverine (2020) #45",
+   "date": {
+    "cover": "2024-05",
+    "onsale": "2024-03-13",
+    "source": "Marvel Database, \"Wolverine Vol 7 45\" (rev 11336858, fetched 2026-12-16): cover May 2024; Marvel Database, \"Wolverine Vol 7 45\" (rev 11336858, fetched 2026-12-16): release date March 13, 2024; Grand Comics Database, \"Wolverine (2020 series) #45\" (https://www.comics.org/issue/2616291/, fetched 2026-12-17): on sale 2024-03-13; on sale 2024-03-13: both sources agree"
+   },
+   "order": 76,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Victor LaValle",
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Geoff Shaw"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-46",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "46",
+   "title": "Wolverine (2020) #46",
+   "date": {
+    "cover": "2024-05",
+    "onsale": "2024-03-27",
+    "source": "Marvel Database, \"Wolverine Vol 7 46\" (rev 11336859, fetched 2026-12-16): cover May 2024; Marvel Database, \"Wolverine Vol 7 46\" (rev 11336859, fetched 2026-12-16): release date March 27, 2024; Grand Comics Database, \"Wolverine (2020 series) #46\" (https://www.comics.org/issue/2619621/, fetched 2026-12-17): on sale 2024-03-27; on sale 2024-03-27: both sources agree"
+   },
+   "order": 77,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy",
+     "Victor LaValle"
+    ],
+    "artists": [
+     "Cory Smith"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-47",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "47",
+   "title": "Wolverine (2020) #47",
+   "date": {
+    "cover": "2024-06",
+    "onsale": "2024-04-10",
+    "source": "Marvel Database, \"Wolverine Vol 7 47\" (rev 11336860, fetched 2026-12-16): cover June 2024; Marvel Database, \"Wolverine Vol 7 47\" (rev 11336860, fetched 2026-12-16): release date April 10, 2024; Grand Comics Database, \"Wolverine (2020 series) #47\" (https://www.comics.org/issue/2622353/, fetched 2026-12-17): on sale 2024-04-10; on sale 2024-04-10: both sources agree"
+   },
+   "order": 78,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Victor LaValle",
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Geoff Shaw"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-48",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "48",
+   "title": "Wolverine (2020) #48",
+   "date": {
+    "cover": "2024-06",
+    "onsale": "2024-04-24",
+    "source": "Marvel Database, \"Wolverine Vol 7 48\" (rev 11336861, fetched 2026-12-16): cover June 2024; Marvel Database, \"Wolverine Vol 7 48\" (rev 11336861, fetched 2026-12-16): release date April 24, 2024; Grand Comics Database, \"Wolverine (2020 series) #48\" (https://www.comics.org/issue/2626461/, fetched 2026-12-17): on sale 2024-04-24; on sale 2024-04-24: both sources agree"
+   },
+   "order": 79,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy",
+     "Victor LaValle"
+    ],
+    "artists": [
+     "Cory Smith"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-49",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "49",
+   "title": "Wolverine (2020) #49",
+   "date": {
+    "cover": "2024-07",
+    "onsale": "2024-05-08",
+    "source": "Marvel Database, \"Wolverine Vol 7 49\" (rev 11336862, fetched 2026-12-16): cover July 2024; Marvel Database, \"Wolverine Vol 7 49\" (rev 11336862, fetched 2026-12-16): release date May 8, 2024; Grand Comics Database, \"Wolverine (2020 series) #49\" (https://www.comics.org/issue/2629232/, fetched 2026-12-17): on sale 2024-05-08; on sale 2024-05-08: both sources agree"
+   },
+   "order": 80,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Victor LaValle",
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Geoff Shaw"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2020-50",
+   "series": "Wolverine",
+   "vol": "2020",
+   "num": "50",
+   "title": "Wolverine (2020) #50",
+   "date": {
+    "cover": "2024-07",
+    "onsale": "2024-05-29",
+    "source": "Marvel Database, \"Wolverine Vol 7 50\" (rev 11336864, fetched 2026-12-16): cover July 2024; Marvel Database, \"Wolverine Vol 7 50\" (rev 11336864, fetched 2026-12-16): release date May 29, 2024; Grand Comics Database, \"Wolverine (2020 series) #50\" (https://www.comics.org/issue/2633822/, fetched 2026-12-17): on sale 2024-05-29; on sale 2024-05-29: both sources agree"
+   },
+   "order": 81,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Benjamin Percy",
+     "Victor LaValle",
+     "Larry Hama"
+    ],
+    "artists": [
+     "Geoff Shaw",
+     "Cory Smith",
+     "Daniel Picciotto",
+     "Javier Fernandez"
+    ]
+   }
+  }
+ ]
+}

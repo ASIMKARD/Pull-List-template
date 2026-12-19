@@ -1,0 +1,1104 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "decimation",
+ "name": "Decimation",
+ "chapters": [
+  {
+   "issueId": "new-x-men-2004-20",
+   "series": "New X-Men",
+   "vol": "2004",
+   "num": "20",
+   "title": "New X-Men (2004) #20",
+   "date": {
+    "cover": "2006-01",
+    "onsale": "2005-11-09",
+    "source": "Marvel Database, \"New X-Men Vol 2 20\" (rev 11324344, fetched 2026-12-16): cover January 2006; Marvel Database, \"New X-Men Vol 2 20\" (rev 11324344, fetched 2026-12-16): release date November 9, 2005; Grand Comics Database, \"New X-Men (2004 series) #20\" (https://www.comics.org/issue/291247/, fetched 2026-12-16): on sale 2005-11-09; on sale 2005-11-09: both sources agree"
+   },
+   "order": 1,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Craig Kyle",
+     "Chris Yost"
+    ],
+    "artists": [
+     "Mark Brooks"
+    ]
+   }
+  },
+  {
+   "issueId": "decimation-house-of-m-the-day-after-2006-1",
+   "series": "Decimation: House of M - The Day After",
+   "vol": "2006",
+   "num": "1",
+   "title": "Decimation: House of M - The Day After #1",
+   "date": {
+    "cover": "2006-01",
+    "onsale": "2005-11-09",
+    "source": "Marvel Database, \"Decimation: House of M - The Day After Vol 1 1\" (rev 11312153, fetched 2026-12-18): cover January 2006; Marvel Database, \"Decimation: House of M - The Day After Vol 1 1\" (rev 11312153, fetched 2026-12-18): release date November 9, 2005; Grand Comics Database, \"Decimation: House of M - The Day After (2006 series) #1\" (https://www.comics.org/issue/273279/, fetched 2026-12-17): on sale 2005-11-09; on sale 2005-11-09: both sources agree"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 101,
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Randy Green",
+     "Aaron Lopresti"
+    ]
+   }
+  },
+  {
+   "issueId": "new-excalibur-2006-1",
+   "series": "New Excalibur",
+   "vol": "2006",
+   "num": "1",
+   "title": "New Excalibur #1",
+   "date": {
+    "cover": "2006-01",
+    "onsale": "2005-11-09",
+    "source": "Marvel Database, \"New Excalibur Vol 1 1\" (rev 11323866, fetched 2026-12-18): cover January 2006; Marvel Database, \"New Excalibur Vol 1 1\" (rev 11323866, fetched 2026-12-18): release date November 9, 2005; Grand Comics Database, \"New Excalibur (2006 series) #1\" (https://www.comics.org/issue/273274/, fetched 2026-12-18): on sale 2005-11-09; on sale 2005-11-09: both sources agree"
+   },
+   "order": 3,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 102,
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Michael Ryan"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-177",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "177",
+   "title": "X-Men (1991) #177",
+   "date": {
+    "cover": "2006-01",
+    "onsale": "2005-11-16",
+    "source": "Marvel Database, \"X-Men Vol 2 177\" (rev 11338662, fetched 2026-12-18): cover January 2006; Marvel Database, \"X-Men Vol 2 177\" (rev 11338662, fetched 2026-12-18): release date November 16, 2005; on sale 2005-11-16: one source (Marvel Database)"
+   },
+   "order": 4,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Salvador Larroca"
+    ]
+   }
+  },
+  {
+   "issueId": "mutopia-x-2005-5",
+   "series": "Mutopia X",
+   "vol": "2005",
+   "num": "5",
+   "title": "Mutopia X #5",
+   "date": {
+    "cover": "2006-01",
+    "onsale": "2005-11-16",
+    "source": "Marvel Database, \"Mutopia X Vol 1 5\" (rev 11323453, fetched 2026-12-18): cover January 2006; Marvel Database, \"Mutopia X Vol 1 5\" (rev 11323453, fetched 2026-12-18): release date November 16, 2005; on sale 2005-11-16: one source (Marvel Database)"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 401,
+   "credits": {
+    "writers": [
+     "David Hine"
+    ],
+    "artists": [
+     "Lan Medina"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-466",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "466",
+   "title": "Uncanny X-Men #466",
+   "date": {
+    "cover": "2006-01",
+    "onsale": "2005-11-23",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 466\" (rev 11334502, fetched 2026-12-18): cover January 2006; Marvel Database, \"Uncanny X-Men Vol 1 466\" (rev 11334502, fetched 2026-12-18): release date November 23, 2005; on sale 2005-11-23: one source (Marvel Database)"
+   },
+   "order": 6,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 402,
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   }
+  },
+  {
+   "issueId": "generation-m-2006-1",
+   "series": "Generation M",
+   "vol": "2006",
+   "num": "1",
+   "title": "Generation M #1",
+   "date": {
+    "cover": "2006-01",
+    "onsale": "2005-11-30",
+    "source": "Marvel Database, \"Generation M Vol 1 1\" (rev 11315248, fetched 2026-12-18): cover January 2006; Marvel Database, \"Generation M Vol 1 1\" (rev 11315248, fetched 2026-12-18): release date November 30, 2005; Grand Comics Database, \"Generation M (2006 series) #1\" (https://www.comics.org/issue/274476/, fetched 2026-12-17): on sale 2005-11-30; on sale 2005-11-30: both sources agree"
+   },
+   "order": 7,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Paul Jenkins"
+    ],
+    "artists": [
+     "Ramon Bachs"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-178",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "178",
+   "title": "X-Men (1991) #178",
+   "date": {
+    "cover": "2006-01",
+    "onsale": "2005-11-30",
+    "source": "Marvel Database, \"X-Men Vol 2 178\" (rev 11338663, fetched 2026-12-18): cover January 2006; Marvel Database, \"X-Men Vol 2 178\" (rev 11338663, fetched 2026-12-18): release date November 30, 2005; on sale 2005-11-30: one source (Marvel Database)"
+   },
+   "order": 8,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Salvador Larroca"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2003-36",
+   "series": "Wolverine",
+   "vol": "2003",
+   "num": "36",
+   "title": "Wolverine (2003) #36",
+   "date": {
+    "cover": "2006-01",
+    "onsale": "2005-11-30",
+    "source": "Marvel Database, \"Wolverine Vol 3 36\" (rev 11336698, fetched 2026-12-16): cover January 2006; Marvel Database, \"Wolverine Vol 3 36\" (rev 11336698, fetched 2026-12-16): release date November 30, 2005; Grand Comics Database, \"Wolverine (2003 series) #36\" (https://www.comics.org/issue/264138/, fetched 2026-12-17): on sale 2005-11-30; on sale 2005-11-30: both sources agree"
+   },
+   "order": 9,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Daniel Way"
+    ],
+    "artists": [
+     "Javier Saltares"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-2006-1",
+   "series": "X-Factor",
+   "vol": "2006",
+   "num": "1",
+   "title": "X-Factor (2005) #1",
+   "date": {
+    "cover": "2006-01",
+    "onsale": "2005-12-14",
+    "source": "Marvel Database, \"X-Factor Vol 3 1\" (rev 11337516, fetched 2026-12-16): cover January 2006; Marvel Database, \"X-Factor Vol 3 1\" (rev 11337516, fetched 2026-12-16): release date December 14, 2005; Grand Comics Database, \"X-Factor (2006 series) #1\" (https://www.comics.org/issue/272954/, fetched 2026-12-17): on sale 2005-12-14; on sale 2005-12-14: both sources agree"
+   },
+   "order": 10,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Ryan Sook"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2003-37",
+   "series": "Wolverine",
+   "vol": "2003",
+   "num": "37",
+   "title": "Wolverine (2003) #37",
+   "date": {
+    "cover": "2006-02",
+    "onsale": "2005-11-30",
+    "source": "Marvel Database, \"Wolverine Vol 3 37\" (rev 11336699, fetched 2026-12-16): cover February 2006; Marvel Database, \"Wolverine Vol 3 37\" (rev 11336699, fetched 2026-12-16): release date December 28, 2005; Grand Comics Database, \"Wolverine (2003 series) #37\" (https://www.comics.org/issue/264139/, fetched 2026-12-17): on sale 2005-11-30; on sale 2005-11-30: the sources disagree; a tie goes to GCD"
+   },
+   "order": 11,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Daniel Way"
+    ],
+    "artists": [
+     "Javier Saltares"
+    ]
+   }
+  },
+  {
+   "issueId": "new-excalibur-2006-2",
+   "series": "New Excalibur",
+   "vol": "2006",
+   "num": "2",
+   "title": "New Excalibur #2",
+   "date": {
+    "cover": "2006-02",
+    "onsale": "2005-12-07",
+    "source": "Marvel Database, \"New Excalibur Vol 1 2\" (rev 11323877, fetched 2026-12-18): cover February 2006; Marvel Database, \"New Excalibur Vol 1 2\" (rev 11323877, fetched 2026-12-18): release date December 7, 2005; Grand Comics Database, \"New Excalibur (2006 series) #2\" (https://www.comics.org/issue/273275/, fetched 2026-12-18): on sale 2005-12-07; on sale 2005-12-07: both sources agree"
+   },
+   "order": 12,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 101,
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Michael Ryan"
+    ]
+   }
+  },
+  {
+   "issueId": "son-of-m-2006-1",
+   "series": "Son of M",
+   "vol": "2006",
+   "num": "1",
+   "title": "Son of M #1",
+   "date": {
+    "cover": "2006-02",
+    "onsale": "2005-12-14",
+    "source": "Marvel Database, \"Son of M Vol 1 1\" (rev 11328040, fetched 2026-12-18): cover February 2006; Marvel Database, \"Son of M Vol 1 1\" (rev 11328040, fetched 2026-12-18): release date December 14, 2005; on sale 2005-12-14: one source (Marvel Database)"
+   },
+   "order": 13,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "David Hine"
+    ],
+    "artists": [
+     "Roy Allan Martinez"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-179",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "179",
+   "title": "X-Men (1991) #179",
+   "date": {
+    "cover": "2006-02",
+    "onsale": "2005-12-14",
+    "source": "Marvel Database, \"X-Men Vol 2 179\" (rev 11338664, fetched 2026-12-18): cover February 2006; Marvel Database, \"X-Men Vol 2 179\" (rev 11338664, fetched 2026-12-18): release date December 14, 2005; on sale 2005-12-14: one source (Marvel Database)"
+   },
+   "order": 14,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Peter Milligan"
+    ],
+    "artists": [
+     "Salvador Larroca"
+    ]
+   }
+  },
+  {
+   "issueId": "new-x-men-2004-21",
+   "series": "New X-Men",
+   "vol": "2004",
+   "num": "21",
+   "title": "New X-Men (2004) #21",
+   "date": {
+    "cover": "2006-02",
+    "onsale": "2005-12-14",
+    "source": "Marvel Database, \"New X-Men Vol 2 21\" (rev 11324345, fetched 2026-12-16): cover February 2006; Marvel Database, \"New X-Men Vol 2 21\" (rev 11324345, fetched 2026-12-16): release date December 14, 2005; Grand Comics Database, \"New X-Men (2004 series) #21\" (https://www.comics.org/issue/291248/, fetched 2026-12-16): on sale 2005-12-14; on sale 2005-12-14: both sources agree"
+   },
+   "order": 15,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Craig Kyle",
+     "Chris Yost"
+    ],
+    "artists": [
+     "Mark Brooks"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-467",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "467",
+   "title": "Uncanny X-Men #467",
+   "date": {
+    "cover": "2006-02",
+    "onsale": "2005-12-14",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 467\" (rev 11334503, fetched 2026-12-18): cover February 2006; Marvel Database, \"Uncanny X-Men Vol 1 467\" (rev 11334503, fetched 2026-12-18): release date December 14, 2005; on sale 2005-12-14: one source (Marvel Database)"
+   },
+   "order": 16,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 401,
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   }
+  },
+  {
+   "issueId": "generation-m-2006-2",
+   "series": "Generation M",
+   "vol": "2006",
+   "num": "2",
+   "title": "Generation M #2",
+   "date": {
+    "cover": "2006-02",
+    "onsale": "2005-12-21",
+    "source": "Marvel Database, \"Generation M Vol 1 2\" (rev 11315249, fetched 2026-12-18): cover February 2006; Marvel Database, \"Generation M Vol 1 2\" (rev 11315249, fetched 2026-12-18): release date December 21, 2005; Grand Comics Database, \"Generation M (2006 series) #2\" (https://www.comics.org/issue/274477/, fetched 2026-12-17): on sale 2005-12-21; on sale 2005-12-21: both sources agree"
+   },
+   "order": 17,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Paul Jenkins"
+    ],
+    "artists": [
+     "Ramon Bachs"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-2006-2",
+   "series": "X-Factor",
+   "vol": "2006",
+   "num": "2",
+   "title": "X-Factor (2005) #2",
+   "date": {
+    "cover": "2006-02",
+    "onsale": "2005-12-29",
+    "source": "Marvel Database, \"X-Factor Vol 3 2\" (rev 11337527, fetched 2026-12-16): cover February 2006; Marvel Database, \"X-Factor Vol 3 2\" (rev 11337527, fetched 2026-12-16): release date December 28, 2005; Grand Comics Database, \"X-Factor (2006 series) #2\" (https://www.comics.org/issue/272955/, fetched 2026-12-17): on sale 2005-12-29; on sale 2005-12-29: the sources disagree; a tie goes to GCD"
+   },
+   "order": 18,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Ryan Sook",
+     "Dennis Calero"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2003-38",
+   "series": "Wolverine",
+   "vol": "2003",
+   "num": "38",
+   "title": "Wolverine (2003) #38",
+   "date": {
+    "cover": "2006-03",
+    "onsale": "2005-12-29",
+    "source": "Marvel Database, \"Wolverine Vol 3 38\" (rev 11336701, fetched 2026-12-16): cover March 2006; Marvel Database, \"Wolverine Vol 3 38\" (rev 11336701, fetched 2026-12-16): release date January 25, 2006; Grand Comics Database, \"Wolverine (2003 series) #38\" (https://www.comics.org/issue/272939/, fetched 2026-12-17): on sale 2005-12-29; on sale 2005-12-29: the sources disagree; a tie goes to GCD"
+   },
+   "order": 19,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Daniel Way"
+    ],
+    "artists": [
+     "Javier Saltares"
+    ]
+   }
+  },
+  {
+   "issueId": "new-excalibur-2006-3",
+   "series": "New Excalibur",
+   "vol": "2006",
+   "num": "3",
+   "title": "New Excalibur #3",
+   "date": {
+    "cover": "2006-03",
+    "onsale": "2006-01-04",
+    "source": "Marvel Database, \"New Excalibur Vol 1 3\" (rev 11323884, fetched 2026-12-18): cover March 2006; Marvel Database, \"New Excalibur Vol 1 3\" (rev 11323884, fetched 2026-12-18): release date January 4, 2006; Grand Comics Database, \"New Excalibur (2006 series) #3\" (https://www.comics.org/issue/273276/, fetched 2026-12-18): on sale 2006-01-04; on sale 2006-01-04: both sources agree"
+   },
+   "order": 20,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 101,
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Michael Ryan"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-the-198-2006-1",
+   "series": "X-Men: The 198",
+   "vol": "2006",
+   "num": "1",
+   "title": "X-Men: The 198 #1",
+   "date": {
+    "cover": "2006-03",
+    "onsale": "2006-01-11",
+    "source": "Marvel Database, \"X-Men: The 198 Vol 1 1\" (rev 11339436, fetched 2026-12-18): cover March 2006; Marvel Database, \"X-Men: The 198 Vol 1 1\" (rev 11339436, fetched 2026-12-18): release date January 11, 2006; on sale 2006-01-11: one source (Marvel Database)"
+   },
+   "order": 21,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "David Hine"
+    ],
+    "artists": [
+     "Jim Muniz"
+    ]
+   }
+  },
+  {
+   "issueId": "son-of-m-2006-2",
+   "series": "Son of M",
+   "vol": "2006",
+   "num": "2",
+   "title": "Son of M #2",
+   "date": {
+    "cover": "2006-03",
+    "onsale": "2006-01-11",
+    "source": "Marvel Database, \"Son of M Vol 1 2\" (rev 11328041, fetched 2026-12-18): cover March 2006; Marvel Database, \"Son of M Vol 1 2\" (rev 11328041, fetched 2026-12-18): release date January 11, 2006; on sale 2006-01-11: one source (Marvel Database)"
+   },
+   "order": 22,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "David Hine"
+    ],
+    "artists": [
+     "Roy Allan Martinez"
+    ]
+   }
+  },
+  {
+   "issueId": "new-x-men-2004-22",
+   "series": "New X-Men",
+   "vol": "2004",
+   "num": "22",
+   "title": "New X-Men (2004) #22",
+   "date": {
+    "cover": "2006-03",
+    "onsale": "2006-01-11",
+    "source": "Marvel Database, \"New X-Men Vol 2 22\" (rev 11324346, fetched 2026-12-16): cover March 2006; Marvel Database, \"New X-Men Vol 2 22\" (rev 11324346, fetched 2026-12-16): release date January 11, 2006; Grand Comics Database, \"New X-Men (2004 series) #22\" (https://www.comics.org/issue/291249/, fetched 2026-12-16): on sale 2006-01-11; on sale 2006-01-11: both sources agree"
+   },
+   "order": 23,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Craig Kyle",
+     "Chris Yost"
+    ],
+    "artists": [
+     "Mark Brooks"
+    ]
+   }
+  },
+  {
+   "issueId": "generation-m-2006-3",
+   "series": "Generation M",
+   "vol": "2006",
+   "num": "3",
+   "title": "Generation M #3",
+   "date": {
+    "cover": "2006-03",
+    "onsale": "2006-01-18",
+    "source": "Marvel Database, \"Generation M Vol 1 3\" (rev 11315250, fetched 2026-12-18): cover March 2006; Marvel Database, \"Generation M Vol 1 3\" (rev 11315250, fetched 2026-12-18): release date January 18, 2006; Grand Comics Database, \"Generation M (2006 series) #3\" (https://www.comics.org/issue/274478/, fetched 2026-12-17): on sale 2006-01-18; on sale 2006-01-18: both sources agree"
+   },
+   "order": 24,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Paul Jenkins"
+    ],
+    "artists": [
+     "Ramon Bachs"
+    ]
+   }
+  },
+  {
+   "issueId": "sentinel-squad-o-n-e-2006-1",
+   "series": "Sentinel Squad O*N*E",
+   "vol": "2006",
+   "num": "1",
+   "title": "Sentinel Squad O*N*E #1",
+   "date": {
+    "cover": "2006-03",
+    "onsale": "2006-01-18",
+    "source": "Marvel Database, \"Sentinel Squad O*N*E Vol 1 1\" (rev 11327295, fetched 2026-12-18): cover March 2006; Marvel Database, \"Sentinel Squad O*N*E Vol 1 1\" (rev 11327295, fetched 2026-12-18): release date January 18, 2006; on sale 2006-01-18: one source (Marvel Database)"
+   },
+   "order": 25,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 601,
+   "credits": {
+    "writers": [
+     "John Layman"
+    ],
+    "artists": [
+     "Aaron Lopresti"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-468",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "468",
+   "title": "Uncanny X-Men #468",
+   "date": {
+    "cover": "2006-03",
+    "onsale": "2006-01-18",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 468\" (rev 11334504, fetched 2026-12-18): cover March 2006; Marvel Database, \"Uncanny X-Men Vol 1 468\" (rev 11334504, fetched 2026-12-18): release date January 18, 2006; on sale 2006-01-18: one source (Marvel Database)"
+   },
+   "order": 26,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 602,
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-2006-3",
+   "series": "X-Factor",
+   "vol": "2006",
+   "num": "3",
+   "title": "X-Factor (2005) #3",
+   "date": {
+    "cover": "2006-03",
+    "onsale": "2006-02-01",
+    "source": "Marvel Database, \"X-Factor Vol 3 3\" (rev 11337602, fetched 2026-12-16): cover March 2006; Marvel Database, \"X-Factor Vol 3 3\" (rev 11337602, fetched 2026-12-16): release date February 1, 2006; Grand Comics Database, \"X-Factor (2006 series) #3\" (https://www.comics.org/issue/272956/, fetched 2026-12-17): on sale 2006-02-01; on sale 2006-02-01: both sources agree"
+   },
+   "order": 27,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Ryan Sook",
+     "Dennis Calero"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-the-198-2006-2",
+   "series": "X-Men: The 198",
+   "vol": "2006",
+   "num": "2",
+   "title": "X-Men: The 198 #2",
+   "date": {
+    "cover": "2006-04",
+    "onsale": "2006-02-08",
+    "source": "Marvel Database, \"X-Men: The 198 Vol 1 2\" (rev 11339437, fetched 2026-12-18): cover April 2006; Marvel Database, \"X-Men: The 198 Vol 1 2\" (rev 11339437, fetched 2026-12-18): release date February 8, 2006; on sale 2006-02-08: one source (Marvel Database)"
+   },
+   "order": 28,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "David Hine"
+    ],
+    "artists": [
+     "Jim Muniz"
+    ]
+   }
+  },
+  {
+   "issueId": "son-of-m-2006-3",
+   "series": "Son of M",
+   "vol": "2006",
+   "num": "3",
+   "title": "Son of M #3",
+   "date": {
+    "cover": "2006-04",
+    "onsale": "2006-02-08",
+    "source": "Marvel Database, \"Son of M Vol 1 3\" (rev 11328042, fetched 2026-12-18): cover April 2006; Marvel Database, \"Son of M Vol 1 3\" (rev 11328042, fetched 2026-12-18): release date February 8, 2006; on sale 2006-02-08: one source (Marvel Database)"
+   },
+   "order": 29,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "David Hine"
+    ],
+    "artists": [
+     "Roy Allan Martinez"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-unlimited-2004-13",
+   "series": "X-Men Unlimited",
+   "vol": "2004",
+   "num": "13",
+   "title": "X-Men Unlimited (2004) #13",
+   "date": {
+    "cover": "2006-04",
+    "onsale": "2006-02-08",
+    "source": "Marvel Database, \"X-Men Unlimited Vol 2 13\" (rev 11338492, fetched 2026-12-18): cover April 2006; Marvel Database, \"X-Men Unlimited Vol 2 13\" (rev 11338492, fetched 2026-12-18): release date February 8, 2006; on sale 2006-02-08: one source (Marvel Database)"
+   },
+   "order": 30,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 201,
+   "credits": {
+    "writers": [
+     "Hugh Sterbakov",
+     "Damon Hurd"
+    ],
+    "artists": [
+     "Sean Scoffield",
+     "Clay Mann"
+    ]
+   }
+  },
+  {
+   "issueId": "generation-m-2006-4",
+   "series": "Generation M",
+   "vol": "2006",
+   "num": "4",
+   "title": "Generation M #4",
+   "date": {
+    "cover": "2006-04",
+    "onsale": "2006-02-15",
+    "source": "Marvel Database, \"Generation M Vol 1 4\" (rev 11315251, fetched 2026-12-18): cover April 2006; Marvel Database, \"Generation M Vol 1 4\" (rev 11315251, fetched 2026-12-18): release date February 15, 2006; Grand Comics Database, \"Generation M (2006 series) #4\" (https://www.comics.org/issue/274479/, fetched 2026-12-17): on sale 2006-02-15; on sale 2006-02-15: both sources agree"
+   },
+   "order": 31,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Paul Jenkins"
+    ],
+    "artists": [
+     "Ramon Bachs"
+    ]
+   }
+  },
+  {
+   "issueId": "sentinel-squad-o-n-e-2006-2",
+   "series": "Sentinel Squad O*N*E",
+   "vol": "2006",
+   "num": "2",
+   "title": "Sentinel Squad O*N*E #2",
+   "date": {
+    "cover": "2006-04",
+    "onsale": "2006-02-15",
+    "source": "Marvel Database, \"Sentinel Squad O*N*E Vol 1 2\" (rev 11327296, fetched 2026-12-18): cover April 2006; Marvel Database, \"Sentinel Squad O*N*E Vol 1 2\" (rev 11327296, fetched 2026-12-18): release date February 15, 2006; on sale 2006-02-15: one source (Marvel Database)"
+   },
+   "order": 32,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 501,
+   "credits": {
+    "writers": [
+     "John Layman"
+    ],
+    "artists": [
+     "Aaron Lopresti"
+    ]
+   }
+  },
+  {
+   "issueId": "new-x-men-2004-23",
+   "series": "New X-Men",
+   "vol": "2004",
+   "num": "23",
+   "title": "New X-Men (2004) #23",
+   "date": {
+    "cover": "2006-04",
+    "onsale": "2006-02-22",
+    "source": "Marvel Database, \"New X-Men Vol 2 23\" (rev 11324347, fetched 2026-12-16): cover April 2006; Marvel Database, \"New X-Men Vol 2 23\" (rev 11324347, fetched 2026-12-16): release date February 22, 2006; Grand Comics Database, \"New X-Men (2004 series) #23\" (https://www.comics.org/issue/291250/, fetched 2026-12-16): on sale 2006-02-22; on sale 2006-02-22: both sources agree"
+   },
+   "order": 33,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Craig Kyle",
+     "Chris Yost"
+    ],
+    "artists": [
+     "Mark Brooks",
+     "Paul Pelletier"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2003-39",
+   "series": "Wolverine",
+   "vol": "2003",
+   "num": "39",
+   "title": "Wolverine (2003) #39",
+   "date": {
+    "cover": "2006-04",
+    "onsale": "2006-02-22",
+    "source": "Marvel Database, \"Wolverine Vol 3 39\" (rev 11336702, fetched 2026-12-16): cover April 2006; Marvel Database, \"Wolverine Vol 3 39\" (rev 11336702, fetched 2026-12-16): release date February 22, 2006; Grand Comics Database, \"Wolverine (2003 series) #39\" (https://www.comics.org/issue/272940/, fetched 2026-12-17): on sale 2006-02-22; on sale 2006-02-22: both sources agree"
+   },
+   "order": 34,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Daniel Way"
+    ],
+    "artists": [
+     "Javier Saltares"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-2006-4",
+   "series": "X-Factor",
+   "vol": "2006",
+   "num": "4",
+   "title": "X-Factor (2005) #4",
+   "date": {
+    "cover": "2006-04",
+    "onsale": "2006-03-01",
+    "source": "Marvel Database, \"X-Factor Vol 3 4\" (rev 11337614, fetched 2026-12-16): cover April 2006; Marvel Database, \"X-Factor Vol 3 4\" (rev 11337614, fetched 2026-12-16): release date March 1, 2006; Grand Comics Database, \"X-Factor (2006 series) #4\" (https://www.comics.org/issue/272957/, fetched 2026-12-17): on sale 2006-03-01; on sale 2006-03-01: both sources agree"
+   },
+   "order": 35,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Ryan Sook",
+     "Dennis Calero"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-the-198-2006-3",
+   "series": "X-Men: The 198",
+   "vol": "2006",
+   "num": "3",
+   "title": "X-Men: The 198 #3",
+   "date": {
+    "cover": "2006-05",
+    "onsale": "2006-03-08",
+    "source": "Marvel Database, \"X-Men: The 198 Vol 1 3\" (rev 11339438, fetched 2026-12-18): cover May 2006; Marvel Database, \"X-Men: The 198 Vol 1 3\" (rev 11339438, fetched 2026-12-18): release date March 8, 2006; on sale 2006-03-08: one source (Marvel Database)"
+   },
+   "order": 36,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "David Hine"
+    ],
+    "artists": [
+     "Jim Muniz"
+    ]
+   }
+  },
+  {
+   "issueId": "son-of-m-2006-4",
+   "series": "Son of M",
+   "vol": "2006",
+   "num": "4",
+   "title": "Son of M #4",
+   "date": {
+    "cover": "2006-05",
+    "onsale": "2006-03-08",
+    "source": "Marvel Database, \"Son of M Vol 1 4\" (rev 11328043, fetched 2026-12-18): cover May 2006; Marvel Database, \"Son of M Vol 1 4\" (rev 11328043, fetched 2026-12-18): release date March 8, 2006; on sale 2006-03-08: one source (Marvel Database)"
+   },
+   "order": 37,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "David Hine"
+    ],
+    "artists": [
+     "Roy Allan Martinez"
+    ]
+   }
+  },
+  {
+   "issueId": "generation-m-2006-5",
+   "series": "Generation M",
+   "vol": "2006",
+   "num": "5",
+   "title": "Generation M #5",
+   "date": {
+    "cover": "2006-05",
+    "onsale": "2006-03-15",
+    "source": "Marvel Database, \"Generation M Vol 1 5\" (rev 11315252, fetched 2026-12-18): cover May 2006; Marvel Database, \"Generation M Vol 1 5\" (rev 11315252, fetched 2026-12-18): release date March 15, 2006; Grand Comics Database, \"Generation M (2006 series) #5\" (https://www.comics.org/issue/274480/, fetched 2026-12-17): on sale 2006-03-15; on sale 2006-03-15: both sources agree"
+   },
+   "order": 38,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Paul Jenkins"
+    ],
+    "artists": [
+     "Ramon Bachs"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-2003-40",
+   "series": "Wolverine",
+   "vol": "2003",
+   "num": "40",
+   "title": "Wolverine (2003) #40",
+   "date": {
+    "cover": "2006-05",
+    "onsale": "2006-03-22",
+    "source": "Marvel Database, \"Wolverine Vol 3 40\" (rev 11336704, fetched 2026-12-16): cover May 2006; Marvel Database, \"Wolverine Vol 3 40\" (rev 11336704, fetched 2026-12-16): release date March 22, 2006; Grand Comics Database, \"Wolverine (2003 series) #40\" (https://www.comics.org/issue/277997/, fetched 2026-12-17): on sale 2006-03-22; on sale 2006-03-22: both sources agree"
+   },
+   "order": 39,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Daniel Way"
+    ],
+    "artists": [
+     "Javier Saltares"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-the-198-2006-4",
+   "series": "X-Men: The 198",
+   "vol": "2006",
+   "num": "4",
+   "title": "X-Men: The 198 #4",
+   "date": {
+    "cover": "2006-06",
+    "onsale": "2006-04-12",
+    "source": "Marvel Database, \"X-Men: The 198 Vol 1 4\" (rev 11339439, fetched 2026-12-18): cover June 2006; Marvel Database, \"X-Men: The 198 Vol 1 4\" (rev 11339439, fetched 2026-12-18): release date April 12, 2006; on sale 2006-04-12: one source (Marvel Database)"
+   },
+   "order": 40,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "David Hine"
+    ],
+    "artists": [
+     "Jim Muniz"
+    ]
+   }
+  },
+  {
+   "issueId": "son-of-m-2006-5",
+   "series": "Son of M",
+   "vol": "2006",
+   "num": "5",
+   "title": "Son of M #5",
+   "date": {
+    "cover": "2006-06",
+    "onsale": "2006-04-12",
+    "source": "Marvel Database, \"Son of M Vol 1 5\" (rev 11328044, fetched 2026-12-18): cover June 2006; Marvel Database, \"Son of M Vol 1 5\" (rev 11328044, fetched 2026-12-18): release date April 12, 2006; on sale 2006-04-12: one source (Marvel Database)"
+   },
+   "order": 41,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "David Hine"
+    ],
+    "artists": [
+     "Roy Allan Martinez"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-the-198-2006-5",
+   "series": "X-Men: The 198",
+   "vol": "2006",
+   "num": "5",
+   "title": "X-Men: The 198 #5",
+   "date": {
+    "cover": "2006-07",
+    "onsale": "2006-05-10",
+    "source": "Marvel Database, \"X-Men: The 198 Vol 1 5\" (rev 11339440, fetched 2026-12-18): cover July 2006; Marvel Database, \"X-Men: The 198 Vol 1 5\" (rev 11339440, fetched 2026-12-18): release date May 10, 2006; on sale 2006-05-10: one source (Marvel Database)"
+   },
+   "order": 42,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "David Hine"
+    ],
+    "artists": [
+     "Jim Muniz"
+    ]
+   }
+  },
+  {
+   "issueId": "son-of-m-2006-6",
+   "series": "Son of M",
+   "vol": "2006",
+   "num": "6",
+   "title": "Son of M #6",
+   "date": {
+    "cover": "2006-07",
+    "onsale": "2006-05-31",
+    "source": "Marvel Database, \"Son of M Vol 1 6\" (rev 11328045, fetched 2026-12-18): cover July 2006; Marvel Database, \"Son of M Vol 1 6\" (rev 11328045, fetched 2026-12-18): release date May 31, 2006; on sale 2006-05-31: one source (Marvel Database)"
+   },
+   "order": 43,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "David Hine"
+    ],
+    "artists": [
+     "Roy Allan Martinez"
+    ]
+   }
+  }
+ ]
+}

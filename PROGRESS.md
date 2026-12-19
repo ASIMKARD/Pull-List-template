@@ -3,10 +3,23 @@
 Updated at the end of every step. The next session starts by reading this file,
 `CLAUDE.md`, and Master-Repo `starter/v3/V3-SPEC.md`.
 
-**Harness:** 2163 assertions, 0 failed, 44 suites (T-X9, 18 Dec: +21 in 50-events, +10 in 9r-legacy-keymap, +3 in 10-schema; T-X8, 17 Dec: +21 in 50-events, +7 in 9d-story-filters; T-X6, 16 Dec: +5 in 23-verify-gate; T-X1 and T-X2, 16 Dec: +45 in the new 9r-legacy-keymap, +27 in the new 9s-publication-eras, +7 in 9f-visibility; Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 767 checks, 0 failed, 15 suites (T-X1 and T-X2, 16 Dec: +55 in 10-sweep, two Publication-order sets; +4 in 70-pwa, the old cache handed over; 12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
+**Harness:** 2211 assertions, 0 failed, 44 suites (X-Men's event masters, 19 Dec: +43 in 10-schema; T-X10, 18 Dec: +5 in 23-verify-gate; T-X9, 18 Dec: +21 in 50-events, +10 in 9r-legacy-keymap, +3 in 10-schema; T-X8, 17 Dec: +21 in 50-events, +7 in 9d-story-filters; T-X6, 16 Dec: +5 in 23-verify-gate; T-X1 and T-X2, 16 Dec: +45 in the new 9r-legacy-keymap, +27 in the new 9s-publication-eras, +7 in 9f-visibility; Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 767 checks, 0 failed, 15 suites (T-X1 and T-X2, 16 Dec: +55 in 10-sweep, two Publication-order sets; +4 in 70-pwa, the old cache handed over; 12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
 Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (+ 153 layout checks), session 5 at 1472 (+ 267 layout checks), session 6 at 1547 (+ 353), session 7 at 1645 (+ 409) and session 8's template work at 1720 (+ 468).
 
 ---
+
+## 19 Dec 2026 — the event masters: X-Men's 43 events (John, from X-Men Code #1)
+
+- **Decided (John, 19 Dec):** "After the stage 1 merge (Recommended)": one template PR adding X-Men's 43 event files to
+  `events/` byte for byte, with a "From X-Men" table in `events/README.md`; no code changes. X-Men's stage 1 merged on
+  19 Dec (X-men PR #1, `075780e`, tagged `v2`).
+- **Added to `events/`:** X-Men's 43 events, from Secret Wars (1984) to Age of Revelation, 1,256 chapters in all, each
+  byte for byte X-Men's copy at `075780e` (live as v2, build `153c03610394`, every live file checked by hash). Each
+  file's sha256 starts with the hash X-Men's build carries for it.
+- **Untouched:** Green Lantern's nine masters (X-Men's copies of them are byte for byte these; X-Men lists none of them).
+- **`events/README.md`** lists the 43 under "From X-Men", by their first chapter's cover date.
+- **Nothing else changes:** the demo has no events, so `data.js` and the build are as they were.
+- **Tests:** harness 2211 (+43: `10-schema` validates every master against `schema/event.schema.json`).
 
 ## 18 Dec 2026 — T-X10: one or two issues can't interleave (John, from X-Men Code #1)
 John's answer (18 Dec): "Approve, add to PR #25". PR #25 was merged (`e226290`, T-X1 to T-X9) before this commit reached it, so it is its own PR, #26, on the same branch started again from `main`.

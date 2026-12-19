@@ -1,0 +1,615 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "operation-zero-tolerance",
+ "name": "Operation: Zero Tolerance",
+ "chapters": [
+  {
+   "issueId": "generation-x-1994-26",
+   "series": "Generation X",
+   "vol": "1994",
+   "num": "26",
+   "title": "Generation X #26",
+   "date": {
+    "cover": "1997-04",
+    "onsale": "1997-02-12",
+    "source": "Marvel Database, \"Generation X Vol 1 26\" (rev 11315281, fetched 2026-12-16): cover April 1997; Marvel Database, \"Generation X Vol 1 26\" (rev 11315281, fetched 2026-12-16): release date February 12, 1997; on sale 1997-02-12: one source (Marvel Database)"
+   },
+   "order": 1,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Joe Bennett"
+    ]
+   }
+  },
+  {
+   "issueId": "generation-x-1994-27",
+   "series": "Generation X",
+   "vol": "1994",
+   "num": "27",
+   "title": "Generation X #27",
+   "date": {
+    "cover": "1997-05",
+    "onsale": "1997-03-13",
+    "source": "Marvel Database, \"Generation X Vol 1 27\" (rev 11315282, fetched 2026-12-16): cover May 1997; Marvel Database, \"Generation X Vol 1 27\" (rev 11315282, fetched 2026-12-16): release date March 12, 1997; Grand Comics Database, \"Generation X (1994 series) #27\" (https://www.comics.org/issue/60284/, fetched 2026-12-16): on sale 1997-03-13; on sale 1997-03-13: the sources disagree; a tie goes to GCD"
+   },
+   "order": 2,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell",
+     "Jim Mahfood"
+    ],
+    "artists": [
+     "Chris Bachalo",
+     "Pop Mhan",
+     "Jim Mahfood"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-65",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "65",
+   "title": "X-Men (1991) #65",
+   "date": {
+    "cover": "1997-06",
+    "onsale": "1997-04-16",
+    "source": "Marvel Database, \"X-Men Vol 2 65\" (rev 11338743, fetched 2026-12-16): cover June 1997; Marvel Database, \"X-Men Vol 2 65\" (rev 11338743, fetched 2026-12-16): release date April 16, 1997; Grand Comics Database, \"X-Men (1991 series) #65\" (https://www.comics.org/issue/84808/, fetched 2026-12-17): on sale 1997-04-16; on sale 1997-04-16: both sources agree"
+   },
+   "order": 3,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Carlos Pacheco"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-1991-67",
+   "series": "X-Force",
+   "vol": "1991",
+   "num": "67",
+   "title": "X-Force #67",
+   "date": {
+    "cover": "1997-06",
+    "onsale": "1997-04-23",
+    "source": "Marvel Database, \"X-Force Vol 1 67\" (rev 11337758, fetched 2026-12-16): cover June 1997; Marvel Database, \"X-Force Vol 1 67\" (rev 11337758, fetched 2026-12-16): release date April 23, 1997; Grand Comics Database, \"X-Force (1991 series) #67\" (https://www.comics.org/issue/83501/, fetched 2026-12-17): on sale 1997-04-23; on sale 1997-04-23: both sources agree"
+   },
+   "order": 4,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "John Francis Moore"
+    ],
+    "artists": [
+     "Adam Pollina"
+    ]
+   }
+  },
+  {
+   "issueId": "generation-x-1994-28",
+   "series": "Generation X",
+   "vol": "1994",
+   "num": "28",
+   "title": "Generation X #28",
+   "date": {
+    "cover": "1997-06",
+    "onsale": "1997-04-09",
+    "source": "Marvel Database, \"Generation X Vol 1 28\" (rev 11315283, fetched 2026-12-16): cover June 1997; Marvel Database, \"Generation X Vol 1 28\" (rev 11315283, fetched 2026-12-16): release date April 9, 1997; on sale 1997-04-09: one source (Marvel Database)"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Chris Bachalo",
+     "Bryan Hitch"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-66",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "66",
+   "title": "X-Men (1991) #66",
+   "date": {
+    "cover": "1997-08",
+    "onsale": "1997-06-18",
+    "source": "Marvel Database, \"X-Men Vol 2 66\" (rev 11338744, fetched 2026-12-16): cover August 1997; Marvel Database, \"X-Men Vol 2 66\" (rev 11338744, fetched 2026-12-16): release date June 18, 1997; Grand Comics Database, \"X-Men (1991 series) #66\" (https://www.comics.org/issue/84809/, fetched 2026-12-17): on sale 1997-06-18; on sale 1997-06-18: both sources agree"
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Carlos Pacheco"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-346",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "346",
+   "title": "Uncanny X-Men #346",
+   "date": {
+    "cover": "1997-08",
+    "onsale": "1997-06-04",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 346\" (rev 11334377, fetched 2026-12-16): cover August 1997; Marvel Database, \"Uncanny X-Men Vol 1 346\" (rev 11334377, fetched 2026-12-16): release date June 4, 1997; on sale 1997-06-04: one source (Marvel Database)"
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Joe Madureira",
+     "Rodney Ramos"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-1988-115",
+   "series": "Wolverine",
+   "vol": "1988",
+   "num": "115",
+   "title": "Wolverine #115",
+   "date": {
+    "cover": "1997-08",
+    "onsale": "1997-06-25",
+    "source": "Marvel Database, \"Wolverine Vol 2 115\" (rev 11336479, fetched 2026-12-16): cover August 1997; Marvel Database, \"Wolverine Vol 2 115\" (rev 11336479, fetched 2026-12-16): release date June 25, 1997; Grand Comics Database, \"Wolverine (1988 series) #115\" (https://www.comics.org/issue/68752/, fetched 2026-12-17): on sale 1997-06-25; on sale 1997-06-25: both sources agree"
+   },
+   "order": 8,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Larry Hama"
+    ],
+    "artists": [
+     "Leinil Francis Yu"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-1993-45",
+   "series": "Cable",
+   "vol": "1993",
+   "num": "45",
+   "title": "Cable #45",
+   "date": {
+    "cover": "1997-08",
+    "onsale": "1997-06-12",
+    "source": "Marvel Database, \"Cable Vol 1 45\" (rev 11308072, fetched 2026-12-16): cover August 1997; Marvel Database, \"Cable Vol 1 45\" (rev 11308072, fetched 2026-12-16): release date June 12, 1997; on sale 1997-06-12: one source (Marvel Database)"
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Randy Green"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-1991-68",
+   "series": "X-Force",
+   "vol": "1991",
+   "num": "68",
+   "title": "X-Force #68",
+   "date": {
+    "cover": "1997-08",
+    "onsale": "1997-06-25",
+    "source": "Marvel Database, \"X-Force Vol 1 68\" (rev 11337759, fetched 2026-12-16): cover August 1997; Marvel Database, \"X-Force Vol 1 68\" (rev 11337759, fetched 2026-12-16): release date June 25, 1997; Grand Comics Database, \"X-Force (1991 series) #68\" (https://www.comics.org/issue/83502/, fetched 2026-12-17): on sale 1997-06-25; on sale 1997-06-25: both sources agree"
+   },
+   "order": 10,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "John Francis Moore"
+    ],
+    "artists": [
+     "Pop Mhan"
+    ]
+   }
+  },
+  {
+   "issueId": "generation-x-1994-29",
+   "series": "Generation X",
+   "vol": "1994",
+   "num": "29",
+   "title": "Generation X #29",
+   "date": {
+    "cover": "1997-08",
+    "onsale": "1997-06-12",
+    "source": "Marvel Database, \"Generation X Vol 1 29\" (rev 11315284, fetched 2026-12-16): cover August 1997; Marvel Database, \"Generation X Vol 1 29\" (rev 11315284, fetched 2026-12-16): release date June 12, 1997; on sale 1997-06-12: one source (Marvel Database)"
+   },
+   "order": 11,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-67",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "67",
+   "title": "X-Men (1991) #67",
+   "date": {
+    "cover": "1997-09",
+    "onsale": "1997-07-16",
+    "source": "Marvel Database, \"X-Men Vol 2 67\" (rev 11338745, fetched 2026-12-16): cover September 1997; Marvel Database, \"X-Men Vol 2 67\" (rev 11338745, fetched 2026-12-16): release date July 16, 1997; Grand Comics Database, \"X-Men (1991 series) #67\" (https://www.comics.org/issue/84810/, fetched 2026-12-17): on sale 1997-07-16; on sale 1997-07-16: both sources agree"
+   },
+   "order": 12,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Carlos Pacheco"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-1988-116",
+   "series": "Wolverine",
+   "vol": "1988",
+   "num": "116",
+   "title": "Wolverine #116",
+   "date": {
+    "cover": "1997-09",
+    "onsale": "1997-07-23",
+    "source": "Marvel Database, \"Wolverine Vol 2 116\" (rev 11336480, fetched 2026-12-16): cover September 1997; Marvel Database, \"Wolverine Vol 2 116\" (rev 11336480, fetched 2026-12-16): release date July 23, 1997; Grand Comics Database, \"Wolverine (1988 series) #116\" (https://www.comics.org/issue/68753/, fetched 2026-12-17): on sale 1997-07-23; on sale 1997-07-23: both sources agree"
+   },
+   "order": 13,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Larry Hama"
+    ],
+    "artists": [
+     "Leinil Francis Yu"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-1993-46",
+   "series": "Cable",
+   "vol": "1993",
+   "num": "46",
+   "title": "Cable #46",
+   "date": {
+    "cover": "1997-09",
+    "onsale": "1997-07-02",
+    "source": "Marvel Database, \"Cable Vol 1 46\" (rev 11308073, fetched 2026-12-16): cover September 1997; Marvel Database, \"Cable Vol 1 46\" (rev 11308073, fetched 2026-12-16): release date July 2, 1997; Grand Comics Database, \"Cable (1993 series) #46\" (https://www.comics.org/issue/60773/, fetched 2026-12-16): on sale 1997-07-02; on sale 1997-07-02: both sources agree"
+   },
+   "order": 14,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Randy Green",
+     "Steve Harris"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-1991-69",
+   "series": "X-Force",
+   "vol": "1991",
+   "num": "69",
+   "title": "X-Force #69",
+   "date": {
+    "cover": "1997-09",
+    "onsale": "1997-07-23",
+    "source": "Marvel Database, \"X-Force Vol 1 69\" (rev 11337760, fetched 2026-12-16): cover September 1997; Marvel Database, \"X-Force Vol 1 69\" (rev 11337760, fetched 2026-12-16): release date July 23, 1997; Grand Comics Database, \"X-Force (1991 series) #69\" (https://www.comics.org/issue/83503/, fetched 2026-12-17): on sale 1997-07-23; on sale 1997-07-23: both sources agree"
+   },
+   "order": 15,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "John Francis Moore"
+    ],
+    "artists": [
+     "Adam Pollina"
+    ]
+   }
+  },
+  {
+   "issueId": "generation-x-1994-30",
+   "series": "Generation X",
+   "vol": "1994",
+   "num": "30",
+   "title": "Generation X #30",
+   "date": {
+    "cover": "1997-09",
+    "onsale": "1997-07-09",
+    "source": "Marvel Database, \"Generation X Vol 1 30\" (rev 11315286, fetched 2026-12-16): cover September 1997; Marvel Database, \"Generation X Vol 1 30\" (rev 11315286, fetched 2026-12-16): release date July 9, 1997; Grand Comics Database, \"Generation X (1994 series) #30\" (https://www.comics.org/issue/60734/, fetched 2026-12-16): on sale 1997-07-09; on sale 1997-07-09: both sources agree"
+   },
+   "order": 16,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-68",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "68",
+   "title": "X-Men (1991) #68",
+   "date": {
+    "cover": "1997-10",
+    "onsale": "1997-08-20",
+    "source": "Marvel Database, \"X-Men Vol 2 68\" (rev 11338746, fetched 2026-12-16): cover October 1997; Marvel Database, \"X-Men Vol 2 68\" (rev 11338746, fetched 2026-12-16): release date August 20, 1997; Grand Comics Database, \"X-Men (1991 series) #68\" (https://www.comics.org/issue/84811/, fetched 2026-12-17): on sale 1997-08-20; on sale 1997-08-20: both sources agree"
+   },
+   "order": 17,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell",
+     "Steve Seagle"
+    ],
+    "artists": [
+     "Pasqual Ferry"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-1988-117",
+   "series": "Wolverine",
+   "vol": "1988",
+   "num": "117",
+   "title": "Wolverine #117",
+   "date": {
+    "cover": "1997-10",
+    "onsale": "1997-08-27",
+    "source": "Marvel Database, \"Wolverine Vol 2 117\" (rev 11336481, fetched 2026-12-16): cover October 1997; Marvel Database, \"Wolverine Vol 2 117\" (rev 11336481, fetched 2026-12-16): release date August 27, 1997; Grand Comics Database, \"Wolverine (1988 series) #117\" (https://www.comics.org/issue/68754/, fetched 2026-12-17): on sale 1997-08-27; on sale 1997-08-27: both sources agree"
+   },
+   "order": 18,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Larry Hama"
+    ],
+    "artists": [
+     "Leinil Francis Yu"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-1993-47",
+   "series": "Cable",
+   "vol": "1993",
+   "num": "47",
+   "title": "Cable #47",
+   "date": {
+    "cover": "1997-10",
+    "onsale": "1997-08-06",
+    "source": "Marvel Database, \"Cable Vol 1 47\" (rev 11308074, fetched 2026-12-16): cover October 1997; Marvel Database, \"Cable Vol 1 47\" (rev 11308074, fetched 2026-12-16): release date August 6, 1997; Grand Comics Database, \"Cable (1993 series) #47\" (https://www.comics.org/issue/60889/, fetched 2026-12-16): on sale 1997-08-06; on sale 1997-08-06: both sources agree"
+   },
+   "order": 19,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Rob Haynes"
+    ]
+   }
+  },
+  {
+   "issueId": "x-force-1991-70",
+   "series": "X-Force",
+   "vol": "1991",
+   "num": "70",
+   "title": "X-Force #70",
+   "date": {
+    "cover": "1997-10",
+    "onsale": "1997-08-27",
+    "source": "Marvel Database, \"X-Force Vol 1 70\" (rev 11337762, fetched 2026-12-16): cover October 1997; Marvel Database, \"X-Force Vol 1 70\" (rev 11337762, fetched 2026-12-16): release date August 27, 1997; Grand Comics Database, \"X-Force (1991 series) #70\" (https://www.comics.org/issue/83504/, fetched 2026-12-17): on sale 1997-08-27; on sale 1997-08-27: both sources agree"
+   },
+   "order": 20,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "John Francis Moore"
+    ],
+    "artists": [
+     "Adam Pollina"
+    ]
+   }
+  },
+  {
+   "issueId": "generation-x-1994-31",
+   "series": "Generation X",
+   "vol": "1994",
+   "num": "31",
+   "title": "Generation X #31",
+   "date": {
+    "cover": "1997-10",
+    "onsale": "1997-08-13",
+    "source": "Marvel Database, \"Generation X Vol 1 31\" (rev 11315287, fetched 2026-12-16): cover October 1997; Marvel Database, \"Generation X Vol 1 31\" (rev 11315287, fetched 2026-12-16): release date August 13, 1997; on sale 1997-08-13: one source (Marvel Database)"
+   },
+   "order": 21,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-69",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "69",
+   "title": "X-Men (1991) #69",
+   "date": {
+    "cover": "1997-11",
+    "onsale": "1997-09-17",
+    "source": "Marvel Database, \"X-Men Vol 2 69\" (rev 11338747, fetched 2026-12-16): cover November 1997; Marvel Database, \"X-Men Vol 2 69\" (rev 11338747, fetched 2026-12-16): release date September 17, 1997; Grand Comics Database, \"X-Men (1991 series) #69\" (https://www.comics.org/issue/84812/, fetched 2026-12-17): on sale 1997-09-17; on sale 1997-09-17: both sources agree"
+   },
+   "order": 22,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Carlos Pacheco",
+     "Salvador Larroca"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-1988-118",
+   "series": "Wolverine",
+   "vol": "1988",
+   "num": "118",
+   "title": "Wolverine #118",
+   "date": {
+    "cover": "1997-11",
+    "onsale": "1997-09-24",
+    "source": "Marvel Database, \"Wolverine Vol 2 118\" (rev 11336483, fetched 2026-12-16): cover November 1997; Marvel Database, \"Wolverine Vol 2 118\" (rev 11336483, fetched 2026-12-16): release date September 24, 1997; Grand Comics Database, \"Wolverine (1988 series) #118\" (https://www.comics.org/issue/68755/, fetched 2026-12-17): on sale 1997-09-24; on sale 1997-09-24: both sources agree"
+   },
+   "order": 23,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Larry Hama"
+    ],
+    "artists": [
+     "Leinil Francis Yu"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-70",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "70",
+   "title": "X-Men (1991) #70",
+   "date": {
+    "cover": "1997-12",
+    "onsale": "1997-10-15",
+    "source": "Marvel Database, \"X-Men Vol 2 70\" (rev 11338749, fetched 2026-12-16): cover December 1997; Marvel Database, \"X-Men Vol 2 70\" (rev 11338749, fetched 2026-12-16): release date October 15, 1997; Grand Comics Database, \"X-Men (1991 series) #70\" (https://www.comics.org/issue/84813/, fetched 2026-12-17): on sale 1997-10-15; on sale 1997-10-15: both sources agree"
+   },
+   "order": 24,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Joe Kelly"
+    ],
+    "artists": [
+     "Carlos Pacheco"
+    ]
+   }
+  }
+ ]
+}

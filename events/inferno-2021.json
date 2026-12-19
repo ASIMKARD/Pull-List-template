@@ -1,0 +1,110 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "inferno-2021",
+ "name": "Inferno (2021)",
+ "chapters": [
+  {
+   "issueId": "inferno-2021-1",
+   "series": "Inferno",
+   "vol": "2021",
+   "num": "1",
+   "title": "Inferno (2021) #1",
+   "date": {
+    "cover": "2021-11",
+    "onsale": "2021-09-29",
+    "source": "Marvel Database, \"Inferno Vol 2 1\" (rev 11317886, fetched 2026-12-16): cover November 2021; Marvel Database, \"Inferno Vol 2 1\" (rev 11317886, fetched 2026-12-16): release date September 29, 2021; Grand Comics Database, \"Inferno (2021 series) #1\" (https://www.comics.org/issue/2265493/, fetched 2026-12-16): on sale 2021-09-29; on sale 2021-09-29: both sources agree"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Valerio Schiti"
+    ]
+   }
+  },
+  {
+   "issueId": "inferno-2021-2",
+   "series": "Inferno",
+   "vol": "2021",
+   "num": "2",
+   "title": "Inferno (2021) #2",
+   "date": {
+    "cover": "2021-12",
+    "onsale": "2021-10-27",
+    "source": "Marvel Database, \"Inferno Vol 2 2\" (rev 11317887, fetched 2026-12-16): cover December 2021; Marvel Database, \"Inferno Vol 2 2\" (rev 11317887, fetched 2026-12-16): release date October 27, 2021; Grand Comics Database, \"Inferno (2021 series) #2\" (https://www.comics.org/issue/2270920/, fetched 2026-12-16): on sale 2021-10-27; on sale 2021-10-27: both sources agree"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Stefano Caselli"
+    ]
+   }
+  },
+  {
+   "issueId": "inferno-2021-3",
+   "series": "Inferno",
+   "vol": "2021",
+   "num": "3",
+   "title": "Inferno (2021) #3",
+   "date": {
+    "cover": "2022-02",
+    "onsale": "2021-12-08",
+    "source": "Marvel Database, \"Inferno Vol 2 3\" (rev 11317888, fetched 2026-12-16): cover February 2022; Marvel Database, \"Inferno Vol 2 3\" (rev 11317888, fetched 2026-12-16): release date December 8, 2021; Grand Comics Database, \"Inferno (2021 series) #3\" (https://www.comics.org/issue/2285271/, fetched 2026-12-16): on sale 2021-12-08; on sale 2021-12-08: both sources agree"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "R.B. Silva",
+     "Stefano Caselli",
+     "Valerio Schiti"
+    ]
+   }
+  },
+  {
+   "issueId": "inferno-2021-4",
+   "series": "Inferno",
+   "vol": "2021",
+   "num": "4",
+   "title": "Inferno (2021) #4",
+   "date": {
+    "cover": "2022-03",
+    "onsale": "2022-01-05",
+    "source": "Marvel Database, \"Inferno Vol 2 4\" (rev 11317889, fetched 2026-12-16): cover March 2022; Marvel Database, \"Inferno Vol 2 4\" (rev 11317889, fetched 2026-12-16): release date January 5, 2022; Grand Comics Database, \"Inferno (2021 series) #4\" (https://www.comics.org/issue/2295957/, fetched 2026-12-16): on sale 2022-01-05; on sale 2022-01-05: both sources agree"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Valerio Schiti",
+     "Stefano Caselli"
+    ]
+   }
+  }
+ ]
+}
