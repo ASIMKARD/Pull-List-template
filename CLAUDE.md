@@ -90,6 +90,17 @@ a running log of what it did, and a word-for-word archive of the session.
 - Update `PROGRESS.md` at the end of every step.
 - Ask design questions as short multiple-choice options; locked decisions are
   never reopened. Percentage-only progress updates.
+- **Work through each stage without stopping for John's answers (John, 20 Dec, permanent).**
+  1. When a question comes up, take the Recommended option that follows John's existing rules, note it as a
+     default, and keep going.
+  2. Collect every question and ask them all together at the end of the stage, each with the default used. John
+     approves or changes them in one go.
+  3. Do the work that depends on an open default last, so a change is quick to redo.
+  4. Stop early only for: something going live or being merged; a template change (open it as a pull request and
+     keep working while it waits); or a clash with one of John's locked rules.
+
+  This changes when questions are asked, not what needs John's say-so: the say-so rules above still stop work
+  (point 4), and a session that must end still ends at a finished step ("Stop cleanly").
 - **Stop cleanly (John, permanent).**
   - Every step ends **committed, pushed and green**: the harness, the layout suite and CI.
   - Never start a step that can't be finished.
