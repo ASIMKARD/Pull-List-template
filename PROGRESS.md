@@ -8,6 +8,19 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
 
 ---
 
+## 20 Dec 2026 — working through a stage without stopping (John, from X-Men Code #1)
+
+- **John (20 Dec), word for word:** "From now on, work through each stage without stopping for my answers: 1. When a
+  question comes up, take the Recommended option that follows my existing rules, note it as a default, and keep going.
+  2. Collect every question and ask them all together at the end of the stage, each with the default you used. I'll
+  approve or change them in one go. 3. Do the work that depends on an open default last, so a change is quick to redo.
+  4. Stop early only for: something going live or being merged, a template change (open it as a PR and keep working
+  while it waits), or a clash with one of my locked rules. Also add this to the template's CLAUDE.md, under "Working
+  method", in your next template PR, so every future session works this way."
+- **`CLAUDE.md`, "Working method":** the four points, and a line that the say-so rules still stop work (point 4) and a
+  session that must end still ends at a finished step ("Stop cleanly").
+- **Nothing else changes.** Tests: harness 2211, layout 767, both unchanged.
+
 ## 19 Dec 2026 — the event masters: X-Men's 43 events (John, from X-Men Code #1)
 
 - **Decided (John, 19 Dec):** "After the stage 1 merge (Recommended)": one template PR adding X-Men's 43 event files to
