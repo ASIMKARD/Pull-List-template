@@ -204,6 +204,46 @@ module.exports = async function (t) {
          warns(r).filter(l => TX10.test(l)).length === 1, fails(r).concat(warns(r).filter(l => /T-X10|blocked/.test(l))).join(' | '));
   }
 
+  // ---------------------------------------------------------------- T-X11 (John, from X-Men Code #1): published apart
+  // Zeta: #1 in January 1979, then #2-13 monthly from June 1980, then #14 in January 1984 (a hero's years in a book, as
+  // X-Men's Avengers (1963)). Eta: #1-2 in January and February 1980, then #3-10 monthly from January 1982 (X-Men's
+  // Defenders (1972)). Inside the window they share (1980-1982) they read Eta, Zeta, Eta: 2 switches over 12+10 issues,
+  // which check_shown calls blocks, though every row reads at its cover month. `dated` puts Eta #3-10 back at 1980
+  // from June 1980 to May 1981 instead, read after Zeta #13 by a cited place: the same 2 switches shown, but their dates
+  // interleave.
+  const ym2 = (y, m) => y + '-' + String(m).padStart(2, '0');
+  const apart = dated => caseSet('apart-' + (dated ? 'dated' : 'published'), row => {
+    const at = (r, y, m) => Object.assign(r, { date: { cover: ym2(y, m), source: LEDGER } });
+    const d = [at(row('Zeta', 1, 0, 10), 1979, 1)];
+    for (let n = 2; n <= 13; n++) d.push(at(row('Zeta', n, 0, 10), 1980 + Math.floor((n + 3) / 12), (n + 3) % 12 + 1));
+    d.push(at(row('Zeta', 14, 0, 10), 1984, 1));
+    d.push(at(row('Eta', 1, 0, 10), 1980, 1), at(row('Eta', 2, 0, 10), 1980, 2));
+    for (let n = 3; n <= 10; n++) {
+      const k = 5 + Math.floor((n - 3) * 11 / 7);       // dated: June 1980 to May 1981, beside Zeta #2-13
+      const r = dated ? at(row('Eta', n, 0, 10), 1980 + Math.floor(k / 12), k % 12 + 1) : at(row('Eta', n, 0, 10), 1982, n - 2);
+      if (dated) r.place = { after: n === 3 ? 'zeta-1990-13' : 'eta-1990-' + (n - 1), source: LEDGER };
+      d.push(r);
+    }
+    return d;
+  });
+  const TX11 = /^WARN shown: shown as blocks: Eta \(1990\) vs Zeta \(1990\), 1980-1982: 2 switches over 10\+12 issues, not a failure \(T-X11: in cover-month order they switch 2 times too: published apart, not read apart\)$/;
+  {
+    const r = apart(false);
+    t.ok('T-X11: two series published apart (Zeta\'s years, then Eta\'s), each row at its cover month, pass the gate; the blocks are listed as a warning naming both switch counts',
+         r.status === 0 && /gate passed$/m.test(r.stdout) && warns(r).filter(l => TX11.test(l)).length === 1 && !/^FAIL/m.test(r.stdout),
+         fails(r).concat(warns(r).filter(l => /shown|blocked/.test(l))).join(' | '));
+    t.ok('…verify.py doesn\'t call them blocked either (Eta #1-2 read before Zeta inside the window), so only the order shown had a finding',
+         !warns(r).concat(fails(r)).some(l => /blocked, not interleaved: Eta vs Zeta/.test(l)), warns(r).concat(fails(r)).join(' | '));
+  }
+  {
+    const r = apart(true);
+    t.ok('…the same blocks shown when their dates interleave (Eta #3-10 dated beside Zeta #2-13, read after #13 by a cited place) still fail: "shown as blocks: Eta (1990) vs Zeta (1990)", with no T-X11 warning',
+         r.status === 1 && fails(r).some(l => /^FAIL shown: shown as blocks: Eta \(1990\) vs Zeta \(1990\), 1980-1981: 2 switches over 10\+12 issues$/.test(l)) &&
+         !warns(r).some(l => /T-X11/.test(l)), fails(r).concat(warns(r).filter(l => /shown|T-X11/.test(l))).join(' | '));
+  }
+  t.ok('…and the flashback case above, shown as blocks against its dates, still fails with no T-X11 warning',
+       fb0.status === 1 && !warns(fb0).some(l => /T-X11/.test(l)), warns(fb0).filter(l => /T-X11/.test(l)).join(' | '));
+
   const both = run([path.join(FIX, 'gate', 'duplicate-title', 'dataset.json'), path.join(FIX, 'minimal', 'dataset.json')]);
   t.ok('verify.py keeps its findings in module lists; the gate clears them, so one dataset\'s failures never carry into the next',
        both.status === 1 && /minimal\/dataset\.json: \d+ rows, 0 failures/.test(both.stdout), both.stdout.slice(-200));
