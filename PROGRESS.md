@@ -8,6 +8,20 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
 
 ---
 
+## 26 Dec 2026 — T-X12: CI's time limit, 90 → 180 minutes (John, from X-Men Code #1)
+
+John's answer (26 Dec, S4-D16): "Raise the limit to 180".
+- **Why:** X-Men's stage 4 (5,165 rows, ASIMKARD/X-men#3) passed CI in 73 of its 90 minutes, against 39 on its 3,485 rows
+  of stage 3. Most of it, 54 minutes, is 45-root's reachability sweep on the tracker's own data. It scrolls to each of
+  the list's 29,429 controls and hit-tests it there, in every skin and width, and on a 623,675-px page each scroll and
+  hit-test costs about 5 ms. That cost grows with the page, so the time grows faster than the rows. The next era (the
+  90s) would pass 90 (X-Men's Research-Repo `proofs/ci-time-stage4.json`).
+- **The change:** `.github/workflows/harness.yml`, `timeout-minutes: 180`, with the reason in its comment. Nothing else.
+  GitHub allows 360. A smaller tracker still takes as long as before.
+- **Tests:** harness unchanged (no test reads the limit); `--check` fresh.
+
+---
+
 ## 23 Dec 2026 — T-X11: published apart is not read apart (from X-Men Code #1, for John's approval)
 Opened as its own pull request while X-Men's stage 4 goes on (John, 20 Dec: "a template change (open it as a PR and
 keep working while it waits)").
