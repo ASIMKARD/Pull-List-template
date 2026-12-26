@@ -8,7 +8,7 @@
    - its era banners, split and one colour: every text on the banner at 4.5:1;
    - both of those under every ring setting too, when the data offers the rings (T5);
    - reachability: every control on every tab, at 390 and 320 px and with the
-     largest text and buttons (V-5). */
+     largest text and buttons (V-5); the list one era at a time, and whole once (T-X13). */
 'use strict';
 const { ROOT, ROOT_DATASET, loadData } = require('../lib/helpers');
 const { serve, open, openAll, openSettings, reachability, closeBrowser } = require('./lib');
@@ -146,25 +146,67 @@ module.exports = async function (t) {
          flaggedEras.length === 0 || (SKINS.includes('pull') && flaggedSeen > 0), String(flaggedSeen));
 
     // ------------------------------------------------ reachability: every control, every skin it offers (V-5)
-    const unreachable = [];
-    let counted = 0;
+    /* The list one era at a time (T-X13; X-Men Code #1, S5-D5): after Expand all, each era open on its own in turn,
+       every other era closed, in every skin and size; and once with every era open, in the first skin at 390 px. A
+       hit test costs more the bigger the page (about 5 ms on X-Men's 6,109 rows, at any point), so with every era open
+       in every skin and size the sweep grew faster than the rows squared. One era at a time, every control is still
+       checked: the controls in the era bodies, counted over the passes, are the controls in them with every era open. */
+    const unreachable = [], short = [];
+    let counted = 0, eraPasses = 0;
+    const listControls = (page, only) => page.evaluate(only => {
+      const live = el => !el.closest('[hidden]') && !el.closest('[inert]');
+      const inBody = [...document.querySelectorAll('.era > [id^="era-body-"]')].map(b => ({
+        e: b.id.slice(9), n: [...b.querySelectorAll('button, a[href], input, select, textarea')].filter(live).length }));
+      return only === undefined ? inBody.reduce((a, b) => a + b.n, 0)
+        : { own: (inBody.find(b => b.e === only) || { n: 0 }).n, others: inBody.filter(b => b.e !== only).reduce((a, b) => a + b.n, 0) };
+    }, only);
+    const eraAlone = (page, e) => page.evaluate(e => {
+      for (const era of document.querySelectorAll('.era')) {
+        const h = era.querySelector(':scope > .era-head');
+        if (h && (h.getAttribute('aria-expanded') === 'true') !== (era.dataset.e === e)) h.click();
+      }
+    }, e);
     for (const skin of SKINS) {
       for (const [w, extra] of [[390, {}], [320, {}], [320, LARGEST]]) {
+        const at = skin + ' @' + w + (extra.tap ? ' largest' : '');
         const pg = await open(srv.url, { width: w, reducedMotion: 'reduce', storage: seed(Object.assign({ skin }, extra)) });
         for (const tab of ['list', 'reading', 'reviews', 'settings']) {
-          if (tab === 'list') await openAll(pg.page);
-          else if (tab === 'settings') await openSettings(pg.page);
+          if (tab === 'list') {
+            await openAll(pg.page);
+            if (skin === SKINS[0] && w === 390) {          // the whole list open, once
+              const r = await reachability(pg.page);
+              counted += r.n;
+              r.bad.forEach(x => unreachable.push(at + ' list, every era open: ' + x));
+            }
+            const all = await listControls(pg.page);
+            const eras = await pg.page.evaluate(() => [...document.querySelectorAll('.era')].map(e => e.dataset.e));
+            let seen = 0;
+            for (const e of eras) {
+              await eraAlone(pg.page, e);
+              const c = await listControls(pg.page, e);
+              if (c.others) short.push(at + ' era ' + e + ': ' + c.others + ' controls of other eras still showing');
+              const r = await reachability(pg.page);
+              counted += r.n; seen += c.own; eraPasses++;
+              r.bad.forEach(x => unreachable.push(at + ' list, era ' + e + ' alone: ' + x));
+            }
+            if (!all) short.push(at + ': no controls found in the era bodies (.era > [id^="era-body-"])');
+            if (seen !== all) short.push(at + ': ' + seen + ' of the list\'s ' + all + ' controls checked one era at a time');
+            continue;
+          }
+          if (tab === 'settings') await openSettings(pg.page);
           else await pg.page.click('#tab-' + tab);
           const r = await reachability(pg.page);
           counted += r.n;
-          r.bad.forEach(x => unreachable.push(skin + ' @' + w + (extra.tap ? ' largest' : '') + ' ' + tab + ': ' + x));
+          r.bad.forEach(x => unreachable.push(at + ' ' + tab + ': ' + x));
         }
-        if (pg.errors.length) unreachable.push(skin + ' @' + w + ': errors ' + pg.errors.join(' | '));
+        if (pg.errors.length) unreachable.push(at + ': errors ' + pg.errors.join(' | '));
         await pg.close();
       }
     }
-    t.eq(name + ': every control on every tab is reachable in every skin it offers, at 390 and 320 px, and with the largest text and buttons (' +
-         counted + ' checked)', unreachable.slice(0, 20), []);
+    t.eq(name + ': every control on every tab is reachable in every skin it offers, at 390 and 320 px, and with the largest text and buttons; the list one era at a time, and whole in ' +
+         SKINS[0] + ' at 390 px (T-X13; ' + counted + ' checked, ' + eraPasses + ' era passes)', unreachable.slice(0, 20), []);
+    t.eq('…one era at a time checks every control on the list: each era alone shows none of another\'s, and the passes add up to the list with every era open',
+         short.slice(0, 20), []);
     await srv.close();
   } finally { await closeBrowser(); }
 };
