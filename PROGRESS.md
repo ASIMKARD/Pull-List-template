@@ -3,8 +3,32 @@
 Updated at the end of every step. The next session starts by reading this file,
 `CLAUDE.md`, and Master-Repo `starter/v3/V3-SPEC.md`.
 
-**Harness:** 2215 assertions, 0 failed, 44 suites (T-X11, 23 Dec: +4 in 23-verify-gate; X-Men's event masters, 19 Dec: +43 in 10-schema; T-X10, 18 Dec: +5 in 23-verify-gate; T-X9, 18 Dec: +21 in 50-events, +10 in 9r-legacy-keymap, +3 in 10-schema; T-X8, 17 Dec: +21 in 50-events, +7 in 9d-story-filters; T-X6, 16 Dec: +5 in 23-verify-gate; T-X1 and T-X2, 16 Dec: +45 in the new 9r-legacy-keymap, +27 in the new 9s-publication-eras, +7 in 9f-visibility; Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 767 checks, 0 failed, 15 suites (T-X1 and T-X2, 16 Dec: +55 in 10-sweep, two Publication-order sets; +4 in 70-pwa, the old cache handed over; 12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
+**Harness:** 2219 assertions, 0 failed, 44 suites (the Hellfire Gala in five, 26 Dec: +4 in 10-schema; T-X11, 23 Dec: +4 in 23-verify-gate; X-Men's event masters, 19 Dec: +43 in 10-schema; T-X10, 18 Dec: +5 in 23-verify-gate; T-X9, 18 Dec: +21 in 50-events, +10 in 9r-legacy-keymap, +3 in 10-schema; T-X8, 17 Dec: +21 in 50-events, +7 in 9d-story-filters; T-X6, 16 Dec: +5 in 23-verify-gate; T-X1 and T-X2, 16 Dec: +45 in the new 9r-legacy-keymap, +27 in the new 9s-publication-eras, +7 in 9f-visibility; Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 767 checks, 0 failed, 15 suites (T-X1 and T-X2, 16 Dec: +55 in 10-sweep, two Publication-order sets; +4 in 70-pwa, the old cache handed over; 12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
 Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (+ 153 layout checks), session 5 at 1472 (+ 267 layout checks), session 6 at 1547 (+ 353), session 7 at 1645 (+ 409) and session 8's template work at 1720 (+ 468).
+
+---
+
+## 26 Dec 2026 — the event masters: X-Men's stage 4 changes, and the Hellfire Gala in five (John, from X-Men Code #1)
+
+- **Decided (John, 26 Dec):** "Each Hellfire Gala is its own event, read at its own point in time: Gala 2021 (with the
+  2021 guide), Gala 2022 (with the 2022 guide), Gala 2023 (it also opens Fall of X), Hellfire Vigil (2025) and The
+  Hellfire Murder (2026). Do it in stage 4. The event files' master copy is the template's, so open that as its own PR
+  and keep working." No code changes.
+- **Added to `events/`:** `hellfire-gala-2021` (16 chapters), `hellfire-gala-2022` (2), `hellfire-gala-2023` (2),
+  `hellfire-vigil-2025` (1) and `hellfire-murder-2026` (1): the 22 chapters of `hellfire-gala`, each in the year
+  Marvel Database's "Hellfire Gala" page (revision 11073484) files it under, or by its cover year where the page
+  doesn't list it. Each chapter keeps its `issueId`. Each file's `splitFrom` names the event it came from.
+- **Removed:** `events/hellfire-gala.json`. No tracker but X-Men lists it, and X-Men's stage 4 lists the five instead.
+- **Changed, byte for byte X-Men's stage 4 copies** (ASIMKARD/X-men#3, not merged yet): `a-x-e-judgment-day`,
+  `age-of-apocalypse`, `avengers-vs-x-men`, `dark-web`, `fall-of-the-mutants`, `fall-of-x`, `inferno-1988`,
+  `mutant-massacre` and `secret-wars-ii`. These carry stage 4's dates and the order check John asked for on 26 Dec,
+  each moved chapter with its cited `place` in the tracker (T6). The chapters stay the same; 1,256 in X-Men's 47.
+- **Each file's sha256 starts with the hash X-Men's stage 4 build carries for it** (47 of 47).
+- **`events/README.md`:** the five galas in the "From X-Men" table, by their first chapter's cover date, then its on-sale
+  date. X-Men keeps the same README byte for byte.
+- **Untouched:** Green Lantern's nine masters, the code, the demo (which has no events, so `data.js` and the build are
+  as they were).
+- **Tests:** harness 2219 (+4: `10-schema` validates every master against `schema/event.schema.json`); `--check` fresh.
 
 ---
 

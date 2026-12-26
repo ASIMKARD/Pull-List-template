@@ -1,0 +1,48 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "hellfire-vigil-2025",
+ "name": "Hellfire Vigil (2025)",
+ "chapters": [
+  {
+   "issueId": "x-men-hellfire-vigil-2025-1",
+   "series": "X-Men: Hellfire Vigil",
+   "vol": "2025",
+   "num": "1",
+   "title": "X-Men: Hellfire Vigil #1",
+   "date": {
+    "cover": "2025-09",
+    "onsale": "2025-07-02",
+    "source": "Marvel Database, \"X-Men: Hellfire Vigil Vol 1 1\" (rev 11339237, fetched 2026-12-16): cover September 2025; Marvel Database, \"X-Men: Hellfire Vigil Vol 1 1\" (rev 11339237, fetched 2026-12-16): release date July 2, 2025; Grand Comics Database, \"X-Men: Hellfire Vigil (2025 series) #1\" (https://www.comics.org/issue/2746436/, fetched 2026-12-17): on sale 2025-07-02; on sale 2025-07-02: both sources agree"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Jackson Lanzing",
+     "Collin Kelly",
+     "Jed MacKay",
+     "Stephanie Phillips",
+     "Geoffrey Thorne",
+     "Gail Simone",
+     "Eve Ewing",
+     "Alex Paknadel",
+     "Jason Loo",
+     "Murewa Ayodele"
+    ],
+    "artists": [
+     "Javier Garrón",
+     "Netho Diaz",
+     "Roi Mercado",
+     "Marcus To",
+     "Luciano Vecchio",
+     "Federica Mancin",
+     "Declan Shalvey",
+     "Sara Pichelli"
+    ]
+   }
+  }
+ ]
+}
