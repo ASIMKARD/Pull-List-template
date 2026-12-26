@@ -12,8 +12,9 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
 
 Opened as its own pull request while X-Men's stage 5 goes on (John, 20 Dec: "a template change (open it as a pull request
 and keep working while it waits)"). Asked as S5-D5 in X-Men's stage 5 form, with this as the default (A).
-- **Why:** CI passed X-Men's stage 5 trial build (6,109 rows) in 130 of its 180 minutes, against 70 on stage 4 (5,165
-  rows). 100 of them were 45-root's reachability sweep (51 on stage 4).
+- **Why:** on X-Men's stage 5 trial build (6,109 rows), CI's layout suite took 114 to 140 of the job's 180 minutes in
+  three runs, against 47 to 70 on stage 4's data (5,165 rows). 90 to 107 of them were 45-root's reachability sweep (31
+  to 51 on stage 4). The same data varies by runner.
   - It hit-tests each of the open list's 35,337 controls in 4 skins at 3 sizes. On that page (127,049 elements) each hit
     test costs about 5 ms at any point, scrolled to or not, and the cost grows with the page. Stage 6 would reach or pass
     180 (X-Men's Research-Repo `proofs/ci-time-stage5.json`).
