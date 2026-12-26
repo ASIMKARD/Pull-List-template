@@ -1,0 +1,41 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "hellfire-murder-2026",
+ "name": "The Hellfire Murder (2026)",
+ "chapters": [
+  {
+   "issueId": "x-men-the-hellfire-murder-2026-1",
+   "series": "X-Men: The Hellfire Murder",
+   "vol": "2026",
+   "num": "1",
+   "title": "X-Men: The Hellfire Murder #1",
+   "date": {
+    "cover": "2026-09",
+    "onsale": "2026-07-22",
+    "source": "Marvel Database, \"X-Men: The Hellfire Murder Vol 1 1\" (rev 11339462, fetched 2026-12-18): cover September 2026; Marvel Database, \"X-Men: The Hellfire Murder Vol 1 1\" (rev 11339462, fetched 2026-12-18): release date July 22, 2026; Grand Comics Database, \"X-Men: The Hellfire Murder (2026 series) #1\" (https://www.comics.org/issue/2846928/, fetched 2026-12-18): on sale 2026-07-22; on sale 2026-07-22: both sources agree"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Saladin Ahmed",
+     "Gail Simone",
+     "Erica Schultz",
+     "Jed MacKay",
+     "Eve Ewing"
+    ],
+    "artists": [
+     "Joëlle Jones",
+     "Luciano Vecchio",
+     "Aaron Kuder",
+     "Tony S. Daniel",
+     "Federica Mancin",
+     "Cory Smith"
+    ]
+   }
+  }
+ ]
+}

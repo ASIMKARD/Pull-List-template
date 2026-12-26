@@ -32,8 +32,9 @@ From Green Lantern (Green Lantern #2, 3 Dec 2026; live in that tracker as v4), b
 | Godhead | `events/godhead.json` | 20 |
 | Uprising | `events/uprising.json` | 6 |
 
-From X-Men (X-Men Code #1, 19 Dec 2026; live in that tracker as v2, build `153c03610394`), byte for byte the
-tracker's copies, in the order of their first chapter's cover date:
+From X-Men (X-Men Code #1, 19 Dec 2026; live in that tracker as v2, build `153c03610394`; updated 26 Dec
+from its stage 4, ASIMKARD/X-men#3, where the Hellfire Gala became five events), byte for byte the tracker's
+copies, in the order of their first chapter's cover date, then its on-sale date:
 
 | Event | File | Chapters |
 |---|---|---:|
@@ -71,14 +72,18 @@ tracker's copies, in the order of their first chapter's cover date:
 | Age of X-Man | `events/age-of-x-man.json` | 32 |
 | House of X / Powers of X | `events/house-of-x-powers-of-x.json` | 12 |
 | X of Swords | `events/x-of-swords.json` | 30 |
-| Hellfire Gala | `events/hellfire-gala.json` | 22 |
+| Hellfire Gala (2021) | `events/hellfire-gala-2021.json` | 16 |
 | Inferno (2021) | `events/inferno-2021.json` | 4 |
+| Hellfire Gala (2022) | `events/hellfire-gala-2022.json` | 2 |
 | Dark Web | `events/dark-web.json` | 24 |
 | Sins of Sinister | `events/sins-of-sinister.json` | 11 |
+| Hellfire Gala (2023) | `events/hellfire-gala-2023.json` | 2 |
 | Fall of X | `events/fall-of-x.json` | 81 |
 | Fall of the House of X | `events/fall-of-the-house-of-x.json` | 43 |
 | Raid on Graymalkin | `events/raid-on-graymalkin.json` | 4 |
 | X-Manhunt | `events/x-manhunt.json` | 8 |
+| Hellfire Vigil (2025) | `events/hellfire-vigil-2025.json` | 1 |
 | Age of Revelation | `events/age-of-revelation.json` | 55 |
+| The Hellfire Murder (2026) | `events/hellfire-murder-2026.json` | 1 |
 
 A tracker that copies one keeps it byte for byte, so its built hash equals this master's.

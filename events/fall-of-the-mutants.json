@@ -142,7 +142,7 @@
    "order": 6,
    "role": "tie-in",
    "relevant": [],
-   "seq": 201,
+   "seq": 301,
    "credits": {
     "writers": [
      "Peter David"
@@ -191,7 +191,7 @@
    "order": 8,
    "role": "tie-in",
    "relevant": [],
-   "seq": 301,
+   "seq": 401,
    "credits": {
     "writers": [
      "Louise Simonson"
@@ -276,6 +276,29 @@
    }
   },
   {
+   "issueId": "captain-america-1968-339",
+   "series": "Captain America",
+   "vol": "1968",
+   "num": "339",
+   "title": "Captain America (1968) #339",
+   "date": {
+    "cover": "1988-03",
+    "onsale": "1988-01",
+    "source": "Marvel Database, \"Captain America Vol 1 339\" (rev 11355892, fetched 2026-12-18): cover March 1988; Marvel Database, \"Captain America Vol 1 339\" (rev 11355892, fetched 2026-12-18): release date November 10, 1987; Grand Comics Database, \"Captain America (1968 series) #339\" (https://www.comics.org/issue/44215/, fetched 2026-12-18): on sale 1988-01; on sale 1988-01: the sources disagree; a tie goes to GCD"
+   },
+   "order": 12,
+   "role": "tie-in",
+   "relevant": [],
+   "credits": {
+    "writers": [
+     "Mark Gruenwald"
+    ],
+    "artists": [
+     "Kieron Dwyer"
+    ]
+   }
+  },
+  {
    "issueId": "x-factor-1986-26",
    "series": "X-Factor",
    "vol": "1986",
@@ -286,7 +309,7 @@
     "onsale": "1987-11-24",
     "source": "Marvel Database, \"X-Factor Vol 1 26\" (rev 11337437, fetched 2026-12-16): cover March 1988; Marvel Database, \"X-Factor Vol 1 26\" (rev 11337437, fetched 2026-12-16): release date November 24, 1987; Grand Comics Database, \"X-Factor (1986 series) #26\" (https://www.comics.org/issue/44235/, fetched 2026-12-17): on sale 1987-11-24; on sale 1987-11-24: both sources agree"
    },
-   "order": 12,
+   "order": 13,
    "role": "core",
    "relevant": [
     "x-men"
@@ -311,40 +334,16 @@
     "onsale": "1987-11-24",
     "source": "Marvel Database, \"Fantastic Four Vol 1 312\" (rev 11314151, fetched 2026-12-18): cover March 1988; Marvel Database, \"Fantastic Four Vol 1 312\" (rev 11314151, fetched 2026-12-18): release date November 24, 1987; on sale 1987-11-24: one source (Marvel Database)"
    },
-   "order": 13,
+   "order": 14,
    "role": "tie-in",
    "relevant": [],
-   "seq": 301,
+   "seq": 401,
    "credits": {
     "writers": [
      "Steve Englehart"
     ],
     "artists": [
      "Keith Pollard"
-    ]
-   }
-  },
-  {
-   "issueId": "captain-america-1968-339",
-   "series": "Captain America",
-   "vol": "1968",
-   "num": "339",
-   "title": "Captain America (1968) #339",
-   "date": {
-    "cover": "1988-03",
-    "onsale": "1988-01",
-    "source": "Marvel Database, \"Captain America Vol 1 339\" (rev 11355892, fetched 2026-12-18): cover March 1988; Marvel Database, \"Captain America Vol 1 339\" (rev 11355892, fetched 2026-12-18): release date November 10, 1987; Grand Comics Database, \"Captain America (1968 series) #339\" (https://www.comics.org/issue/44215/, fetched 2026-12-18): on sale 1988-01; on sale 1988-01: the sources disagree; a tie goes to GCD"
-   },
-   "order": 14,
-   "role": "tie-in",
-   "relevant": [],
-   "seq": 302,
-   "credits": {
-    "writers": [
-     "Mark Gruenwald"
-    ],
-    "artists": [
-     "Kieron Dwyer"
     ]
    }
   }

@@ -4,6 +4,56 @@
  "name": "Inferno (1988)",
  "chapters": [
   {
+   "issueId": "uncanny-x-men-1981-239",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "239",
+   "title": "Uncanny X-Men #239",
+   "date": {
+    "cover": "1988-12",
+    "onsale": "1988-08-18",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 239\" (rev 11334263, fetched 2026-12-16): cover December 1988; Marvel Database, \"Uncanny X-Men Vol 1 239\" (rev 11334263, fetched 2026-12-16): release date August 16, 1988; Grand Comics Database, \"The Uncanny X-Men (1981 series) #239\" (https://www.comics.org/issue/45394/, fetched 2026-12-17): on sale 1988-08-18; on sale 1988-08-18: the sources disagree; a tie goes to GCD"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Marc Silvestri"
+    ]
+   }
+  },
+  {
+   "issueId": "x-factor-1986-35",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "35",
+   "title": "X-Factor #35",
+   "date": {
+    "cover": "1988-12",
+    "onsale": "1988-08-30",
+    "source": "Marvel Database, \"X-Factor Vol 1 35\" (rev 11337447, fetched 2026-12-18): cover December 1988; Marvel Database, \"X-Factor Vol 1 35\" (rev 11337447, fetched 2026-12-18): release date August 30, 1988; Grand Comics Database, \"X-Factor (1986 series) #35\" (https://www.comics.org/issue/45397/, fetched 2026-12-18): on sale 1988-08-30; on sale 1988-08-30: both sources agree"
+   },
+   "order": 2,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Terry Shoemaker"
+    ]
+   }
+  },
+  {
    "issueId": "x-terminators-1988-1",
    "series": "X-Terminators",
    "vol": "1988",
@@ -14,12 +64,11 @@
     "onsale": "1988-06-23",
     "source": "Marvel Database, \"X-Terminators Vol 1 1\" (rev 11339565, fetched 2026-12-18): cover October 1988; Marvel Database, \"X-Terminators Vol 1 1\" (rev 11339565, fetched 2026-12-18): release date June 21, 1988; Grand Comics Database, \"X-Terminators (1988 series) #1\" (https://www.comics.org/issue/45137/, fetched 2026-12-18): on sale 1988-06-23; on sale 1988-06-23: the sources disagree; a tie goes to GCD"
    },
-   "order": 1,
+   "order": 3,
    "role": "core",
    "relevant": [
     "x-men"
    ],
-   "seq": 401,
    "credits": {
     "writers": [
      "Louise Simonson"
@@ -40,43 +89,17 @@
     "onsale": "1988-07-21",
     "source": "Marvel Database, \"X-Terminators Vol 1 2\" (rev 11339566, fetched 2026-12-18): cover November 1988; Marvel Database, \"X-Terminators Vol 1 2\" (rev 11339566, fetched 2026-12-18): release date July 19, 1988; Grand Comics Database, \"X-Terminators (1988 series) #2\" (https://www.comics.org/issue/45278/, fetched 2026-12-18): on sale 1988-07-21; on sale 1988-07-21: the sources disagree; a tie goes to GCD"
    },
-   "order": 2,
+   "order": 4,
    "role": "core",
    "relevant": [
     "x-men"
    ],
-   "seq": 1,
    "credits": {
     "writers": [
      "Louise Simonson"
     ],
     "artists": [
      "Jon Bogdanove"
-    ]
-   }
-  },
-  {
-   "issueId": "uncanny-x-men-1981-239",
-   "series": "Uncanny X-Men",
-   "vol": "1981",
-   "num": "239",
-   "title": "Uncanny X-Men #239",
-   "date": {
-    "cover": "1988-12",
-    "onsale": "1988-08-18",
-    "source": "Marvel Database, \"Uncanny X-Men Vol 1 239\" (rev 11334263, fetched 2026-12-16): cover December 1988; Marvel Database, \"Uncanny X-Men Vol 1 239\" (rev 11334263, fetched 2026-12-16): release date August 16, 1988; Grand Comics Database, \"The Uncanny X-Men (1981 series) #239\" (https://www.comics.org/issue/45394/, fetched 2026-12-17): on sale 1988-08-18; on sale 1988-08-18: the sources disagree; a tie goes to GCD"
-   },
-   "order": 3,
-   "role": "core",
-   "relevant": [
-    "x-men"
-   ],
-   "credits": {
-    "writers": [
-     "Chris Claremont"
-    ],
-    "artists": [
-     "Marc Silvestri"
     ]
    }
   },
@@ -91,10 +114,10 @@
     "onsale": "1988-08-18",
     "source": "Marvel Database, \"Avengers Vol 1 298\" (rev 11355478, fetched 2026-12-18): cover December 1988; Marvel Database, \"Avengers Vol 1 298\" (rev 11355478, fetched 2026-12-18): release date August 16, 1988; Grand Comics Database, \"The Avengers (1963 series) #298\" (https://www.comics.org/issue/45369/, fetched 2026-12-17): on sale 1988-08-18; on sale 1988-08-18: the sources disagree; a tie goes to GCD"
    },
-   "order": 4,
+   "order": 5,
    "role": "tie-in",
    "relevant": [],
-   "seq": 301,
+   "seq": 1,
    "credits": {
     "writers": [
      "Walter Simonson"
@@ -115,10 +138,10 @@
     "onsale": "1988-08-18",
     "source": "Marvel Database, \"Power Pack Vol 1 42\" (rev 11325547, fetched 2026-12-18): cover December 1988; Marvel Database, \"Power Pack Vol 1 42\" (rev 11325547, fetched 2026-12-18): release date August 16, 1988; Grand Comics Database, \"Power Pack (1984 series) #42\" (https://www.comics.org/issue/45381/, fetched 2026-12-18): on sale 1988-08-18; on sale 1988-08-18: the sources disagree; a tie goes to GCD"
    },
-   "order": 5,
+   "order": 6,
    "role": "tie-in",
    "relevant": [],
-   "seq": 302,
+   "seq": 2,
    "credits": {
     "writers": [
      "Jon Bogdanove"
@@ -139,44 +162,17 @@
     "onsale": "1988-08-25",
     "source": "Marvel Database, \"X-Terminators Vol 1 3\" (rev 11339568, fetched 2026-12-18): cover December 1988; Marvel Database, \"X-Terminators Vol 1 3\" (rev 11339568, fetched 2026-12-18): release date August 16, 1988; Grand Comics Database, \"X-Terminators (1988 series) #3\" (https://www.comics.org/issue/45408/, fetched 2026-12-18): on sale 1988-08-25; on sale 1988-08-25: the sources disagree; a tie goes to GCD"
    },
-   "order": 6,
+   "order": 7,
    "role": "core",
    "relevant": [
     "x-men"
    ],
-   "seq": 303,
    "credits": {
     "writers": [
      "Louise Simonson"
     ],
     "artists": [
      "Jon Bogdanove"
-    ]
-   }
-  },
-  {
-   "issueId": "x-factor-1986-35",
-   "series": "X-Factor",
-   "vol": "1986",
-   "num": "35",
-   "title": "X-Factor #35",
-   "date": {
-    "cover": "1988-12",
-    "onsale": "1988-08-30",
-    "source": "Marvel Database, \"X-Factor Vol 1 35\" (rev 11337447, fetched 2026-12-18): cover December 1988; Marvel Database, \"X-Factor Vol 1 35\" (rev 11337447, fetched 2026-12-18): release date August 30, 1988; Grand Comics Database, \"X-Factor (1986 series) #35\" (https://www.comics.org/issue/45397/, fetched 2026-12-18): on sale 1988-08-30; on sale 1988-08-30: both sources agree"
-   },
-   "order": 7,
-   "role": "tie-in",
-   "relevant": [
-    "x-men"
-   ],
-   "seq": 304,
-   "credits": {
-    "writers": [
-     "Louise Simonson"
-    ],
-    "artists": [
-     "Terry Shoemaker"
     ]
    }
   },
@@ -317,7 +313,7 @@
    "order": 13,
    "role": "tie-in",
    "relevant": [],
-   "seq": 501,
+   "seq": 801,
    "credits": {
     "writers": [
      "Walter Simonson"
@@ -341,7 +337,7 @@
    "order": 14,
    "role": "tie-in",
    "relevant": [],
-   "seq": 502,
+   "seq": 802,
    "credits": {
     "writers": [
      "Steve Englehart"
@@ -365,7 +361,7 @@
    "order": 15,
    "role": "tie-in",
    "relevant": [],
-   "seq": 503,
+   "seq": 803,
    "credits": {
     "writers": [
      "Jon Bogdanove"
@@ -390,7 +386,7 @@
    "order": 16,
    "role": "tie-in",
    "relevant": [],
-   "seq": 504,
+   "seq": 804,
    "credits": {
     "writers": [
      "Gerry Conway"
@@ -416,7 +412,7 @@
    "relevant": [
     "x-men"
    ],
-   "seq": 505,
+   "seq": 805,
    "credits": {
     "writers": [
      "Louise Simonson"
@@ -549,6 +545,31 @@
    }
   },
   {
+   "issueId": "new-mutants-1983-73",
+   "series": "New Mutants",
+   "vol": "1983",
+   "num": "73",
+   "title": "New Mutants #73",
+   "date": {
+    "cover": "1989-03",
+    "onsale": "1988-11-10",
+    "source": "Marvel Database, \"New Mutants Vol 1 73\" (rev 11324027, fetched 2026-12-16): cover March 1989; Marvel Database, \"New Mutants Vol 1 73\" (rev 11324027, fetched 2026-12-16): release date November 8, 1988; Grand Comics Database, \"The New Mutants (1983 series) #73\" (https://www.comics.org/issue/46035/, fetched 2026-12-16): on sale 1988-11-10; on sale 1988-11-10: the sources disagree; a tie goes to GCD"
+   },
+   "order": 23,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Bret Blevins"
+    ]
+   }
+  },
+  {
    "issueId": "x-factor-1986-37",
    "series": "X-Factor",
    "vol": "1986",
@@ -559,7 +580,7 @@
     "onsale": "1988-10-25",
     "source": "Marvel Database, \"X-Factor Vol 1 37\" (rev 11337449, fetched 2026-12-16): cover February 1989; Marvel Database, \"X-Factor Vol 1 37\" (rev 11337449, fetched 2026-12-16): release date October 25, 1988; Grand Comics Database, \"X-Factor (1986 series) #37\" (https://www.comics.org/issue/45889/, fetched 2026-12-17): on sale 1988-10-25; on sale 1988-10-25: both sources agree"
    },
-   "order": 23,
+   "order": 24,
    "role": "core",
    "relevant": [
     "x-men"
@@ -584,10 +605,10 @@
     "onsale": "1988-10-25",
     "source": "Marvel Database, \"Spectacular Spider-Man Vol 1 147\" (rev 11328113, fetched 2026-12-18): cover February 1989; Marvel Database, \"Spectacular Spider-Man Vol 1 147\" (rev 11328113, fetched 2026-12-18): release date October 25, 1988; Grand Comics Database, \"The Spectacular Spider-Man (1976 series) #147\" (https://www.comics.org/issue/45882/, fetched 2026-12-18): on sale 1988-10-25; on sale 1988-10-25: both sources agree"
    },
-   "order": 24,
+   "order": 25,
    "role": "tie-in",
    "relevant": [],
-   "seq": 501,
+   "seq": 801,
    "credits": {
     "writers": [
      "Gerry Conway"
@@ -608,10 +629,10 @@
     "onsale": "1988-10-27",
     "source": "Marvel Database, \"Fantastic Four Vol 1 323\" (rev 11353819, fetched 2026-12-18): cover February 1989; Marvel Database, \"Fantastic Four Vol 1 323\" (rev 11353819, fetched 2026-12-18): release date October 25, 1988; Grand Comics Database, \"Fantastic Four (1961 series) #323\" (https://www.comics.org/issue/45870/, fetched 2026-12-17): on sale 1988-10-27; on sale 1988-10-27: the sources disagree; a tie goes to GCD"
    },
-   "order": 25,
+   "order": 26,
    "role": "tie-in",
    "relevant": [],
-   "seq": 502,
+   "seq": 802,
    "credits": {
     "writers": [
      "Steve Englehart"
@@ -632,7 +653,7 @@
     "onsale": "1988-11-01",
     "source": "Marvel Database, \"Excalibur Vol 1 6\" (rev 11313428, fetched 2026-12-16): cover March 1989; Marvel Database, \"Excalibur Vol 1 6\" (rev 11313428, fetched 2026-12-16): release date November 1, 1988; Grand Comics Database, \"Excalibur (1988 series) #6\" (https://www.comics.org/issue/45993/, fetched 2026-12-16): on sale 1988-11-01; on sale 1988-11-01: both sources agree"
    },
-   "order": 26,
+   "order": 27,
    "role": "core",
    "relevant": [
     "x-men"
@@ -657,7 +678,7 @@
     "onsale": "1988-11-01",
     "source": "Marvel Database, \"Web of Spider-Man Vol 1 48\" (rev 11335762, fetched 2026-12-18): cover March 1989; Marvel Database, \"Web of Spider-Man Vol 1 48\" (rev 11335762, fetched 2026-12-18): release date November 1, 1988; Grand Comics Database, \"Web of Spider-Man (1985 series) #48\" (https://www.comics.org/issue/46011/, fetched 2026-12-18): on sale 1988-11-01; on sale 1988-11-01: both sources agree"
    },
-   "order": 27,
+   "order": 28,
    "role": "tie-in",
    "relevant": [],
    "seq": 101,
@@ -681,7 +702,7 @@
     "onsale": "1988-11-08",
     "source": "Marvel Database, \"Amazing Spider-Man Vol 1 313\" (rev 11303852, fetched 2026-12-18): cover March 1989; Marvel Database, \"Amazing Spider-Man Vol 1 313\" (rev 11303852, fetched 2026-12-18): release date November 8, 1988; Grand Comics Database, \"The Amazing Spider-Man (1963 series) #313\" (https://www.comics.org/issue/45986/, fetched 2026-12-17): on sale 1988-11-08; on sale 1988-11-08: both sources agree"
    },
-   "order": 28,
+   "order": 29,
    "role": "tie-in",
    "relevant": [],
    "seq": 102,
@@ -691,31 +712,6 @@
     ],
     "artists": [
      "Todd McFarlane"
-    ]
-   }
-  },
-  {
-   "issueId": "new-mutants-1983-73",
-   "series": "New Mutants",
-   "vol": "1983",
-   "num": "73",
-   "title": "New Mutants #73",
-   "date": {
-    "cover": "1989-03",
-    "onsale": "1988-11-10",
-    "source": "Marvel Database, \"New Mutants Vol 1 73\" (rev 11324027, fetched 2026-12-16): cover March 1989; Marvel Database, \"New Mutants Vol 1 73\" (rev 11324027, fetched 2026-12-16): release date November 8, 1988; Grand Comics Database, \"The New Mutants (1983 series) #73\" (https://www.comics.org/issue/46035/, fetched 2026-12-16): on sale 1988-11-10; on sale 1988-11-10: the sources disagree; a tie goes to GCD"
-   },
-   "order": 29,
-   "role": "core",
-   "relevant": [
-    "x-men"
-   ],
-   "credits": {
-    "writers": [
-     "Louise Simonson"
-    ],
-    "artists": [
-     "Bret Blevins"
     ]
    }
   },
@@ -733,7 +729,7 @@
    "order": 30,
    "role": "tie-in",
    "relevant": [],
-   "seq": 301,
+   "seq": 103,
    "credits": {
     "writers": [
      "Julianna Jones"
@@ -834,7 +830,7 @@
    "order": 34,
    "role": "tie-in",
    "relevant": [],
-   "seq": 501,
+   "seq": 801,
    "credits": {
     "writers": [
      "Steve Englehart"
@@ -858,7 +854,7 @@
    "order": 35,
    "role": "tie-in",
    "relevant": [],
-   "seq": 502,
+   "seq": 802,
    "credits": {
     "writers": [
      "Gerry Conway"
@@ -907,7 +903,7 @@
    "order": 37,
    "role": "tie-in",
    "relevant": [],
-   "seq": 101,
+   "seq": 201,
    "credits": {
     "writers": [
      "Ann Nocenti"
@@ -981,7 +977,7 @@
    "order": 40,
    "role": "tie-in",
    "relevant": [],
-   "seq": 401,
+   "seq": 801,
    "credits": {
     "writers": [
      "Terry Austin"

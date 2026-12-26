@@ -1,0 +1,52 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "hellfire-gala-2022",
+ "name": "Hellfire Gala (2022)",
+ "chapters": [
+  {
+   "issueId": "hellfire-gala-guide-2022-1",
+   "series": "Hellfire Gala Guide",
+   "vol": "2022",
+   "num": "1",
+   "title": "Hellfire Gala Guide (2022) #1",
+   "date": {
+    "cover": "2022-06",
+    "onsale": "2022-06-08",
+    "source": "Marvel Database, \"Hellfire Gala Guide Vol 2 1\" (rev 11316301, fetched 2026-12-18): cover June 2022; Marvel Database, \"Hellfire Gala Guide Vol 2 1\" (rev 11316301, fetched 2026-12-18): release date June 8, 2022; on sale 2022-06-08: one source (Marvel Database)"
+   },
+   "order": 1,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ]
+  },
+  {
+   "issueId": "x-men-hellfire-gala-2022-1",
+   "series": "X-Men: Hellfire Gala",
+   "vol": "2022",
+   "num": "1",
+   "title": "X-Men: Hellfire Gala (2022) #1",
+   "date": {
+    "cover": "2022-09",
+    "onsale": "2022-07-13",
+    "source": "Marvel Database, \"X-Men: Hellfire Gala Vol 1 1\" (rev 11339235, fetched 2026-12-16): cover September 2022; Marvel Database, \"X-Men: Hellfire Gala Vol 1 1\" (rev 11339235, fetched 2026-12-16): release date July 13, 2022; Grand Comics Database, \"X-Men: Hellfire Gala (2022 series) #1\" (https://www.comics.org/issue/2418520/, fetched 2026-12-17): on sale 2022-07-13; on sale 2022-07-13: both sources agree"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Kris Anka",
+     "Russell Dauterman",
+     "Matteo Lolli",
+     "Carlos Villa"
+    ]
+   }
+  }
+ ]
+}

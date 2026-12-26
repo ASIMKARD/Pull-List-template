@@ -79,57 +79,6 @@
    }
   },
   {
-   "issueId": "dark-web-x-men-2023-1",
-   "series": "Dark Web: X-Men",
-   "vol": "2023",
-   "num": "1",
-   "title": "Dark Web: X-Men #1",
-   "date": {
-    "cover": "2023-02",
-    "onsale": "2022-12-14",
-    "source": "Marvel Database, \"Dark Web: X-Men Vol 1 1\" (rev 11311191, fetched 2026-12-18): cover February 2023; Marvel Database, \"Dark Web: X-Men Vol 1 1\" (rev 11311191, fetched 2026-12-18): release date December 14, 2022; Grand Comics Database, \"Dark Web: X-Men (2023 series) #1\" (https://www.comics.org/issue/2466065/, fetched 2026-12-17): on sale 2022-12-14; on sale 2022-12-14: both sources agree"
-   },
-   "order": 4,
-   "role": "tie-in",
-   "relevant": [
-    "x-men"
-   ],
-   "credits": {
-    "writers": [
-     "Gerry Duggan"
-    ],
-    "artists": [
-     "Rod Reis"
-    ]
-   }
-  },
-  {
-   "issueId": "dark-web-x-men-2023-2",
-   "series": "Dark Web: X-Men",
-   "vol": "2023",
-   "num": "2",
-   "title": "Dark Web: X-Men #2",
-   "date": {
-    "cover": "2023-02",
-    "onsale": "2022-12-28",
-    "source": "Marvel Database, \"Dark Web: X-Men Vol 1 2\" (rev 11311192, fetched 2026-12-18): cover February 2023; Marvel Database, \"Dark Web: X-Men Vol 1 2\" (rev 11311192, fetched 2026-12-18): release date December 28, 2022; Grand Comics Database, \"Dark Web: X-Men (2023 series) #2\" (https://www.comics.org/issue/2470998/, fetched 2026-12-17): on sale 2022-12-28; on sale 2022-12-28: both sources agree"
-   },
-   "order": 5,
-   "role": "tie-in",
-   "relevant": [
-    "x-men"
-   ],
-   "credits": {
-    "writers": [
-     "Gerry Duggan"
-    ],
-    "artists": [
-     "Rod Reis",
-     "Phil Noto"
-    ]
-   }
-  },
-  {
    "issueId": "dark-web-2023-1",
    "series": "Dark Web",
    "vol": "2023",
@@ -140,7 +89,7 @@
     "onsale": "2022-12-07",
     "source": "Marvel Database, \"Dark Web Vol 1 1\" (rev 11363315, fetched 2026-12-18): cover February 2023; Marvel Database, \"Dark Web Vol 1 1\" (rev 11363315, fetched 2026-12-18): release date December 7, 2022; Grand Comics Database, \"Dark Web (2023 series) #1\" (https://www.comics.org/issue/2465552/, fetched 2026-12-17): on sale 2022-12-07; on sale 2022-12-07: both sources agree"
    },
-   "order": 6,
+   "order": 4,
    "role": "core",
    "relevant": [
     "x-men"
@@ -155,6 +104,31 @@
    }
   },
   {
+   "issueId": "dark-web-x-men-2023-1",
+   "series": "Dark Web: X-Men",
+   "vol": "2023",
+   "num": "1",
+   "title": "Dark Web: X-Men #1",
+   "date": {
+    "cover": "2023-02",
+    "onsale": "2022-12-14",
+    "source": "Marvel Database, \"Dark Web: X-Men Vol 1 1\" (rev 11311191, fetched 2026-12-18): cover February 2023; Marvel Database, \"Dark Web: X-Men Vol 1 1\" (rev 11311191, fetched 2026-12-18): release date December 14, 2022; Grand Comics Database, \"Dark Web: X-Men (2023 series) #1\" (https://www.comics.org/issue/2466065/, fetched 2026-12-17): on sale 2022-12-14; on sale 2022-12-14: both sources agree"
+   },
+   "order": 5,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Rod Reis"
+    ]
+   }
+  },
+  {
    "issueId": "amazing-spider-man-2022-15",
    "series": "Amazing Spider-Man",
    "vol": "2022",
@@ -165,10 +139,10 @@
     "onsale": "2022-12-14",
     "source": "Marvel Database, \"Amazing Spider-Man Vol 6 15\" (rev 11362550, fetched 2026-12-18): cover February 2023; Marvel Database, \"Amazing Spider-Man Vol 6 15\" (rev 11362550, fetched 2026-12-18): release date December 14, 2022; Grand Comics Database, \"The Amazing Spider-Man (2022 series) #15 (909)\" (https://www.comics.org/issue/2465966/, fetched 2026-12-17): on sale 2022-12-14; on sale 2022-12-14: both sources agree"
    },
-   "order": 7,
+   "order": 6,
    "role": "core",
    "relevant": [],
-   "seq": 1401,
+   "seq": 601,
    "credits": {
     "writers": [
      "Zeb Wells"
@@ -189,10 +163,10 @@
     "onsale": "2022-12-21",
     "source": "Marvel Database, \"Dark Web: Ms. Marvel Vol 1 1\" (rev 11311189, fetched 2026-12-18): cover February 2023; Marvel Database, \"Dark Web: Ms. Marvel Vol 1 1\" (rev 11311189, fetched 2026-12-18): release date December 21, 2022; Grand Comics Database, \"Dark Web: Ms. Marvel (2023 series) #1\" (https://www.comics.org/issue/2467670/, fetched 2026-12-17): on sale 2022-12-21; on sale 2022-12-21: both sources agree"
    },
-   "order": 8,
+   "order": 7,
    "role": "tie-in",
    "relevant": [],
-   "seq": 1402,
+   "seq": 602,
    "credits": {
     "writers": [
      "Sabir Pirzada"
@@ -213,10 +187,10 @@
     "onsale": "2022-12-21",
     "source": "Marvel Database, \"Gold Goblin Vol 1 2\" (rev 11315813, fetched 2026-12-18): cover February 2023; Marvel Database, \"Gold Goblin Vol 1 2\" (rev 11315813, fetched 2026-12-18): release date December 21, 2022; Grand Comics Database, \"Gold Goblin (2023 series) #2\" (https://www.comics.org/issue/2467637/, fetched 2026-12-17): on sale 2022-12-21; on sale 2022-12-21: both sources agree"
    },
-   "order": 9,
+   "order": 8,
    "role": "tie-in",
    "relevant": [],
-   "seq": 1403,
+   "seq": 603,
    "credits": {
     "writers": [
      "Christopher Cantwell"
@@ -237,10 +211,10 @@
     "onsale": "2022-12-21",
     "source": "Marvel Database, \"Mary Jane & Black Cat Vol 1 1\" (rev 11322453, fetched 2026-12-18): cover February 2023; Marvel Database, \"Mary Jane & Black Cat Vol 1 1\" (rev 11322453, fetched 2026-12-18): release date December 21, 2022; Grand Comics Database, \"Mary Jane & Black Cat (2023 series) #1\" (https://www.comics.org/issue/2467669/, fetched 2026-12-18): on sale 2022-12-21; on sale 2022-12-21: both sources agree"
    },
-   "order": 10,
+   "order": 9,
    "role": "tie-in",
    "relevant": [],
-   "seq": 1404,
+   "seq": 604,
    "credits": {
     "writers": [
      "Jed MacKay"
@@ -248,6 +222,32 @@
     "artists": [
      "Vicenzo Carratù",
      "Michael Dowling"
+    ]
+   }
+  },
+  {
+   "issueId": "dark-web-x-men-2023-2",
+   "series": "Dark Web: X-Men",
+   "vol": "2023",
+   "num": "2",
+   "title": "Dark Web: X-Men #2",
+   "date": {
+    "cover": "2023-02",
+    "onsale": "2022-12-28",
+    "source": "Marvel Database, \"Dark Web: X-Men Vol 1 2\" (rev 11311192, fetched 2026-12-18): cover February 2023; Marvel Database, \"Dark Web: X-Men Vol 1 2\" (rev 11311192, fetched 2026-12-18): release date December 28, 2022; Grand Comics Database, \"Dark Web: X-Men (2023 series) #2\" (https://www.comics.org/issue/2470998/, fetched 2026-12-17): on sale 2022-12-28; on sale 2022-12-28: both sources agree"
+   },
+   "order": 10,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Rod Reis",
+     "Phil Noto"
     ]
    }
   },
@@ -265,7 +265,7 @@
    "order": 11,
    "role": "core",
    "relevant": [],
-   "seq": 1405,
+   "seq": 1301,
    "credits": {
     "writers": [
      "Zeb Wells"
@@ -289,7 +289,7 @@
    "order": 12,
    "role": "tie-in",
    "relevant": [],
-   "seq": 1406,
+   "seq": 1302,
    "credits": {
     "writers": [
      "Al Ewing"

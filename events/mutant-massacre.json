@@ -153,6 +153,31 @@
    }
   },
   {
+   "issueId": "uncanny-x-men-1981-212",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "212",
+   "title": "Uncanny X-Men #212",
+   "date": {
+    "cover": "1986-12",
+    "onsale": "1986-09-09",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 212\" (rev 11334234, fetched 2026-12-16): cover December 1986; Marvel Database, \"Uncanny X-Men Vol 1 212\" (rev 11334234, fetched 2026-12-16): release date September 9, 1986; on sale 1986-09-09: one source (Marvel Database)"
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Rick Leonardi"
+    ]
+   }
+  },
+  {
    "issueId": "daredevil-1964-238",
    "series": "Daredevil",
    "vol": "1964",
@@ -163,10 +188,9 @@
     "onsale": "1986-09-02",
     "source": "Marvel Database, \"Daredevil Vol 1 238\" (rev 11310396, fetched 2026-12-18): cover January 1987; Marvel Database, \"Daredevil Vol 1 238\" (rev 11310396, fetched 2026-12-18): release date September 23, 1986; Grand Comics Database, \"Daredevil (1964 series) #238\" (https://www.comics.org/issue/42385/, fetched 2026-12-18): on sale 1986-09-02; on sale 1986-09-02: the sources disagree; a tie goes to GCD"
    },
-   "order": 7,
+   "order": 8,
    "role": "tie-in",
    "relevant": [],
-   "seq": 1,
    "credits": {
     "writers": [
      "Ann Nocenti"
@@ -187,7 +211,7 @@
     "onsale": "1986-09-02",
     "source": "Marvel Database, \"Power Pack Vol 1 27\" (rev 11325538, fetched 2026-12-18): cover December 1986; Marvel Database, \"Power Pack Vol 1 27\" (rev 11325538, fetched 2026-12-18): release date September 2, 1986; on sale 1986-09-02: one source (Marvel Database)"
    },
-   "order": 8,
+   "order": 9,
    "role": "tie-in",
    "relevant": [],
    "seq": 1000001,
@@ -197,31 +221,6 @@
     ],
     "artists": [
      "Jon Bogdanove"
-    ]
-   }
-  },
-  {
-   "issueId": "uncanny-x-men-1981-212",
-   "series": "Uncanny X-Men",
-   "vol": "1981",
-   "num": "212",
-   "title": "Uncanny X-Men #212",
-   "date": {
-    "cover": "1986-12",
-    "onsale": "1986-09-09",
-    "source": "Marvel Database, \"Uncanny X-Men Vol 1 212\" (rev 11334234, fetched 2026-12-16): cover December 1986; Marvel Database, \"Uncanny X-Men Vol 1 212\" (rev 11334234, fetched 2026-12-16): release date September 9, 1986; on sale 1986-09-09: one source (Marvel Database)"
-   },
-   "order": 9,
-   "role": "core",
-   "relevant": [
-    "x-men"
-   ],
-   "credits": {
-    "writers": [
-     "Chris Claremont"
-    ],
-    "artists": [
-     "Rick Leonardi"
     ]
    }
   },

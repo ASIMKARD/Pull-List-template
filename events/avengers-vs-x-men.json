@@ -100,37 +100,38 @@
    }
   },
   {
-   "issueId": "marvel-now-point-one-2012-1",
-   "series": "Marvel Now! Point One",
+   "issueId": "point-one-2012-1",
+   "series": "Point One",
    "vol": "2012",
    "num": "1",
-   "title": "Marvel NOW! Point One #1",
+   "title": "Point One #1",
    "date": {
-    "cover": "2012-12",
-    "onsale": "2012-10-17",
-    "source": "Marvel Database, \"Marvel NOW! Point One Vol 1 1\" (rev 11321293, fetched 2026-12-18): cover December 2012; Marvel Database, \"Marvel NOW! Point One Vol 1 1\" (rev 11321293, fetched 2026-12-18): release date October 17, 2012; Grand Comics Database, \"Marvel Now! Point One (2012 series) #1\" (https://www.comics.org/issue/1023391/, fetched 2026-12-18): on sale 2012-10-17; on sale 2012-10-17: both sources agree"
+    "cover": "2012-01",
+    "onsale": "2011-11-09",
+    "source": "Marvel Database, \"Point One Vol 1 1\" (rev 11325382, fetched 2026-12-26): cover January 2012; Marvel Database, \"Point One Vol 1 1\" (rev 11325382, fetched 2026-12-26): release date November 9, 2011; Grand Comics Database, \"Point One (2012 series) #1\" (https://www.comics.org/issue/894031/, fetched 2026-12-26): on sale 2011-11-09; on sale 2011-11-09: both sources agree"
    },
    "order": 5,
    "role": "tie-in",
    "relevant": [],
-   "seq": 1,
+   "seq": 1000001,
    "credits": {
     "writers": [
-     "Nick Spencer",
-     "Brian Michael Bendis",
+     "Ed Brubaker",
      "Jeph Loeb",
-     "Kieron Gillen",
+     "David Lapham",
+     "Chris Yost",
+     "Fred Van Lente",
      "Matt Fraction",
-     "Dennis Hallum"
+     "Brian Michael Bendis"
     ],
     "artists": [
-     "Luke Ross",
-     "Steve McNiven",
+     "Javier Pulido",
      "Ed McGuinness",
-     "Jamie McKelvie",
-     "Mike Norton",
-     "Mike Allred",
-     "Gabriel Hernandez Walta"
+     "Roberto De La Torre",
+     "Ryan Stegman",
+     "Salvador Larroca",
+     "Terry Dodson",
+     "Bryan Hitch"
     ]
    }
   },
@@ -148,7 +149,7 @@
    "order": 6,
    "role": "tie-in",
    "relevant": [],
-   "seq": 1000001,
+   "seq": 2,
    "credits": {
     "writers": [
      "Brian Michael Bendis"

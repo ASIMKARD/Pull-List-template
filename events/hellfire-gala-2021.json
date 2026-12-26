@@ -1,7 +1,7 @@
 {
  "$schema": "../schema/event.schema.json",
- "id": "hellfire-gala",
- "name": "Hellfire Gala",
+ "id": "hellfire-gala-2021",
+ "name": "Hellfire Gala (2021)",
  "chapters": [
   {
    "issueId": "hellfire-gala-guide-2021-1",
@@ -18,16 +18,7 @@
    "role": "tie-in",
    "relevant": [
     "x-men"
-   ],
-   "seq": 1001,
-   "credits": {
-    "writers": [
-     "| Penciler1_1         ="
-    ],
-    "artists": [
-     "| Inker1_1            ="
-    ]
-   }
+   ]
   },
   {
    "issueId": "marauders-2019-21",
@@ -410,200 +401,6 @@
     ],
     "artists": [
      "Paco Medina"
-    ]
-   }
-  },
-  {
-   "issueId": "hellfire-gala-guide-2022-1",
-   "series": "Hellfire Gala Guide",
-   "vol": "2022",
-   "num": "1",
-   "title": "Hellfire Gala Guide (2022) #1",
-   "date": {
-    "cover": "2022-06",
-    "onsale": "2022-06-08",
-    "source": "Marvel Database, \"Hellfire Gala Guide Vol 2 1\" (rev 11316301, fetched 2026-12-18): cover June 2022; Marvel Database, \"Hellfire Gala Guide Vol 2 1\" (rev 11316301, fetched 2026-12-18): release date June 8, 2022; on sale 2022-06-08: one source (Marvel Database)"
-   },
-   "order": 17,
-   "role": "tie-in",
-   "relevant": [
-    "x-men"
-   ],
-   "seq": 1,
-   "credits": {
-    "writers": [
-     "| Penciler1_1         ="
-    ],
-    "artists": [
-     "| Inker1_1            ="
-    ]
-   }
-  },
-  {
-   "issueId": "x-men-hellfire-gala-2022-1",
-   "series": "X-Men: Hellfire Gala",
-   "vol": "2022",
-   "num": "1",
-   "title": "X-Men: Hellfire Gala (2022) #1",
-   "date": {
-    "cover": "2022-09",
-    "onsale": "2022-07-13",
-    "source": "Marvel Database, \"X-Men: Hellfire Gala Vol 1 1\" (rev 11339235, fetched 2026-12-16): cover September 2022; Marvel Database, \"X-Men: Hellfire Gala Vol 1 1\" (rev 11339235, fetched 2026-12-16): release date July 13, 2022; Grand Comics Database, \"X-Men: Hellfire Gala (2022 series) #1\" (https://www.comics.org/issue/2418520/, fetched 2026-12-17): on sale 2022-07-13; on sale 2022-07-13: both sources agree"
-   },
-   "order": 18,
-   "role": "core",
-   "relevant": [
-    "x-men"
-   ],
-   "credits": {
-    "writers": [
-     "Gerry Duggan"
-    ],
-    "artists": [
-     "Kris Anka",
-     "Russell Dauterman",
-     "Matteo Lolli",
-     "Carlos Villa"
-    ]
-   }
-  },
-  {
-   "issueId": "free-comic-book-day-2023-avengers-x-men-2023-1",
-   "series": "Free Comic Book Day 2023: Avengers / X-Men",
-   "vol": "2023",
-   "num": "1",
-   "title": "Free Comic Book Day 2023: Avengers/X-Men #1",
-   "date": {
-    "cover": "2023-07",
-    "onsale": "2023-05-06",
-    "source": "Marvel Database, \"Free Comic Book Day 2023: Avengers/X-Men Vol 1 1\" (rev 11315017, fetched 2026-12-18): cover July 2023; Marvel Database, \"Free Comic Book Day 2023: Avengers/X-Men Vol 1 1\" (rev 11315017, fetched 2026-12-18): release date May 6, 2023; Grand Comics Database, \"Free Comic Book Day 2023: Avengers / X-Men (2023 series) #1\" (https://www.comics.org/issue/2523359/, fetched 2026-12-17): on sale 2023-05-06; on sale 2023-05-06: both sources agree"
-   },
-   "order": 19,
-   "role": "tie-in",
-   "relevant": [
-    "x-men"
-   ],
-   "seq": 1,
-   "credits": {
-    "writers": [
-     "Gerry Duggan",
-     "Jonathan Hickman"
-    ],
-    "artists": [
-     "Joshua Cassara",
-     "Javier Garrón",
-     "Valerio Schiti"
-    ]
-   }
-  },
-  {
-   "issueId": "x-men-hellfire-gala-2023-2023-1",
-   "series": "X-Men: Hellfire Gala 2023",
-   "vol": "2023",
-   "num": "1",
-   "title": "X-Men: Hellfire Gala 2023 #1",
-   "date": {
-    "cover": "2023-09",
-    "onsale": "2023-07-26",
-    "source": "Marvel Database, \"X-Men: Hellfire Gala 2023 Vol 1 1\" (rev 11339232, fetched 2026-12-16): cover September 2023; Marvel Database, \"X-Men: Hellfire Gala 2023 Vol 1 1\" (rev 11339232, fetched 2026-12-16): release date July 26, 2023; Grand Comics Database, \"X-Men: Hellfire Gala (2023 series) #1\" (https://www.comics.org/issue/2557268/, fetched 2026-12-17): on sale 2023-07-26; on sale 2023-07-26: both sources agree"
-   },
-   "order": 20,
-   "role": "core",
-   "relevant": [
-    "x-men"
-   ],
-   "credits": {
-    "writers": [
-     "Gerry Duggan",
-     "Jonathan Hickman"
-    ],
-    "artists": [
-     "Adam Kubert",
-     "Luciano Vecchio",
-     "Matteo Lolli",
-     "Russell Dauterman",
-     "Javier Pina",
-     "R.B. Silva",
-     "Joshua Cassara",
-     "Kris Anka",
-     "Pepe Larraz",
-     "Valerio Schiti"
-    ]
-   }
-  },
-  {
-   "issueId": "x-men-hellfire-vigil-2025-1",
-   "series": "X-Men: Hellfire Vigil",
-   "vol": "2025",
-   "num": "1",
-   "title": "X-Men: Hellfire Vigil #1",
-   "date": {
-    "cover": "2025-09",
-    "onsale": "2025-07-02",
-    "source": "Marvel Database, \"X-Men: Hellfire Vigil Vol 1 1\" (rev 11339237, fetched 2026-12-16): cover September 2025; Marvel Database, \"X-Men: Hellfire Vigil Vol 1 1\" (rev 11339237, fetched 2026-12-16): release date July 2, 2025; Grand Comics Database, \"X-Men: Hellfire Vigil (2025 series) #1\" (https://www.comics.org/issue/2746436/, fetched 2026-12-17): on sale 2025-07-02; on sale 2025-07-02: both sources agree"
-   },
-   "order": 21,
-   "role": "tie-in",
-   "relevant": [
-    "x-men"
-   ],
-   "credits": {
-    "writers": [
-     "Jackson Lanzing",
-     "Collin Kelly",
-     "Jed MacKay",
-     "Stephanie Phillips",
-     "Geoffrey Thorne",
-     "Gail Simone",
-     "Eve Ewing",
-     "Alex Paknadel",
-     "Jason Loo",
-     "Murewa Ayodele"
-    ],
-    "artists": [
-     "Javier Garrón",
-     "Netho Diaz",
-     "Roi Mercado",
-     "Marcus To",
-     "Luciano Vecchio",
-     "Federica Mancin",
-     "Declan Shalvey",
-     "Sara Pichelli"
-    ]
-   }
-  },
-  {
-   "issueId": "x-men-the-hellfire-murder-2026-1",
-   "series": "X-Men: The Hellfire Murder",
-   "vol": "2026",
-   "num": "1",
-   "title": "X-Men: The Hellfire Murder #1",
-   "date": {
-    "cover": "2026-09",
-    "onsale": "2026-07-22",
-    "source": "Marvel Database, \"X-Men: The Hellfire Murder Vol 1 1\" (rev 11339462, fetched 2026-12-18): cover September 2026; Marvel Database, \"X-Men: The Hellfire Murder Vol 1 1\" (rev 11339462, fetched 2026-12-18): release date July 22, 2026; Grand Comics Database, \"X-Men: The Hellfire Murder (2026 series) #1\" (https://www.comics.org/issue/2846928/, fetched 2026-12-18): on sale 2026-07-22; on sale 2026-07-22: both sources agree"
-   },
-   "order": 22,
-   "role": "tie-in",
-   "relevant": [
-    "x-men"
-   ],
-   "seq": 1,
-   "credits": {
-    "writers": [
-     "Saladin Ahmed",
-     "Gail Simone",
-     "Erica Schultz",
-     "Jed MacKay",
-     "Eve Ewing"
-    ],
-    "artists": [
-     "Joëlle Jones",
-     "Luciano Vecchio",
-     "Aaron Kuder",
-     "Tony S. Daniel",
-     "Federica Mancin",
-     "Cory Smith"
     ]
    }
   }
