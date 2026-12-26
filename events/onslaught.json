@@ -221,7 +221,6 @@
    "relevant": [
     "x-men"
    ],
-   "seq": 401,
    "credits": {
     "writers": [
      "Howard Mackie"
@@ -273,7 +272,6 @@
    "relevant": [
     "x-men"
    ],
-   "seq": 501,
    "credits": {
     "writers": [
      "Warren Ellis"
@@ -299,7 +297,7 @@
    "order": 12,
    "role": "tie-in",
    "relevant": [],
-   "seq": 502,
+   "seq": 701,
    "credits": {
     "writers": [
      "Tom DeFalco"
@@ -323,7 +321,7 @@
    "order": 13,
    "role": "tie-in",
    "relevant": [],
-   "seq": 503,
+   "seq": 702,
    "credits": {
     "writers": [
      "Peter David"
@@ -384,30 +382,6 @@
    }
   },
   {
-   "issueId": "avengers-1963-401",
-   "series": "Avengers",
-   "vol": "1963",
-   "num": "401",
-   "title": "Avengers (1963) #401",
-   "date": {
-    "cover": "1996-08",
-    "onsale": "1996-06-26",
-    "source": "Marvel Database, \"Avengers Vol 1 401\" (rev 11306416, fetched 2026-12-18): cover August 1996; Marvel Database, \"Avengers Vol 1 401\" (rev 11306416, fetched 2026-12-18): release date June 26, 1996; Grand Comics Database, \"The Avengers (1963 series) #401\" (https://www.comics.org/issue/59158/, fetched 2026-12-17): on sale 1996-06-26; on sale 1996-06-26: both sources agree"
-   },
-   "order": 16,
-   "role": "tie-in",
-   "relevant": [],
-   "seq": 701,
-   "credits": {
-    "writers": [
-     "Mark Waid"
-    ],
-    "artists": [
-     "Mike Deodato Jr."
-    ]
-   }
-  },
-  {
    "issueId": "x-force-1991-57",
    "series": "X-Force",
    "vol": "1991",
@@ -418,18 +392,41 @@
     "onsale": "1996-06-26",
     "source": "Marvel Database, \"X-Force Vol 1 57\" (rev 11337751, fetched 2026-12-18): cover August 1996; Marvel Database, \"X-Force Vol 1 57\" (rev 11337751, fetched 2026-12-18): release date June 26, 1996; on sale 1996-06-26: one source (Marvel Database)"
    },
-   "order": 17,
+   "order": 16,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
-   "seq": 702,
    "credits": {
     "writers": [
      "Jeph Loeb"
     ],
     "artists": [
      "Anthony Castrillo"
+    ]
+   }
+  },
+  {
+   "issueId": "avengers-1963-401",
+   "series": "Avengers",
+   "vol": "1963",
+   "num": "401",
+   "title": "Avengers (1963) #401",
+   "date": {
+    "cover": "1996-08",
+    "onsale": "1996-06-26",
+    "source": "Marvel Database, \"Avengers Vol 1 401\" (rev 11306416, fetched 2026-12-18): cover August 1996; Marvel Database, \"Avengers Vol 1 401\" (rev 11306416, fetched 2026-12-18): release date June 26, 1996; Grand Comics Database, \"The Avengers (1963 series) #401\" (https://www.comics.org/issue/59158/, fetched 2026-12-17): on sale 1996-06-26; on sale 1996-06-26: both sources agree"
+   },
+   "order": 17,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 1201,
+   "credits": {
+    "writers": [
+     "Mark Waid"
+    ],
+    "artists": [
+     "Mike Deodato Jr."
     ]
    }
   },
@@ -509,30 +506,6 @@
    }
   },
   {
-   "issueId": "amazing-spider-man-1963-415",
-   "series": "Amazing Spider-Man",
-   "vol": "1963",
-   "num": "415",
-   "title": "Amazing Spider-Man (1963) #415",
-   "date": {
-    "cover": "1996-09",
-    "onsale": "1996-07-10",
-    "source": "Marvel Database, \"Amazing Spider-Man Vol 1 415\" (rev 11303968, fetched 2026-12-18): cover September 1996; Marvel Database, \"Amazing Spider-Man Vol 1 415\" (rev 11303968, fetched 2026-12-18): release date July 10, 1996; Grand Comics Database, \"The Amazing Spider-Man (1963 series) #415\" (https://www.comics.org/issue/83386/, fetched 2026-12-17): on sale 1996-07-10; on sale 1996-07-10: both sources agree"
-   },
-   "order": 21,
-   "role": "tie-in",
-   "relevant": [],
-   "seq": 301,
-   "credits": {
-    "writers": [
-     "Tom DeFalco"
-    ],
-    "artists": [
-     "Mark Bagley"
-    ]
-   }
-  },
-  {
    "issueId": "x-factor-1986-126",
    "series": "X-Factor",
    "vol": "1986",
@@ -543,18 +516,41 @@
     "onsale": "1996-07-10",
     "source": "Marvel Database, \"X-Factor Vol 1 126\" (rev 11337421, fetched 2026-12-18): cover September 1996; Marvel Database, \"X-Factor Vol 1 126\" (rev 11337421, fetched 2026-12-18): release date July 10, 1996; Grand Comics Database, \"X-Factor (1986 series) #126\" (https://www.comics.org/issue/84744/, fetched 2026-12-18): on sale 1996-07-10; on sale 1996-07-10: both sources agree"
    },
-   "order": 22,
+   "order": 21,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
-   "seq": 302,
    "credits": {
     "writers": [
      "Howard Mackie"
     ],
     "artists": [
      "Stefano Raffaele"
+    ]
+   }
+  },
+  {
+   "issueId": "amazing-spider-man-1963-415",
+   "series": "Amazing Spider-Man",
+   "vol": "1963",
+   "num": "415",
+   "title": "Amazing Spider-Man (1963) #415",
+   "date": {
+    "cover": "1996-09",
+    "onsale": "1996-07-10",
+    "source": "Marvel Database, \"Amazing Spider-Man Vol 1 415\" (rev 11303968, fetched 2026-12-18): cover September 1996; Marvel Database, \"Amazing Spider-Man Vol 1 415\" (rev 11303968, fetched 2026-12-18): release date July 10, 1996; Grand Comics Database, \"The Amazing Spider-Man (1963 series) #415\" (https://www.comics.org/issue/83386/, fetched 2026-12-17): on sale 1996-07-10; on sale 1996-07-10: both sources agree"
+   },
+   "order": 22,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 501,
+   "credits": {
+    "writers": [
+     "Tom DeFalco"
+    ],
+    "artists": [
+     "Mark Bagley"
     ]
    }
   },
@@ -597,7 +593,7 @@
    "order": 24,
    "role": "tie-in",
    "relevant": [],
-   "seq": 401,
+   "seq": 601,
    "credits": {
     "writers": [
      "Tom DeFalco"
@@ -621,7 +617,7 @@
    "order": 25,
    "role": "tie-in",
    "relevant": [],
-   "seq": 402,
+   "seq": 602,
    "credits": {
     "writers": [
      "Peter David"
@@ -645,7 +641,7 @@
    "order": 26,
    "role": "tie-in",
    "relevant": [],
-   "seq": 403,
+   "seq": 603,
    "credits": {
     "writers": [
      "Terry Kavanagh"
@@ -669,7 +665,7 @@
    "order": 27,
    "role": "tie-in",
    "relevant": [],
-   "seq": 404,
+   "seq": 604,
    "credits": {
     "writers": [
      "Jon Ostrander"
@@ -693,7 +689,7 @@
    "order": 28,
    "role": "tie-in",
    "relevant": [],
-   "seq": 405,
+   "seq": 605,
    "credits": {
     "writers": [
      "Howard Mackie"
@@ -770,7 +766,6 @@
    "relevant": [
     "x-men"
    ],
-   "seq": 601,
    "credits": {
     "writers": [
      "Jeph Loeb"
@@ -796,7 +791,6 @@
    "relevant": [
     "x-men"
    ],
-   "seq": 602,
    "credits": {
     "writers": [
      "John Francis Moore"
