@@ -19,7 +19,7 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
   Marvel Database's "Hellfire Gala" page (revision 11073484) files it under, or by its cover year where the page
   doesn't list it. Each chapter keeps its `issueId`. Each file's `splitFrom` names the event it came from.
 - **Removed:** `events/hellfire-gala.json`. No tracker but X-Men lists it, and X-Men's stage 4 lists the five instead.
-- **Changed, byte for byte X-Men's stage 4 copies** (ASIMKARD/X-men#3, not merged yet): `a-x-e-judgment-day`,
+- **Changed, byte for byte X-Men's stage 4 copies** (ASIMKARD/X-men#3, merged 26 Dec): `a-x-e-judgment-day`,
   `age-of-apocalypse`, `avengers-vs-x-men`, `dark-web`, `fall-of-the-mutants`, `fall-of-x`, `inferno-1988`,
   `mutant-massacre` and `secret-wars-ii`. These carry stage 4's dates and the order check John asked for on 26 Dec,
   each moved chapter with its cited `place` in the tracker (T6). The chapters stay the same; 1,256 in X-Men's 47.
@@ -29,6 +29,20 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
 - **Untouched:** Green Lantern's nine masters, the code, the demo (which has no events, so `data.js` and the build are
   as they were).
 - **Tests:** harness 2219 (+4: `10-schema` validates every master against `schema/event.schema.json`); `--check` fresh.
+
+---
+
+## 26 Dec 2026 — T-X12: CI's time limit, 90 → 180 minutes (John, from X-Men Code #1)
+
+John's answer (26 Dec, S4-D16): "Raise the limit to 180".
+- **Why:** X-Men's stage 4 (5,165 rows, ASIMKARD/X-men#3) passed CI in 73 of its 90 minutes, against 39 on its 3,485 rows
+  of stage 3. Most of it, 54 minutes, is 45-root's reachability sweep on the tracker's own data. It scrolls to each of
+  the list's 29,429 controls and hit-tests it there, in every skin and width, and on a 623,675-px page each scroll and
+  hit-test costs about 5 ms. That cost grows with the page, so the time grows faster than the rows. The next era (the
+  90s) would pass 90 (X-Men's Research-Repo `proofs/ci-time-stage4.json`).
+- **The change:** `.github/workflows/harness.yml`, `timeout-minutes: 180`, with the reason in its comment. Nothing else.
+  GitHub allows 360. A smaller tracker still takes as long as before.
+- **Tests:** harness unchanged (no test reads the limit); `--check` fresh.
 
 ---
 
