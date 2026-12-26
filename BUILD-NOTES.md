@@ -845,6 +845,13 @@ spectrum order. Each re-colours the accent; a signature skin can let its whole l
   finding. It works the pairs out by `tools/verify.py`'s own steps, on the same rows in its order, so two pairs that give the
   same text are told apart. The order shown already skips such a pair by the same rule (fewer than 3 on a side).
   `tools/verify.py` itself is unchanged.
+- **Published apart is not read apart (T-X11; from X-Men Code #1).** The order shown calls two series "shown as
+  blocks" when, inside the window they share, they switch fewer than a quarter as often as the shorter has issues. A
+  tracker that carries one hero's years in a book, then another book's (X-Men: the Beast in Avengers (1963), 1975-81,
+  then the Defenders (1972), 1982-85), meets that with every row at its cover month. The gate puts the same rows in
+  cover-month order (a month's own order kept) and counts their switches there: when the order shown switches no less
+  often, the pair was published apart, and the finding is listed as a warning naming both counts (`not a failure
+  (T-X11: …)`). Rows moved into blocks against their dates (a cited place, an event's order) still fail.
 
 ## Testing
 

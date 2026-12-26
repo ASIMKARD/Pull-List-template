@@ -3,10 +3,30 @@
 Updated at the end of every step. The next session starts by reading this file,
 `CLAUDE.md`, and Master-Repo `starter/v3/V3-SPEC.md`.
 
-**Harness:** 2211 assertions, 0 failed, 44 suites (X-Men's event masters, 19 Dec: +43 in 10-schema; T-X10, 18 Dec: +5 in 23-verify-gate; T-X9, 18 Dec: +21 in 50-events, +10 in 9r-legacy-keymap, +3 in 10-schema; T-X8, 17 Dec: +21 in 50-events, +7 in 9d-story-filters; T-X6, 16 Dec: +5 in 23-verify-gate; T-X1 and T-X2, 16 Dec: +45 in the new 9r-legacy-keymap, +27 in the new 9s-publication-eras, +7 in 9f-visibility; Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 767 checks, 0 failed, 15 suites (T-X1 and T-X2, 16 Dec: +55 in 10-sweep, two Publication-order sets; +4 in 70-pwa, the old cache handed over; 12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
+**Harness:** 2215 assertions, 0 failed, 44 suites (T-X11, 23 Dec: +4 in 23-verify-gate; X-Men's event masters, 19 Dec: +43 in 10-schema; T-X10, 18 Dec: +5 in 23-verify-gate; T-X9, 18 Dec: +21 in 50-events, +10 in 9r-legacy-keymap, +3 in 10-schema; T-X8, 17 Dec: +21 in 50-events, +7 in 9d-story-filters; T-X6, 16 Dec: +5 in 23-verify-gate; T-X1 and T-X2, 16 Dec: +45 in the new 9r-legacy-keymap, +27 in the new 9s-publication-eras, +7 in 9f-visibility; Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 767 checks, 0 failed, 15 suites (T-X1 and T-X2, 16 Dec: +55 in 10-sweep, two Publication-order sets; +4 in 70-pwa, the old cache handed over; 12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
 Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (+ 153 layout checks), session 5 at 1472 (+ 267 layout checks), session 6 at 1547 (+ 353), session 7 at 1645 (+ 409) and session 8's template work at 1720 (+ 468).
 
 ---
+
+## 23 Dec 2026 — T-X11: published apart is not read apart (from X-Men Code #1, for John's approval)
+Opened as its own pull request while X-Men's stage 4 goes on (John, 20 Dec: "a template change (open it as a PR and
+keep working while it waits)").
+- **Why:** X-Men's stage 4 (the Claremont era) passes the build and `verify.py`, and fails one finding of the order
+  shown: "shown as blocks: Avengers (1963) vs Defenders (1972), 1974-1985: 6 switches over 75+35 issues". Every one of
+  those rows reads at its cover month (no adjacent pair against it): X-Men carries the Beast's Avengers years (1975-81)
+  and then the Defenders' (1982-85), and two Defenders issues of 1974 open the window. In cover-month order they switch
+  6 times too.
+- **The change, `tools/verify_gate.py` only:** `check_shown` counts, for a pair it would call blocks, the switches of the
+  same rows in cover-month order (a month's own order kept). When the order shown switches no less often, the finding
+  is listed as a warning naming both counts; otherwise it fails as before. `verify.py` is unchanged (still the pin).
+- **Tests: `23-verify-gate` (+4).** Two series published apart pass with one warning; `verify.py` has no finding on
+  them either; the same blocks shown when their dates interleave (read there by a cited place) still fail; the
+  flashback case shown against its dates still fails with no warning.
+  - **The bug-back proof** (Research-Repo `scripts/tx11_bugback.py`, `proofs/tx11-bugback.json`): four bugs, each caught.
+- **Nothing else changes** (Research-Repo `scripts/tx11_same_data.py`, `proofs/tx11-same-data.json`): the gate's
+  output on the template, its fixtures, Green Lantern, Absolute and X-Men as it is live is the same as before; on
+  X-Men's stage 4 the one "shown as blocks" failure becomes the T-X11 warning.
+- **Docs:** BUILD-NOTES, "The verify gate".
 
 ## 20 Dec 2026 — working through a stage without stopping (John, from X-Men Code #1)
 

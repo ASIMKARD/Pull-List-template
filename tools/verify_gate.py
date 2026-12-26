@@ -19,7 +19,10 @@ For each dataset (default: the root dataset.json):
   3. check_shown(): v3's equivalent of verify.check_built, which reads v2's
      data.js. In the order the app shows, numbers within a series rise and
      series that ran at the same time interleave ("shown:"); a flashback (FB),
-     read at its story time, is left out of the interleave check (T-X6).
+     read at its story time, is left out of the interleave check (T-X6). A pair
+     "shown as blocks" whose rows, put in cover-month order, switch no more
+     often than they do as shown was published apart, not read apart: it is
+     listed as a warning, not a failure (T-X11).
 
 Exit code 1 = do not ship. stdlib only.
 """
@@ -112,11 +115,15 @@ def lone_blocks(adapted):
     return why
 
 
-def check_shown(payload, adapted):
+def check_shown(payload, adapted, warns=None):
     """verify.check_built for v3: walk the rows in the order the app shows them
     (data.js order = the derived sort key), reading series and number by name.
     ALT rows are walled off by design; inert rows and special numbering are skipped. A flashback (FB) is read at its
-    story time by design, so it is left out of the interleave check, but its number is still checked (T-X6)."""
+    story time by design, so it is left out of the interleave check, but its number is still checked (T-X6).
+    T-X11 (John, from X-Men Code #1): a pair shown as blocks is a failure only when the order shown interleaves less
+    than the same rows in cover-month order do (a month's own order kept). When their cover months switch no more
+    often, the two were published apart (a tracker carrying one hero's years in a book, then another book's), and the
+    finding goes to `warns` instead."""
     by_id = {r['id']: r for r in adapted['rows']}
     out, last, spans = [], {}, collections.defaultdict(list)
     for i, rid in enumerate(payload['ids']):
@@ -148,8 +155,16 @@ def check_shown(payload, adapted):
             seq = [lab for _, lab in sorted([(i, 'A') for i in ia] + [(i, 'B') for i in ib])]
             switches = sum(1 for x, y in zip(seq, seq[1:]) if x != y)
             if switches < 0.25 * min(len(ia), len(ib)):
-                out.append('shown as blocks: %s (%s) vs %s (%s), %d-%d: %d switches over %d+%d issues'
-                           % (a[0], a[1], b[0], b[1], lo // 12, hi // 12, switches, len(ia), len(ib)))
+                msg = ('shown as blocks: %s (%s) vs %s (%s), %d-%d: %d switches over %d+%d issues'
+                       % (a[0], a[1], b[0], b[1], lo // 12, hi // 12, switches, len(ia), len(ib)))
+                dated = [lab for _, _, lab in sorted([(x, i, 'A') for i, x in A if lo <= x <= hi] +
+                                                     [(x, i, 'B') for i, x in Bs if lo <= x <= hi])]
+                by_month = sum(1 for x, y in zip(dated, dated[1:]) if x != y)
+                if switches >= by_month and warns is not None:
+                    warns.append('%s, not a failure (T-X11: in cover-month order they switch %d time%s too: published '
+                                 'apart, not read apart)' % (msg, by_month, '' if by_month == 1 else 's'))
+                else:
+                    out.append(msg)
     return out
 
 
@@ -179,7 +194,9 @@ def gate(dataset_path):
     else:
         fails.append('verify: nothing to check (the dataset did not stitch)')
     if payload is not None:
-        fails += ['shown: ' + x for x in check_shown(payload, adapted)]
+        shown_warns = []
+        fails += ['shown: ' + x for x in check_shown(payload, adapted, shown_warns)]
+        warns += ['shown: ' + x for x in shown_warns]
     return {'fails': fails, 'warns': warns, 'rows': len(adapted['rows']), 'adapted': adapted}
 
 
