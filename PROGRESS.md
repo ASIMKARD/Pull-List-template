@@ -12,11 +12,14 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
 
 John's rule for the event files (26 Dec, S4-D15): "The event files' master copy is the template's, so open that as its own
 PR and keep working." Opened while X-Men's stage 5 (The 90s) goes on. No code changes.
-- **Changed, byte for byte X-Men's stage 5 copies** (X-Men's branch `claude/x-men-code-1`, build `9d64b18a9f78`):
+- **Changed, byte for byte X-Men's stage 5 copies** (X-Men's branch `claude/x-men-code-1`, build `4bdc13faaa04`, with
+  John's stage 5 answers of 27 Dec):
   `age-of-apocalypse`, `apocalypse-the-twelve`, `legion-quest`, `magneto-war`, `onslaught`, `secret-wars-2015` and
   `x-cutioners-song`. The chapters stay the same: 1,256 in X-Men's 47 events, none added or removed.
   - **Chapters that became X-Men rows** in stage 5 drop the `seq` a chapter X-Men lacks carries, and the chapters it
-    lacks next to them take a new `seq` from them (T8). That's 25 chapters' `seq` in six files.
+    lacks next to them take a new `seq` from them (T8). That's 25 chapters' `seq` in six files. After S5-D4 (John, 27
+    Dec: "S5-D4 Change answer to B Kepp firestar issue"), Marvel Holiday Special 1993 left X-Men's January 1994, so X-Men
+    Ashcan #1, Age of Apocalypse's first chapter, takes its `seq` from that month's rows as they are now.
   - **Onslaught:** two pairs within a cover month read the other way. X-Force #57 now reads before Avengers (1963) #401
     (August 1996), and X-Factor #126 before Amazing Spider-Man (1963) #415 (September 1996). That is stage 1's rule: an
     event lists X-Men's own chapters in its story order and each chapter it lacks by its on-sale date. X-Force #57 and
