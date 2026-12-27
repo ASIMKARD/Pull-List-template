@@ -780,6 +780,32 @@
    }
   },
   {
+   "issueId": "wolverine-1988-147",
+   "series": "Wolverine",
+   "vol": "1988",
+   "num": "147",
+   "title": "Wolverine #147",
+   "date": {
+    "cover": "2000-02",
+    "onsale": "2000-01-05",
+    "source": "Marvel Database, \"Wolverine Vol 2 147\" (rev 11336518, fetched 2026-12-16): cover February 2000; Marvel Database, \"Wolverine Vol 2 147\" (rev 11336518, fetched 2026-12-16): release date January 5, 2000; Grand Comics Database, \"Wolverine (1988 series) #147\" (https://www.comics.org/issue/68782/, fetched 2026-12-17): on sale 2000-01-05; on sale 2000-01-05: both sources agree"
+   },
+   "order": 31,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Erik Larsen",
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Roger Cruz"
+    ]
+   }
+  },
+  {
    "issueId": "cable-1993-76",
    "series": "Cable",
    "vol": "1993",
@@ -790,7 +816,7 @@
     "onsale": "1999-12-01",
     "source": "Marvel Database, \"Cable Vol 1 76\" (rev 11308106, fetched 2026-12-16): cover February 2000; Marvel Database, \"Cable Vol 1 76\" (rev 11308106, fetched 2026-12-16): release date December 8, 1999; Grand Comics Database, \"Cable (1993 series) #76\" (https://www.comics.org/issue/84691/, fetched 2026-12-16): on sale 1999-12-01; on sale 1999-12-01: the sources disagree; a tie goes to GCD"
    },
-   "order": 31,
+   "order": 32,
    "role": "core",
    "relevant": [
     "x-men"
@@ -815,7 +841,7 @@
     "onsale": "1999-12-15",
     "source": "Marvel Database, \"X-Man Vol 1 60\" (rev 11337973, fetched 2026-12-16): cover February 2000; Marvel Database, \"X-Man Vol 1 60\" (rev 11337973, fetched 2026-12-16): release date December 15, 1999; on sale 1999-12-15: one source (Marvel Database)"
    },
-   "order": 32,
+   "order": 33,
    "role": "core",
    "relevant": [
     "x-men"
@@ -840,7 +866,7 @@
     "onsale": "1999-12-15",
     "source": "Marvel Database, \"X-Men Vol 2 97\" (rev 11338778, fetched 2026-12-16): cover February 2000; Marvel Database, \"X-Men Vol 2 97\" (rev 11338778, fetched 2026-12-16): release date December 15, 1999; Grand Comics Database, \"X-Men (1991 series) #97\" (https://www.comics.org/issue/84840/, fetched 2026-12-17): on sale 1999-12-15; on sale 1999-12-15: both sources agree"
    },
-   "order": 33,
+   "order": 34,
    "role": "core",
    "relevant": [
     "x-men"
@@ -866,7 +892,7 @@
     "onsale": "1999-12-29",
     "source": "Marvel Database, \"Uncanny X-Men Annual Vol 1 1999\" (rev 11334142, fetched 2026-12-16): cover February 2000; Marvel Database, \"Uncanny X-Men Annual Vol 1 1999\" (rev 11334142, fetched 2026-12-16): release date January 5, 2000; Grand Comics Database, \"Uncanny X-Men 1999 (1999 series) #[nn]\" (https://www.comics.org/issue/128289/, fetched 2026-12-17): on sale 1999-12-29; on sale 1999-12-29: the sources disagree; a tie goes to GCD"
    },
-   "order": 34,
+   "order": 35,
    "role": "tie-in",
    "relevant": [
     "x-men"
@@ -877,32 +903,6 @@
     ],
     "artists": [
      "Anthony Williams"
-    ]
-   }
-  },
-  {
-   "issueId": "wolverine-1988-147",
-   "series": "Wolverine",
-   "vol": "1988",
-   "num": "147",
-   "title": "Wolverine #147",
-   "date": {
-    "cover": "2000-02",
-    "onsale": "2000-01-05",
-    "source": "Marvel Database, \"Wolverine Vol 2 147\" (rev 11336518, fetched 2026-12-16): cover February 2000; Marvel Database, \"Wolverine Vol 2 147\" (rev 11336518, fetched 2026-12-16): release date January 5, 2000; Grand Comics Database, \"Wolverine (1988 series) #147\" (https://www.comics.org/issue/68782/, fetched 2026-12-17): on sale 2000-01-05; on sale 2000-01-05: both sources agree"
-   },
-   "order": 35,
-   "role": "core",
-   "relevant": [
-    "x-men"
-   ],
-   "credits": {
-    "writers": [
-     "Erik Larsen",
-     "Fabian Nicieza"
-    ],
-    "artists": [
-     "Roger Cruz"
     ]
    }
   },

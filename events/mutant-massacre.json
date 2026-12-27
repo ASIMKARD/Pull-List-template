@@ -153,6 +153,30 @@
    }
   },
   {
+   "issueId": "power-pack-1984-27",
+   "series": "Power Pack",
+   "vol": "1984",
+   "num": "27",
+   "title": "Power Pack (1984) #27",
+   "date": {
+    "cover": "1986-12",
+    "onsale": "1986-09-02",
+    "source": "Marvel Database, \"Power Pack Vol 1 27\" (rev 11325538, fetched 2026-12-18): cover December 1986; Marvel Database, \"Power Pack Vol 1 27\" (rev 11325538, fetched 2026-12-18): release date September 2, 1986; on sale 1986-09-02: one source (Marvel Database)"
+   },
+   "order": 7,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 201,
+   "credits": {
+    "writers": [
+     "Louise Simonson"
+    ],
+    "artists": [
+     "Jon Bogdanove"
+    ]
+   }
+  },
+  {
    "issueId": "uncanny-x-men-1981-212",
    "series": "Uncanny X-Men",
    "vol": "1981",
@@ -163,7 +187,7 @@
     "onsale": "1986-09-09",
     "source": "Marvel Database, \"Uncanny X-Men Vol 1 212\" (rev 11334234, fetched 2026-12-16): cover December 1986; Marvel Database, \"Uncanny X-Men Vol 1 212\" (rev 11334234, fetched 2026-12-16): release date September 9, 1986; on sale 1986-09-09: one source (Marvel Database)"
    },
-   "order": 7,
+   "order": 8,
    "role": "core",
    "relevant": [
     "x-men"
@@ -178,53 +202,6 @@
    }
   },
   {
-   "issueId": "daredevil-1964-238",
-   "series": "Daredevil",
-   "vol": "1964",
-   "num": "238",
-   "title": "Daredevil (1964) #238",
-   "date": {
-    "cover": "1987-01",
-    "onsale": "1986-09-02",
-    "source": "Marvel Database, \"Daredevil Vol 1 238\" (rev 11310396, fetched 2026-12-18): cover January 1987; Marvel Database, \"Daredevil Vol 1 238\" (rev 11310396, fetched 2026-12-18): release date September 23, 1986; Grand Comics Database, \"Daredevil (1964 series) #238\" (https://www.comics.org/issue/42385/, fetched 2026-12-18): on sale 1986-09-02; on sale 1986-09-02: the sources disagree; a tie goes to GCD"
-   },
-   "order": 8,
-   "role": "tie-in",
-   "relevant": [],
-   "credits": {
-    "writers": [
-     "Ann Nocenti"
-    ],
-    "artists": [
-     "Sal Buscema"
-    ]
-   }
-  },
-  {
-   "issueId": "power-pack-1984-27",
-   "series": "Power Pack",
-   "vol": "1984",
-   "num": "27",
-   "title": "Power Pack (1984) #27",
-   "date": {
-    "cover": "1986-12",
-    "onsale": "1986-09-02",
-    "source": "Marvel Database, \"Power Pack Vol 1 27\" (rev 11325538, fetched 2026-12-18): cover December 1986; Marvel Database, \"Power Pack Vol 1 27\" (rev 11325538, fetched 2026-12-18): release date September 2, 1986; on sale 1986-09-02: one source (Marvel Database)"
-   },
-   "order": 9,
-   "role": "tie-in",
-   "relevant": [],
-   "seq": 1000001,
-   "credits": {
-    "writers": [
-     "Louise Simonson"
-    ],
-    "artists": [
-     "Jon Bogdanove"
-    ]
-   }
-  },
-  {
    "issueId": "thor-1966-374",
    "series": "Thor",
    "vol": "1966",
@@ -235,7 +212,7 @@
     "onsale": "1986-09-16",
     "source": "Marvel Database, \"Thor Vol 1 374\" (rev 11332034, fetched 2026-12-16): cover December 1986; Marvel Database, \"Thor Vol 1 374\" (rev 11332034, fetched 2026-12-16): release date September 16, 1986; on sale 1986-09-16: one source (Marvel Database)"
    },
-   "order": 10,
+   "order": 9,
    "role": "tie-in",
    "relevant": [],
    "credits": {
@@ -258,7 +235,7 @@
     "onsale": "1986-09-16",
     "source": "Marvel Database, \"X-Factor Vol 1 11\" (rev 11337402, fetched 2026-12-16): cover December 1986; Marvel Database, \"X-Factor Vol 1 11\" (rev 11337402, fetched 2026-12-16): release date September 16, 1986; Grand Comics Database, \"X-Factor (1986 series) #11\" (https://www.comics.org/issue/42194/, fetched 2026-12-17): on sale 1986-09-16; on sale 1986-09-16: both sources agree"
    },
-   "order": 11,
+   "order": 10,
    "role": "core",
    "relevant": [
     "x-men"
@@ -269,6 +246,29 @@
     ],
     "artists": [
      "Walter Simonson"
+    ]
+   }
+  },
+  {
+   "issueId": "daredevil-1964-238",
+   "series": "Daredevil",
+   "vol": "1964",
+   "num": "238",
+   "title": "Daredevil (1964) #238",
+   "date": {
+    "cover": "1987-01",
+    "onsale": "1986-09-02",
+    "source": "Marvel Database, \"Daredevil Vol 1 238\" (rev 11310396, fetched 2026-12-18): cover January 1987; Marvel Database, \"Daredevil Vol 1 238\" (rev 11310396, fetched 2026-12-18): release date September 23, 1986; Grand Comics Database, \"Daredevil (1964 series) #238\" (https://www.comics.org/issue/42385/, fetched 2026-12-18): on sale 1986-09-02; on sale 1986-09-02: the sources disagree; a tie goes to GCD"
+   },
+   "order": 11,
+   "role": "tie-in",
+   "relevant": [],
+   "credits": {
+    "writers": [
+     "Ann Nocenti"
+    ],
+    "artists": [
+     "Sal Buscema"
     ]
    }
   },

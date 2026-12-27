@@ -45,7 +45,7 @@
    "relevant": [
     "x-men"
    ],
-   "seq": 101,
+   "seq": 301,
    "credits": {
     "writers": [
      "Chris Claremont"
@@ -72,7 +72,7 @@
    "relevant": [
     "x-men"
    ],
-   "seq": 102,
+   "seq": 302,
    "credits": {
     "writers": [
      "Chris Claremont"
@@ -123,7 +123,7 @@
    "relevant": [
     "x-men"
    ],
-   "seq": 401,
+   "seq": 601,
    "credits": {
     "writers": [
      "David Hine"
@@ -149,7 +149,6 @@
    "relevant": [
     "x-men"
    ],
-   "seq": 402,
    "credits": {
     "writers": [
      "Chris Claremont"
@@ -402,7 +401,6 @@
    "relevant": [
     "x-men"
    ],
-   "seq": 401,
    "credits": {
     "writers": [
      "Chris Claremont"
@@ -616,32 +614,6 @@
    }
   },
   {
-   "issueId": "sentinel-squad-o-n-e-2006-1",
-   "series": "Sentinel Squad O*N*E",
-   "vol": "2006",
-   "num": "1",
-   "title": "Sentinel Squad O*N*E #1",
-   "date": {
-    "cover": "2006-03",
-    "onsale": "2006-01-18",
-    "source": "Marvel Database, \"Sentinel Squad O*N*E Vol 1 1\" (rev 11327295, fetched 2026-12-18): cover March 2006; Marvel Database, \"Sentinel Squad O*N*E Vol 1 1\" (rev 11327295, fetched 2026-12-18): release date January 18, 2006; on sale 2006-01-18: one source (Marvel Database)"
-   },
-   "order": 25,
-   "role": "tie-in",
-   "relevant": [
-    "x-men"
-   ],
-   "seq": 601,
-   "credits": {
-    "writers": [
-     "John Layman"
-    ],
-    "artists": [
-     "Aaron Lopresti"
-    ]
-   }
-  },
-  {
    "issueId": "uncanny-x-men-1981-468",
    "series": "Uncanny X-Men",
    "vol": "1981",
@@ -652,18 +624,43 @@
     "onsale": "2006-01-18",
     "source": "Marvel Database, \"Uncanny X-Men Vol 1 468\" (rev 11334504, fetched 2026-12-18): cover March 2006; Marvel Database, \"Uncanny X-Men Vol 1 468\" (rev 11334504, fetched 2026-12-18): release date January 18, 2006; on sale 2006-01-18: one source (Marvel Database)"
    },
-   "order": 26,
+   "order": 25,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
-   "seq": 602,
    "credits": {
     "writers": [
      "Chris Claremont"
     ],
     "artists": [
      "Chris Bachalo"
+    ]
+   }
+  },
+  {
+   "issueId": "sentinel-squad-o-n-e-2006-1",
+   "series": "Sentinel Squad O*N*E",
+   "vol": "2006",
+   "num": "1",
+   "title": "Sentinel Squad O*N*E #1",
+   "date": {
+    "cover": "2006-03",
+    "onsale": "2006-01-18",
+    "source": "Marvel Database, \"Sentinel Squad O*N*E Vol 1 1\" (rev 11327295, fetched 2026-12-18): cover March 2006; Marvel Database, \"Sentinel Squad O*N*E Vol 1 1\" (rev 11327295, fetched 2026-12-18): release date January 18, 2006; on sale 2006-01-18: one source (Marvel Database)"
+   },
+   "order": 26,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "seq": 901,
+   "credits": {
+    "writers": [
+     "John Layman"
+    ],
+    "artists": [
+     "Aaron Lopresti"
     ]
    }
   },
@@ -759,7 +756,6 @@
    "relevant": [
     "x-men"
    ],
-   "seq": 201,
    "credits": {
     "writers": [
      "Hugh Sterbakov",
@@ -812,7 +808,7 @@
    "relevant": [
     "x-men"
    ],
-   "seq": 501,
+   "seq": 1001,
    "credits": {
     "writers": [
      "John Layman"
