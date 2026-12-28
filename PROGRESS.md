@@ -8,6 +8,27 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
 
 ---
 
+## 28 Dec 2026 — the event masters: X-Men's stage 8 changes (John, from X-Men Code #1)
+
+John's rule for the event files (26 Dec, S4-D15): "The event files' master copy is the template's, so open that as its own
+PR and keep working." Opened while X-Men's stage 8 (Bendis to IVX) goes on. **It builds on T-X14 (template PR #36)**,
+whose branch it starts from: Inhumans vs. X-Men's two re-lettered ids pass the schema only with it. Merge #36 first.
+No code changes.
+- **Changed, byte for byte X-Men's stage 8 copies** (X-Men's branch `claude/x-men-code-1`, build `acf2ee7af5f9`):
+  `avengers-vs-x-men`, `inhumans-vs-x-men` and `secret-wars-2015`. The chapters stay the same: 1,256 in X-Men's 47
+  events, none added or removed, and no date or credit changes.
+  - **Inhumans vs. X-Men:** Deadpool & the Mercs for Money (2016) #7-8 became X-Men rows (S4-D7). Their volume starts
+    in the same year as Vol 1, so their `issueId`s take T-X14's letter (`deadpool-and-the-mercs-for-money-2016b-7`,
+    `-8`; X-Men keeps their live ids as the rows' `id`), they drop the `seq` a chapter X-Men lacks carries, and they
+    read in X-Men's order; 5 chapters' `seq` changes with them.
+  - **Secret Wars (2015)** (149 chapters) and **Avengers vs. X-Men** (1): `seq` only, as the era's new rows sit around
+    them.
+- **Each file's sha256 starts with the hash X-Men's stage 8 build carries for it** (47 of 47).
+- **Untouched:** `events/README.md`, Green Lantern's nine masters, the code, and the demo, which has no events.
+- **Tests:** harness 2224, unchanged (`10-schema` validates every master); `--check` fresh.
+
+---
+
 ## 28 Dec 2026 — T-X14: two volumes of one series that start in the same year (from X-Men Code #1, for John's OK)
 
 X-Men's stage 8 (Bendis to IVX) has Uncanny Avengers' Vol 2 and Vol 3, which both start in 2015 (Marvel Database:
