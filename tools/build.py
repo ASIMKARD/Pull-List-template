@@ -55,7 +55,10 @@ STAMP_RX = re.compile(r'((?:href|src)="\./(?:%s))(?:\?v=[0-9a-f]{12})?(?=")' % '
 DATE_RX = re.compile(r'^(\d{4})-(\d{2})(?:-(\d{2}))?$')
 FULL_DATE_RX = re.compile(r'^\d{4}-\d{2}-\d{2}$')
 ISSUE_ID_RX = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
-YEAR_TOKEN_RX = re.compile(r'^(1[89]\d\d|20\d\d)$')
+# A volume that starts in the same year as another of its series' takes one letter after the year, in volume order
+# (T-X14: Uncanny Avengers' 2015 volumes, uncanny-avengers-2015a-1 and -2015b-1, as the Spider-Man tracker named
+# Spider-Gwen's "(2015A)" and "(2015B)").
+YEAR_TOKEN_RX = re.compile(r'^(1[89]\d\d|20\d\d)[a-z]?$')
 UNSOURCED_RX = re.compile(r'cadence|interpolat|assum', re.I)
 ID_RX = re.compile(r'^[A-Za-z0-9][A-Za-z0-9._-]*$')
 

@@ -23,6 +23,10 @@ are in `schema/dataset.schema.json`.
 - `id` is the saved-progress key and never changes; `issueId` is the
   cross-tracker identity. A removed `id` fails the build until it is listed in
   `retiredIds`.
+- **Two volumes of one series that start in the same year** (T-X14): each takes one
+  letter after its year in the `issueId`, in volume order: `uncanny-avengers-2015a-1`
+  and `uncanny-avengers-2015b-1`. The row's `vol` is `2015a`, and its title says
+  "(2015A)". Any other volume keeps its plain year.
 - Sort keys (`RRRR·YYYYMM·NNN`) and the publication-order `altKey` are derived.
   Era ranks start at 5000, spaced 10; add an earlier era with a lower rank.
 - Every date names its source. "Cadence", "interpolated" or "assumed" is not a
