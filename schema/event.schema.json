@@ -20,7 +20,7 @@
         "properties": {
           "issueId": { "$ref": "dataset.schema.json#/$defs/issueId" },
           "series": { "type": "string" },
-          "vol": { "type": "string", "pattern": "^[0-9]{4}$" },
+          "vol": { "type": "string", "pattern": "^[0-9]{4}[a-z]?$" },
           "num": { "type": "string" },
           "title": { "type": "string", "minLength": 1 },
           "date": { "$ref": "dataset.schema.json#/$defs/row/properties/date" },

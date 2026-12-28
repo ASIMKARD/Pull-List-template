@@ -834,7 +834,7 @@
   "issueId": {
    "type": "string",
    "maxLength": 120,
-   "pattern": "^(?=.*-(1[89][0-9]{2}|20[0-9]{2})(-|$))[a-z0-9]+(-[a-z0-9]+)*$",
+   "pattern": "^(?=.*-(1[89][0-9]{2}|20[0-9]{2})[a-z]?(-|$))[a-z0-9]+(-[a-z0-9]+)*$",
    "description": "<series>-<volume-start-year>[-<token>...]; the number token is optional and may be any slug token."
   },
   "colour": {
@@ -917,7 +917,7 @@
     },
     "vol": {
      "type": "string",
-     "pattern": "^[0-9]{4}$"
+     "pattern": "^[0-9]{4}[a-z]?$"
     },
     "num": {
      "type": "string"
