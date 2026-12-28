@@ -8,6 +8,32 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
 
 ---
 
+## 27 Dec 2026 — the event masters: X-Men's stage 6 changes (John, from X-Men Code #1)
+
+John's rule for the event files (26 Dec, S4-D15): "The event files' master copy is the template's, so open that as its own
+PR and keep working." Opened while X-Men's stage 6 (Morrison and the 2000s) waits for his merge. It builds on the stage
+5 masters (template PR #33, which also changes `apocalypse-the-twelve`), so it shows only its own change once #33 is
+merged. No code changes.
+- **Changed, byte for byte X-Men's stage 6 copies** (X-Men's branch `claude/x-men-code-1`, build `cf60c2db6937`, with
+  John's stage 6 answers of 27 Dec): `mutant-massacre`, `apocalypse-the-twelve`, `house-of-m`, `decimation` and
+  `secret-wars-ii`. The chapters stay the same: 1,256 in X-Men's 47 events, none added or removed.
+  - **Mutant Massacre** (John's order fix (1), 27 Dec): Daredevil #238 reads just before Uncanny X-Men #213, after
+    Power Pack #27, Thor #374 and X-Factor #11. Power Pack #27, a chapter X-Men lacks, reads just before #212 and takes
+    its `seq` from December 1986's rows.
+  - **Apocalypse: The Twelve** (John's order fix (2)): Wolverine #147 just before Cable #76.
+  - **House of M:** X-Men's order rule (John, 26 Dec), which keeps every order 4+ sources agree on with none against.
+    10 chapters X-Men lacks move: the Spider-Man, Fantastic Four and Iron Man: House of M issues, and Mutopia X #4.
+    Uncanny X-Men #462-465 became X-Men rows (S4-D7) and drop their `seq`; 30 chapters' `seq` changes.
+  - **Decimation:** the four chapters that became X-Men rows drop their `seq`; 9 chapters' `seq` changes with them.
+  - **Secret Wars II** (S6-D3, John, 27 Dec: "The order rule"): the order rule wins over stage 4's item 1. X-Men's rows
+    Dazzler #40, The Thing #30, Thor #363 and Amazing Spider-Man #274 each read just before the row 4 sources agree they
+    precede, and the event lists X-Men's own chapters in that story order.
+- **Each file's sha256 starts with the hash X-Men's stage 6 build carries for it** (47 of 47).
+- **Untouched:** `events/README.md`, Green Lantern's nine masters, the code, and the demo, which has no events.
+- **Tests:** harness 2219, unchanged (`10-schema` validates every master); `--check` fresh.
+
+---
+
 ## 26 Dec 2026 — the event masters: X-Men's stage 5 changes (John, from X-Men Code #1)
 
 John's rule for the event files (26 Dec, S4-D15): "The event files' master copy is the template's, so open that as its own
