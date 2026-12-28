@@ -12,9 +12,10 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
 
 John's rule for the event files (26 Dec, S4-D15): "The event files' master copy is the template's, so open that as its own
 PR and keep working." Opened while X-Men's stage 7 (the Utopia era) waits for his merge. No code changes.
-- **Changed, byte for byte X-Men's stage 7 copies** (X-Men's branch `claude/x-men-code-1`, build `749fa70d8408`):
-  `messiah-war`, `utopia`, `necrosha`, `second-coming` and `avengers-vs-x-men`. The chapters stay the same: 1,256 in
-  X-Men's 47 events, none added or removed, and no date or credit changes.
+- **Changed, byte for byte X-Men's stage 7 copies** (X-Men's branch `claude/x-men-code-1`, build `a6ef0f97fd12`, with
+  John's stage 7 answers of 28 Dec): `messiah-war`, `utopia`, `necrosha`, `second-coming`, `avengers-vs-x-men` and
+  `fall-of-the-house-of-x`. The chapters stay the same: 1,256 in X-Men's 47 events, none added or removed, and no date
+  changes.
   - **Chapters that became X-Men rows** in stage 7 (S4-D7) drop the `seq` a chapter X-Men lacks carries: Dark Avengers
     #7-8 (Utopia), X-Factor #204-206 (Second Coming), and X-Men Legacy #266-270 and Avengers Academy #29-34 (Avengers
     vs. X-Men). 29 chapters' `seq` changes with them.
@@ -23,6 +24,9 @@ PR and keep working." Opened while X-Men's stage 7 (the Utopia era) waits for hi
     Legacy #267 before Avengers vs. X-Men #4, X-Men Legacy #270 before Wolverine and the X-Men #14, and Wolverine and
     the X-Men #16 before Avengers vs. X-Men #11 (Comic Book Reading Orders, Crushing Krisis, Comic Book Treasury and
     Marvel Guides agree, none against).
+  - **Creator names** (John, 28 Dec, S7-D6, a standing rule: "when two spellings of a creator differ only by accents,
+    the accented one wins, whatever the row counts"): Ramón Pérez in Avengers vs. X-Men and Necrosha, Jerome Opeña in
+    Fall of the House of X.
 - **Each file's sha256 starts with the hash X-Men's stage 7 build carries for it** (47 of 47).
 - **Untouched:** `events/README.md`, Green Lantern's nine masters, the code, and the demo, which has no events.
 - **Tests:** harness 2219, unchanged (`10-schema` validates every master); `--check` fresh.
