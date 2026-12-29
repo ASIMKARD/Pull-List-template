@@ -171,7 +171,6 @@
    "relevant": [
     "x-men"
    ],
-   "seq": 301,
    "credits": {
     "writers": [
      "Dennis Hallum"
@@ -182,11 +181,11 @@
    }
   },
   {
-   "issueId": "deadpool-and-the-mercs-for-money-2016-7",
+   "issueId": "deadpool-and-the-mercs-for-money-2016b-7",
    "series": "Deadpool & the Mercs for Money",
-   "vol": "2016",
+   "vol": "2016b",
    "num": "7",
-   "title": "Deadpool & the Mercs for Money (2016) #7",
+   "title": "Deadpool & the Mercs for Money (2016B) #7",
    "date": {
     "cover": "2017-03",
     "onsale": "2017-01-18",
@@ -197,7 +196,6 @@
    "relevant": [
     "x-men"
    ],
-   "seq": 302,
    "credits": {
     "writers": [
      "Cullen Bunn"
@@ -221,7 +219,7 @@
    "order": 9,
    "role": "tie-in",
    "relevant": [],
-   "seq": 303,
+   "seq": 901,
    "credits": {
     "writers": [
      "Charles Soule"
@@ -299,7 +297,6 @@
    "relevant": [
     "x-men"
    ],
-   "seq": 1,
    "credits": {
     "writers": [
      "Dennis Hallum"
@@ -310,11 +307,11 @@
    }
   },
   {
-   "issueId": "deadpool-and-the-mercs-for-money-2016-8",
+   "issueId": "deadpool-and-the-mercs-for-money-2016b-8",
    "series": "Deadpool & the Mercs for Money",
-   "vol": "2016",
+   "vol": "2016b",
    "num": "8",
-   "title": "Deadpool & the Mercs for Money (2016) #8",
+   "title": "Deadpool & the Mercs for Money (2016B) #8",
    "date": {
     "cover": "2017-04",
     "onsale": "2017-02-01",
@@ -325,7 +322,6 @@
    "relevant": [
     "x-men"
    ],
-   "seq": 2,
    "credits": {
     "writers": [
      "Cullen Bunn"
@@ -400,7 +396,7 @@
    "order": 16,
    "role": "tie-in",
    "relevant": [],
-   "seq": 301,
+   "seq": 701,
    "credits": {
     "writers": [
      "Charles Soule"
@@ -502,7 +498,7 @@
    "order": 20,
    "role": "tie-in",
    "relevant": [],
-   "seq": 101,
+   "seq": 201,
    "credits": {
     "writers": [
      "Charles Soule"
