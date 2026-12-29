@@ -957,7 +957,8 @@
        "ALT",
        "GAPNOTE",
        "RENUM",
-       "SPECIAL_NUMBERING"
+       "SPECIAL_NUMBERING",
+       "ANTHOLOGY"
       ]
      }
     },

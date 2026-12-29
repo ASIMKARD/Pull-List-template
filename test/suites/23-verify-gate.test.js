@@ -153,6 +153,27 @@ module.exports = async function (t) {
   });
   t.ok('…and a flashback series read out of order is still stopped (its numbers are checked): "Gamma (1990) #2 … after … #3"', fbx.status === 1 &&
        fails(fbx).some(l => /Gamma \(1990\) #2 .*after .*#?3/.test(l)), fails(fbx).join(' | '));
+  // ---------------------------------------------------------------- T-X15 (John, 29 Dec): an anthology read at story times
+  // Gamma as an anthology: each issue set at its own time, read #1, #3, #2, #4… in Story order (the same places as above).
+  const outOfOrder = rows => {
+    const g2 = rows.find(r => r.issueId === 'gamma-1990-2'), g3 = rows.find(r => r.issueId === 'gamma-1990-3');
+    g3.place = { after: 'gamma-1990-1', source: LEDGER };
+    g2.place = { after: 'gamma-1990-3', source: LEDGER };
+    rows.find(r => r.issueId === 'gamma-1990-4').place = { after: 'gamma-1990-2', source: LEDGER };
+  };
+  const anthology = (misdate) => flashback(true, rows => {
+    outOfOrder(rows);
+    rows.filter(r => r.series === 'Gamma').forEach(r => { r.flags = ['FB', 'ANTHOLOGY']; });
+    if (misdate) rows.find(r => r.issueId === 'gamma-1990-2').date.cover = '1990-12';   // after #8 (October)
+  });
+  const an = anthology(false);
+  t.ok('T-X15: an ANTHOLOGY series read out of number order in Story order passes (its numbers are checked in Publication order instead)',
+       an.status === 0 && /gate passed$/m.test(an.stdout), fails(an).join(' | '));
+  const anx = anthology(true);
+  t.ok('…and a wrongly dated ANTHOLOGY issue is still stopped, in Publication order, by the build (and verify.py\'s date order): "Gamma (1990) #2 after … #8"',
+       anx.status === 1 && fails(anx).some(l => /^FAIL build: numbering goes backwards in Publication order: Gamma \(1990\) #2 after Gamma \(1990\) #8 \(ANTHOLOGY, T-X15\)$/.test(l)) &&
+       fails(anx).some(l => /^FAIL verify: numbering goes backwards: Gamma \(1990\) #2 after #8$/.test(l)),
+       fails(anx).join(' | '));
 
   // ---------------------------------------------------------------- T-X10 (John, 18 Dec): one or two issues can't interleave
   // Delta: #1 on, monthly from January 1988 (before Alpha), and its last `late` issues cover-dated August 1991, the month

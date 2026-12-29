@@ -841,6 +841,12 @@ spectrum order. Each re-colours the accent; a signature skin can let its whole l
     Without that, a #900 read between #12 and #13 failed #13.
   - A flashback (`FB`) reads at its story time by design, so the order shown leaves it out of the interleave check,
     as it does ALT rows. Its number is still checked: a flashback series read out of order still fails.
+- **An anthology read at its story times (T-X15; John, 29 Dec, from X-Men Code #1).** A row flagged `ANTHOLOGY`
+  belongs to a series whose issues are set at different times, each read at its own story time by a cited place
+  (X-Men Legends: one issue before X-Factor #43, the next after X-Men (1991) #39). In Story order its numbers can't
+  rise, so the build's number check and the order shown pass over it there, and check it in Publication order
+  (`altKey`) instead: a wrongly dated issue still fails ("numbering goes backwards in Publication order"). `ANTHOLOGY`
+  is a flag, not a type: the series keeps its own type, and its rows keep `FB` where they read before their release.
 - **One or two issues can't interleave (T-X10; John, 18 Dec).** `tools/verify.py` calls two series "blocked, not
   interleaved" when, inside the window they share, every issue of one reads after every issue of the other. A series
   with only one or two issues in that window (an event chapter from another line, read at its on-sale date) is called

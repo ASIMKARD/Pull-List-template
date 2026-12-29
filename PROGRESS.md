@@ -8,6 +8,29 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
 
 ---
 
+## 29 Dec 2026 — T-X15: an anthology read at its story times (John, from X-Men Code #1)
+
+John, 29 Dec (X-Men's stage 10): stories set in the past read at their story time, each by a cited place (his 18 Dec
+rule). X-Men Legends (2021) is an anthology whose issues are set at different times (#12 and #11 in 1988-89, #3-4 in
+1989, #1-2 after X-Men (1991) #39), so in Story order its numbers can't rise, and the build and the gate refused it
+(T-X6: a flashback's number is still checked). John approved T-X15 ("A, with two conditions"):
+1. "ANTHOLOGY is a flag, not a type, so X-Men Legends stays SPIN-OFF."
+2. "The skip covers Story order only. Publication order still checks every ANTHOLOGY series' numbers, so a wrongly
+   dated issue is still caught."
+
+- **`schema/dataset.schema.json`:** `ANTHOLOGY` joins the row flags.
+- **`tools/build.py`:** `FLAG_BITS` gains `ANTHOLOGY` (64). The per-series number check passes over an ANTHOLOGY row in
+  the order shown (Story order), and a second walk checks ANTHOLOGY rows in Publication order (`altKey`): "numbering goes
+  backwards in Publication order: … (ANTHOLOGY, T-X15)".
+- **`tools/verify_gate.py`:** `check_shown()` does the same on the order shown and in Publication order.
+- **Tests:** `23-verify-gate`, two cases beside T-X6's flashbacks: an ANTHOLOGY series read #1, #3, #2, #4 in Story order
+  passes, and the same series with #2 dated after #8 fails in Publication order (the build, and `verify.py`'s date
+  order). Harness 2226 (was 2224).
+- **Docs:** `BUILD-NOTES.md` ("The verify gate") and `CLAUDE.md` ("Two orders").
+- The demo rebuilds (its `data.js` carries the flag bits); `--check` fresh.
+
+---
+
 ## 29 Dec 2026 — the event masters: X-Men's stage 9 changes (John, from X-Men Code #1)
 
 John's rule for the event files (26 Dec, S4-D15): "The event files' master copy is the template's, so open that as its own

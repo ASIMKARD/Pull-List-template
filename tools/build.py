@@ -25,7 +25,7 @@ import hashlib, json, math, os, re, struct, sys, unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCHEMA_VERSION = 1
 
-FLAG_BITS = {'FB': 1, 'SKIP': 2, 'ALT': 4, 'GAPNOTE': 8, 'RENUM': 16, 'SPECIAL_NUMBERING': 32}
+FLAG_BITS = {'FB': 1, 'SKIP': 2, 'ALT': 4, 'GAPNOTE': 8, 'RENUM': 16, 'SPECIAL_NUMBERING': 32, 'ANTHOLOGY': 64}
 INERT_FLAGS = {'GAPNOTE', 'RENUM'}
 # old storage formats (franchise.storage.legacy.format); only keymap-v1 maps old keys to rows (a row's "legacy", T-X1)
 LEGACY_FORMATS = ('v2', 'keymap-v1')
@@ -1526,10 +1526,13 @@ def build(dataset_path, previous_datajs=None, keep=None):
         errs.append('internal: keys not unique and ascending')
 
     # ---- per-series order in the order the app shows (verify.py rule) ----
+    # T-X15 (John, 29 Dec, from X-Men Code #1): an ANTHOLOGY row (a series whose issues are set at different times, each
+    # read at its own story time: X-Men Legends) is passed over here, in Story order, and checked below in Publication
+    # order instead, so a wrongly dated issue is still caught. ANTHOLOGY is a flag, not a type.
     last = {}
     for r in rows:
         flags = set(r.get('flags') or [])
-        if r['_inert'] or 'ALT' in flags or 'SPECIAL_NUMBERING' in flags:
+        if r['_inert'] or 'ALT' in flags or 'SPECIAL_NUMBERING' in flags or 'ANTHOLOGY' in flags:
             continue                     # ALT rows are walled off by design
         if r.get('series') is None or r.get('num') in (None, ''):
             continue
@@ -1539,6 +1542,21 @@ def build(dataset_path, previous_datajs=None, keep=None):
         k = (r['series'], r.get('vol'), nv[0])
         if k in last and nv[1] < last[k][0]:
             errs.append('numbering goes backwards: %s shown after %s' % (r['title'], last[k][1]))
+        last[k] = (nv[1], r['title'])
+    last = {}                            # T-X15: ANTHOLOGY rows, in Publication order (altKey)
+    for r in sorted(rows, key=lambda r: r['_alt']):
+        flags = set(r.get('flags') or [])
+        if 'ANTHOLOGY' not in flags or r['_inert'] or 'SPECIAL_NUMBERING' in flags:
+            continue
+        if r.get('series') is None or r.get('num') in (None, ''):
+            continue
+        nv = num_value(r['num'])
+        if nv is None:
+            continue
+        k = (r['series'], r.get('vol'), nv[0])
+        if k in last and nv[1] < last[k][0]:
+            errs.append('numbering goes backwards in Publication order: %s after %s (ANTHOLOGY, T-X15)'
+                        % (r['title'], last[k][1]))
         last[k] = (nv[1], r['title'])
 
     # ---- each row's era in Publication order (T-X2; John, 16 Dec: "Keep eras", "Call it publication order and story
