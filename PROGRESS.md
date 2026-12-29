@@ -12,13 +12,14 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
 
 John's rule for the event files (26 Dec, S4-D15): "The event files' master copy is the template's, so open that as its own
 PR and keep working." Opened while X-Men's stage 10 (the Krakoa era) goes on. No code changes.
-- **Changed, byte for byte X-Men's stage 10 copies** (X-Men's branch `claude/x-men-code-1`, build `ce1741074b3e`):
+- **Changed, byte for byte X-Men's stage 10 copies** (X-Men's branch `claude/x-men-code-1`, build `af19a28842e7`):
   - `sins-of-sinister`: the order rule (John, 26 Dec): Storm and the Brotherhood of Mutants #1 and Nightcrawlers #1 now
     read before Immoral X-Men #1, and Immoral X-Men #3 before both #3s. Comic Book Reading Orders, Comic Book Treasury,
     Marvel Guides and How To Love Comics agree, and no source disagrees. The same 11 chapters, listed in that order.
   - `secret-wars-2015`: Armor Wars #½ cites a second source for its date (John's issue audit, 29 Dec); the date stays.
-  - `dark-web`, `fall-of-x`, `fall-of-the-house-of-x` and `hellfire-gala-2021`: `seq` only, as the era's new rows sit
-    around them (X-Corp #3, now a row of its own, keeps no chapter `seq`).
+  - `a-x-e-judgment-day`, `dark-web`, `fall-of-x`, `fall-of-the-house-of-x` and `hellfire-gala-2021`: `seq` only, as the
+    era's new rows sit around them (X-Corp #3, now a row of its own, keeps no chapter `seq`). Updated after John's 29 Dec
+    answers: Giant-Size X-Men: Tribute to Wein & Cockrum stays out (S10-D5), so three of them move again, by `seq`.
 - **Each file's sha256 starts with the hash X-Men's stage 10 build carries for it** (47 of 47).
 - **Untouched:** `events/README.md`, Green Lantern's nine masters, the code, and the demo, which has no events.
 - **Tests:** harness 2224, unchanged (`10-schema` validates every master); `--check` fresh.
