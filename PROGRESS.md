@@ -3,8 +3,27 @@
 Updated at the end of every step. The next session starts by reading this file,
 `CLAUDE.md`, and Master-Repo `starter/v3/V3-SPEC.md`.
 
-**Harness:** 2219 assertions, 0 failed, 44 suites (the Hellfire Gala in five, 26 Dec: +4 in 10-schema; T-X11, 23 Dec: +4 in 23-verify-gate; X-Men's event masters, 19 Dec: +43 in 10-schema; T-X10, 18 Dec: +5 in 23-verify-gate; T-X9, 18 Dec: +21 in 50-events, +10 in 9r-legacy-keymap, +3 in 10-schema; T-X8, 17 Dec: +21 in 50-events, +7 in 9d-story-filters; T-X6, 16 Dec: +5 in 23-verify-gate; T-X1 and T-X2, 16 Dec: +45 in the new 9r-legacy-keymap, +27 in the new 9s-publication-eras, +7 in 9f-visibility; Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 768 checks, 0 failed, 15 suites (T-X13, 26 Dec: +1 in 45-root, the list one era at a time checks every control; T-X1 and T-X2, 16 Dec: +55 in 10-sweep, two Publication-order sets; +4 in 70-pwa, the old cache handed over; 12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
+**Harness:** 2224 assertions, 0 failed, 44 suites (T-X14, 28 Dec: +4 in 30-identity, +1 in 10-schema; the Hellfire Gala in five, 26 Dec: +4 in 10-schema; T-X11, 23 Dec: +4 in 23-verify-gate; X-Men's event masters, 19 Dec: +43 in 10-schema; T-X10, 18 Dec: +5 in 23-verify-gate; T-X9, 18 Dec: +21 in 50-events, +10 in 9r-legacy-keymap, +3 in 10-schema; T-X8, 17 Dec: +21 in 50-events, +7 in 9d-story-filters; T-X6, 16 Dec: +5 in 23-verify-gate; T-X1 and T-X2, 16 Dec: +45 in the new 9r-legacy-keymap, +27 in the new 9s-publication-eras, +7 in 9f-visibility; Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 768 checks, 0 failed, 15 suites (T-X13, 26 Dec: +1 in 45-root, the list one era at a time checks every control; T-X1 and T-X2, 16 Dec: +55 in 10-sweep, two Publication-order sets; +4 in 70-pwa, the old cache handed over; 12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
 Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (+ 153 layout checks), session 5 at 1472 (+ 267 layout checks), session 6 at 1547 (+ 353), session 7 at 1645 (+ 409) and session 8's template work at 1720 (+ 468).
+
+---
+
+## 28 Dec 2026 — T-X14: two volumes of one series that start in the same year (from X-Men Code #1, for John's OK)
+
+X-Men's stage 8 (Bendis to IVX) has Uncanny Avengers' Vol 2 and Vol 3, which both start in 2015 (Marvel Database:
+Vol 2 #1 cover March 2015, on sale 28 Jan 2015; Vol 3 #1 cover December 2015; GCD's series 86102 and 93076 both begin
+in 2015). The convention `<series>-<volume-start-year>[-<token>…]` gives both `uncanny-avengers-2015-1`, and a build
+can't hold two rows with one `issueId`. Opened as its own pull request, per the working method, while stage 8 goes on.
+- **The change:** a volume-start-year token may carry one letter (`2015a`, `2015b`), given to each volume of a series
+  that starts in the same year as another, in volume order. It follows the Spider-Man tracker's "Spider-Gwen (2015A)" and
+  "(2015B)". The row's `vol` is `2015a`; its title says "(2015A)". Every other id is unchanged.
+- **Files:** `tools/build.py` (`YEAR_TOKEN_RX` takes one letter after the year); `schema/dataset.schema.json` (the
+  `issueId` pattern, and a row's `vol`) and `schema/event.schema.json` (a chapter's `vol`); `test/suites/30-identity`
+  (two valid ids; two rejected, two letters and a letter before the year) and `10-schema` (four more cases where the
+  schema and the build must agree, and every `vol` pattern); `CLAUDE.md`, `BUILD-NOTES.md` and the Skill's `SKILL.md`
+  (the convention).
+- **Tests:** harness 2224 (+4 in 30-identity, +1 in 10-schema), 0 failed; `--check` fresh. Master-Repo's `starter/STANDARDS.md` states
+  the convention too; this session may not edit it, so it is noted for John.
 
 ---
 

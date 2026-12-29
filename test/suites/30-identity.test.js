@@ -7,10 +7,13 @@ module.exports = async function (t) {
   // ---- issueId validator: unit cases ----
   const good = ['justice-league-2016-32', 'x-men-1963-annual-1', 'fixture-hero-1980-half', 'fixture-hero-1995-minus-1',
     'fixture-hero-1980-1-5', 'fixture-hero-1980-1000000', 'fixture-hero-1980-0',
-    'x-men-god-loves-man-kills-1982', 'sonic-frontiers-2022', 'sonic-prime-2022-s1e3', 'spider-man-2099-1992-1'];
+    'x-men-god-loves-man-kills-1982', 'sonic-frontiers-2022', 'sonic-prime-2022-s1e3', 'spider-man-2099-1992-1',
+    // T-X14: two volumes of one series that start in the same year
+    'uncanny-avengers-2015a-1', 'uncanny-avengers-2015b-1'];
   const bad = { 'Fixture-Hero-1980-1': 'uppercase', 'fixture hero-1980-1': 'a space', 'fixture-hero-1980-#1': '#',
     'fixture-hero-1980-½': '½', 'fixture--hero-1980-1': 'a double hyphen', 'fixture-hero-1980-1-': 'a trailing hyphen',
-    'fixture-hero-1': 'no year token', '1980-fixture': 'year as the first token only', '': 'empty' };
+    'fixture-hero-1': 'no year token', '1980-fixture': 'year as the first token only', '': 'empty',
+    'fixture-hero-1980ab-1': 'two letters after the year', 'fixture-hero-a1980-1': 'a letter before the year' };
   const res = validateIssueIds(good.concat(Object.keys(bad)));
   for (const id of good) t.ok('issueId valid: ' + id, res[id] === null, res[id]);
   for (const [id, why] of Object.entries(bad)) t.ok('issueId rejected (' + why + '): ' + JSON.stringify(id), typeof res[id] === 'string');

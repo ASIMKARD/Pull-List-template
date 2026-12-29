@@ -50,7 +50,8 @@ hand-edit what the build writes. Commit and push only when every run is clean.
 ## Rules that cost real time before
 - **Dates are sourced row by row.** Never interpolate, never from memory.
 - **`id` never changes** (saved progress hangs on it); removed ones go in
-  `retiredIds`. `issueId` follows `<series>-<volume-start-year>[-<token>…]`.
+  `retiredIds`. `issueId` follows `<series>-<volume-start-year>[-<token>…]`; two volumes of one series that start
+  in the same year take `…-2015a`, `…-2015b` (T-X14).
 - **Read by name, never by position** — data, workbook and gate alike.
 - **Visible only when the data gives it something to do** — one capability map
   in `app.js`; a new control gets a row in `test/suites/9f-visibility.test.js`.

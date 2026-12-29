@@ -136,6 +136,8 @@ a running log of what it did, and a word-for-word archive of the session.
 - **`issueId` is the cross-tracker identity**: `<series>-<volume-start-year>[-<token>…]`,
   lowercase kebab, e.g. `justice-league-2016-32`, `x-men-1963-annual-1`,
   `…-half`, `…-minus-1`, `…-1-5`, `sonic-frontiers-2022`, `sonic-prime-2022-s1e3`.
+  Two volumes of one series that start in the same year each take a letter after the year, in volume order
+  (`uncanny-avengers-2015a-1`, `uncanny-avengers-2015b-1`; T-X14).
   Event chapters reference it; the merge dedupes on it.
 - **Sort keys are derived, never hand-written**: `RRRR·YYYYMM·NNN` (13 digits).
   Era ranks start at 5000, spaced 10 — add an earlier era with a lower rank,

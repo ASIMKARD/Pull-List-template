@@ -53,12 +53,21 @@ module.exports = async function (t) {
     'series-1980-1-5', 'series-1980-1000000', 'x-men-god-loves-man-kills-1982', 'sonic-frontiers-2022',
     'sonic-prime-2022-s1e3', 'spider-man-2099-1992-1',
     'Justice-League-2016-32', 'justice league-2016-32', 'justice-league-2016-#32', 'series-1980-½',
-    'justice--league-2016-32', 'justice-league-2016-32-', 'justice-league-32', '1980-1', ''];
+    'justice--league-2016-32', 'justice-league-2016-32-', 'justice-league-32', '1980-1', '',
+    // T-X14: one letter after the year for two volumes of one series that start in the same year
+    'uncanny-avengers-2015a-1', 'uncanny-avengers-2015b-annual-1', 'series-1980ab-1', 'series-a1980-1'];
   const byBuild = validateIssueIds(ids);
   const pat = new RegExp(S('dataset.schema.json').$defs.issueId.pattern);
   const disagree = ids.filter(id => (byBuild[id] === null) !== (pat.test(id) && id.length <= 120));
   t.ok('schema issueId pattern agrees with build.py on ' + ids.length + ' cases', disagree.length === 0,
        'disagree: ' + disagree.join(', '));
+  // T-X14: every "vol" pattern in the schemas takes a year, or a year and one letter, and nothing else
+  const volPats = [];
+  const walk = o => { if (o && typeof o === 'object') for (const [k, v] of Object.entries(o)) {
+    if (k === 'vol' && v && v.pattern) volPats.push(new RegExp(v.pattern)); else walk(v); } };
+  walk(S('dataset.schema.json')); walk(S('event.schema.json')); walk(S('era-file.schema.json'));
+  t.ok('every schema vol takes 2015 and 2015a, not 2015ab or a2015 (T-X14; ' + volPats.length + ' patterns)',
+       volPats.length >= 2 && volPats.every(r => r.test('2015') && r.test('2015a') && !r.test('2015ab') && !r.test('a2015')));
 
   // T-X9 (John, 18 Dec): a row's "complete" and a list of old keys, the shapes the build accepts and refuses
   const row = readJSON(path.join(FIX, 'basic', 'data', 'eras', '5010-rising.json')).rows.find(r => r.issueId === 'orrin-1983-3');
