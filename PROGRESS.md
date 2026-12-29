@@ -8,6 +8,19 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
 
 ---
 
+## 29 Dec 2026 — the event masters: X-Men's stage 9 changes (John, from X-Men Code #1)
+
+John's rule for the event files (26 Dec, S4-D15): "The event files' master copy is the template's, so open that as its own
+PR and keep working." Opened while X-Men's stage 9 (ResurrXion) goes on. No code changes.
+- **Changed, byte for byte X-Men's stage 9 copies** (X-Men's branch `claude/x-men-code-1`, build `6fbe886b8f6a`):
+  `a-x-e-judgment-day` and `age-of-apocalypse`, one chapter's `seq` each, as their eras' new rows sit around them. The
+  chapters stay the same: 1,256 in X-Men's 47 events, and no date or credit changes.
+- **Each file's sha256 starts with the hash X-Men's stage 9 build carries for it** (47 of 47).
+- **Untouched:** `events/README.md`, Green Lantern's nine masters, the code, and the demo, which has no events.
+- **Tests:** harness 2224, unchanged (`10-schema` validates every master); `--check` fresh.
+
+---
+
 ## 28 Dec 2026 — the event masters: X-Men's stage 8 changes (John, from X-Men Code #1)
 
 John's rule for the event files (26 Dec, S4-D15): "The event files' master copy is the template's, so open that as its own
