@@ -17,7 +17,7 @@
    "order": 1,
    "role": "tie-in",
    "relevant": [],
-   "seq": 701,
+   "seq": 901,
    "credits": {
     "writers": [
      "Al Ewing"
@@ -41,7 +41,7 @@
    "order": 2,
    "role": "tie-in",
    "relevant": [],
-   "seq": 702,
+   "seq": 902,
    "credits": {
     "writers": [
      "Christopher Cantwell"
@@ -65,7 +65,7 @@
    "order": 3,
    "role": "tie-in",
    "relevant": [],
-   "seq": 703,
+   "seq": 903,
    "credits": {
     "writers": [
      "Zeb Wells"
@@ -435,7 +435,7 @@
    "order": 18,
    "role": "tie-in",
    "relevant": [],
-   "seq": 801,
+   "seq": 1001,
    "credits": {
     "writers": [
      "Ram V"
@@ -459,7 +459,7 @@
    "order": 19,
    "role": "core",
    "relevant": [],
-   "seq": 802,
+   "seq": 1002,
    "credits": {
     "writers": [
      "Zeb Wells"
@@ -509,7 +509,7 @@
    "order": 21,
    "role": "tie-in",
    "relevant": [],
-   "seq": 101,
+   "seq": 201,
    "credits": {
     "writers": [
      "Al Ewing"
@@ -533,7 +533,7 @@
    "order": 22,
    "role": "tie-in",
    "relevant": [],
-   "seq": 102,
+   "seq": 202,
    "credits": {
     "writers": [
      "Jed MacKay"
