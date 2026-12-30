@@ -161,7 +161,7 @@
    "date": {
     "cover": "1988-02",
     "onsale": "1987-10-27",
-    "source": "Marvel Database, \"X-Factor Vol 1 25\" (rev 11337436, fetched 2026-12-16): cover February 1988; Marvel Database, \"X-Factor Vol 1 25\" (rev 11337436, fetched 2026-12-16): release date October 26, 1987; Grand Comics Database, \"X-Factor (1986 series) #25\" (https://www.comics.org/issue/44115/, fetched 2026-12-17): on sale 1987-10-27; on sale 1987-10-27: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"X-Factor Vol 1 25\" (rev 11337436, fetched 2026-12-16): cover February 1988; Marvel Database, \"X-Factor Vol 1 25\" (rev 11337436, fetched 2026-12-16): release date October 26, 1987; Grand Comics Database, \"X-Factor (1986 series) #25\" (https://www.comics.org/issue/44115/, fetched 2026-12-17): on sale 1987-10-27; on sale 1987-10-27: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "order": 7,
    "role": "core",
@@ -284,7 +284,7 @@
    "date": {
     "cover": "1988-03",
     "onsale": "1988-01",
-    "source": "Marvel Database, \"Captain America Vol 1 339\" (rev 11355892, fetched 2026-12-18): cover March 1988; Marvel Database, \"Captain America Vol 1 339\" (rev 11355892, fetched 2026-12-18): release date November 10, 1987; Grand Comics Database, \"Captain America (1968 series) #339\" (https://www.comics.org/issue/44215/, fetched 2026-12-18): on sale 1988-01; on sale 1988-01: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Captain America Vol 1 339\" (rev 11355892, fetched 2026-12-18): cover March 1988; Marvel Database, \"Captain America Vol 1 339\" (rev 11355892, fetched 2026-12-18): release date November 10, 1987; Grand Comics Database, \"Captain America (1968 series) #339\" (https://www.comics.org/issue/44215/, fetched 2026-12-18): on sale 1988-01; on sale 1988-01: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "order": 12,
    "role": "tie-in",

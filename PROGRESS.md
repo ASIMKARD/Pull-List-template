@@ -8,6 +8,21 @@ Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (
 
 ---
 
+## 30 Dec 2026 — the event masters: X-Men's stage 11 changes (John, from X-Men Code #1)
+
+John's rule for the event files (26 Dec, S4-D15): "The event files' master copy is the template's, so open that as its own
+PR and keep working." Opened while X-Men's stage 11 (From the Ashes) goes on. No code changes.
+- **Changed, byte for byte X-Men's stage 11 copies** (X-Men's branch `claude/x-men-code-1`, build `6c5afc8a9b24`): `age-of-apocalypse`, `apocalypse-the-twelve`, `avengers-vs-x-men`, `decimation`, `fall-of-the-house-of-x`, `fall-of-the-mutants`, `house-of-m`, `inferno-1988`, `messiah-war`, `mutant-massacre`, `onslaught`, `operation-zero-tolerance`, `secret-wars-1984`, `secret-wars-2015`, `secret-wars-ii`, `utopia`, `x-manhunt`.
+  - Each chapter's citation names the reason for its on-sale date under John's new rule (30 Dec: where Marvel Database
+    and GCD disagree, "take the one that falls 0-4 months before the cover month"), and `seq` moves where the era's new
+    rows and the corrected dates sit around them. One credit changes: X-Manhunt Omega's "Enid Balam" reads "Enid
+    Balám", by John's accent rule (S7-D6), now that a new row spells it so. No chapter or date value changes.
+- **Each file's sha256 starts with the hash X-Men's stage 11 build carries for it** (47 of 47).
+- **Untouched:** `events/README.md`, Green Lantern's nine masters, the code, and the demo, which has no events.
+- **Tests:** harness 2226, unchanged (`10-schema` validates every master); `--check` fresh.
+
+---
+
 ## 29 Dec 2026 — the event masters: X-Men's stage 10 changes (John, from X-Men Code #1)
 
 John's rule for the event files (26 Dec, S4-D15): "The event files' master copy is the template's, so open that as its own
