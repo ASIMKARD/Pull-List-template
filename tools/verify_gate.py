@@ -120,6 +120,9 @@ def check_shown(payload, adapted, warns=None):
     (data.js order = the derived sort key), reading series and number by name.
     ALT rows are walled off by design; inert rows and special numbering are skipped. A flashback (FB) is read at its
     story time by design, so it is left out of the interleave check, but its number is still checked (T-X6).
+    T-X15 (John, 29 Dec, from X-Men Code #1): an ANTHOLOGY row (a series whose issues are set at different times, each
+    read at its own story time) is passed over by the number check here, in the order shown (Story order), and checked
+    in Publication order (altKey) instead, so a wrongly dated issue is still caught.
     T-X11 (John, from X-Men Code #1): a pair shown as blocks is a failure only when the order shown interleaves less
     than the same rows in cover-month order do (a month's own order kept). When their cover months switch no more
     often, the two were published apart (a tracker carrying one hero's years in a book, then another book's), and the
@@ -132,7 +135,7 @@ def check_shown(payload, adapted, warns=None):
             continue
         s = (r['series'], r['vol'])
         nv = B.num_value(r['num']) if r['num'] else None
-        if nv is not None and 'SPECIAL_NUMBERING' not in r['flags']:
+        if nv is not None and 'SPECIAL_NUMBERING' not in r['flags'] and 'ANTHOLOGY' not in r['flags']:
             k = s + (nv[0],)
             if k in last and nv[1] < last[k][0]:
                 out.append('shown backwards: %s after %s' % (r['title'], last[k][1]))
@@ -165,6 +168,21 @@ def check_shown(payload, adapted, warns=None):
                                  'apart, not read apart)' % (msg, by_month, '' if by_month == 1 else 's'))
                 else:
                     out.append(msg)
+    # T-X15: ANTHOLOGY rows' numbers in Publication order (data.js altKey)
+    lay = payload.get('issueLayout') or []
+    if 'altKey' in lay:
+        ai, lastp = lay.index('altKey'), {}
+        for i in sorted(range(len(payload['ids'])), key=lambda i: payload['issues'][i][ai]):
+            r = by_id.get(payload['ids'][i])
+            if r is None or 'ANTHOLOGY' not in r['flags'] or 'GAP' in r['flags'] or 'SPECIAL_NUMBERING' in r['flags']:
+                continue
+            nv = B.num_value(r['num']) if r['num'] else None
+            if nv is None:
+                continue
+            k = (r['series'], r['vol'], nv[0])
+            if k in lastp and nv[1] < lastp[k][0]:
+                out.append('shown backwards in Publication order: %s after %s (ANTHOLOGY, T-X15)' % (r['title'], lastp[k][1]))
+            lastp[k] = (nv[1], r['title'])
     return out
 
 
