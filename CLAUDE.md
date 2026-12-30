@@ -150,6 +150,9 @@ a running log of what it did, and a word-for-word archive of the session.
   issue in the reading order by a cited note, keeping its date; it must be in its target's era.
   Publication order sorts a cover month by `date.onsale`, else a cited `date.order`, blanks last,
   and ignores `place` and `seq`. `BUILD-NOTES.md`, "Two orders".
+  A series whose issues are set at different times, each read at its story time (an anthology), flags its rows
+  `ANTHOLOGY`: its numbers are checked in Publication order, not Story order (T-X15; John, 29 Dec). `BUILD-NOTES.md`,
+  "The verify gate".
 - **Events state their era** in `dataset.json` (`events: [{id, era}]`). A chapter the
   tracker doesn't have reads right after the event's chapter before it, in that chapter's era
   (T8; John, 30 Nov); the event's first chapter, when the tracker lacks it, goes in the stated
