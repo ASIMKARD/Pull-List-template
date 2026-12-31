@@ -1529,7 +1529,12 @@ def build(dataset_path, previous_datajs=None, keep=None):
     # T-X15 (John, 29 Dec, from X-Men Code #1): an ANTHOLOGY row (a series whose issues are set at different times, each
     # read at its own story time: X-Men Legends) is passed over here, in Story order, and checked below in Publication
     # order instead, so a wrongly dated issue is still caught. ANTHOLOGY is a flag, not a type.
+    # T-X16 (John, 31 Dec, from X-Men Code #1): a flashback (FB) read at its story time inside its own series' run (New
+    # Mutants #81, set between #44 and #45) is checked here against its series' other flashbacks only, and the rest of
+    # the series without it, so a flashback series read out of order still fails (T-X6). Every series with a flashback
+    # is checked whole in Publication order below, so a wrongly dated issue is still caught.
     last = {}
+    fb_series = set()
     for r in rows:
         flags = set(r.get('flags') or [])
         if r['_inert'] or 'ALT' in flags or 'SPECIAL_NUMBERING' in flags or 'ANTHOLOGY' in flags:
@@ -1539,14 +1544,16 @@ def build(dataset_path, previous_datajs=None, keep=None):
         nv = num_value(r['num'])
         if nv is None:
             continue
-        k = (r['series'], r.get('vol'), nv[0])
+        k = (r['series'], r.get('vol'), nv[0], 'FB' in flags)
+        if 'FB' in flags:
+            fb_series.add(k[:3])
         if k in last and nv[1] < last[k][0]:
             errs.append('numbering goes backwards: %s shown after %s' % (r['title'], last[k][1]))
         last[k] = (nv[1], r['title'])
-    last = {}                            # T-X15: ANTHOLOGY rows, in Publication order (altKey)
+    last = {}                            # T-X15: ANTHOLOGY rows; T-X16: every series with a flashback (Publication order)
     for r in sorted(rows, key=lambda r: r['_alt']):
         flags = set(r.get('flags') or [])
-        if 'ANTHOLOGY' not in flags or r['_inert'] or 'SPECIAL_NUMBERING' in flags:
+        if r['_inert'] or 'SPECIAL_NUMBERING' in flags or 'ALT' in flags:
             continue
         if r.get('series') is None or r.get('num') in (None, ''):
             continue
@@ -1554,9 +1561,14 @@ def build(dataset_path, previous_datajs=None, keep=None):
         if nv is None:
             continue
         k = (r['series'], r.get('vol'), nv[0])
+        if 'ANTHOLOGY' in flags:
+            k, why = k + ('ANTHOLOGY',), 'ANTHOLOGY, T-X15'
+        elif k in fb_series:
+            why = 'a flashback in its run, T-X16'
+        else:
+            continue
         if k in last and nv[1] < last[k][0]:
-            errs.append('numbering goes backwards in Publication order: %s after %s (ANTHOLOGY, T-X15)'
-                        % (r['title'], last[k][1]))
+            errs.append('numbering goes backwards in Publication order: %s after %s (%s)' % (r['title'], last[k][1], why))
         last[k] = (nv[1], r['title'])
 
     # ---- each row's era in Publication order (T-X2; John, 16 Dec: "Keep eras", "Call it publication order and story

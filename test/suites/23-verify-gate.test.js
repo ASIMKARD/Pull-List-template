@@ -175,6 +175,26 @@ module.exports = async function (t) {
        fails(anx).some(l => /^FAIL verify: numbering goes backwards: Gamma \(1990\) #2 after #8$/.test(l)),
        fails(anx).join(' | '));
 
+  // ---------------------------------------------------------------- T-X16 (John, 31 Dec): a flashback inside its own run
+  // Gamma #1-8 published with Alpha, read in number order; Gamma #6, a flashback (FB), read at its story time between #2
+  // and #3 (New Mutants #81 between #44 and #45).
+  const inRun = misdate => caseSet('tx16-' + misdate, row => {
+    const g = [];
+    for (let n = 1; n <= 8; n++) g.push(row('Gamma', n, n + 1, 20));
+    const g6 = g[5];
+    g6.flags = ['FB'];
+    g6.place = { after: 'gamma-1990-2', source: LEDGER };
+    if (misdate) g6.date.cover = '1990-01';                 // before #1 (March): a wrong date
+    return g;
+  });
+  const ln = inRun(false);
+  t.ok('T-X16: a flashback (FB) read at its story time inside its own run (Gamma #6 between #2 and #3) passes: it is checked against its series\' other flashbacks only',
+       ln.status === 0 && /gate passed$/m.test(ln.stdout), fails(ln).join(' | '));
+  const lnx = inRun(true);
+  t.ok('…and a wrongly dated flashback in its run is still stopped, in Publication order, by the build: "Gamma (1990) #1 after Gamma (1990) #6"',
+       lnx.status === 1 && fails(lnx).some(l => /^FAIL build: numbering goes backwards in Publication order: Gamma \(1990\) #1 after Gamma \(1990\) #6 \(a flashback in its run, T-X16\)$/.test(l)),
+       fails(lnx).join(' | '));
+
   // ---------------------------------------------------------------- T-X10 (John, 18 Dec): one or two issues can't interleave
   // Delta: #1 on, monthly from January 1988 (before Alpha), and its last `late` issues cover-dated August 1991, the month
   // of Alpha #20, read after it (seq 20). Inside the window the two share (1990-1991), Delta has only those late issues.

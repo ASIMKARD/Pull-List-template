@@ -847,6 +847,12 @@ spectrum order. Each re-colours the accent; a signature skin can let its whole l
   rise, so the build's number check and the order shown pass over it there, and check it in Publication order
   (`altKey`) instead: a wrongly dated issue still fails ("numbering goes backwards in Publication order"). `ANTHOLOGY`
   is a flag, not a type: the series keeps its own type, and its rows keep `FB` where they read before their release.
+- **A flashback inside its own run (T-X16; John, 31 Dec, from X-Men Code #1).** A flashback (`FB`) that reads at its
+  story time inside its own series' run (New Mutants #81, set between #44 and #45) can't rise with the series in Story
+  order. There the build's number check and the order shown check a flashback against its series' other flashbacks
+  only, and the rest of the series without it, so a flashback series read out of order still fails (T-X6). Every
+  series with a flashback is then checked whole in Publication order (`altKey`): a wrongly dated issue still fails
+  ("numbering goes backwards in Publication order ... (a flashback in its run, T-X16)").
 - **One or two issues can't interleave (T-X10; John, 18 Dec).** `tools/verify.py` calls two series "blocked, not
   interleaved" when, inside the window they share, every issue of one reads after every issue of the other. A series
   with only one or two issues in that window (an event chapter from another line, read at its on-sale date) is called
