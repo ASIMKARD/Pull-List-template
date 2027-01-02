@@ -26,6 +26,17 @@ has three issues or more, so T-X10 doesn't list it. Both books are at their cite
 - **Docs:** `BUILD-NOTES.md` ("The verify gate") and the gate's own header.
 - `--check` fresh (the demo's data doesn't change).
 
+## 2 Jan 2027 — the event masters: X-Men's stage 14 changes (John, from X-Men Code #1)
+
+John's rule for the event files (26 Dec, S4-D15): "The event files' master copy is the template's, so open that as its own
+PR and keep working." Opened while X-Men's stage 14 (the ALT era) goes on. No code changes.
+- **Changed, byte for byte X-Men's stage 14 copies** (X-Men's branch `claude/x-men-code-1`, build `258c794ab750`):
+  `age-of-apocalypse` and `secret-wars-2015`. Only `seq` moves (6 and 7 chapters), where the ALT era's new rows sit
+  around the chapters X-Men lacks in the same months. No chapter, date or credit changes.
+- **Each file's sha256 starts with the hash X-Men's stage 14 build carries for it** (47 of 47).
+- **Untouched:** `events/README.md`, Green Lantern's nine masters, the code, and the demo, which has no events.
+- **Tests:** harness 2228, unchanged (`10-schema` validates every master); `--check` fresh.
+
 ---
 
 ## 31 Dec 2026 — T-X16: a flashback inside its own run (John, from X-Men Code #1)
