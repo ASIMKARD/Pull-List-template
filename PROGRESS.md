@@ -3,8 +3,28 @@
 Updated at the end of every step. The next session starts by reading this file,
 `CLAUDE.md`, and Master-Repo `starter/v3/V3-SPEC.md`.
 
-**Harness:** 2228 assertions, 0 failed, 44 suites (T-X16, 31 Dec: +2 in 23-verify-gate; T-X15, 29 Dec: +2 in 23-verify-gate; T-X14, 28 Dec: +4 in 30-identity, +1 in 10-schema; the Hellfire Gala in five, 26 Dec: +4 in 10-schema; T-X11, 23 Dec: +4 in 23-verify-gate; X-Men's event masters, 19 Dec: +43 in 10-schema; T-X10, 18 Dec: +5 in 23-verify-gate; T-X9, 18 Dec: +21 in 50-events, +10 in 9r-legacy-keymap, +3 in 10-schema; T-X8, 17 Dec: +21 in 50-events, +7 in 9d-story-filters; T-X6, 16 Dec: +5 in 23-verify-gate; T-X1 and T-X2, 16 Dec: +45 in the new 9r-legacy-keymap, +27 in the new 9s-publication-eras, +7 in 9f-visibility; Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 768 checks, 0 failed, 15 suites (T-X13, 26 Dec: +1 in 45-root, the list one era at a time checks every control; T-X1 and T-X2, 16 Dec: +55 in 10-sweep, two Publication-order sets; +4 in 70-pwa, the old cache handed over; 12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
+**Harness:** 2230 assertions, 0 failed, 44 suites (T-X17, 2 Jan 2027: +2 in 23-verify-gate; T-X16, 31 Dec: +2 in 23-verify-gate; T-X15, 29 Dec: +2 in 23-verify-gate; T-X14, 28 Dec: +4 in 30-identity, +1 in 10-schema; the Hellfire Gala in five, 26 Dec: +4 in 10-schema; T-X11, 23 Dec: +4 in 23-verify-gate; X-Men's event masters, 19 Dec: +43 in 10-schema; T-X10, 18 Dec: +5 in 23-verify-gate; T-X9, 18 Dec: +21 in 50-events, +10 in 9r-legacy-keymap, +3 in 10-schema; T-X8, 17 Dec: +21 in 50-events, +7 in 9d-story-filters; T-X6, 16 Dec: +5 in 23-verify-gate; T-X1 and T-X2, 16 Dec: +45 in the new 9r-legacy-keymap, +27 in the new 9s-publication-eras, +7 in 9f-visibility; Template #6, 10 Dec: +49 in the new 9q-arrange). **Layout suite (real Chromium, in CI too):** 768 checks, 0 failed, 15 suites (T-X13, 26 Dec: +1 in 45-root, the list one era at a time checks every control; T-X1 and T-X2, 16 Dec: +55 in 10-sweep, two Publication-order sets; +4 in 70-pwa, the old cache handed over; 12 Dec: +109 in 10-sweep, the text check and open arc cards' whole names; Template #6, 10 Dec: +20 in the new 48-arrange, +3 in 60-stack, +2 in 40-look).
 Session 1 ended at 307, session 2 at 617, session 3 at 1105, session 4 at 1298 (+ 153 layout checks), session 5 at 1472 (+ 267 layout checks), session 6 at 1547 (+ 353), session 7 at 1645 (+ 409) and session 8's template work at 1720 (+ 468).
+
+---
+
+## 2 Jan 2027 — T-X17: one after the other is not at once (from X-Men Code #1; not merged yet)
+
+X-Men's stage 14 (the ALT era) adds What The--?! (1988), Marvel's parody book. Its #1-4 came out August to November
+1988; X-Men already carries Power Pack (1984) #42-44, December 1988 to March 1989, as event chapters (Inferno). In the
+window the two share (August 1988 to March 1989) every Power Pack issue is dated after every What The--?! issue, and
+`tools/verify.py` calls that "blocked, not interleaved: Power Pack vs What The--?! (1988-1989)", a failure: each side
+has three issues or more, so T-X10 doesn't list it. Both books are at their cited dates; they simply took turns.
+
+- **`tools/verify_gate.py`:** `lone_blocks()` also lists a "blocked" pair whose two sides share no cover month in the
+  window (one side's issues all dated before the other's) as a warning, naming both runs (`not a failure (T-X17: …)`);
+  every reason now names its rule, so T-X10's text is unchanged. A pair that shares a month still fails. `verify.py`
+  stays pinned and unchanged.
+- **Tests:** `23-verify-gate`, two cases after T-X10's: Iota #1-4 then Kappa #4-6, no month shared, passes with the
+  warning; the same with Kappa #4 in Iota #4's month still fails. The first fails with the change taken out. Harness
+  2230 (was 2228).
+- **Docs:** `BUILD-NOTES.md` ("The verify gate") and the gate's own header.
+- `--check` fresh (the demo's data doesn't change).
 
 ---
 

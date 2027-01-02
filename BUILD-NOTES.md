@@ -868,6 +868,14 @@ spectrum order. Each re-colours the accent; a signature skin can let its whole l
   cover-month order (a month's own order kept) and counts their switches there: when the order shown switches no less
   often, the pair was published apart, and the finding is listed as a warning naming both counts (`not a failure
   (T-X11: …)`). Rows moved into blocks against their dates (a cited place, an event's order) still fail.
+- **One after the other is not at once (T-X17; from X-Men Code #1, 2 Jan 2027).** `tools/verify.py` calls two series
+  "blocked" when, inside the window they share, every issue of one reads after every issue of the other, however far
+  apart their months are. A tracker's ALT era meets that with two series that simply took turns: X-Men's What The--?!
+  (1988) #1-4, August to November 1988, then Power Pack (1984) #42-44, December 1988 to March 1989 (event chapters),
+  three and four issues, so T-X10 doesn't apply. When the two sides share no cover month in the window, one side's all
+  before the other's, the pair came out one after the other, not at once, and there was nothing to interleave: the gate
+  lists the finding as a warning naming both runs (`not a failure (T-X17: …)`). A pair that shares a month still fails,
+  since within a month the order is the tracker's own. `tools/verify.py` itself is unchanged.
 
 ## Testing
 

@@ -15,7 +15,10 @@ For each dataset (default: the root dataset.json):
      without its number (T-X6). A "blocked, not interleaved" finding for a
      pair where one series has fewer than 3 issues in the window they share is
      listed as a warning, not a failure (T-X10): one or two issues can't
-     interleave, and check_shown skips such a pair too.
+     interleave, and check_shown skips such a pair too. So is a pair whose two
+     sides share no cover month in that window, one side's issues all dated
+     before the other's (T-X17): published one after the other, not at once,
+     so there was nothing to interleave.
   3. check_shown(): v3's equivalent of verify.check_built, which reads v2's
      data.js. In the order the app shows, numbers within a series rise and
      series that ran at the same time interleave ("shown:"); a flashback (FB),
@@ -82,13 +85,24 @@ def adapt(keep):
             'rows': rows}
 
 
+def month(m):
+    """verify.py's month number (year * 12 + month) as YYYY-MM."""
+    return '%d-%02d' % ((m - 1) // 12, (m - 1) % 12 + 1)
+
+
 def lone_blocks(adapted):
-    """T-X10 (John, 18 Dec): the pairs verify.py's step 5 calls "blocked, not interleaved" where one series has fewer
-    than 3 issues in the window the two share. One issue or two can't interleave: verify.py calls them blocked whenever
-    they land after the other series' last issue in the window (a lone event chapter at its on-sale date), and never
-    when they land before it. check_shown skips such a pair by the same rule. Worked out here from the same rows in
-    verify.py's own order and by its own steps (verify.py itself stays pinned and unchanged). Returns each finding's
-    text with how many such pairs give it, and why, in the order verify.py lists them."""
+    """The pairs verify.py's step 5 calls "blocked, not interleaved" that the gate lists as warnings, not failures.
+    T-X10 (John, 18 Dec): one series has fewer than 3 issues in the window the two share. One issue or two can't
+    interleave: verify.py calls them blocked whenever they land after the other series' last issue in the window (a
+    lone event chapter at its on-sale date), and never when they land before it. check_shown skips such a pair by the
+    same rule.
+    T-X17 (from X-Men Code #1, 2 Jan 2027): the two sides share no cover month in the window, every issue of one dated
+    before every issue of the other (X-Men: What The--?! #1-4, August to November 1988, then Power Pack #42-44,
+    December 1988 to March 1989). They came out one after the other, not at once, so there was nothing to interleave.
+    A pair that shares a month stays a failure: within a month the order is the tracker's own.
+    Worked out here from the same rows in verify.py's own order and by its own steps (verify.py itself stays pinned
+    and unchanged). Returns each finding's text with its reasons, one per pair that gives it, in the order verify.py
+    lists them; each reason names its rule."""
     basis = adapted.get('order_basis', 'cover')
     order = sorted(adapted['rows'], key=lambda r: (r.get(basis) or '9999', r.get('seq', 0)))
     spans = collections.defaultdict(list)
@@ -107,11 +121,21 @@ def lone_blocks(adapted):
                 continue
             ia = [i for i, m in A if lo <= m <= hi]
             ib = [i for i, m in Bs if lo <= m <= hi]
-            if not (ia and ib and (max(ia) < min(ib) or max(ib) < min(ia))) or min(len(ia), len(ib)) >= 3:
+            if not (ia and ib and (max(ia) < min(ib) or max(ib) < min(ia))):
                 continue
-            k, n = (a, len(ia)) if len(ia) < 3 else (b, len(ib))
-            why[f"blocked, not interleaved: {a[0]} vs {b[0]} ({lo//12}-{hi//12})"].append(
-                '%s (%s) has %d issue%s in the window, too few to interleave' % (k[0], k[1], n, '' if n == 1 else 's'))
+            text = f"blocked, not interleaved: {a[0]} vs {b[0]} ({lo//12}-{hi//12})"
+            if min(len(ia), len(ib)) < 3:
+                k, n = (a, len(ia)) if len(ia) < 3 else (b, len(ib))
+                why[text].append('T-X10: %s (%s) has %d issue%s in the window, too few to interleave'
+                                 % (k[0], k[1], n, '' if n == 1 else 's'))
+                continue
+            ma = [m for i, m in A if lo <= m <= hi]
+            mb = [m for i, m in Bs if lo <= m <= hi]
+            (k1, m1), (k2, m2) = ((a, ma), (b, mb)) if max(ia) < min(ib) else ((b, mb), (a, ma))
+            if max(m1) < min(m2):
+                why[text].append('T-X17: published one after the other, no cover month shared: in the window %s (%s) '
+                                 'runs %s to %s, then %s (%s) %s to %s' % (k1[0], k1[1], month(min(m1)), month(max(m1)),
+                                                                           k2[0], k2[1], month(min(m2)), month(max(m2))))
     return why
 
 
@@ -216,8 +240,8 @@ def gate(dataset_path):
         f, w = V.check(adapted)
         lone = lone_blocks(adapted)
         for x in f:
-            if lone.get(x):                    # T-X10: a side of one or two issues is listed, never a failure
-                warns.append('verify: %s, not a failure (T-X10: %s)' % (x, lone[x].pop(0)))
+            if lone.get(x):                    # T-X10, T-X17: listed, never a failure
+                warns.append('verify: %s, not a failure (%s)' % (x, lone[x].pop(0)))
             else:
                 fails.append('verify: ' + x)
         warns += ['verify: ' + x for x in w]
