@@ -245,6 +245,31 @@ module.exports = async function (t) {
          warns(r).filter(l => TX10.test(l)).length === 1, fails(r).concat(warns(r).filter(l => /T-X10|blocked/.test(l))).join(' | '));
   }
 
+  // ---------------------------------------------------------------- T-X17 (from X-Men Code #1, 2 Jan 2027): one after the other
+  // Iota: #1-4 monthly from July 1992, then #5-7 in July 1993, January and July 1994 (X-Men's What The--?! (1988)). Kappa:
+  // #1-3 in November 1990, March and September 1991, then #4-6 in November and December 1992 and February 1993 (X-Men's
+  // Power Pack (1984) #35 and #42-44, event chapters). In the window they share (July 1992 to February 1993) Iota has 4
+  // issues and Kappa 3, every one of Kappa's dated after every one of Iota's: verify.py calls them blocked.
+  const oneAfter = (name, kappa4) => caseSet('one-after-' + name, row => {
+    const d = [];
+    [30, 31, 32, 33, 42, 48, 54].forEach((k, i) => d.push(row('Iota', i + 1, k, 10)));
+    [10, 14, 20, kappa4, 35, 37].forEach((k, i) => d.push(row('Kappa', i + 1, k, 20)));
+    return d;
+  });
+  const TX17 = /^WARN verify: blocked, not interleaved: Iota vs Kappa \(1992-1993\), not a failure \(T-X17: published one after the other, no cover month shared: in the window Iota \(1990\) runs 1992-07 to 1992-10, then Kappa \(1990\) 1992-11 to 1993-02\)$/;
+  {
+    const r = oneAfter('no-month-shared', 34);
+    t.ok('T-X17: two series whose issues in the window share no cover month (4 and 3 of them, one side all before the other) pass the gate; verify.py\'s "blocked" is listed as a warning naming both runs',
+         r.status === 0 && /gate passed$/m.test(r.stdout) && warns(r).filter(l => TX17.test(l)).length === 1 &&
+         !warns(r).some(l => /T-X10/.test(l)), fails(r).concat(warns(r).filter(l => /T-X1[07]|blocked/.test(l))).join(' | '));
+  }
+  {
+    const r = oneAfter('month-shared', 33);           // Kappa #4 in October 1992, Iota #4's month, read after it
+    t.ok('…when the two share a month (Kappa #4 in October 1992 with Iota #4, read after it) it is a real block: verify.py\'s finding still fails the gate, with no T-X17 warning',
+         r.status === 1 && fails(r).some(l => l === 'FAIL verify: blocked, not interleaved: Iota vs Kappa (1992-1993)') &&
+         !warns(r).some(l => /T-X17/.test(l)), fails(r).concat(warns(r).filter(l => /T-X1[07]|blocked/.test(l))).join(' | '));
+  }
+
   // ---------------------------------------------------------------- T-X11 (John, from X-Men Code #1): published apart
   // Zeta: #1 in January 1979, then #2-13 monthly from June 1980, then #14 in January 1984 (a hero's years in a book, as
   // X-Men's Avengers (1963)). Eta: #1-2 in January and February 1980, then #3-10 monthly from January 1982 (X-Men's
